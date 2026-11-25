@@ -1674,3 +1674,27 @@ Prevents re-processing of already-integrated content.
 | https://www.ebi.ac.uk/europepmc/webservices/rest/search (bromocriptine-CFS probes + OA status) | europepmc | 2026-11-21 | 2026-11-21 | same — null recorded (no primary bromocriptine-CFS trials) |
 | https://api.crossref.org/works (title/author probes) | crossref | 2026-11-21 | 2026-11-21 | same — null recorded |
 | PMC OA PDF fetches: PMC11788464 (Cui), Nat Med OA (Ventorp), PMC5366317 (Takahashi), MDPI OA (Tundo) | pmc-oa / publisher | 2026-11-21 | 2026-11-21 | Literature/treatments/<BibKey>/<BibKey>.pdf (4 PDFs) |
+
+## WASF3 Brain Metabolism — Cross-Disease Relevance for ME/CFS (wasf3-brain-metabolism)
+
+| Source | Last Scraped | Notes |
+|--------|--------------|-------|
+| PubMed (E-utilities esearch/esummary/efetch) | 2026-11-21 | 20 queries across 5 rival framings: WASF3 brain cognition, ATPIF1 brain, MAMs brain, ME/CFS neuroinflammation PET, cerebral blood flow ME/CFS, torpor hypometabolism, WASF3 cancer/actin. All PubMed E-utilities returned bot challenge; fell back to web search. |
+| Web Search (Google Scholar via websearch tool) | 2026-11-21 | 20 queries across rival framings. Driving paper: Syed 2026 PNAS (PMCID PMC13732061). 14 included papers across all framings. |
+| PMC (PMC13732061) | 2026-11-21 | Full-text HTML read (PMC13732061). PDF blocked by Cloudflare. |
+| PNAS OA | 2026-11-21 | PDF download attempted via curl — blocked by Cloudflare bot challenge (5716 bytes, HTML response). Requires browser automation. |
+| Europe PMC REST API | 2026-11-21 | Query returned bot challenge; no data retrieved. |
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC13732061/ | pmc-html | 2026-11-21 | 2026-11-21 | Driving paper full text (HTML). `bib/energy-metabolism.bib` (@Syed2026WASF3Brain), appendix-h, `ops/research/` files |
+| https://pubmed.ncbi.nlm.nih.gov/42945241/ | pubmed | 2026-11-21 | 2026-11-21 | Metadata verification for Syed 2026 PNAS |
+| https://www.pnas.org/doi/10.1073/pnas.2617198123 | publisher | 2026-11-21 | 2026-11-21 | OA paper; PDF blocked by Cloudflare — requires browser automation |
+| https://www.pnas.org/doi/pdf/10.1073/pnas.2617198123 | publisher | 2026-11-21 | 2026-11-21 | PDF download BLOCKED — Cloudflare bot challenge (5716 bytes HTML). Main session to download via browser. |
+| https://pubmed.ncbi.nlm.nih.gov/33983919/ | pubmed/eutils | 2026-11-21 | — | EsparzaMolto2021ATPIF1 — PMID 33983919 verified; PLoS Biol 2021; ATPIF1 forebrain ablation impairs memory, overexpression enhances learning |
+| https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001252 | plos | 2026-11-21 | — | OA PDF downloaded from PLoS (5.1 MB, %PDF-1.6); filed at `Literature/neurological/EsparzaMolto2021ATPIF1/` |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC8148373/ | pmc | 2026-11-21 | — | PMC8148373; PDF blocked by PMC Cloudflare challenge |
+| https://pubmed.ncbi.nlm.nih.gov/25823022/ | pubmed/eutils | 2026-11-21 | — | Teng2016ATAD3A — PMID 25823022 verified; Oncogene 2016; ATAD3A-WASF3-GRP78 complex at mitochondrial membrane |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4828935/ | pmc | 2026-11-21 | — | PMC4828935; PDF blocked by PMC Cloudflare challenge |
+| https://pubmed.ncbi.nlm.nih.gov/40076522/ | pubmed/eutils | 2026-11-21 | — | Bansal2025cognitive — PMID 40076522 verified; IJMS 2025; ME/CFS cognitive dysfunction review (updates existing entry with correct authors, PMID, PMCID) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC11899462/ | pmc | 2026-11-21 | — | PMC11899462; MDPI PDF blocked by "Access Denied" challenge |
