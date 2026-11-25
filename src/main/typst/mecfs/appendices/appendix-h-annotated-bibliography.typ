@@ -12308,6 +12308,37 @@ This section covers the foundational mechanosensation and nociception literature
         - *Replication:* Not yet independently replicated
         - *Score:* 0.60
 
+=== Syed et al.\ 2026 --- WASF3 Regulates Brain Metabolism and Cognitive Function
+
+    *Full Citation:*: Syed AM et al.\ Stress-inducible WASF3 regulates brain metabolism and cognitive function. _PNAS_. 2026;123(44):e2617198123. @Syed2026WASF3Brain
+    *DOI:*: #link("https://doi.org/10.1073/pnas.2617198123")[10.1073/pnas.2617198123]
+    *PMID:*: 42945241
+    *Key Findings:*:
+        - WASF3 overexpression in mouse brain reduced MTCO1 (Complex IV) and ATPIF1 levels, impairing cued and contextual fear conditioning
+        - WASF3 deficiency increased ATPIF1 and MTCO1, enhanced oxidative metabolism, and preserved cognitive function under stress
+        - WASF3 localised to mitochondria-associated membranes (MAMs) and disrupted respiratory supercomplex CIII2+IV
+        - Hippocampal metabolomics: WASF3 overexpression depleted fructose-1,6-bisphosphate, reduced beta-oxidation intermediates, accumulated long-chain lysophosphatidylcholines and medium-chain dicarboxylic fatty acids — metabolomic pattern matching the Naviaux 2016 chronic fatigue syndrome metabolic profile
+        - Sex-dependent effects: female transgenic mice showed spatial learning deficits (Morris water maze); male mice showed reduced spontaneous locomotor activity
+        - Exercise training reduced WASF3, p-PERK, p-p38, and restored MTCO1/ATPIF1
+    *Limitations:*:
+        - ALL findings from mouse models only (transgenic overexpression, CRISPR knockout, Cre-mediated knockout, doxorubicin-induced ER stress)
+        - NO human ME/CFS brain tissue measured; NO WASF3 measured in human brain
+        - Single lab (NHLBI Hwang lab); same cohort as Wang 2023 (n=14 ME/CFS muscle biopsy)
+        - Fear conditioning in mice does not directly model human "brain fog"
+        - ATPIF1 reduction could be compensatory (not primary pathology) — WASF3 may activate p38→p53→IEX1→ATPIF1 degradation, but this is indirect
+        - DoesF3 knockout mice showed NO spontaneous cognitive deficit under normal conditions (only protected against Cre recombinase-induced impairment)
+    *Relevance to ch17/ch06:*:
+        - Extends WASF3 from skeletal muscle (Wang 2023) to brain metabolism
+        - Links ER stress → WASF3 → MAMs → Complex IV disruption → ATPIF1 loss → cognitive impairment
+        - Metabolomic profile in WASF3 Tg hippocampus matches ME/CFS published patterns (Naviaux 2016 hypometabolic syndrome)
+        - Supports WASF3 as a mediator of ME/CFS "brain fog"
+    *Certainty Assessment:*:
+        - *Quality:* High (PNAS, NHLBI intramural, CC BY open access)
+        - *Replication:* NOT independently replicated; SAME lab as Wang 2023 (cohort-overlap flag: single evidence source = NIH Hwang lab)
+        - *Population weight:* 0.50 (animal model only — no human brain data)
+        - *Score:* 0.50 (high study quality, but animal-only evidence with no independent replication)
+
+
 === Fluge and Mella et al.\ 2017 --- Metabolic Profiling Indicates Impaired PDH Function in ME/CFS
 
     *Full Citation:*: Fluge Ø, Mella O, Bruland O, et al.\ Metabolic profiling indicates impaired pyruvate dehydrogenase function in myalgic encephalopathy/chronic fatigue syndrome. _JCI Insight_. 2017;1(21):e89376. @fluge2017metabolic
@@ -46006,3 +46037,65 @@ this appendix, in the microclot literature section, and is not duplicated here.
     - *Sample:* n=36
     - *Replication:* Single study
     - *Score:* raw 0.35 → population weight 0.85 → *0.30*
+
+// =============================================================================
+// WASF3 Brain Metabolism — New Supporting Papers — 2026-11-21
+// =============================================================================
+
+=== Esparza-Moltó et al.\ 2021 — ATPIF1 Controls Mitochondrial ROS and Cognition
+
+    *Full Citation:*: Esparza-Moltó PB, Romero-Carramiñana I, Núñez de Arenas C, Pereira MP, Blanco N, Pardo B, Bates GR, Sánchez-Castillo C, Artuch R, Murphy MP, Esteban JA, Cuezva JM. Generation of mitochondrial reactive oxygen species is controlled by ATPase inhibitory factor 1 and regulates cognition. _PLOS Biology_. 2021;19(5):e3001252. @EsparzaMolto2021ATPIF1
+    *DOI:*: #link("https://doi.org/10.1371/journal.pbio.3001252")[10.1371/journal.pbio.3001252]
+    *PMID:*: 33983919
+    *PMCID:*: PMC8148373
+    *Study Type:*: Animal study (genetic manipulation in mouse neurons)
+
+    *Key Findings:*:
+        - Genetic ablation of IF1 (ATPIF1) in forebrain neurons impairs memory
+        - IF1 overexpression enhances synaptic transmission and learning
+        - IF1 dose defines the fraction of active/inactive ATP synthase in vivo
+        - IF1 regulates mitochondrial ROS production via mitohormesis
+        - Quenching IF1-mediated mtROS reduces synaptic transmission and learning advantage
+
+    *Relevance to ME/CFS brain fog:*: Directly supports Syed2026WASF3Brain's claim that ATPIF1 modulation affects cognition. Syed2026 shows WASF3 overexpression reduces ATPIF1 in mouse brain, impairing fear conditioning; Esparza-Moltó2021 establishes that IF1/ATPIF1 is "highly abundant in neurons" and that IF1 dose directly controls cognitive function.
+
+    *Limitations:*: Mouse model only; no human ME/CFS data; mechanistic (mtROS) link between IF1 and cognition established but not tested in disease context.
+
+=== Teng et al.\ 2016 — ATAD3A, GRP78, and WASF3 at the ER-Mitochondria Interface
+
+    *Full Citation:*: Teng Y, Ren X, Li H, Shull A, Kim J, Cowell JK. Mitochondrial ATAD3A combines with GRP78 to regulate the WASF3 metastasis-promoting protein. _Oncogene_. 2016;35(3):333-343. @Teng2016ATAD3A
+    *DOI:*: #link("https://doi.org/10.1038/onc.2015.86")[10.1038/onc.2015.86]
+    *PMID:*: 25823022
+    *PMCID:*: PMC4828935
+    *Study Type:*: Cell biology / mass spectrometry
+
+    *Key Findings:*:
+        - ATAD3A physically interacts with WASF3 (demonstrated by mass spectrometry)
+        - Knockdown of ATAD3A decreases WASF3 protein levels
+        - ATAD3A present in WASF3-GRP78 ternary complex
+        - N-terminal end of WASF3 located within mitochondria
+        - ATAD3A-GRP78-WASF3 complex provides a bridge between ER and mitochondria
+
+    *Relevance to ME/CFS brain fog:*: Syed2026WASF3Brain uses ATAD3 as the MAM (mitochondria-associated membrane) marker to localize WASF3 to ER-mitochondria contact sites. This paper (Teng2016) establishes the physical ATAD3A-WASF3 interaction and the ternary complex with GRP78, providing the mechanistic basis for WASF3's mitochondrial localization claimed by Syed2026.
+
+    *Limitations:*: Cancer cell biology (breast/colon cancer); not studied in neuronal or ME/CFS context.
+
+=== Bansal et al.\ 2025 — Cognitive Dysfunction in ME/CFS: Mechanisms and Treatments
+
+    *Full Citation:*: Bansal AS, Seton KA, Brooks JCW, Carding SR. Cognitive Dysfunction in ME/CFS—Aetiology and Potential Treatments. _International Journal of Molecular Sciences_. 2025;26(5):1896. @Bansal2025cognitive
+    *DOI:*: #link("https://doi.org/10.3390/ijms26051896")[10.3390/ijms26051896]
+    *PMID:*: 40076522
+    *PMCID:*: PMC11899462
+    *Study Type:*: Narrative review
+
+    *Key Findings:*:
+        - Comprehensive review of ME/CFS cognitive dysfunction mechanisms
+        - Discusses low-grade systemic inflammation and raised pro-inflammatory cytokines
+        - Cites TSPO-PET literature: Nakatomi 2014 (45-199% higher TSPO binding) and conflicting null findings
+        - Links altered regional cerebral blood flow to neuronal dysfunction
+        - Proposes that mitochondrial energy generation improvement could alleviate cognitive dysfunction
+        - Discusses autoimmunity targeting neuronal receptors
+
+    *Relevance to ME/CFS brain fog:*: Provides a 2025 synthesis of the neuroinflammation + mitochondrial dysfunction framework for ME/CFS cognitive impairment. Bridges the WASF3/ATPIF1 mitochondrial mechanism with the broader TSPO-PET neuroinflammation literature. Confirms both pathways are recognized in the ME/CFS field.
+
+    *Limitations:*: Narrative review (not systematic); personal clinical observations; no new primary data; MDPI publisher (open access, lower barrier to publication).

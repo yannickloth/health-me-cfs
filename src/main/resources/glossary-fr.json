@@ -15126,6 +15126,51 @@
   "category": "method",
   "definition": "Questionnaire des symptômes post-COVID à 12 items : mesure de résultat rapportée par le patient des douze symptômes persistants les plus fréquents après la COVID-19, incluant fatigue, essoufflement et troubles cognitifs."
  },
+ "ATPIF1": {
+  "label": "ATPIF1",
+  "category": "protein",
+  "definition": "Facteur Inhibiteur 1 de l'ATPase (gène ATP5IF1 ; aussi appelé IF1) : sous-unité régulatrice de l'ATP synthase mitochondriale qui module le turnover d'ATP et les ROS mitochondriaux. Abondant dans les neurones, où son niveau commande la transmission synaptique et l'apprentissage. L'élévation de WASF3 dégrade ATPIF1 (via p38 vers IEX-1) ; un ATPIF1 circulant réduit est un candidat de stade découverte comme marqueur de l'état d'énergie cérébrale / brain-fog du ME/CFS."
+ },
+ "ATP5IF1": {
+  "label": "ATP5IF1",
+  "category": "gene",
+  "definition": "Gène codant ATPIF1 (Facteur Inhibiteur 1 de l'ATPase) ; aussi appelé IF1. L'ablation spécifique du prosencéphale d'ATPIF1 altère l'apprentissage chez la souris, tandis que la surexpression améliore la transmission synaptique et la mémoire à long terme."
+ },
+ "MAM": {
+  "label": "Membrane associée aux mitochondries (MAM)",
+  "category": "anatomy",
+  "definition": "Membrane associée aux mitochondries : site de contact spécialisé entre le réticulum endoplasmique et la mitochondrie qui transfère calcium, lipides et signaux entre les deux organites. WASF3 se localise dans les MAM du cerveau ; l'intégrité des MAM est un nœud mesurable candidat dans la défaillance énergétique du ME/CFS (ligne site de contact ER-mitochondries / gap-g13 de l'article)."
+ },
+ "ATAD3A": {
+  "label": "ATAD3A",
+  "category": "protein",
+  "definition": "ATAD3A : protéine de membrane mitochondriale qui lie physiquement WASF3 à la surface mitochondriale et est utilisée comme marqueur des membranes associées aux mitochondries (MAMs)."
+ },
+ "MTCO1": {
+  "label": "MTCO1",
+  "category": "protein",
+  "definition": "MTCO1 (sous-unité centrale 1 du complexe IV / cytochrome c oxydase) : marqueur du complexe respiratoire IV. La surexpression de WASF3 réduit la protéine MTCO1 et l'activité de la cytochrome-c-oxydase, cause candidate du déficit d'énergie cérébrale du ME/CFS."
+ },
+ "IEX-1": {
+  "label": "IEX-1",
+  "category": "protein",
+  "definition": "IEX-1 (eIF2C1) : chaperonne du RE induit par la signalisation p38-MAPK qui favorise la dégradation d'ATPIF1. Dans le modèle cérébral de WASF3, il relie le stress du RE à la réduction d'ATPIF1 et à l'apprentissage altéré."
+ },
+ "p38 MAPK": {
+  "label": "p38 MAPK",
+  "category": "enzyme",
+  "definition": "Kinase activée par un facteur de croissance mitogène p38 : kinase activée par le stress. Dans le modèle cérébral de WASF3, WASF3 induit la phosphorylation de p38 MAPK, qui entraîne la production d'IEX-1 puis la dégradation d'ATPIF1."
+ },
+ "Complex IV": {
+  "label": "Complexe IV (cytochrome c oxydase)",
+  "category": "enzyme",
+  "definition": "Complexe IV (cytochrome c oxydase) : enzyme terminale de la chaîne respiratoire mitochondriale qui réduit l'oxygène en eau. La surexpression de WASF3 réduit l'assemblage et l'activité du complexe IV au niveau de la membrane associée aux mitochondries, cause candidate du déficit d'énergie cérébrale du ME/CFS."
+ },
+ "Fructose 1,6-bisphosphate": {
+  "label": "Fructose 1,6-bisphosphate",
+  "category": "metabolite",
+  "definition": "Fructose 1,6-bisphosphate (F-1,6-BP) : intermédiaire clé de la glycolyse. Appauvri à 0,68× le type sauvage dans l'hippocampe de la souris en surexpression de WASF3, dans le cadre de la signature « hypométabolique » observée dans les modèles d'énergie cérébrale du ME/CFS."
+ },
  "pramipexole": {
   "label": "Pramipexole",
   "category": "medication",

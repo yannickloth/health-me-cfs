@@ -13258,6 +13258,51 @@
   "category": "method",
   "definition": "Questionnaire des symptômes post-COVID à 12 items : mesure de résultat rapportée par le patient des douze symptômes persistants les plus fréquents après la COVID-19, incluant fatigue, essoufflement et troubles cognitifs."
  },
+ "ATPIF1": {
+  "label": "ATPIF1",
+  "category": "protein",
+  "definition": "Fator Inibitório 1 da ATPase (gene ATP5IF1; também chamado IF1): subunidade reguladora da ATP sintase mitocondrial que modula o turnover de ATP e as ROS mitocondriais. Abundante em neurônios, onde seu nível controla a transmissão sináptica e a aprendizagem. A elevação de WASF3 degrada ATPIF1 (via p38 para IEX-1); ATPIF1 circulante reduzido é um candidato de estágio de descoberta como leitura do estado de energia cerebral / brain fog do ME/CFS."
+ },
+ "ATP5IF1": {
+  "label": "ATP5IF1",
+  "category": "gene",
+  "definition": "Gene que codifica ATPIF1 (Fator Inibitório 1 da ATPase); também chamado IF1. A ablação específica do prosencéfalo de ATPIF1 prejudica a aprendizagem em camundongos, enquanto a superexpressão melhora a transmissão sináptica e a memória de longo prazo."
+ },
+ "MAM": {
+  "label": "Membrana associada a mitocôndrias (MAM)",
+  "category": "anatomy",
+  "definition": "Membrana associada a mitocôndrias: sítio de contato especializado entre o retículo endoplasmático e a mitocôndria que transfere cálcio, lipídios e sinais entre os dois organelos. WASF3 se localiza em MAMs no cérebro; a integridade de MAMs é um nó mensurável candidato na falha energética do ME/CFS (linha de sítio de contato RE-mitocôndria / gap-g13 do artigo)."
+ },
+ "ATAD3A": {
+  "label": "ATAD3A",
+  "category": "protein",
+  "definition": "ATAD3A: proteína de membrana mitocondrial que liga fisicamente WASF3 na superfície mitocondrial e é usada como marcador de membranas associadas a mitocôndrias (MAMs)."
+ },
+ "MTCO1": {
+  "label": "MTCO1",
+  "category": "protein",
+  "definition": "MTCO1 (subunidade central 1 do complexo IV / citocromo c oxidase): marcador do complexo respiratório IV. A superexpressão de WASF3 reduz a proteína MTCO1 e a atividade da citocromo c oxidase, causa candidata do déficit de energia cerebral no ME/CFS."
+ },
+ "IEX-1": {
+  "label": "IEX-1",
+  "category": "protein",
+  "definition": "IEX-1 (eIF2C1): chaperona do RE induzida pela sinalização p38-MAPK que promove a degradação de ATPIF1. No modelo cerebral de WASF3, liga o estresse do RE à redução de ATPIF1 e ao prejuízo da aprendizagem."
+ },
+ "p38 MAPK": {
+  "label": "p38 MAPK",
+  "category": "enzyme",
+  "definition": "Proteína quinasa ativada por mitógeno p38: quinasa ativada por estresse. No modelo cerebral de WASF3, WASF3 induz a fosforilação de p38 MAPK, que impulsiona a produção de IEX-1 e a degradação subsequente de ATPIF1."
+ },
+ "Complex IV": {
+  "label": "Complexo IV (citocromo c oxidase)",
+  "category": "enzyme",
+  "definition": "Complexo IV (citocromo c oxidase): enzima terminal da cadeia de transporte de elétrons mitocondrial que reduz oxigênio a água. A superexpressão de WASF3 reduz a montagem e a atividade do complexo IV na membrana associada a mitocôndrias, causa candidata do déficit de energia cerebral no ME/CFS."
+ },
+ "Fructose 1,6-bisphosphate": {
+  "label": "Frutose 1,6-bisfosfato",
+  "category": "metabolite",
+  "definition": "Frutose 1,6-bisfosfato (F-1,6-BP): intermediário chave da glicólise. Esgotado até 0,68× o selvagem no hipocampo do camundongo com superexpressão de WASF3, como parte da assinatura «hipometabólica» observada em modelos de energia cerebral do ME/CFS."
+ },
  "pramipexole": {
   "label": "Pramipexole",
   "category": "medication",
