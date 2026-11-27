@@ -140,3 +140,13 @@ Establish WASF3 as a candidate mechanism for **brain** energy failure and cognit
   - **Deviations:** (1) R2: sophist-auditor provider timeout ×2 → sophist-attacker substitute (same axis). (2) R3: provider instability — 5/6 parallel launches died empty; all 5 session follow-up retries failed "Timed out waiting for response headers"; recovery via fresh low-concurrency relaunches (max ~3 concurrent), all 6 reports recovered. (3) R4: first wave 3/3 launches + 1 fresh retry all timed out (provider down); retrying at reduced concurrency. (4) R12: sophist-auditor, reductionist-auditor, devil-advocate-auditor AND strawman-auditor launches timed out ("Timed out waiting for response headers") — 4 of 6; all four relaunched fresh per the R3 protocol (sophist ses_debd44ea2ffe0J6ALsXGp6GxKu, reductionist ses_debcfb645ffesfPHSy2ALChD4s, DA ses_debc6ebf8ffeL8DLIg6O5s66rb, strawman ses_debb1f86affejwHmkf7y3DQYJh).
 - **Phase 11c:** `/review-typst` (Full tier) — pending (runs after 11b convergence; 2 consecutive zero-finding rounds; build between passes).
 - **Phase 12:** this record. Finalized after 11c convergence.
+
+### Git discipline note (2026-11-27) — MIXED files
+
+`git commit -m ... -- <path>` commits the **worktree** state of the named paths, bypassing the index. On a MIXED file (`hypothesis-registry.typ`, `appendix-h-annotated-bibliography.typ`) that silently includes the other cycle's unstaged hunks. It happened here: the batch v10 fix commit swept in 3 pramipexole hunks (17 lines) from the registry.
+
+Correct procedure for a MIXED file:
+1. `git diff -U3 -- <file> > all.patch`, split on `@@`, keep only my hunks → `git apply --cached my.patch`.
+2. Commit **without pathspec** (`git commit -F msg`) so the commit takes the index, not the worktree.
+3. Verify: `git diff HEAD~1 HEAD -- <file> | grep '^@@'` shows only my hunks; `git diff -- <file>` still shows the other cycle's hunks.
+4. Context lines in my hunks may mention the other cycle's subject (the prolactin entry names pramipexole). Check they are context (space prefix), not `+`/`-` lines.
