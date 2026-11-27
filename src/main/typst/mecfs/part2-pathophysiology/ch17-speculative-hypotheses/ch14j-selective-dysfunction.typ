@@ -173,7 +173,7 @@ Table @tab:process-classification classifies biological processes by their pred
 <obs:demand-response>
 ME/CFS patients consistently show _preserved baseline function_ with _impaired challenge response_:
 
-    - Orthostatic challenge: 91–100% show abnormal CBF reduction during tilt-table testing, with 3-fold greater reduction than controls @VanCampenEtAl2020
+    - Orthostatic challenge: abnormal CBF reduction (>13%, 2 SD below the control mean) during tilt-table testing in 90% of the 429-patient cohort — subgroups: 82% with normal resting HR/BP, 98% with delayed orthostatic hypotension, 100% with POTS; mean reduction 26% vs 7% in controls (3.7×) @VanCampenEtAl2020. The cohort is a specialty-cardiology referral population, so the rate is not transferable to unselected ME/CFS
     - Exercise challenge: 2-day CPET reveals decline on day 2 (vs. improvement in controls) @keller2024cpet
     - Cognitive challenge: Fatigue elevated 24–48h post-cognitive task @VanCampen2023PEM
 
@@ -715,7 +715,7 @@ Exercise requires simultaneous CNS coordination of motor output and autonomic sc
 
 *Relationship to parent hypothesis:* Explains why demand-response fails specifically during combined motor-autonomic challenges.
 
-*Mechanism:* Motor coordination and autonomic scaling both demand CNS energy. Two-day cardiopulmonary exercise testing documents that ME/CFS patients show reproducibly greater metabolic impairment on day 2 than day 1, consistent with exhaustion of CNS coordination capacity under repeated demand @keller2024cpet. Impaired cerebral blood flow regulation during orthostatic challenge—found in 91–100% of patients @VanCampenEtAl2020—further supports failure of CNS-mediated cardiovascular coordination under demand. At rest or with single tasks, the residual energy budget suffices. During exercise, when motor and autonomic coordination occur simultaneously, total demand exceeds the budget $\to$ coordination failure $\to$ PEM @walitt2024deep.
+*Mechanism:* Motor coordination and autonomic scaling both demand CNS energy. Two-day cardiopulmonary exercise testing documents that ME/CFS patients show reproducibly greater metabolic impairment on day 2 than day 1, consistent with exhaustion of CNS coordination capacity under repeated demand @keller2024cpet. Impaired cerebral blood flow regulation during orthostatic challenge—reported in 90% of a 429-patient specialty-referral cohort (subgroups 82–100% by orthostatic phenotype) @VanCampenEtAl2020—further supports failure of CNS-mediated cardiovascular coordination under demand. At rest or with single tasks, the residual energy budget suffices. During exercise, when motor and autonomic coordination occur simultaneously, total demand exceeds the budget $\to$ coordination failure $\to$ PEM @walitt2024deep.
 
 *Testable prediction:* ME/CFS patients show greater impairment on combined motor+autonomic tasks (exercise) than either task in isolation (cognitive challenge or paced breathing).
 
