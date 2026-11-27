@@ -45,14 +45,17 @@ public class QmdCitationKeyAuditTest {
         try (var br = Files.newBufferedReader(yml)) {
             ymlLines = br.lines().collect(Collectors.toList());
         }
-        var bibDecl = Pattern.compile("^\\s*-\\s+(.+\\.bib)\\s*$");
+        var bibDecl = Pattern.compile("^\\s*-\\s+\"?([^\"]+?\\.bib)\"?\\s*$");
         List<Path> bibFiles = new ArrayList<>();
         boolean inBib = false;
         for (var line : ymlLines) {
             if (line.strip().startsWith("bibliography:")) { inBib = true; continue; }
             if (inBib && !line.startsWith(" ")) break;
-            if (inBib) {
+            if (inBib && line.strip().endsWith(".bib")) {
                 var m = bibDecl.matcher(line);
+                if (!m.matches()) {
+                    findings.add("[HIGH] _quarto.yml bibliography line not parseable (quoted or malformed?): " + line.strip());
+                }
                 if (m.matches()) {
                     // paths in _quarto.yml are relative to src/main/quarto; the
                     // corpus lives in src/main/typst/mecfs/bib
