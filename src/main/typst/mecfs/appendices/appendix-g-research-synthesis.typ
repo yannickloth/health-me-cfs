@@ -263,7 +263,7 @@ Community-reported patterns from online forums, patient advocacy groups, and Hac
   
   [*Gap*], [*Current Status*], [*Research Need*],
   
-  [*Why viral infection triggers chronic disease in subset*], [Multiple viral associations proven @hwang2023viral; mechanism unknown], [Longitudinal studies post-viral infection; genetic susceptibility; immune response profiling],
+  [*Why viral infection triggers chronic disease in subset*], [Multiple viral associations reported @hwang2023viral (systematic review: association-level evidence, not proof of causation); mechanism unknown], [Longitudinal studies post-viral infection; genetic susceptibility; immune response profiling],
   
   [*WASF3 mechanism and reversibility*], [WASF3 elevated in n=14 biopsy cohort; shRNA reversal shown in one patient's fibroblast line (Li-Fraumeni/TP53 carrier, sibling-matched control) @wang2023wasf3], [Replication in larger cohort; WASF3 inhibitor trials; longitudinal tracking],
   

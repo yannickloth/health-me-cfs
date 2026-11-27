@@ -430,7 +430,7 @@ ME/CFS can be classified into subtypes based on which compartment shows primary 
     - $x_2$: Orthostatic CBF reduction (% decline from supine to upright)
     
         - Measurement: Transcranial Doppler during tilt-table test
-        - Reference: Controls show $tilde$5–10% reduction; ME/CFS shows $tilde$20–30% (3-fold greater) @VanCampenEtAl2020
+        - Reference: Controls show $tilde$7% reduction at end-tilt; ME/CFS shows $tilde$26% (3.7$times$ greater) in the 429-patient specialty-referral tilt cohort @VanCampenEtAl2020
     
     - $x_3$: Muscle ATP deficit at rest (% below control mean)
     

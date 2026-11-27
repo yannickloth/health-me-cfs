@@ -35,7 +35,7 @@ Studies have demonstrated:
     - Persistence of neuroinflammation
 
 #limitation(title: [Neuroinflammation Measurement Challenges])[
-The single published TSPO PET study in ME/CFS (n=9 patients, n=10 controls) found no significant difference in TSPO binding between groups @Raijmakers2021TSPOCFS, contrary to neuroinflammation hypotheses.
+The single published TSPO PET study in ME/CFS (n=9 patients, n=10 controls) found no significant difference in TSPO binding between groups @Raijmakers2022neuroinflammation, contrary to neuroinflammation hypotheses.
 However, this null finding may be confounded by multiple methodological limitations:
 - First-generation tracer [11C]-PK11195 has poor signal-to-noise compared to modern second- and third-generation tracers (PBR28, DPA-714, LW223)
 - Small sample size (n=9) provides limited statistical power
@@ -47,6 +47,6 @@ Barzon et al.\ (2026) analyzed 358 TSPO PET scans across multiple tracers and de
 If ME/CFS involves systemic inflammation as suggested by plasma proteomics data, normal brain TSPO binding may reflect BBB dysfunction rather than absence of neuroinflammation.
 
 *Clinical implications:* Negative TSPO PET results in ME/CFS cannot be interpreted as definitive evidence against neuroinflammation without measuring BBB permeability or controlling for peripheral inflammation.
-*Replication status:* Single ME/CFS study @Raijmakers2021TSPOCFS, not replicated. BBB transport mechanism @Barzon2026TSPOBBB demonstrated in depression and schizophrenia, not yet tested in ME/CFS.
+*Replication status:* Single ME/CFS study @Raijmakers2022neuroinflammation, not replicated. BBB transport mechanism @Barzon2026TSPOBBB demonstrated in depression and schizophrenia, not yet tested in ME/CFS.
 ] <lim:neuroinflammation-measurement-challenges>
 

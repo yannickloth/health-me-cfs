@@ -69,11 +69,11 @@ _Certainty: 0.30._ PS externalisation on ME/CFS RBCs has not been directly measu
 ] <hyp:rbc-ps-microclot-nucleation>
 
 #hypothesis(title: [BBB Transport Confounding of TSPO PET Neuroinflammation Findings])[
-Peripheral inflammation in ME/CFS may reduce blood-to-brain transport of TSPO PET tracers @Barzon2026TSPOBBB, creating false-negative neuroinflammation findings. Negative TSPO PET results in ME/CFS @Raijmakers2021TSPOCFS may reflect BBB dysfunction rather than absence of central inflammation.
+Peripheral inflammation in ME/CFS may reduce blood-to-brain transport of TSPO PET tracers @Barzon2026TSPOBBB, creating false-negative neuroinflammation findings. Negative TSPO PET results in ME/CFS @Raijmakers2022neuroinflammation may reflect BBB dysfunction rather than absence of central inflammation.
 
 Barzon et al.\ (2026) analyzed 358 TSPO PET scans across three tracers ([11C]-PK11195, [18F]-DPA714, [11C]-PBR28) and demonstrated that peripheral inflammation (elevated CRP) correlates with reduced tracer brain influx rate constant (K1). This effect was consistent across all tracers tested, indicating a fundamental BBB transport limitation rather than tracer-specific issue.
 
-If ME/CFS involves systemic inflammation (as suggested by plasma proteomics and cytokine studies), TSPO PET may systematically under-detect brain microglial activation in ME/CFS patients. This confounding factor complicates interpretation of the single published ME/CFS TSPO-PET study, which found no significant difference in TSPO binding between ME/CFS patients and healthy controls @Raijmakers2021TSPOCFS.
+If ME/CFS involves systemic inflammation (as suggested by plasma proteomics and cytokine studies), TSPO PET may systematically under-detect brain microglial activation in ME/CFS patients. This confounding factor complicates interpretation of the single published ME/CFS TSPO-PET study, which found no significant difference in TSPO binding between ME/CFS patients and healthy controls @Raijmakers2022neuroinflammation.
 
 Under this hypothesis, three interpretations of negative TSPO PET findings in ME/CFS are possible:
 1. *No neuroinflammation*: ME/CFS pathology is entirely peripheral (muscle, bone marrow, immune system) without central microglial involvement
@@ -82,7 +82,7 @@ Under this hypothesis, three interpretations of negative TSPO PET findings in ME
 
 *Falsifiable prediction:* TSPO tracer brain influx rate (K1) will be lower in ME/CFS patients compared to healthy controls, particularly during PEM flare-ups when peripheral inflammation is expected to be highest. Patients with highest CRP or plasma cytokine levels will show lowest brain TSPO K1 values. If K1 values are normal in ME/CFS, BBB transport confounding is not the explanation for negative TSPO-PET findings.
 
-*Limitations:* No study has directly measured TSPO tracer K1 (brain influx rate) in ME/CFS. Barzon et al.\ (2026) finding was in depression and schizophrenia patients, not ME/CFS. Replication status: BBB transport limitation well-established across three tracers; ME/CFS application untested. Single negative ME/CFS TSPO-PET study @Raijmakers2021TSPOCFS did not measure K1 and cannot distinguish between "no inflammation" and "masked inflammation" interpretations.
+*Limitations:* No study has directly measured TSPO tracer K1 (brain influx rate) in ME/CFS. Barzon et al.\ (2026) finding was in depression and schizophrenia patients, not ME/CFS. Replication status: BBB transport limitation well-established across three tracers; ME/CFS application untested. Single negative ME/CFS TSPO-PET study @Raijmakers2022neuroinflammation did not measure K1 and cannot distinguish between "no inflammation" and "masked inflammation" interpretations.
 
 *Consequence:* a negative TSPO PET scan in ME/CFS cannot be read as evidence against brain inflammation until tracer delivery is measured alongside it, so no patient should be told that the scan excludes neuroinflammation.
 ] <hyp:bbb-tspo-confounding>

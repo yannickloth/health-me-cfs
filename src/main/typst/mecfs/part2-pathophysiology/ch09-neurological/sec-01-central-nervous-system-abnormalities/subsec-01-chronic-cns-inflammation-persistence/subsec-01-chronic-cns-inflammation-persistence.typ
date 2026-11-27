@@ -221,7 +221,7 @@ than in severe acute COVID-19, and the authors concluded that persistent symptom
 and GFAP did not differ from recovered controls @Omdal2026LongCovidNeuroinflammation
 (@obs:omdal2026-null-nfl). In ME/CFS specifically, a small TSPO-PET study
 found no difference from controls and a *negative* correlation with symptom severity
-@Raijmakers2021neuroinflammation, and the specificity of TSPO as a microglial marker
+@Raijmakers2022neuroinflammation, and the specificity of TSPO as a microglial marker
 in humans is itself contested @Nutma2023TSPO.
 
 Four readings are compatible with this pattern, and the paper does not choose

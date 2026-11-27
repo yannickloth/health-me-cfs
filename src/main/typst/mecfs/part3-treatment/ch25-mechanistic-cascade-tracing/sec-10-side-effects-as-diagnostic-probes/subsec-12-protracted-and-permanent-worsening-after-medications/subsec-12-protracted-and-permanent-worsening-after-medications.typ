@@ -222,12 +222,12 @@ Below, the summary risk table ranks medications by worsening risk (for quick cro
   [LDN], [Low], [Very Low], [C], [Never if psychiatric reaction],
   [Fludrocortisone], [Low], [Very Low], [C], [Yes, at lower dose with compression],
   [Valacyclovir], [Low], [Very Low], [A \(unmasking\)], [Yes, with dose adjustment for renal function],
-  [DMF], [Very Low], [Very Low], [N/A], [Yes, with aspirin pre-treatment for flush],
+  [DMF], [Low \(low probability; high-severity tail: PML\)], [Very Low], [D \(lymphopenia; liver enzymes\)], [Only with monitoring in place — CBC with differential + LFT every 4 weeks; aspirin pre-treatment for flush after the NSAID safety screen],
   [DORAs], [Very Low], [Very Low], [N/A], [Never if sleep paralysis; diagnostic done],
   [H1 Antihistamines], [Very Low], [Very Low], [N/A], [Yes, at lower dose],
   [Pyridostigmine], [Very Low], [Very Low], [N/A], [Always, at lower dose],
   [Pitolisant], [Very Low], [Very Low], [N/A], [Yes, at lower dose],
-  [Mitochondrial Supplements], [Very Low], [Very Low], [N/A], [Always — worsening is diagnostic, not harmful],
+  [Mitochondrial Supplements], [Very Low], [Very Low], [N/A], [Only after the specific agent's contraindication screen \(D-ribose/diabetes; warfarin interactions; NAC/anticoagulants\) — not "always"; see the compendium group entry],
 )
 
 

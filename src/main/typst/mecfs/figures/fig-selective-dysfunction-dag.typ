@@ -79,7 +79,7 @@
     cert-label((2.8, 3.6), 0.6)
 
     // === AUTONOMIC/PERIPHERAL CASCADE ===
-    dag-node((-3.5, -1.0), [#text(weight: "bold")[Orthostatic Intolerance]\ POTS; abnormal CBF reduction\ 26% vs 7% controls (referral cohort)\ van Campen tilt series], auto-fill, auto-stroke, w: 3.2)
+    dag-node((-3.5, -1.0), [#text(weight: "bold")[Orthostatic Intolerance]\ POTS; abnormal CBF reduction\ 26% vs 7% controls (whole-cohort mean,\ specialty-referral tilt cohort)\ van Campen tilt series], auto-fill, auto-stroke, w: 3.2)
     dag-node((1.5, -1.0), [#text(weight: "bold")[Exercise Intolerance]\ PEM, 2-day CPET\ Demand-response failure], periph-fill, periph-stroke, w: 3.2)
     dag-node((6.0, -1.0), [#text(weight: "bold")[Temperature Dysregulation]\ Thermostat impaired], auto-fill, auto-stroke, w: 3.0)
 
