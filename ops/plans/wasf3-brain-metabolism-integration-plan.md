@@ -150,3 +150,14 @@ Correct procedure for a MIXED file:
 2. Commit **without pathspec** (`git commit -F msg`) so the commit takes the index, not the worktree.
 3. Verify: `git diff HEAD~1 HEAD -- <file> | grep '^@@'` shows only my hunks; `git diff -- <file>` still shows the other cycle's hunks.
 4. Context lines in my hunks may mention the other cycle's subject (the prolactin entry names pramipexole). Check they are context (space prefix), not `+`/`-` lines.
+
+### R13 (launched 2026-11-27)
+
+Scope: the batch v9 + v10 fix regions (12 file groups). Job: verify the fixes, find defects the fixes introduced, find hedges that landed only where a reviewer looked.
+
+- sophist `ses_de37bbe66ffdyCrbPJRC0oqoim` — pending
+- clinician `ses_de37bbe65ffedH24x6QIb0wji7` — pending
+- cynic `ses_de37bbe5cffeLvQ718zvaAS1bK` — pending
+- DA, strawman, reductionist — launch after one of the above completes (concurrency cap 3; provider fragility)
+
+Gate before R13 reports: `typst compile --root` exit 0, 0 errors / 0 warnings; `nix build` PASS (45.4 MB, 7238 pp). Commits: `76ffb411` fix (v10, 13 files, registry hunk-staged to 3 insertions), `b9b3ac9b` docs, `2e69fafd` docs (MIXED-file rule).
