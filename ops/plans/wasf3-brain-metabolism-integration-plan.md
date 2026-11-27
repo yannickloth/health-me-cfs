@@ -232,3 +232,21 @@ Gate: typst compile exit 0, 0 errors, 0 warnings.
 **Two R15 findings accepted-with-mitigation rather than fixed (recorded here, not parked elsewhere):** cynic L3 — appendix-h "modest transgenic level" transfers Syed's authors' characterisation to Wang's experiments; defensible (same line, pointer disclosed), left with the pointer. cynic L5 — the hypoperfusion→lactate premise is textbook physiology; labelled at both sites; a citation would be cheap but none is carried in-book.
 
 **Commits:** `d19b7f21` (v12) → `8c287b17` (v13, amended) + this docs commit. Build gates: typst 0/0; `nix build` PASS (45.5 MB); qmd citation gate PASS (568 keys resolve).
+
+### R17 results (2026-11-27) — three axes, 53 findings; fix batches v15 (`98c31ed8`) + v16 (`a3ae4b90`)
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_de125441fffe3l14GYoEI6eVaV` | 22 | Two claimed v14 fixes were not actually applied (sec-10 null carve-out, MitoQ CYP450 finding); falsifier (ii) non-discriminating; gate non-ASCII claim false; sec-12:841 self-locator stale |
+| clinician | `ses_de1251196ffe3kQ9OPNyPzqtmf` | 20 (audited pre-v15; 6 already fixed) | The live residue: niacin calibration missed subsec-01:92; astrocyte-gate half absent at sec-27:125; FODMAP/AIP zero-risk tokens; falsifier yardstick |
+| cynic | `ses_de124de49ffe0SrGL6UIRhkApL` | 15 | d7662306's splice repair restored pre-v13 text and silently dropped v14's null carve-out ("a repair that un-repaired a sibling fix"); pyridostigmine cautions borrowed contraindication authority; gate xref skip misses Quarto's fig-1 form |
+
+**Convergence:** R17 ≠ 0 → counter reset. **R18 = verify v15+v16 (window: the v15/v14-v16 fix regions).**
+
+**Fix batches v15 + v16:** falsifier rewritten a third time — (i) tolerability adequacy, (ii) <20% stability falsifies the protective claim on its own readout, (iii) cognitive-benefit on the same pre-specified yardstick as the success criterion; necessity declared untested by design (testing it would require escalating severe patients — the protocol refuses); mild/very-severe strata declared untested. Pentoxifylline "zero bleeding risk" deleted + screen basis reconciled with the Mechanism field; MitoQ finding CYP450-operative (the v13 commit-message claim finally applied); subsec-01:51 and subsec-02:28 retained-chain and doubling defects fixed; subsec-01:92 calibrated (the last niacin site); sec-27:125 astrocyte-gate clause added; sec-12 rule renumbered (1)-(7) with truthful matrix mapping and the Mechanism-binding + satisfiable-carve-out fixes; FODMAP/AIP zero-risk tokens bound at entries; pyridostigmine contraindication-vs-warning classes separated; Fluge 0.90 limitation stated at the site; "same size" ×4 specified to patient arms; adjudication enumeration aligned; astrocyte-side gap made explicit at :17.
+
+**Delivered:** `ops/scripts/rechallenge_entry_audit.py` — the rechallenge-token entry audit (per-entry baseline of audited comparative references; fails on foreign-entry-name mentions). PASS: 195 rechallenge lines within baseline. This delivers the guard the v14 commit message falsely claimed.
+
+**Process lessons added:** (5) a paragraph-boundary check after every python string replace (two insertion-splices in two batches, both mine); (6) a mid-round repair can silently revert sibling fixes made in the same window — after any repair, re-verify the round's other fixes in the same file; (7) claimed fixes are verified by re-reading the text before the commit message is written, not after.
+
+**Commits:** `d7662306` (splice repair) → `a71e3018` (falsifier n) → `27cdd3c2` (Raijmakers controls + gate hardening) → `8c287b17`/`98c31ed8` (v13/v15) → `dba7d064`/`a3ae4b90` (v16, amended) + ops commits. Gates: typst 0/0; nix build PASS; qmd gate PASS; rechallenge audit PASS.
