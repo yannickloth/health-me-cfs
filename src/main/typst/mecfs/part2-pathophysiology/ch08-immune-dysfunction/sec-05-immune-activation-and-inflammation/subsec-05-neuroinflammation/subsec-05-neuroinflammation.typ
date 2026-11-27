@@ -35,7 +35,7 @@ Studies have demonstrated:
     - Persistence of neuroinflammation
 
 #limitation(title: [Neuroinflammation Measurement Challenges])[
-The single published TSPO PET study in ME/CFS (n=9 patients, n=10 controls) found no significant difference in TSPO binding between groups @Raijmakers2022neuroinflammation, contrary to neuroinflammation hypotheses.
+The single published TSPO PET study in ME/CFS (n=9 CFS patients, n=9 healthy controls; the study also enrolled n=10 Q-fever-fatigue patients) found no significant difference in TSPO binding between groups @Raijmakers2022neuroinflammation, contrary to neuroinflammation hypotheses.
 However, this null finding may be confounded by multiple methodological limitations:
 - First-generation tracer [11C]-PK11195 has poor signal-to-noise compared to modern second- and third-generation tracers (PBR28, DPA-714, LW223)
 - Small sample size (n=9) provides limited statistical power

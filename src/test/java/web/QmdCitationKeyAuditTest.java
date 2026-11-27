@@ -20,6 +20,10 @@ import java.util.stream.*;
  *      to an entry in the bib corpus that _quarto.yml declares.
  *   2. The bibliography files declared in _quarto.yml all exist.
  *
+ * Known limitation: a per-post frontmatter `bibliography:` override would make
+ * Quarto resolve keys this gate cannot see. No post uses one today; if one is
+ * added, extend this audit to parse qmd frontmatter.
+ *
  * Exit code 1 on any unresolved key (HIGH); exit 2 on missing prerequisites.
  */
 public class QmdCitationKeyAuditTest {
@@ -67,7 +71,7 @@ public class QmdCitationKeyAuditTest {
             System.err.println("FATAL: no .bib files resolved from _quarto.yml bibliography list");
             System.exit(2);
         }
-        var entryPat = Pattern.compile("^@\\w+\\{([^,\\s]+),");
+        var entryPat = Pattern.compile("^\\s*@\\w+\\{([^,\\s]+),");
         for (var f : bibFiles) {
             try (var br = Files.newBufferedReader(f)) {
                 br.lines().forEach(l -> {
@@ -82,7 +86,7 @@ public class QmdCitationKeyAuditTest {
         // forms: @key, [@key ...], [@key; @key2]; skip @heading-style uses that
         // are not citations (none known: qmd citations all use @key form; keys
         // contain letters, digits, underscore)
-        var citePat = Pattern.compile("(?<![\\w./-])@([A-Za-z][A-Za-z0-9_]+)");
+        var citePat = Pattern.compile("(?<![\\w./-])@([A-Za-z0-9][A-Za-z0-9_-]*)");
         var used = new HashMap<String, List<String>>();
         try (var walk = Files.walk(quartoRoot)) {
             for (var f : walk.filter(p -> p.toString().endsWith(".qmd")).sorted().toList()) {
