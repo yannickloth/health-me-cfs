@@ -1756,17 +1756,19 @@ Represents pioneering early work (1990s–2000s) establishing that a subset of C
 @wang2023wasf3
 
 *Key Findings:*
-This _PNAS_ study identifies a specific molecular mechanism for mitochondrial dysfunction in ME/CFS. ER stress-induced WASF3 protein disrupts respiratory supercomplex assembly in mitochondria, leading to impaired oxygen consumption and exercise intolerance. Muscle biopsies from 14 ME/CFS patients showed elevated WASF3 and aberrant ER stress activation compared to 10 healthy controls. Critically, shRNA knockdown of WASF3 in patient cells restored respiratory capacity to normal levels, providing proof-of-principle for reversibility. Transgenic mice with elevated WASF3 recapitulated the human phenotype: reduced treadmill running capacity, elevated blood lactate at rest, and impaired respiratory supercomplex assembly.
+This _PNAS_ study identifies a specific molecular mechanism for mitochondrial dysfunction in ME/CFS. ER stress-induced WASF3 protein disrupts respiratory supercomplex assembly in mitochondria, leading to impaired oxygen consumption and exercise intolerance. Muscle biopsies from 14 ME/CFS patients showed elevated WASF3 and aberrant ER stress activation compared to 10 healthy controls. Critically, shRNA knockdown of WASF3 in patient cells restored respiratory capacity toward the control range, providing proof-of-principle for reversibility. Transgenic mice with elevated WASF3 recapitulated the human phenotype: reduced treadmill running capacity, elevated blood lactate at rest, and impaired respiratory supercomplex assembly.
+
+*Scope limits the reader must carry (verified against PMC10450651):* the knockdown experiment is a #strong[single-patient] experiment — patient S1, a 38-year-old woman, with her TP53-matched 34-year-old sibling as the control — performed in #strong[skin fibroblasts], not in the n=14 biopsy cohort (that cohort supplied immunoblots only; OCR n=7–10, spare respiratory capacity n=14–17). S1 carries #strong[Li-Fraumeni syndrome] (germline TP53 P152L) with two treated early-onset breast cancers, fatigue onset after mononucleosis at 16, and suspected Sjögren/connective-tissue disease: a monogenic p53 confounder that acts on mitochondrial function directly. The p53-matched sibling control removes the group confounder, not the monogenic one. The lactate finding is #strong[mouse tail blood]; the human resting #strong[blood]-lactate/PEM-severity correlation is Wang's citation of other work (its ref. 21), not a Wang measurement, and it is blood, not muscle. "Male mice were used for all experiments" (Fig. 2). The transgenic line is a human BAC construct expressed under endogenous regulatory control for level and tissue specificity — extra copies under native regulation, not a constitutive transgene.
 
 *Relevance:*
 Establishes a mechanistic link from viral triggers (ER stress) through WASF3 to mitochondrial dysfunction and exercise intolerance. Provides molecular explanation for 2-day CPET findings (Keller 2024, Lim 2020) and ATP depletion observed in other studies (Heng 2025). Identifies WASF3 as a specific therapeutic target, though no inhibitors are currently available for human use.
 
 *Certainty Assessment:*
 
-    - *Quality:* High (published in _PNAS_, rigorous methodology, multi-level validation)
-    - *Sample:* n=14 ME/CFS patients, n=10 controls (small but adequate for mechanistic study)
+    - *Quality:* High for the biopsy cohort (published in _PNAS_, rigorous methodology, multi-level validation); #strong[Low for the knockdown/reversibility claim], which rests on one patient's fibroblast line
+    - *Sample:* n=14 ME/CFS patients, n=10 controls for the biopsy immunoblot finding (small but adequate for a mechanistic study); #strong[n=1 patient] (plus one matched sibling control) for the shRNA knockdown and respiration experiments
     - *Replication:* Pending (published 2023, too recent for independent validation)
-    - *Limitations:* Unknown whether WASF3 elevation applies to all ME/CFS patients or specific subgroup; therapeutic compounds not yet developed
+    - *Limitations:* Unknown whether WASF3 elevation applies to all ME/CFS patients or specific subgroup; the knockdown patient is a Li-Fraumeni (TP53 P152L) carrier, a monogenic confounder with direct mitochondrial effects; knockdown was performed in skin fibroblasts, not muscle; therapeutic compounds not yet developed
 
     *Full Citation:*: Morris G, Maes M. Mitochondrial dysfunctions in myalgic encephalomyelitis/chronic fatigue syndrome explained by activated immuno-inflammatory, oxidative and nitrosative stress pathways. _Metabolic Brain Disease_. 2014;29(1):19–36.
     *DOI:*: #link("https://doi.org/10.1007/s11011-013-9435-x")[10.1007/s11011-013-9435-x]

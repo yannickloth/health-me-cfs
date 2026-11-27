@@ -21,7 +21,7 @@ This section synthesizes key research findings integrated from literature review
   
   [*Study*], [*Design*], [*Sample*], [*Key Findings*], [*Implications*], [*Certainty*],
   
-  [Wang 2023 @wang2023wasf3], [Case-control; muscle biopsy], [n=14 ME/CFS, n=10 controls], [WASF3 protein elevated; inverse correlation with Complex IV (r=-0.55, p=0.005); shRNA knockdown restores function], [WASF3 is druggable target; mechanism is reversible], [MODERATE (pending replication)],
+  [Wang 2023 @wang2023wasf3], [Case-control; muscle biopsy], [n=14 ME/CFS, n=10 controls (biopsy); knockdown experiments n=1 patient fibroblast line, sibling-matched control], [WASF3 protein elevated; inverse correlation with Complex IV (r=-0.55, p=0.005); shRNA knockdown restored respiration in that single patient's skin fibroblasts], [WASF3 is a druggable-target candidate; reversibility demonstrated in one cell line only], [MODERATE for the biopsy finding; LOW for reversibility (pending replication)],
   
   [Lim 2020 @Lim2020], [2-day CPET; repeated measures], [n=51 ME/CFS, n=10 sedentary controls], [VO#sub[2]max reduced 25% on Day 2 in ME/CFS; controls unchanged; ventilatory threshold reduced], [Objective PEM biomarker; 24-72h delayed impairment], [HIGH (replicated)],
   
@@ -265,7 +265,7 @@ Community-reported patterns from online forums, patient advocacy groups, and Hac
   
   [*Why viral infection triggers chronic disease in subset*], [Multiple viral associations proven @hwang2023viral; mechanism unknown], [Longitudinal studies post-viral infection; genetic susceptibility; immune response profiling],
   
-  [*WASF3 mechanism and reversibility*], [WASF3 elevated; shRNA reversal shown @wang2023wasf3; n=14], [Replication in larger cohort; WASF3 inhibitor trials; longitudinal tracking],
+  [*WASF3 mechanism and reversibility*], [WASF3 elevated in n=14 biopsy cohort; shRNA reversal shown in one patient's fibroblast line (Li-Fraumeni/TP53 carrier, sibling-matched control) @wang2023wasf3], [Replication in larger cohort; WASF3 inhibitor trials; longitudinal tracking],
   
   [*Why PEM is delayed 24–72 hours*], [Objective 2-day CPET shows delay @Lim2020; molecular trigger unknown], [Mitophagy markers; ATP kinetics; lactate clearance; serial muscle biopsies],
   

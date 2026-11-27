@@ -101,7 +101,7 @@ This model predicts that treatments reducing peripheral immune activation (immun
 - Direct: Michelle James preliminary data (conference-only) shows peripheral TSPO elevation with brain signal decrease
 - Direct: Barzon 2026 shows peripheral inflammation reduces TSPO tracer brain influx (BBB transport confounding)
 - Direct: Heng 2025 shows immune cell energy deficits (reduced ATP/ADP ratio)
-- Supporting: Van Campen 2020-2024 series shows 91% of ME/CFS patients have CBF decline during orthostasis
+- Supporting: the van Campen tilt series reports orthostatic CBF decline in about 90% of a 429-patient specialty-referral cohort @VanCampenEtAl2020 and 91% of a 534-patient cohort with normal HR/BP response @VanCampenEtAl2024. The two figures are from different cohorts and different years; do not quote "91%" as a series-level number.
 - Supporting: Walitt 2024 shows central catecholamine deficiency in ME/CFS
 
 *Certainty:* 0.25 (Mechanistically plausible; Michelle James data not peer-reviewed; alternative explanations exist)
