@@ -1,5 +1,10 @@
 # Integration Plan: WASF3 Brain Metabolism (`wasf3-brain-metabolism`)
 
+**Protocol note (2026-11-27):** there is no debt ledger in this work (AGENTS.md,
+Findings discipline). `ops/debt-ledger.md` was removed 2026-11-27. Mentions of
+it in sections below are historical records of past rounds, not instructions;
+findings are fixed in-batch or flagged for human review, never parked.
+
 **Date:** 2026-11-21
 **Origin:** Queued 2026-11-21 from `ops/research/search-log-recent-mecfs-sweep-2026-11-21.md` (Tier 1, "strongest energy finding of the sweep"). `ops/queued-topics.md` row `wasf3-brain-metabolism`.
 **Driving paper:** Syed AM, Ma J, Wang PY, et al. "Stress-inducible WASF3 regulates brain metabolism and cognitive function." *PNAS* 2026;123(44):e2617198123. DOI 10.1073/pnas.2617198123. PMID 42945241. PMCID PMC13732061. NHLBI/NIH intramural (Hwang lab).
@@ -185,3 +190,23 @@ Gate before R13 reports: `typst compile --root` exit 0, 0 errors / 0 warnings; `
 - **Fixes-of-my-fixes**: :77 note rewritten (the 20-point rule falsified a protocol that met its own targets — 80/70 = 10-point gap); :17 tissue attribution corrected (hippocampus ex vivo aglycemic, not muscle); :17 lactate no longer called the discriminating variable (hypoperfusion also elevates lactate, :125); :125 ¹³C vs ³¹P legs separated (³¹P does not measure glucose→lactate flux) with the executable leg named; registry L7435 arm (4) scope qualifier added; BAC/endogenous-regulation disclosure propagated to registry L7390/L7392/L7444, ch03:8, ch25 subsec-01:6; :37 dangling "Neither is an RCT" removed; :63 barrier locators corrected (:15, :17); :9 certainty note now discloses that its FDG-PET pillar is counter-evidence; :75 PACE label ("threshold-referenced") dropped — the book's own source says increments applied regardless of symptoms — and harm cited to Kindlon/Wilshire, not Vink; ch09:16/ch09:18 locators → `ch09 subsec-07:16`/`:18` (the bare form resolved to the aggregator roadmap lines); VanDerGucht disclosure inverted (the bib entry DOES disclose the MMF population); Tecfidera-label comparator labelled uncited; "prescription MS drug" pointer fixed (sec-12:837 supports prescription+monitoring, not the MS indication).
 
 Gate: typst compile exit 0, 0 errors, 0 warnings.
+
+### R14 results (2026-11-27) — three axes, 53 findings; fix batch v12
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_de26d8e54ffe4p9MCjV6NebmAH` | 10 (2 critical) | CMRglc/CBF sold as separating astrocyte-vs-production (it separates delivery-vs-production); the v12-relevant 0.35 tail re-assertion in subsec-01:6; aglycemic ECAR premise unreconciled |
+| clinician | `ses_de26cbe9bffedWM6ie39FCccGX` | 27 (2 critical, 16 warn) | Fast-lookup sites keep the pre-fix text: Summary Risk Table rates DMF Very Low against the compendium's PML-rated entry; supplement group "Rechallenge: Always acceptable" rests on the rejected endogenous-equals-safe inference |
+| cynic | `ses_de26bc4adffeuRWethy4bcvvSs` | 16 (2 high) | v11-introduced empty citation slot at sec-17:12; unhedged instruction line beside its hedged sibling (sec-12:1773); line-targeted (not site-targeted) fixing named as the regeneration mechanism |
+
+**Convergence:** R14 ≠ 0 → counter reset. **R15 = sliding window**: regions changed in batch v11 (`c4b4d565`) and batch v12 (`d19b7f21`) only; personas with findings on those regions; cleared regions are not re-reviewed. Protocol per the rewritten `/review-convergence` skill (per-region sliding window; no ledger).
+
+**Fix batch v12 (`d19b7f21`, 41 files)** — all 53 findings + bibliography hygiene. Highlights: discrimination logic made exact (CMRglc/CBF separates delivery-vs-production only; transporter-vs-production needs arms 1/3); aglycemic ECAR caveat at all three sites; Summary Risk Table DMF row aligned; compendium section-wide reading rule (governs all "confirms" wording); matrix legend extended to all three columns; cascade-execution block corrected (creatine has no disconfirming outcome; washout ≠ dosing interval; 4-weekly monitoring; ~90-week series); DecodeME enumeration de-cherry-picked (HLA-DQA1\*05:01 added; FBXL4 sub-threshold qualifier restored); PHD hypothesis re-priced 0.40 → 0.25 by conjunction logic; appendix-h "recapitulated" → partial; sec-17:12 citation slot restored.
+
+**Bibliography hygiene (DOI/PMID-verified):** `vanness2024cbf` stub deleted (uncited); Raijmakers duplicate keys merged by DOI (10.1212/NXI.0000000000001113) into `Raijmakers2022neuroinflammation` (31 cites redirected, PMID/PMCID preserved), prose "2021" ×3 fixed; Nakatomi duplicate already resolved (0 hits). One self-audit rejection recorded: the figure's "POTS subgroup 29%" (sophist's aside) exists in no source — dropped under never-fabricate.
+
+**Batch v12 self-audit actions:** family-grep for every hedge family (confirms/recapitulated/proven/quarterly/transgenic-muscle/washout — all zero residuals); locator spot-checks caught two wrong citations from the reports themselves (ambrisentan is at subsec-02:91, not subsec-11:91; cilostazol tachycardia→PEM is sec-12:518–536) — fixed before commit; one staged-commit accident (git add -u swept worktree state of the two MIXED files) caught by the post-commit hunk check and rebuilt via soft reset + index-only reapply. MIXED-file rule reaffirmed: never `git add -u <dir>` when MIXED files live in it.
+
+**Commits:** `d19b7f21` fix (v12), this docs commit. Build gate: typst 0 errors / 0 warnings; `nix build` PASS (45.5 MB).
+
+**R15 launch note:** review set = v11+v12 regions. Verify the v12 fixes; hunt for defects v12 introduced; no re-review of regions cleared in R14 unless v12 touched them. Personas: all six with findings in the window (sophist, clinician, cynic from R14; DA, strawman, reductionist have not reviewed since R12 — their last-cleared regions may intersect the window; include them for the intersecting files only).

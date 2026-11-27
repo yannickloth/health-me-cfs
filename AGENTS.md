@@ -32,6 +32,24 @@ Full build system + fix discipline: [`.agents/context/build-system.md`](.agents/
 
 ---
 
+## Findings discipline — no debt ledger
+
+There is **no debt ledger** in this work. The concept must not be used:
+
+- A finding is **fixed** in the current batch, or flagged for human review when
+  it cannot be verified. No third state exists.
+- Never park open findings in a ledger, backlog, or "known-issues" file as a
+  step toward convergence. An unresolved finding means the region is not
+  converged.
+- Do not cite a ledger entry as closure. Closure = the text is correct.
+- Convergence review uses a per-region sliding window: broad pass first, then
+  only regions changed in the previous two rounds that have not converged; a
+  region is eliminated once two consecutive in-window rounds return zero
+  findings, and any later change re-adds it. Cleared ground is not re-audited;
+  effort goes to what is still muddy.
+
+---
+
 ## Routing
 
 | Concern | Reference |
@@ -42,7 +60,6 @@ Full build system + fix discipline: [`.agents/context/build-system.md`](.agents/
 | Skills index | [`.agents/context/skills-index.md`](.agents/context/skills-index.md) |
 | Systems index (agents, formalization, literature, review) | [`.agents/context/systems-index.md`](.agents/context/systems-index.md) |
 | Healing norms (ALWAYS-LOADED — read before any work) | [`.agents/context/healing-norms.md`](.agents/context/healing-norms.md) |
-| Debt ledger (known-open findings; green + open debt = false report) | [`ops/debt-ledger.md`](ops/debt-ledger.md) |
 | Web box color system (accepted colors + usage conditions) | [`.agents/context/web-theme.md`](.agents/context/web-theme.md) |
 
 ---
