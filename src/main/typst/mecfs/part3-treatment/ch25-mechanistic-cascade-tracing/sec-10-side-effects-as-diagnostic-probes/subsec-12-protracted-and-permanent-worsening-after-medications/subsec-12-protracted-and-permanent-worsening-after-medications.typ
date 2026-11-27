@@ -222,10 +222,10 @@ Below, the summary risk table ranks medications by worsening risk (for quick cro
   [LDN], [Low], [Very Low], [C], [Never if psychiatric reaction],
   [Fludrocortisone], [Low], [Very Low], [C], [Yes, at lower dose with compression],
   [Valacyclovir], [Low], [Very Low], [A \(unmasking\)], [Yes, with dose adjustment for renal function],
-  [DMF], [Low \(low probability; high-severity tail: PML\)], [Very Low], [D \(lymphopenia; liver enzymes\)], [Only with monitoring in place — CBC with differential + LFT every 4 weeks; aspirin pre-treatment for flush after the NSAID safety screen],
+  [DMF], [Low \(low probability; high-severity tail: PML\)], [Very Low], [A \(direct pharmacodynamic toxicity: myelotoxicity, hepatotoxicity\)], [Only with monitoring in place — CBC with differential + LFT every 4 weeks; aspirin pre-treatment for flush after the NSAID safety screen],
   [DORAs], [Very Low], [Very Low], [N/A], [Never if sleep paralysis; diagnostic done],
   [H1 Antihistamines], [Very Low], [Very Low], [N/A], [Yes, at lower dose],
-  [Pyridostigmine], [Very Low], [Very Low], [N/A], [Always, at lower dose],
+  [Pyridostigmine], [Very Low], [Very Low], [N/A], [Yes, at lower dose],
   [Pitolisant], [Very Low], [Very Low], [N/A], [Yes, at lower dose],
   [Mitochondrial Supplements], [Very Low], [Very Low], [N/A], [Only after the specific agent's contraindication screen \(D-ribose/diabetes; warfarin interactions; NAC/anticoagulants\) — not "always"; see the compendium group entry],
 )
@@ -251,5 +251,5 @@ When a patient reports they "never recovered" after a medication trial, the foll
 7. *Screen for iatrogenic comorbidities.* The medication may have caused a new disease entity on top of ME/CFS: iatrogenic adrenal insufficiency (corticosteroids), iatrogenic peripheral neuropathy (DCA), iatrogenic bone marrow failure (valganciclovir), iatrogenic cognitive impairment (benzodiazepines, gabapentinoids), and PTSD from a traumatic adverse reaction (ketamine, LDN psychiatric). Treat these as separate conditions, with ME/CFS as a modifier of treatment tolerance.
 ] <warn:medication-permanent-decline-protocol>
 
-*Consequence:* Every medication that works therapeutically can also cause protracted or permanent worsening — the question is the magnitude of risk, the mechanism, and whether the diagnostic information justifies the risk. The PEM budget constraint already ranks drugs by diagnostic-yield-to-PEM-cost ratio. The worsening risk adds a second dimension: diagnostic-yield-to-permanent-decline-risk ratio. A drug that provides high-specificity diagnostic information (amphetamine crash confirms VMAT2 pathology) at a 30--50% risk of permanent decline is not a diagnostic probe — it is an unacceptable gamble. The algorithm should sequence probes by (diagnostic yield) / (PEM cost × permanent worsening risk), not just diagnostic yield / PEM cost.
+*Consequence:* Every medication that works therapeutically can also cause protracted or permanent worsening — the question is the magnitude of risk, the mechanism, and whether the diagnostic information justifies the risk. The PEM budget constraint already ranks drugs by diagnostic-yield-to-PEM-cost ratio. The worsening risk adds a second dimension: diagnostic-yield-to-permanent-decline-risk ratio. A drug that provides high-specificity diagnostic information (amphetamine crash is consistent with VMAT2 pathology (section reading rule; the PET measurement behind this chain has not been replicated in ME/CFS)) at an ordinal high-risk category (the section's own note: no controlled pharmacovigilance data exist in ME/CFS, so no incidence rate is asserted) is not a diagnostic probe — it is an unacceptable gamble. The algorithm should sequence probes by (diagnostic yield) / (PEM cost × permanent worsening risk), not just diagnostic yield / PEM cost.
 *Origin:* mechanistic-pathway-tracing, 2026-07-23.

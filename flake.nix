@@ -503,6 +503,7 @@
               java --source 25 src/test/java/web/QmdLabelAuditTest.java
               java --source 25 src/test/java/web/QmdEnvironmentCountTest.java
               java --source 25 src/test/java/web/QmdQualityAuditTest.java
+              java --source 25 src/test/java/web/QmdCitationKeyAuditTest.java
               java --source 25 src/test/java/web/BuildAuditTest.java
             '';
             installPhase = ''

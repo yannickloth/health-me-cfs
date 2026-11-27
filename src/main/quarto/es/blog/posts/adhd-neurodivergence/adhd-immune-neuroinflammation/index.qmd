@@ -13,7 +13,7 @@ La primera parte de esta serie examinó el TDAH como un trastorno de energía pr
 
 Estas dos ideas no están en competencia. Describen pacientes y mecanismos diferentes, y diferenciarlas es de gran importancia para el tratamiento.
 
-La serie separa **lo que sabemos** de **lo que nuestra investigación añade**. Aquí, los hallazgos establecidos son la señal de neuroinflamación en el TDAH [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] y la elevación proinflamatoria común en el TDAH y la fatiga crónica [@Quadt2024neurodivergentfatigue]. Un artículo adicional — la neuroinflamación en la fatiga crónica misma — está *reportado* pero *cuestionado*: una investigación encontró que ocurre [@Nakatomi2014neuroinflammation], otra replicación no lo hizo [@Raijmakers2021TSPOCFS]. Lo que nuestra investigación añade es una interpretación de misma raíz: que la falla de energía impulsada por la inflamación puede ser una etiología común, y el fenotipo del TDAH aparece cuando el compartimento afectado es el cerebro — lo cual es una especulación registrada, no un hallazgo establecido.
+La serie separa **lo que sabemos** de **lo que nuestra investigación añade**. Aquí, los hallazgos establecidos son la señal de neuroinflamación en el TDAH [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] y la elevación proinflamatoria común en el TDAH y la fatiga crónica [@Quadt2024neurodivergentfatigue]. Un artículo adicional — la neuroinflamación en la fatiga crónica misma — está *reportado* pero *cuestionado*: una investigación encontró que ocurre [@Nakatomi2014neuroinflammation], otra replicación no lo hizo [@Raijmakers2022neuroinflammation]. Lo que nuestra investigación añade es una interpretación de misma raíz: que la falla de energía impulsada por la inflamación puede ser una etiología común, y el fenotipo del TDAH aparece cuando el compartimento afectado es el cerebro — lo cual es una especulación registrada, no un hallazgo establecido.
 
 ---
 
@@ -38,7 +38,7 @@ Cuatro hallazgos aclaran el caso:
 
 **1. La neuroinflamación está documentada en TDAH.** Evidencia sustancial respalda la neuroinflamación en la fisiopatología del TDAH, incluyendo el aumento de citocinas proinflamatorias en niños con TDAH y la activación de microglía en estudios postmortem y de imágenes [@Dunn2019neuroinflammationadhd]. La tomografía de emisión de positrones ha demostrado una reducida disponibilidad de los receptores D1 de dopamina, localizada junto con la activación de microglía en TDAH — esos dos fenómenos en el mismo cerebro [@Yokokura2021D1Rmicroglia].
 
-**2. La neuroinflamación está documentada en la fatiga crónica — pero es controvertida.** Un estudio informó un aumento significativo de los marcadores de activación de microglía en seis regiones cerebrales [@Nakatomi2014neuroinflammation], pero un estudio posterior que utilizó el mismo trazador no encontró tal aumento [@Raijmakers2021TSPOCFS]. Por lo tanto, la base de la neuroinflamación para el mismo modelo de raíz es **cuestionada, no establecida**; cada afirmación posterior hereda esta incertidumbre.
+**2. La neuroinflamación está documentada en la fatiga crónica — pero es controvertida.** Un estudio informó un aumento significativo de los marcadores de activación de microglía en seis regiones cerebrales [@Nakatomi2014neuroinflammation], pero un estudio posterior que utilizó el mismo trazador no encontró tal aumento [@Raijmakers2022neuroinflammation]. Por lo tanto, la base de la neuroinflamación para el mismo modelo de raíz es **cuestionada, no establecida**; cada afirmación posterior hereda esta incertidumbre.
 
 **3. La señal de inflamación compartida.** Las características del TDAH a los 9 años predicen un riesgo doble de fatiga crónica a los 18 años, y esta asociación está mediada por el marcador inflamatorio IL-6 [@Quadt2024neurodivergentfatigue]. Este es el único elemento de evidencia más directo que vincula el estado inflamatorio del TDAH a la fatiga posterior — pero establece una mediación estadística, no un mecanismo comprobado.
 
@@ -93,7 +93,7 @@ Varios mecanismos relacionados tienen artículos dedicados en este blog:
 
 Este marco es **explicitamente especulativo**, con baja certeza.
 
-- La premisa de neuroinflamación en la fatiga crónica es **cuestionada** — una investigación la encontró, pero otra no [@Nakatomi2014neuroinflammation @Raijmakers2021TSPOCFS].
+- La premisa de neuroinflamación en la fatiga crónica es **cuestionada** — una investigación la encontró, pero otra no [@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation].
 - Ninguna investigación ha medido simultáneamente el mismo panel inflamatorio y microglía en TDAH, fatiga crónica y controles saludables.
 - La misma hipótesis se basa en diseños transversales y retrospectivos; ningún estudio prospectivo ha seguido el surgimiento de síntomas similares al TDAH *después* de un desencadenante inflamatorio en una cohorte caracterizada antes de la enfermedad.
 - El marco abarca un **subconjunto** de características similares al TDAH, no toda la condición. La mayoría del TDAH es de desarrollo y estable, no adquirida.

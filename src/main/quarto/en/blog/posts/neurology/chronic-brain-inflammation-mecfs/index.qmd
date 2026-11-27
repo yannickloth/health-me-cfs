@@ -17,7 +17,7 @@ This is an explanation of research, not medical advice. TSPO-PET is a research t
 ## The short version
 
 - **TSPO-PET does not measure inflammation.** It measures binding to a mitochondrial protein that is present in microglia, astrocytes, blood-vessel cells, and smooth muscle. The signal is not cell-specific [@Nutma2023TSPO].
-- **The two ME/CFS studies disagree.** Nakatomi et al. (2014) found higher binding in nine patients than in ten controls [@Nakatomi2014neuroinflammation]. Raijmakers et al. (2022) found no difference between nine patients and nine controls, and a correlation in the opposite direction [@Raijmakers2021neuroinflammation].
+- **The two ME/CFS studies disagree.** Nakatomi et al. (2014) found higher binding in nine patients than in ten controls [@Nakatomi2014neuroinflammation]. Raijmakers et al. (2022) found no difference between nine patients and nine controls, and a correlation in the opposite direction [@Raijmakers2022neuroinflammation].
 - **The largest study is post-COVID, not ME/CFS.** Visser et al. (2025) scanned 47 people with persistent fatigue after COVID-19. Some individuals had high cerebral binding, but the group difference did not survive correction for multiple comparisons [@Visser2025TSPOfatigue].
 - **A null scan at rest does not exclude a primed state.** A normal-looking baseline can still produce an exaggerated response to a later challenge.
 - **TSPO-PET is not a clinical test.** It cannot tell you whether you have brain inflammation, and it cannot tell you which treatment to take.
@@ -28,7 +28,7 @@ TSPO is a protein on the outer mitochondrial membrane. It is abundant in activat
 
 A second problem is vascular. In a cohort with post-acute sequelae of COVID-19, TSPO binding correlated with measures of vascular disease rather than with a clean inflammatory signal [@VanElzakker2024PASCneuro]. A third problem is genetic. A common polymorphism, rs6971, produces high-, mixed-, and low-affinity binders. Second-generation tracers such as DPA-714 are sensitive to this polymorphism, so an unstratified cohort can manufacture a group difference or hide a real one [@Visser2025TSPOfatigue]. The Visser study genotyped all participants and restricted its primary analysis to high-affinity binders [@Visser2025TSPOfatigue]. That protects the finding, but it also narrows it: the result applies to high-affinity binders and cannot be extended to the other genotypes without evidence.
 
-The first-generation tracer used in both ME/CFS studies, PK11195, is not genotype-sensitive. Genotype therefore cannot explain the Nakatomi–Raijmakers disagreement [@Nakatomi2014neuroinflammation; @Raijmakers2021neuroinflammation]. It can explain disagreement among second-generation studies, including any future replication of Visser.
+The first-generation tracer used in both ME/CFS studies, PK11195, is not genotype-sensitive. Genotype therefore cannot explain the Nakatomi–Raijmakers disagreement [@Nakatomi2014neuroinflammation; @Raijmakers2022neuroinflammation]. It can explain disagreement among second-generation studies, including any future replication of Visser.
 
 ## The three studies, side by side
 
@@ -40,7 +40,7 @@ The first-generation tracer used in both ME/CFS studies, PK11195, is not genotyp
 
 **Nakatomi et al. (2014)** reported 45–199% higher TSPO binding in cingulate cortex, hippocampus, amygdala, thalamus, midbrain, and pons in nine patients compared with ten controls, with a positive correlation between binding and symptom severity [@Nakatomi2014neuroinflammation]. This is the study that launched the "brain inflammation" story. It is also a nine-patient study with a first-generation tracer known for a poor signal-to-noise ratio.
 
-**Raijmakers et al. (2022)** used the same tracer in nine patients and nine controls and found no significant difference. The correlation with severity ran in the opposite direction: higher binding was associated with lower severity [@Raijmakers2021neuroinflammation]. A null result in nine patients is not a refutation, but it is not a replication either. Two small studies pointing in opposite directions are a signal that the measurement is unstable.
+**Raijmakers et al. (2022)** used the same tracer in nine patients and nine controls and found no significant difference. The correlation with severity ran in the opposite direction: higher binding was associated with lower severity [@Raijmakers2022neuroinflammation]. A null result in nine patients is not a refutation, but it is not a replication either. Two small studies pointing in opposite directions are a signal that the measurement is unstable.
 
 **Visser et al. (2025)** is the largest and most technically advanced study. Forty-seven people with persistent fatigue and difficulty concentrating after COVID-19 were scanned with [18F]DPA-714 about 27 months after infection; 33 had persistent complaints and 14 did not [@Visser2025TSPOfatigue]. The authors found higher cerebral binding in some individuals with persistent complaints and no group-level difference in extracerebral binding. They also found no correlation between cerebral and extracerebral binding, and no correlation between either and symptom severity.
 
@@ -60,7 +60,7 @@ There are at least six reasons, and they are not mutually exclusive.
 
 **Analysis choices.** A global gray-matter comparison, a region-wise comparison, and a voxel-wise comparison ask different questions. Correction for multiple comparisons changes the answer. The Visser group difference was present before correction and absent after it. That is not misconduct; it is fragility.
 
-**Activity matching.** None of the three studies reports activity-matched controls. Reduced activity, which is itself a consequence of fatigue, alters immune regulation, adiposity, sleep, and vascular function. Leptin signalling to reactive microglia is one concrete route by which a peripheral, activity-linked state could produce a central signal [@Abdelrheem2026leptinfm]. The objection applies to the null studies too: a sedentary control group would be the correct comparator, and none of the cited studies used one [@Nakatomi2014neuroinflammation; @Raijmakers2021neuroinflammation; @Visser2025TSPOfatigue].
+**Activity matching.** None of the three studies reports activity-matched controls. Reduced activity, which is itself a consequence of fatigue, alters immune regulation, adiposity, sleep, and vascular function. Leptin signalling to reactive microglia is one concrete route by which a peripheral, activity-linked state could produce a central signal [@Abdelrheem2026leptinfm]. The objection applies to the null studies too: a sedentary control group would be the correct comparator, and none of the cited studies used one [@Nakatomi2014neuroinflammation; @Raijmakers2022neuroinflammation; @Visser2025TSPOfatigue].
 
 **Severity correlation.** Nakatomi reported a positive correlation, Raijmakers a negative one, and Visser none. Three directions of effect across three studies is not a dose–response relationship. It is a warning about measurement.
 

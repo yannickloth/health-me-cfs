@@ -3,7 +3,9 @@
 == Side Effects as Diagnostic Probes
   <sec:side-effects-diagnostic>
 
-*Certainty: 0.30.* The diagnostic logic below is mechanistic inference from known pharmacology applied to documented ME/CFS pathophysiology. Drug-specific side-effect-to-mechanism mappings are extrapolated from general pharmacology; none has been validated as a diagnostic tool in ME/CFS cohorts.
+*Certainty: 0.30.* The diagnostic logic below is mechanistic inference from known pharmacology applied to documented ME/CFS pathophysiology. Drug-specific side-effect-to-mechanism mappings are extrapo
+
+*Reading rule for this entire section (all files below it):* every "confirms", "confirmed", "identifies", and "high specificity" claim in this section is #strong[shorthand for a consistency statement] — the observed pattern is compatible with the named mechanism and does not establish it; a null does not exclude it. Specificity words describe the *tightness of the readout*, not a property of the inference. Risk tokens ("diagnostic, not harmful", "Always acceptable") never override a per-agent contraindication screen stated in the drug's compendium entry (@sec:medication-reference). The per-readout limits are those recorded in the cross-reference matrix (@sec:cross-reference-matrix) and the compendium reading rule.lated from general pharmacology; none has been validated as a diagnostic tool in ME/CFS cohorts.
 The chapter above uses *therapeutic response* — whether a drug works — to localize the bottleneck. But every patient who tries a drug also generates a *side-effect profile*, and that profile contains orthogonal diagnostic information about which systems are intact enough to produce the reaction, which are dysregulated enough to amplify it, and which are too damaged to respond at all. A side effect is the body revealing which regulatory brakes are missing.
 
 #include "subsec-01-five-diagnostic-patterns-in-adverse-drug-reactions/subsec-01-five-diagnostic-patterns-in-adverse-drug-reactions.typ"
