@@ -210,3 +210,25 @@ Gate: typst compile exit 0, 0 errors, 0 warnings.
 **Commits:** `d19b7f21` fix (v12), this docs commit. Build gate: typst 0 errors / 0 warnings; `nix build` PASS (45.5 MB).
 
 **R15 launch note:** review set = v11+v12 regions. Verify the v12 fixes; hunt for defects v12 introduced; no re-review of regions cleared in R14 unless v12 touched them. Personas: all six with findings in the window (sophist, clinician, cynic from R14; DA, strawman, reductionist have not reviewed since R12 — their last-cleared regions may intersect the window; include them for the intersecting files only).
+
+### R15 results (2026-11-27) — three axes, 46 findings; fix batch v13
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_de2076982ffeeK3100rZcCRymn` | 19 (0 critical) | The 0.35 tail survived (v11 fixed the head of subsec-01:6, the tail re-asserted); astrocyte transporter placed on both sides of the delivery/production line; falsifier directionally incoherent; sec-12 numeric locators shifted +4 by v12's own insertion |
+| cynic | `ses_de206f373ffeO22j3isPekPWoN` | 16 (6 high) | **35 broken citations in 10 published qmd posts** — the Raijmakers merge covered typst only; the reading rule is "geographic, not semantic" (covers 62% of confirm-sites, three verbs, no risk tokens, placed 750 lines from the lookup entry point) |
+| clinician | `ses_de207339cffevm5BSlXnSMfpWY` | 11 (1 critical) | 9 per-agent "Always acceptable" entries unfixed; DMF risk-table mechanism class D→A error; niacin "PGD2 pathway" overreach (COX-dependent ≠ PGD2 identity — flush runs largely GPR109A → PGI2) |
+
+**Convergence:** R15 ≠ 0 → counter reset. **R16 window = v13 (`8c287b17`) fix regions only**, plus any v12 region still carrying R15 findings (subsec-02, sec-12, sec-10 files, registry, sec-27, ch14a). Eliminated per sophist's exit list: the TSPO re-key sweep (18 files), bibliography files, figure file, ch14j, appendix-g, ch42, ch47, ch51, ch27 warning, ch30 prolactin subsubsec, sec-12 named-entry rewrites (verified clean), subsec-05 subsubsec-05.
+
+**Fix batch v13 (`8c287b17`, amended for a Javadoc-terminating `**/` in the new gate's comment):**
+- Web-build integrity: 35 qmd citations repointed; new `QmdCitationKeyAuditTest` gate (parses the 28 bib files _quarto.yml declares — 3928 keys — against all 568 distinct qmd citation keys; fails on unresolved). Local run PASS. Wired into the qmd-label-audit check.
+- Discrimination logic exact: astrocyte transporter classified once (production-side by ratio, substrate-starvation by nature); GLUT1 absence = unperformed separation, not a separator; arm (5) removed from the transporter claim; falsifier replaced (difference-in-completion tests reward the severe stratum doing worse → per-stratum target failure + same-dose sub-arm).
+- 0.35 tail retired; 11 per-agent rechallenge screens; sec-12 reading rule extended (risk tokens, specificity nouns, PD-engagement carve-out, count and pointer fixes); sec-10 head reading rule posted (~165 sites); 17 subsec-02 confirms-cells converted; niacin calibration corrected (COX-dependent ≠ PGD2 identity); registry PHD 0.45→0.25 with premise/evidence disclosures; "constitutive" removed at 4 sites; DMF risk-table mechanism D→A; iron/NAD+ labels match their explanations; ch14a:528 settle→engagement; 0.25 marked book-asserted.
+- Locators: all numeric sec-12 locators → named-entry locators (nifedipine, cilostazol, DMF, azathioprine) — v12's insertion had shifted them +4 within the same batch; ch03 "Raijmakers et al. (2021)" → 2022 (4th prose site, "et al." form); ch18 microglia n=13 → 9.
+
+**Process lessons recorded:** (1) grep-audits must test every occurrence's *role*, not the count (the 0.35 tail survived a count-based check); (2) numeric line locators inserted in a batch go stale within that batch — named-entry locators only; (3) a typst-clean compile says nothing about the qmd tree — cross-build audits are separate gates; (4) exact-string replacement misses "et al." variants — replace by regex anchored on the name, then review each hit.
+
+**Two R15 findings accepted-with-mitigation rather than fixed (recorded here, not parked elsewhere):** cynic L3 — appendix-h "modest transgenic level" transfers Syed's authors' characterisation to Wang's experiments; defensible (same line, pointer disclosed), left with the pointer. cynic L5 — the hypoperfusion→lactate premise is textbook physiology; labelled at both sites; a citation would be cheap but none is carried in-book.
+
+**Commits:** `d19b7f21` (v12) → `8c287b17` (v13, amended) + this docs commit. Build gates: typst 0/0; `nix build` PASS (45.5 MB); qmd citation gate PASS (568 keys resolve).
