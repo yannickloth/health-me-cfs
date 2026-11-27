@@ -824,7 +824,7 @@ Corrective — PDK inhibitor restoring PDH activity and pyruvate entry into TCA 
 #strong[W] *Mechanism:* E (withdrawal-PEM convergence — extended withdrawal duration from active metabolite accumulation), H (PMC — chronic muscle relaxation suppresses PEM warning signals from muscle tension). *Protracted risk:* Low--Moderate. *Permanent risk:* Low. *Rechallenge:* Yes, with taper planned in advance over 6--12 months. Long half-life is both advantage (self-tapering, smoother withdrawal) and disadvantage (accumulation, extended withdrawal). For purely diagnostic use: lorazepam preferred (shorter half-life, no active metabolites). Never use diazepam for muscle spasm diagnosis if the patient has not been counseled about the 100h active metabolite half-life.
 === DMF (Dimethyl Fumarate)
 
-*Appears in:* @sec:hif1a-ct-cascade, @sec:wasf3-cascade, cross-reference matrix Group B.
+*Appears in:* @sec:hif1a-ct-cascade, @sec:wasf3-cascade, cross-reference matrix Miscellaneous block (Phase 1–3; not Group B).
 Corrective — Nrf2 activator + immunomodulator; activates endogenous anti-inflammatory programs via Keap1 modification
 
 
