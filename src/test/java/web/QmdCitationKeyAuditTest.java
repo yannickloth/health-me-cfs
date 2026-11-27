@@ -17,7 +17,10 @@ import java.util.stream.*;
  *
  * Checks:
  *   1. Every citation key used in any .qmd file under src/main/quarto resolves
- *      to an entry in the bib corpus that _quarto.yml declares.
+ *      to an entry in the bib corpus that _quarto.yml declares. Keys may contain
+ *      hyphens, digits, underscores, and non-ASCII letters (Unicode classes).
+ *      Quarto cross-reference prefixes (fig/tbl/sec/lst/eq + digits) are skipped,
+ *      not bib keys.
  *   2. The bibliography files declared in _quarto.yml all exist.
  *
  * Known limitation: a per-post frontmatter `bibliography:` override would make
@@ -89,7 +92,7 @@ public class QmdCitationKeyAuditTest {
         // forms: @key, [@key ...], [@key; @key2]; skip @heading-style uses that
         // are not citations (none known: qmd citations all use @key form; keys
         // contain letters, digits, underscore)
-        var citePat = Pattern.compile("(?<![\\w./-])@([A-Za-z0-9][A-Za-z0-9_-]*)");
+        var citePat = Pattern.compile("(?<![\\w./-])@([\\p{L}\\p{N}][\\p{L}\\p{N}_-]*)");
         var used = new HashMap<String, List<String>>();
         try (var walk = Files.walk(quartoRoot)) {
             for (var f : walk.filter(p -> p.toString().endsWith(".qmd")).sorted().toList()) {
@@ -107,8 +110,12 @@ public class QmdCitationKeyAuditTest {
 
         // ---- Check 1: resolution ----
         var unresolved = new TreeMap<String, List<String>>();
+        var xrefPrefixes = List.of("fig", "tbl", "sec", "lst", "eq");
         for (var e : used.entrySet()) {
-            if (!bibKeys.contains(e.getKey())) unresolved.put(e.getKey(), e.getValue());
+            var k = e.getKey();
+            var lower = k.toLowerCase(Locale.ROOT);
+            if (xrefPrefixes.stream().anyMatch(pfx -> lower.equals(pfx) || (lower.startsWith(pfx) && lower.length() > pfx.length() && Character.isDigit(k.charAt(pfx.length()))))) continue;
+            if (!bibKeys.contains(k)) unresolved.put(k, e.getValue());
         }
         if (!unresolved.isEmpty()) {
             findings.add("--- Check 1: unresolved citation keys (HIGH) ---");
