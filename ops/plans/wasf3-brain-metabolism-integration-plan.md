@@ -250,3 +250,15 @@ Gate: typst compile exit 0, 0 errors, 0 warnings.
 **Process lessons added:** (5) a paragraph-boundary check after every python string replace (two insertion-splices in two batches, both mine); (6) a mid-round repair can silently revert sibling fixes made in the same window — after any repair, re-verify the round's other fixes in the same file; (7) claimed fixes are verified by re-reading the text before the commit message is written, not after.
 
 **Commits:** `d7662306` (splice repair) → `a71e3018` (falsifier n) → `27cdd3c2` (Raijmakers controls + gate hardening) → `8c287b17`/`98c31ed8` (v13/v15) → `dba7d064`/`a3ae4b90` (v16, amended) + ops commits. Gates: typst 0/0; nix build PASS; qmd gate PASS; rechallenge audit PASS.
+
+### R18 in progress (2026-11-28) — clinician report in; sophist/cynic pending
+
+- **clinician** `ses_de0ccd2e3ffe35mJd3VLT39FYO` — 17 findings (3 critical, 6 warn, 8 nit): sec-27:77 arm (1) assigns the mild-stratum dose to moderate (contradicts :75 stratification); sec-10:6/8 head-paragraph splice (v15 insertion corrupted the Certainty sentence — mid-word "extrapo", repaired immediately at the session level); sec-12:7 rule (6) zinc example absent despite v16 claiming it; pyridostigmine contraindication/warning separation not applied; sec-27:17 clause A/B contradiction (arm (1) alone vs arms (1) and (3) alone for the astrocyte side); moderate-stratum tolerability has no falsifier; falsifier (ii) passing supports nothing (no natural-history comparator) — asymmetry undisclosed; subsubsec-02:20 appendix-h locator wrong (Fluge entry records placebo-confound/duration, not self-report); sec-12:1121 "diagnosticoms" typo + Mechanism "None… B is the only risk" self-contradiction; nits (research-stage label at the falsifiable prediction, housebound-labelled mild, pyridostigmine "above"/"below", pentoxifylline ghost-token sentence, ch14a locator precision).
+- **sophist** `ses_de0ccfebfffe1M5fV0qdOIjWMK` — running
+- **cynic** `ses_de0cc9fc4ffeH3PBQvxGUniouB` — running
+
+Clinician verified sound: all 11 per-agent screens under their own entries (independent re-audit); DMF mechanism A class; carve-out preconditions clinically sound; untested-by-design declaration clinically honest; niacin calibration complete; rule numbering order coherent.
+
+**v17 scope (held until sophist+cynic land):** the 17 clinician findings + sophist/cynic R18 findings, one batch, self-audit, then R19 confirmation on v17 regions.
+
+**Out-of-scope observations carried to v17:** rhDNase "zero bleeding risk" (:897 — inhaled DNase lists haemoptysis; token sibling), sec-12:1409/:2001/:2412 zero-risk tokens, Fluge duration conflict (subsubsec-02:10 "24 months" vs subsubsec-06:44 "24-week primary endpoint"), v16 commit message listed two v14 items as fixed "here" (message accuracy).
