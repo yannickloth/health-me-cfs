@@ -1698,3 +1698,16 @@ Prevents re-processing of already-integrated content.
 | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4828935/ | pmc | 2026-11-21 | — | PMC4828935; PDF blocked by PMC Cloudflare challenge |
 | https://pubmed.ncbi.nlm.nih.gov/40076522/ | pubmed/eutils | 2026-11-21 | — | Bansal2025cognitive — PMID 40076522 verified; IJMS 2025; ME/CFS cognitive dysfunction review (updates existing entry with correct authors, PMID, PMCID) |
 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11899462/ | pmc | 2026-11-21 | — | PMC11899462; MDPI PDF blocked by "Access Denied" challenge |
+
+#### R12/R13 primary-source verification scrapes (2026-11-27)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=12810781 | pubmed/eutils | 2026-11-27 | 2026-11-27 | Siessmeier 2003 metadata (JNNP 74:922, PMID 12810781, PMC1738575) — verified the 12/26-normal figure and "no specific pattern for CFS" |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12810781&rettype=abstract&retmode=text | pubmed/eutils | 2026-11-27 | 2026-11-27 | Siessmeier 2003 abstract — basis for the rewritten `siessmeier2003pet` note in `bib/general.bib` and the ch10 subsec-05:7 correction |
+| https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMID:12810781&resultType=core&format=json | europe-pmc | 2026-11-27 | 2026-11-27 | Siessmeier 2003 record (abstract + OA flags) — Europe PMC recovered after the 2026-11-21 bot challenge |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10450651/ | pmc-html | 2026-11-27 | 2026-11-27 | Wang 2023 full text — patient S1 = 38-y-old woman with Li-Fraumeni syndrome (germline TP53 P152L); control S2 = TP53-matched sibling; knockdown in skin fibroblasts (OCR n=7–10, SRC n=14–17); lactate from mouse tail blood; "Male mice were used for all experiments"; BAC construct "under endogenous regulatory control"; Fig. 3D ~50% = in-gel COX (DAB) activity of SC III2+IV |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12435251/ | pmc-html | 2026-11-27 | 2026-11-27 | Zhu 2025 abstract only (article full text not indexed; received 2026-11-27) — the quote the strawman axis attributed to this paper is NOT verifiable, so no quotation was written into the book |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=39765993 | pubmed/eutils | 2026-11-27 | 2026-11-27 | VanCampenEtAl2024 metadata (Healthcare 12:2566, PMC11675211) — 91% = 488/534 tilt patients with normal HR/BP |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7044650/ | pmc-html | 2026-11-27 | 2026-11-27 | VanCampen 2020 full text — 90% = 384/429; >13% cut-off = 2 SD below control mean (6.7 ± 3.1%); subgroup 82/98/100%; 86% daily-life orthostatic intolerance; "did not enroll those who were bedbound … elected not to expose those with more severe functional impairments to tilt testing" |
+| DecodeME published locus list (book appendix-h:9777–9778, 21838) | in-book | 2026-11-27 | 2026-11-27 | ARFGEF2/CSE1L/STAU1, CA10, UNC13C, OLFM4, BTN2A2, RABGAP1L, FBXL4, CCPG1 — no WASF3 locus → published null, disclosed at subsubsec-04:14 |
