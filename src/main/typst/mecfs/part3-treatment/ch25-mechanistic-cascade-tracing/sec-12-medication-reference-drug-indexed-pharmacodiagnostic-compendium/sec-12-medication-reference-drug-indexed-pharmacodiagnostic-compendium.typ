@@ -46,7 +46,7 @@ Corrective — eliminates food antigens driving immune activation; if food antig
 
 #strong[SE] No diagnostic information from side effects per se — the elimination/reintroduction protocol itself IS the diagnostic probe. Specific reintroduction reactions (joint pain, brain fog, GI symptoms 24--72h post-reintroduction) map individual food-antigen sensitivities.
 
-#strong[W] *Mechanism:* B (caloric deficit from over-restrictive elimination → metabolic PEM if intake is inadequate). The diet itself causes no pharmacologic harm. *Protracted risk:* Very Low. *Permanent risk:* Very Low. Nutritional deficiency only if maintained without guidance. *Rechallenge:* Always acceptable — an elimination diet is a zero-pharmacologic-risk diagnostic probe. The reintroduction phase provides the diagnostic information.
+#strong[W] *Mechanism:* B (caloric deficit from over-restrictive elimination → metabolic PEM if intake is inadequate). The diet itself causes no pharmacologic harm. *Protracted risk:* Very Low. *Permanent risk:* Very Low. Nutritional deficiency only if maintained without guidance. *Rechallenge:* Always acceptable — an elimination diet is a no-drug-risk diagnostic probe — the risk it carries is its own Mechanism B (elimination-phase caloric deficit), and the reintroduction phase provides the diagnostic information.
 
 === ALA (Alpha-Lipoic Acid)
 
@@ -1118,7 +1118,7 @@ Corrective — reduces fermentable substrates driving SIBO/fermentation; address
 
 #finding(claim: [No response during elimination phase], explanation: [No response during elimination phase → SIBO absent or fermentation is not rate-limiting (Pattern 5). Response during elimination + specific food reintroduction triggers → maps the patient's individual FODMAP sensitivities. The reintroduction phase IS the diagnostic probe — each reintroduced FODMAP subgroup identifies which carbohydrate class triggers symptoms.], certainty: [Low], level: [Partial root cause])
 
-#strong[W] *Mechanism:* None. Dietary intervention — no pharmacologic risk. B (caloric deficit from over-restrictive elimination → metabolic PEM) is the only risk. *Protracted risk:* Very Low. *Permanent risk:* Very Low. *Rechallenge:* Always acceptable. Low-FODMAP is a zero-risk diagnostic probe for the fermentation component of GI symptoms. Should be done with dietitian guidance to avoid nutritional deficiency.
+#strong[W] *Mechanism:* None. Dietary intervention — no pharmacologic risk. B (caloric deficit from over-restrictive elimination → metabolic PEM) is the only risk. *Protracted risk:* Very Low. *Permanent risk:* Very Low. *Rechallenge:* Always acceptable. Low-FODMAP is a low-pharmacologic-risk diagnostic probe for the fermentation component of GI symptoms — the risk it does carry is its own Mechanism B (caloric deficit in an energy-depleted patient), so a rechallenge that degrades intake is iatrogenic, not diagnosticoms. Should be done with dietitian guidance to avoid nutritional deficiency.
 
 === Gabapentin / Pregabalin
 

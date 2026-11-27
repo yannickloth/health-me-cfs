@@ -17,7 +17,7 @@ The logical structure is:
 4. Result: Null (no difference from placebo).
 5. Inference: The hypothesis, as stated, is falsified — GPCR autoantibodies from CD20+ B cells are not the dominant driver.
 
-*Certainty: 0.90.* The RCT is definitive. The inference chain from "no clinical improvement" to "hypothesis falsified" carries its own certainty, moderated by the remaining alternatives.
+*Certainty: 0.90 (the trial's own stated limitation — a self-reported primary outcome with recall bias, recorded in appendix-h — is the reason this is not priced higher).* The RCT is definitive for the negative-control inference. The inference chain from "no clinical improvement" to "hypothesis falsified" carries its own certainty, moderated by the remaining alternatives.
 
 *Consequence:* The rituximab null eliminates an entire class of therapeutic strategies — B-cell depletion — from the first-line treatment toolkit. It does NOT eliminate all autoantibody mechanisms: plasma-cell-driven AAb (daratumumab-sensitive), non-IgG AAb, or intracellular AAb compartments remain viable. But the null establishes that whatever is producing the autoantibodies, it isn't CD20+ B cells. This is the most expensive negative result in ME/CFS research (\$5M, \approximately 10 years) — and the most informative.
 (Origin: literature-derived — Fluge2019.)
