@@ -278,3 +278,19 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 **Delivered + verified:** rechallenge_entry_audit.py PASS (195 lines within baseline); qmd citation gate PASS; typst 0/0; nix build PASS (45.5 MB).
 
 **R18 meta-finding recorded (lesson 8):** commit-message-vs-text divergence is now a named defect class with three instances (v13 MitoQ, v14 checker, v16 two fixes). Root cause: fixes drafted in batches, some lost to a failed Python heredoc (SyntaxError) and never re-applied, while the commit message was written from the draft list. Countermeasure now standard: after the batch, re-read every claimed fix in the file before writing the message; run the rechallenge audit and the family greps as pre-commit gates.
+
+### R19 results (2026-11-28) — three axes, 53 findings; fix batch v18 (`79a00525`)
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_de07d20dcffeV0bV5Iwuy7us8u` | 22 (1 critical) | C-1 pyridostigmine W-line splice (v17-introduced; repaired mid-round at `f4a1d0a5`); falsifier (iv)/criterion (1) GI scale collision; W-5 arm-carrier contradiction at :17 |
+| cynic | `ses_de07cbf79ffeXX8LG3jA5nf6cZ` | 16 | sec-10:8 n=151 graft (v16-introduced — Fluge 2019 is rituximab-vs-placebo, no IVIG arm); guard reports coverage it does not have (15/195 audited); pyridostigmine separation confirmed applied |
+| clinician | `ses_de07cf139ffelh1nLmy3KcYNm3` | 15 | :1245/:1815 conditional broken by the v17 calibration ("If antihistamines fail but aspirin working is consistent with..."); Fluge attribution elements not all in appendix-h; criterion (1) completion conjunct uncovered |
+
+**Convergence:** R19 ≠ 0 → counter reset. **R20 = verify v18 (`79a00525`) only.**
+
+**Fix batch v18:** n=151 split (RCT null single-drug vs two-drug pattern, no n); arm-carrier harmonised at all five sites ("no arm directly tests the astrocyte side; absent elevation argues against WASF3 only"); falsifier completed ((iii) explicit negation same yardstick; (ii) asymmetry + floor effects; (iv) scale note — per-patient criterion vs cohort-level falsifier, different claims, both can fire, recorded); criterion (1)(a) completion added to uncovered list; moderate-regime wording exact + non-executable-until-numbered disclosed; "full-dose regime" anchored; niacin/aspirin identity calibrated at six sites including the two broken conditionals; larazotide null/SE self-contradictions resolved; pyridostigmine pointer fixed; rhDNase combination caveat; FODMAP dedup; MitoQ modality restored; Fluge attribution scoped to what appendix-h records; duration conflict flagged; gate hyphen-form skip + stale comment.
+
+**Delivered/verified:** rechallenge_entry_audit.py rebuilt — honest counts ("16 audited, 179 skipped"), `== ` headings resolved, CoQ10 baseline key fixed, exact-name foreign detection, tripwire-only coverage documented in docstring. PASS.
+
+**Lesson 9 (repeat of 8, now with a control):** the v17 calibration edit broke two conditional sentences at :1245/:1815 ("If antihistamines fail but aspirin working is consistent with...") — caught by the clinician R19, not by any gate. The lesson-8 countermeasure (re-read claimed fixes) is insufficient when the edit corrupts a *sentence boundary*; the compile passes because it is valid prose. Countermeasure upgrade: for any replace that touches a sentence boundary, grep the surrounding clause for orphaned conjunctions ("If...but...consistent with" without a consequent).
