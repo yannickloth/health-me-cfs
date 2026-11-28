@@ -23,9 +23,17 @@ Any hit outside that entry's baseline fails.
 DETECTION BLIND SPOTS (verified empirically, 2026-11-28):
 - Digit-initial entry names ("5-HTP") are never tokenised (the token
   regex requires an alphabetic first character); the phrase channel
-  reaches them only if the full name appears verbatim in the clause.
+  reaches them only if the full name appears verbatim in the clause
+  ("5-HTP" has no space, so it is not in the phrase set either).
+- Slash/hyphen compounds are single tokens ("CoQ10-analogue",
+  "renal/oxalate/iron") and match nothing; partial names ("Coenzyme"
+  alone) match nothing.
 - A foreign name placed after the first "]" of the clause is invisible
   (the clause capture stops at "]").
+- The casing-gated stopword suppresses an all-lowercase colliding token
+  ("same", "iron") — a genuine lowercase mention of such an entry is
+  therefore undetectable by design; the entry's own casing ("SAMe")
+  is detected.
 
 WHAT IT CANNOT DO (stated plainly — this is a tripwire, not placement
 verification):
@@ -73,9 +81,11 @@ ALIASES = {
 # Baseline: foreign entry-name tokens allowed in each entry's Rechallenge
 # lines, audited 2026-11-28 against the current text (comparative references
 # and sibling screens only). Keyed by entry_name()'s computed name.
-# Entries removed as inert (the token they allowed never canon()-matches an
-# entry name): Coenzyme Q10/"Warfarin", Omega-3/"Aspirin", NAC/"Vitamin" —
-# none is an entry name, so the allowed-check was never reached.
+# Re-derived 2026-11-28 for the two-channel tokenizer (v22): every allowed
+# name below is an entry name verified as a legitimate comparative mention
+# in that entry's clause text. Omega-3 carries "Aspirin / NSAIDs" — its
+# clause says "same as aspirin", and the alias map resolves the capitalised
+# form.
 BASELINE = {
     "ALA": set(),
     "Coenzyme Q10": {"Warfarin"},
@@ -85,9 +95,9 @@ BASELINE = {
     "MitoQ": {"CoQ10", "Warfarin"},
     "NAC": {"Vitamin C + NAC", "Vitamin C"},
     "NADH": {"CoQ10", "Coenzyme Q10", "NAC", "Warfarin"},
-    "Niacin": set(),
+    "Niacin": {"Aspirin / NSAIDs"},
     "NMN / NR": {"Quercetin"},
-    "Omega-3": set(),
+    "Omega-3": {"Aspirin / NSAIDs"},
     "Pentoxifylline": set(),
     "Pregnenolone": {"LDN"},
     "Pyridostigmine": set(),
@@ -96,8 +106,11 @@ BASELINE = {
 }
 
 # Ordinary English words that exactly collide with an entry name once
-# case-insensitive matching is on. "same"/"SAMe" is the live instance.
-ORDINARY_WORDS = {"same", "same."}
+# case-insensitive matching is on. Suppression applies ONLY to all-lowercase
+# tokens (prose); the entry's own casing ("SAMe", "PEA", "GET") still canon-
+# matches. Re-scan this set whenever a heading is added.
+ORDINARY_WORDS = {"same", "iron", "zinc", "pacing", "get", "selenium", "pea",
+                  "claw", "mane"}
 
 def entry_name(heading: str) -> str:
     # works for both "== Name (...)" and "=== Name (...)" heading levels
@@ -105,12 +118,14 @@ def entry_name(heading: str) -> str:
     return re.split(r"\s*\(", h)[0].strip().rstrip("/").strip()
 
 
+ALIAS_BY_LOWER = {k.lower(): v for k, v in ALIASES.items() if v}
+
 def canon(token: str, all_names: set) -> str | None:
     """Map a token to an entry name it exactly denotes (case-insensitive),
     through the alias map or direct name equality. None if no match."""
     t = token.strip().lower()
-    if token in ALIASES and ALIASES[token]:
-        target = ALIASES[token]
+    if t in ALIAS_BY_LOWER:
+        target = ALIAS_BY_LOWER[t]
         if target in all_names:
             return target
     for name in all_names:
@@ -139,17 +154,22 @@ def main() -> int:
         audited += 1
         allowed = BASELINE[entry]
         foreign = set()
-        multiword = {n for n in all_names if " " in n and n != entry}
+        multiword = {n for n in all_names if " " in n and n != entry
+                     and n not in entry and entry not in n}
         for clause in clauses:
             low = clause.lower()
             for name in multiword:
                 if name.lower() in low and not any(
                         name in a or a in name for a in allowed):
-                    foreign.add(f'"{name}" (phrase)')
+                    foreign.add(name)
             # bare tokens: no spaces (so multi-word prose is not absorbed)
             for tok in re.findall(r"\b([A-Za-z][A-Za-z0-9+/-]{1,40})\b", clause):
-                if tok.lower() in ORDINARY_WORDS:
-                    continue  # e.g. "same" (English) vs "SAMe" (entry)
+                # casing rule: an all-lowercase token colliding with an entry
+                # name is ordinary prose ("same", "iron"); the entry's own
+                # casing ("SAMe") is a real mention. Cased tokens are never
+                # suppressed.
+                if tok.islower() and tok.lower() in ORDINARY_WORDS:
+                    continue
                 name = canon(tok, all_names)
                 if name is None or name == entry:
                     continue
