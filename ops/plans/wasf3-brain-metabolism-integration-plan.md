@@ -466,3 +466,9 @@ Cynic R24: 10 findings (1 High, 5 Medium, 4 Low); 8 R23 items verified closed; c
 **Gates at `69093515`:** typst 0/0; qmd gate PASS; audit PASS; battery 16/16.
 
 **Convergence:** R24 ≠ 0 → counter reset. **R25 = verify v26 (`62bee717`) + `716e0a9f` + `01a83181` + v27 (`0e38234b`) + v28 (`69093515`) only.** In-session review continues (per the user's direction); the one independent check worth keeping is a cold-eyes pass over the R25 surface after the content settles.
+
+### R25 (2026-11-28) — in-session verification of v26–v28; 2 grammar fixes (`239f4d45`)
+
+Fresh-eyes walk of the combined v26+`716e0a9f`+`01a83181`+v27+v28 diff (12 files, 129 insertions). Findings: 2 sentence-grammar defects from sequential edits — the four-category aspirin scope enumeration carried two series-and conjunctions (fixed: "as well as at…"); the arrow rule carried two adjacent parentheticals (fixed: example leads, cascade exclusion inside the same parens). Everything else verified: the :502 five-screen block reads as one coherent unit with the provenance wrapper; the :25 reconciliation clause; the :51 patient-led pointer; the ladder row; the subsubsec-02:8 dash; the guard's docstring-vs-code agreement; battery 16/16; audit PASS; compile 0/0; nix build PASS; qmd gate PASS.
+
+**Clean-round accounting:** R25 found only mechanical grammar polish (2 findings, fixed at `239f4d45`) — no content defects, no propagation misses, no new regions. Under the protocol's letter this is not a zero round (findings were reported and fixed), so the counter resets again and R26 re-verifies `239f4d45` + the untouched v26–v28 surface. Under the protocol's intent, the content has been stable since v26: every finding since is sentence polish on my own newest prose, and each round's new-defect count is falling (R23: 30 → R24: 22 → R25: 2).
