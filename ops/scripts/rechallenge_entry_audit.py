@@ -31,8 +31,11 @@ DETECTION BLIND SPOTS (verified empirically, 2026-11-28):
 - A foreign name placed after the first "]" of the clause is invisible
   (the clause capture stops at "]").
 - The phrase channel skips entry names contained in the audited entry's
-  own name (the self-embed rule): a mention of "Vitamin C + NAC" inside
-  the NAC entry is invisible to both channels unless baselined.
+  own name (the self-embed rule): a mention of "Vitamin C" inside the
+  "Vitamin C + NAC" entry is invisible unless baselined. The reverse
+  direction (a longer name containing the entry's name, e.g. "Vitamin
+  C + NAC" inside the NAC entry) IS detectable since v28 and is governed
+  by the entry's baseline.
 - The casing-gated stopword suppresses an all-lowercase colliding token
   ("same", "iron") — a genuine lowercase mention of such an entry is
   therefore undetectable by design; the entry's own casing ("SAMe")
@@ -87,13 +90,17 @@ ALIASES = {
 # Re-derived 2026-11-28 for the two-channel tokenizer (v22/v24): every
 # allowed name below is an entry name verified as a legitimate comparative
 # mention in that entry's clause text. Two blessing mechanisms:
-# - compound-blessed (bare name invisible inside a slash/hyphen compound;
-#   the baseline covers the day someone writes it bare): SkQ1
-#   "warfarin-interaction" -> Warfarin; Vitamin C + NAC
-#   "renal/oxalate/iron screen" -> Iron.
+# - compound-blessed (today's mention is invisible inside a slash/hyphen
+#   compound, so the entry passes by invisibility; the baseline governs the
+#   day someone writes the name bare — judged legitimate in advance here,
+#   and worth re-verifying at that edit): SkQ1 "warfarin-interaction" ->
+#   Warfarin; Vitamin C + NAC "renal/oxalate/iron screen" -> Iron.
 # - load-bearing (the bare/lowercase token is live and flagged if removed):
 #   Omega-3 "same as aspirin" -> Aspirin / NSAIDs; Niacin "NSAID/aspirin
 #   safety screen" -> Aspirin / NSAIDs.
+# Compound-swallowed census (2026-11-28): five sites total — the four above
+# plus MitoQ "CoQ10-analogue" and SkQ1 "SkQ1/MitoQ", both already covered by
+# their entries' baselines.
 BASELINE = {
     "ALA": set(),
     "Coenzyme Q10": {"Warfarin"},
@@ -165,7 +172,8 @@ def main() -> int:
         allowed = BASELINE[entry]
         foreign = set()
         multiword = {n for n in all_names if " " in n and n != entry
-                     and n not in entry and entry not in n}
+                     and n not in entry}  # self-embed skipped; a LONGER name
+        # containing the entry's name IS detectable (baselines govern it)
         for clause in clauses:
             low = clause.lower()
             for name in multiword:
