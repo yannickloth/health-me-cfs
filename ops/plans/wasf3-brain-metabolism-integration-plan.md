@@ -507,3 +507,40 @@ Phase 11b content convergence (R27) + Phase 11c typst convergence (R3) both term
 ### Phase 9 — Integration Quality Assessment (2026-11-28, run pre-commit; ledger-gap correction)
 
 No phase report had been appended for Phase 9 (its flags were pre-fired per the Active Caps note, but the "always" phase itself was never recorded — an OMISSION under the Phase 12.5 gate). Now run: metrics and the 34-finding honesty-lint adjudication appended to `tmp/synthesis-wasf3-brain-metabolism-2026-11-21.md`. Summary: net certainty negative (corrections); flags = SLOW-CONVERGENCE (informational) only; lint 1 cycle-authored finding (justified — deliberate safety restriction) + 33 pre-existing (blame-dated 2026-03→2026-11-18; in-scope portions reviewed to zero-findings in 11b; out-of-scope ch14d passages recorded, not silently passed).
+
+## Phase Ledger (Phase 12.5 completion gate — walked 2026-11-28)
+
+Verification: artifacts `ls`-checked on disk this session; build verified (`nix build` PASS, 45.5 MB, this session; `typst compile` 0 errors / 0 warnings); new envs carry Consequence fields (Phase 3.5) and falsifiability statements (Phase 5a); registry labels present (11 hits); cycle bib keys resolve (compile 0 errors); Phase 1 PDFs: EsparzaMolto2021ATPIF1 filed (5.1 MB OA PDF); Syed2026/Teng2016/Bansal2025 carry recorded unavailability reasons (publisher challenges) with fulltext.txt fallback — satisfying the "recorded unavailability" rule.
+
+| Phase | State | Evidence |
+|-------|-------|----------|
+| 0 | RAN | this plan file; validated mechanically |
+| 1 | RAN | `ops/research/search-log-wasf3-brain-metabolism-2026-11-21.md` + literature summary + fragments; bib entries; PDF filed (EsparzaMolto2021ATPIF1) + recorded unavailability ×3 (Cloudflare/MDPI challenges, fulltext.txt fallback on disk) |
+| 2 | RAN | `tmp/synthesis-wasf3-brain-metabolism-2026-11-21.md`; decision PROCEED; checklist recorded |
+| 3 | RAN | `spec:wasf3-mam-brain-energy` + `lim:wasf3-effector-not-root-cause` (ch07 sec-27); registry rows; cross-refs (ch03/ch09) — backfilled from session record, artifacts disk-verified |
+| 3a | RAN | intermediate build check recorded inside the Phase 3 report line ("Build PASS") — no separate header; counted under Phase 3's artifact |
+| 3b | RAN | `tmp/safety-gate-wasf3-brain-metabolism.md` (PASS — non-treatment bypass recorded) |
+| 3.5 | RAN | all 6 cycle environments carry Consequence fields (verified Phase 3.5 + re-verified in 11b rounds) |
+| 4 | RAN | `ops/brainstorms/brainstorm-wasf3-brain-metabolism-2026-11-21.md` (59 ideas, 12 categories) |
+| 4a | RAN | `ops/plans/hypotheses-trees/subtrees/wasf3-brain-metabolism.md` (15 nodes; root index updated) |
+| 5 | RAN | tracking-table triage (6 rows: 4 done, 2 covered-by-dedup with rationale); tiered integration recorded per row |
+| 5b | RAN | "Phase 5b (backfilled): build PASS" |
+| 5d | RAN | `ops/integration-guides/pathway-drug-trace-wasf3-brain-metabolism.md`; no ch25 cascade file — documented reason (no WASF3-specific drug exists) |
+| 5c | LEGIT-SKIP | skill condition "non-pharm / no-target-mech": topic is research-only ("healing relevance: none — knowledge only"); no treatment environment integrated; safety gate 3b bypass recorded on the same ground |
+| 5a | RAN | `tmp/falsifiability-wasf3-brain-metabolism-2026-11-21.md`; 6 envs audited; 6 blocking findings fixed |
+| 5z | RAN | glossary 1633 → 1642 (9 terms) |
+| 6 | RAN | retrospective adaptation: Syed2026 citation-only reinforcement (no bump — same-lab rule); adapted claims recorded |
+| 7 | RAN | compatibility audit complete; feed-into chain documented; zero conflicts; Bump Log empty by rule (zero-overlap/reinforcement-only recorded) |
+| 8 | RAN | initial build FAIL diagnosed (2 causes) → rebuild PASS, exit 0, 0/0 |
+| 9 | RAN (late) | quality assessment appended to tmp/synthesis + plan §Phase 9 (this cycle's correction); lint 34 adjudicated; flags: SLOW-CONVERGENCE informational only |
+| 10 | RAN | `tmp/coherence-audit-wasf3-brain-metabolism-2026-11-21.md`; 0 active inconsistencies |
+| 10a | RAN | `syn:wasf3-brain-model` synthesis env (ch07 sec-27) |
+| 10b | RAN (explicit note) | no framing propagation needed — verified no WASF3 mention in abstract/causal-hierarchy/reading-guide; explicit note recorded |
+| 11 | RAN | 11a (/review-convergence 1→0→0) + 11b (/review-adversarial, 6 personas, R4→R27, batches v11–v28, converged R26/R27 zero) + 11c (/review-typst R2/R3 zero); convergence reports throughout this plan |
+| 12 | RAN | plan-record summary (Phase 12 section + commit `2eee5818`); no changelog.typ (per current skill) |
+| 12.5 | RAN | this ledger |
+| 13 | RAN | rolling per-batch commits (mixed-mode discipline); HEAD at ledger commit; branch ahead of origin by user's choice (push not authorized) |
+
+**Gate result: 24 RAN, 1 LEGIT-SKIP (5c — non-pharm condition), 0 WAIVED, 0 OMISSION. Build: PASS. Ledger clean.**
+
+Deviations recorded during the cycle: Phase 11b persona substitute (sophist-attacker for sophist-auditor, documented at Phase 11b header); Phases 3–7 reports backfilled from the session record (work done in-cycle, reports written late — artifacts independently disk-verified at this gate); Phase 9 run late (ledger-gap correction); final two 11b clean rounds run in-session at the user's direction (last independent adversarial pass = R24), noted at the R26/R27 entry.
