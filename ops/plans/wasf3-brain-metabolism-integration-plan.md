@@ -386,3 +386,17 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 - **cynic** `ses_ddeb1e1efffewxIknrQp18YBga` — running
 
 Registry rows added for the label fetches (DailyMed celecoxib; etoricoxib SmPC; Raijmakers arms re-check). The sulfonamide cross-reactivity papers (Strom 2003, Aers 2021) recorded as secondhand positions — NOT fetched, NOT cited in the book.
+
+### R23 continued — sophist report in (`ses_ddeb2345effeUo0M00z7VZNqwO`); v24 (`f563c571`)
+
+Sophist R23: 12 findings. F-1 (:1887 strong-form residue) and F-10 (larazotide claim heading) were already fixed at HEAD by v23 — the report's snapshot predated that commit. The live items all fixed in v24:
+
+- **F-8 (the substantive one):** the amplification-loop note asserted a mechanism the book's own mediator-escape record states the converse of (PGD2's receptors DP1/CRTH2/TP are not antihistamine-blocked). All four carrier sites now present the two-leg cascade reading as the book's inference at speculation grade, name the tension, and keep the non-exclusion conclusion. The clinician's R23 confirmation stands: the NSAID-avoidance action is driven by the worsening leg and is unaffected.
+- **F-7:** BP monitoring schedules now carry the not-in-bibliography hedge.
+- Guard (F-2/F-3/F-4/F-5/F-6/F-11/F-12): case-insensitive alias lookup (the v22 docstring claim made true); casing-gated stopword (all-lowercase = prose, entry casing = real mention — the guard is no longer blind to SAMe); stopword extended to the enumerated collisions; phrase channel skips self-embedded names; stale baseline comment rewritten; Omega-3's latent Aspirin-alias gate break closed; dead stopword removed; detection battery extended to 11 scenarios — **11/11 behave exactly as designed and documented**, including the four documented holes.
+
+Accepted-with-mitigation (recorded): F-9 flush→hyper-reactivity at subsec-02:60 and subsubsec-02:8 — both sit inside tables/protocols governed by the matrix legend or the section rule; adding per-cell hedges would double-hedge governed text. F-9's untabled sibling was already fixed in v22.
+
+**Gates at `f563c571`:** typst 0/0; nix build PASS; audit PASS (16/179); detection battery 11/11.
+
+**Convergence:** R23 ≠ 0 → counter reset. **R24 = verify `c5c89d8a` (v23) + `f563c571` (v24) only**, all three axes. cynic R23 still in flight — its report lands into this window.
