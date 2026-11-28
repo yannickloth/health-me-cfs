@@ -1812,7 +1812,7 @@ Corrective — microglial anti-inflammatory + MMP-9 inhibition + neuroprotective
 
 #finding(claim: [Leukotrienes are the dominant MCAS mediator], explanation: [Leukotrienes are the dominant MCAS mediator — improvement where antihistamines fail. CysLT1 antagonism confirms leukotriene-driven MCAS subtype.], certainty: [Low], level: [Partial root cause])
 
-#finding(claim: [Leukotrienes not rate-limiting for MCAS symptoms], explanation: [Leukotrienes not rate-limiting for MCAS symptoms. If montelukast fails but antihistamines work → histamine is dominant. If montelukast fails but aspirin working is consistent with a COX-dependent prostaglandin pathway dominating the symptom (PGD2 vs PGI2 not separable by this probe).], certainty: [Low], level: [Partial root cause])
+#finding(claim: [Leukotrienes not rate-limiting for MCAS symptoms], explanation: [Leukotrienes not rate-limiting for MCAS symptoms. If montelukast fails but antihistamines work → histamine is dominant. If montelukast fails but aspirin helps, that is consistent with a COX-dependent prostaglandin pathway dominating the symptom (PGD2 vs PGI2 not separable by this probe).], certainty: [Low], level: [Partial root cause])
 
 #finding(claim: [Psychiatric symptoms (depression, agitation)], explanation: [Psychiatric symptoms (depression, agitation) → paradoxical reactor in CNS leukotriene pathways (Pattern 2). This identifies the CNS leukotriene system as load-bearing for mood — the same paradoxical reactor principle as LDN (opioid) and H2 antagonists (histamine).], certainty: [Low], level: [Partial root cause])
 
