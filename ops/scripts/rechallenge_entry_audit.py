@@ -81,11 +81,13 @@ ALIASES = {
 # Baseline: foreign entry-name tokens allowed in each entry's Rechallenge
 # lines, audited 2026-11-28 against the current text (comparative references
 # and sibling screens only). Keyed by entry_name()'s computed name.
-# Re-derived 2026-11-28 for the two-channel tokenizer (v22): every allowed
-# name below is an entry name verified as a legitimate comparative mention
-# in that entry's clause text. Omega-3 carries "Aspirin / NSAIDs" — its
-# clause says "same as aspirin", and the alias map resolves the capitalised
-# form.
+# Re-derived 2026-11-28 for the two-channel tokenizer (v22/v24): every
+# allowed name below is an entry name verified as a legitimate comparative
+# mention in that entry's clause text. Compound-swallowed mentions (bare
+# names inside slash/hyphen compounds are invisible to both channels) are
+# blessed manually: SkQ1 "warfarin-interaction" -> Warfarin; Vitamin C +
+# NAC "renal/oxalate/iron screen" -> Iron; Omega-3 "same as aspirin" ->
+# Aspirin / NSAIDs; Niacin "NSAID/aspirin safety screen" -> Aspirin / NSAIDs.
 BASELINE = {
     "ALA": set(),
     "Coenzyme Q10": {"Warfarin"},
@@ -101,8 +103,8 @@ BASELINE = {
     "Pentoxifylline": set(),
     "Pregnenolone": {"LDN"},
     "Pyridostigmine": set(),
-    "SkQ1": {"NMN", "MitoQ", "NMN / NR"},
-    "Vitamin C + NAC": {"NAC"},
+    "SkQ1": {"NMN", "MitoQ", "NMN / NR", "Warfarin"},
+    "Vitamin C + NAC": {"NAC", "Iron"},
 }
 
 # Ordinary English words that exactly collide with an entry name once
@@ -159,8 +161,10 @@ def main() -> int:
         for clause in clauses:
             low = clause.lower()
             for name in multiword:
+                # whole-name equality only: a short baseline name must not
+                # bless a longer name that merely contains it
                 if name.lower() in low and not any(
-                        name in a or a in name for a in allowed):
+                        name == a for a in allowed):
                     foreign.add(name)
             # bare tokens: no spaces (so multi-word prose is not absorbed)
             for tok in re.findall(r"\b([A-Za-z][A-Za-z0-9+/-]{1,40})\b", clause):
