@@ -345,3 +345,19 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 15. [Info] Pre-existing, out of v19 authorship: ch24 sec-04:33 "IVIG → … confirmed"; antagonism:8 COX-2-derived-PGD2 emphasis (mast-cell PGD2 is predominantly COX-1-derived).
 
 **v20 = clinician's 10 live items + sophist's 12, one batch.** cynic R21 (`ses_de04f689bffeDcV5hhenJNnV79`) still running — held so its window isn't destabilised mid-read (lesson 6).
+
+### R21 results (2026-11-28) — three axes, 30 findings; fix batch v20 (`fafe89d8`)
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_ddf430f62ffexXyHT6il52ea0u` | 12 | Sweep not closed despite the v19 message declaring it (subsec-01:92 source site, matrix :119 claim-vs-text, :247, ch24:34, larazotide SE, niacin prose family, subtype naming); reader-matrix generator observation flagged for author |
+| clinician | `ses_ddf42e091ffeXEGiqE034z8Dd6` | 11 (1 rejected) | N-1 matrix :119 claim-vs-text; sulfonamide cross-reactivity caveat; celecoxib class-BP + monitoring schedule; celecoxib pharmacology verified against FDA label/BNF/SmPC |
+| cynic | `ses_de04f689bffeDcV5hhenJNnV79` | 7 | **H1 the audit guard's detection channel is inert** (0/16 lines produce exact-name tokens — empirically demonstrated; tokenizer absorbed names into multi-word captures; docstring claimed a guard the code did not provide) |
+
+**N-6 rejection held:** the clinician's "all recorded in appendix-h over-claims" finding was rejected with evidence (appendix-h :3019 + :30359 jointly record every attributed element; the ch37 site is a different trial).
+
+**Fix batch v20:** sweep completed at the last 9 sites (matrix :119 readout cell, subsec-01:92 source site head+confirming, :25 tail, :51, :247, :1883 body, :1885 label, subsec-14:218 + matrix :76 subtype naming, ch24 sec-04:34, subsubsec-02:8 pre-treatment clause); larazotide SE lowered to the W field's strength with the exposure-control alternative + :1403 therapeutic-proof softened; celecoxib cross-reactivity caveat + class-BP with label monitoring schedule + etoricoxib availability + preference flagged as uncited comparative claim + dose attribution + :1815 screen pointer; sec-27:75 necessity qualified in place; (ii) premise marker; sec-27:81 arm (3) → support-only. **Audit guard rebuilt:** space-free bare tokens matched exactly through an alias map (CoQ10→Coenzyme Q10); baselines re-fitted; docstring states what the guard cannot do; **detection verified empirically — three simulated misplacements all FAIL (including the alias case that escaped both previous forms), clean corpus PASS.**
+
+**Gates at `fafe89d8`:** typst 0/0; nix build PASS (45.5 MB); qmd gate PASS; rechallenge audit PASS (16/179).
+
+**Convergence:** R21 ≠ 0 → counter reset. **R22 = verify v20 only.** The matrix-generator wordCount() observation (sophist 12/14) is flagged for author decision — not a review finding; it does not block convergence of this cycle.
