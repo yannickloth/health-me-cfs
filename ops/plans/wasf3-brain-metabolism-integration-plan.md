@@ -415,3 +415,18 @@ Cynic R23: 9 findings, 4 verified-closed out-of-window (N1 alias case-sensitivit
 **Gates at `c0ce82fc`:** typst 0/0; qmd gate PASS; audit PASS; regression battery 4/4.
 
 **Convergence:** R23 ≠ 0 → counter reset. **R24 = verify v23 (`c5c89d8a`) + v24 (`f563c571`) + v25 (`c0ce82fc`) only**, all three axes. The windows have been the same ~8 files for five rounds; every R23 finding was sibling-propagation or guard-precision, zero new regions.
+
+### R24 (2026-11-28) — clinician subagent + in-session review; v26 (`62bee717`)
+
+This round was run in-session at the user's direction (the clinician subagent report, launched before the switch, was incorporated; sophist/cynic R24 subagents remain in flight — their findings fold into the next window when they land).
+
+**In-session review (my pass):** walked every edited sentence of v23/v24/v25, ran all batteries (16-point guard docstring-vs-code audit: ALL PASS; 15/15 detection battery; family greps zero; sentence-boundary checks clean). Found 2 defects the subagent round had not reached — the :502 screen-block numbering ("Three" announced, delivered as (1)/(1b)/unnumbered) and a residual "confirms" beside a presumed-identity claim — fixed at `01a83181`.
+
+**Clinician R24** (`ses_dde76c2afffe0iszMO5g7OqyW3`): verified all 9 R23 items applied and sound (celecoxib screen content source-verified against the registry-recorded labels; antihistamine-leg family consistent at five sites; "speculation grade" correctly scopes the mechanism, not the action; the v25 rule leaves arrows fully usable as diagnostic pointers, no hedge stacking across 1,286 arrows). 6 new findings, all applied in v26 (`62bee717`):
+- N1: the aspirin **challenge** sites (subsec-01:25, subsubsec-02:7) carried no screen pointer, the :249 scope enumeration omitted challenge sites, and :25 gave a contraindication and a challenge instruction with no reconciling clause — now: scope stated (COX-1-non-selective), screens attached, celecoxib gated on its own screen, enumeration complete.
+- N2: the arrow-grammar rule needed the precaution-preserving clause (weakens the diagnosis, not the precaution) — closes the licence-to-rechallenge reading.
+- N3+N5: the :502 screen block restructured into five numbered screens (GI/renal/hepatic added; cardiovascular converted from narrative to an ask) — shorter and complete.
+- N4: pending (contraindication-ladder NSAID row — the ladder is at subsec-05 subsubsec-06; adding the row next batch with the table's row format verified).
+- N6/N7 informational (N7 dash convention fixed).
+
+**Remaining for R25:** the ladder NSAID row (N4), then verification of v26. Gates at `62bee717`: typst 0/0; qmd gate PASS; audit PASS.
