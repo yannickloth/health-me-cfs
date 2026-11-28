@@ -430,3 +430,18 @@ This round was run in-session at the user's direction (the clinician subagent re
 - N6/N7 informational (N7 dash convention fixed).
 
 **Remaining for R25:** the ladder NSAID row (N4), then verification of v26. Gates at `62bee717`: typst 0/0; qmd gate PASS; audit PASS.
+
+### R24 continued — sophist report in (`ses_dde76eb56ffeivAgUx7oEDJGvs`); v27 (`0e38234b`)
+
+Sophist R24: 12 findings. All R23 items verified closed (F-1 family consistent at five sites; guard mechanics all behave per docstring; F-9 acceptance stands; F-10 judged no-note-needed; N2/N6 closed with no legitimate absorption lost). Live items, all fixed in v27:
+
+- **RULE-SCOPE (Medium, the round's structural find):** the arrow-grammar closure was itself geographic — sec-12 (955 arrows, ~198 readout-shaped) was governed only by the verb-form rule. sec-12 rule (6) now names the arrow grammar. sec-11 exempt (its legend already governs every cell as consistency).
+- POINTER-LABEL: :249 challenge-site gloss corrected (the DMF-flush readout is a different site).
+- RULE-COLLISION: the arrow clause now carries its own carve-out anchor (the DCA arrow at subsec-01:76 keeps its force by the same exception as the nulls).
+- RULE-SHAPE ("diagnosis or mechanism") + RULE-EXAMPLE (exact site text, dose qualifier included).
+- Guard docs ×3 (inert claw/mane removed with reason; blessing mechanisms split compound-blessed vs load-bearing; containment exclusion documented) + canonical flag reporting (NMN/NR once, not thrice). The v24 commit's "flags unified" claim was an overstatement — corrected by making it true.
+- Sophist's battery: 22 scenarios, all behaved as designed.
+
+**Gates at `0e38234b`:** typst 0/0; audit PASS (16/179); canonical-reporting battery 5/5.
+
+**Convergence:** R24 ≠ 0 → counter reset. **R25 = verify `62bee717` (v26) + `716e0a9f` + `01a83181` + `0e38234b` (v27) only.** cynic R24 still in flight.
