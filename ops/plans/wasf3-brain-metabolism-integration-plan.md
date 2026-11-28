@@ -294,3 +294,21 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 **Delivered/verified:** rechallenge_entry_audit.py rebuilt — honest counts ("16 audited, 179 skipped"), `== ` headings resolved, CoQ10 baseline key fixed, exact-name foreign detection, tripwire-only coverage documented in docstring. PASS.
 
 **Lesson 9 (repeat of 8, now with a control):** the v17 calibration edit broke two conditional sentences at :1245/:1815 ("If antihistamines fail but aspirin working is consistent with...") — caught by the clinician R19, not by any gate. The lesson-8 countermeasure (re-read claimed fixes) is insufficient when the edit corrupts a *sentence boundary*; the compile passes because it is valid prose. Countermeasure upgrade: for any replace that touches a sentence boundary, grep the surrounding clause for orphaned conjunctions ("If...but...consistent with" without a consequent).
+
+### R20 results (2026-11-28) — sophist + clinician in; fix batch v19 (`58be3f84`) + mid-round repairs
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_de04fc35bffepeSK7q65XGheCH` | 8 + nits | **F-1 fabricated quotation** (v18's calibration replace matched inside quoted material at subsec-14:218, producing a hybrid sentence the cited source never contains) — the worst defect class of the cycle; repaired at `0706f149` with the source site + verbatim sibling calibrated |
+| clinician | `ses_de04f9b83ffeI6Iz3iE8C0PDLe` | 5 | F-1 the :1815 montelukast conditional still broken (the v17 replace fixed the :1245 antihistamine variant but missed the montelukast variant) — repaired at `891e13ea` |
+| cynic | `ses_de04f689bffeDcV5hhenJNnV79` | pending | — |
+
+**Mid-round repairs (both a broken sentence or fabricated text — valid prose, compile-clean, invisible to gates):**
+- `0706f149` — the fabricated quotation replaced with a paraphrase; subsubsec-02:8 (the cited source) and sec-12:839 (the verbatim-quote sibling) calibrated to the same presumed-PGD2 reading.
+- `891e13ea` — "If montelukast fails but aspirin helps, that is consistent with…".
+
+**Fix batch v19 (`58be3f84`):** PGD2 calibration closed at the last identity-assertion sites (subsec-14:216, subsec-02:28/:60/:68, subsec-01:25, subsec-05 subsubsec-02:7 tail, sec-12:1883/:1887/:1889/:249/:502, matrix :119 — all now "presumed PGD2" forms; the certainty: High at subsec-14 scoped to MCAS severity, not mediator identity); celecoxib sulfonamide-contraindication + etoricoxib-BP screens added (entry + aspirin rechallenge instruction); larazotide exclusion strengths aligned; falsifier block completed ((iii)/(iv) non-executability propagated; per-patient GI clause + missing dose number added to uncovered list; denominators note; worked-example precision); Fluge duration limitation quoted from appendix-h:30359 (the "not in appendix-h" exclusion corrected); carve-out list states the Fluge exclusion explicitly; DCA compartment note; rechallenge-audit docstring counts + exact-name disclosure; gate dead code removed; **the v18 registry :7431 astrocyte edit that hunk-split staging missed committed** (verified absent from HEAD first).
+
+**Lesson 10 (fabricated quotation):** a content-addressed replace can match inside quoted material, silently rewriting what a cited source "says". Countermeasure: any replace touching a string inside quotation marks must be preceded by locating the quote marks; quotation-attributed text is verified against its source before commit. This is never-fabricate applied to quotation fidelity.
+
+**Convergence:** R20 ≠ 0 → counter reset. **R21 = verify v19 (`58be3f84`) + the two mid-round repairs; cynic R20 folds into the same round.** Gates at `58be3f84`: typst 0/0; nix build PASS (45.5 MB); qmd gate PASS; rechallenge audit PASS (16/179).
