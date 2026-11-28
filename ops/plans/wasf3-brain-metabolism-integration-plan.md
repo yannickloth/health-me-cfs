@@ -503,3 +503,7 @@ Scope: the 18 cycle-touched .typ files. Protocol: adversarial review-fix-build l
 ### Phase 12 — final record
 
 Phase 11b content convergence (R27) + Phase 11c typst convergence (R3) both terminated. The integration pipeline is complete: Phases 0–8, 10, 10a/b, 11a, 11b (R4–R27, batches v11–v28), 11c, and this record. Known-open non-blocking items are recorded in the R27 entry (reader-matrix generator question; flake chk10 cross-refs from the pramipexole cycle's commit; guard capture trade-off; the Phase-9 ledger gap — its flags were pre-fired per the Active Caps note and the phase was a documented no-op whose report was never appended; recorded here as the ledger correction). Backfilled phases (3–7) carry disk-verified artifacts, listed in their entries.
+
+### Phase 9 — Integration Quality Assessment (2026-11-28, run pre-commit; ledger-gap correction)
+
+No phase report had been appended for Phase 9 (its flags were pre-fired per the Active Caps note, but the "always" phase itself was never recorded — an OMISSION under the Phase 12.5 gate). Now run: metrics and the 34-finding honesty-lint adjudication appended to `tmp/synthesis-wasf3-brain-metabolism-2026-11-21.md`. Summary: net certainty negative (corrections); flags = SLOW-CONVERGENCE (informational) only; lint 1 cycle-authored finding (justified — deliberate safety restriction) + 33 pre-existing (blame-dated 2026-03→2026-11-18; in-scope portions reviewed to zero-findings in 11b; out-of-scope ch14d passages recorded, not silently passed).
