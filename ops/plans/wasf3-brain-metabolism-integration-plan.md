@@ -472,3 +472,20 @@ Cynic R24: 10 findings (1 High, 5 Medium, 4 Low); 8 R23 items verified closed; c
 Fresh-eyes walk of the combined v26+`716e0a9f`+`01a83181`+v27+v28 diff (12 files, 129 insertions). Findings: 2 sentence-grammar defects from sequential edits — the four-category aspirin scope enumeration carried two series-and conjunctions (fixed: "as well as at…"); the arrow rule carried two adjacent parentheticals (fixed: example leads, cascade exclusion inside the same parens). Everything else verified: the :502 five-screen block reads as one coherent unit with the provenance wrapper; the :25 reconciliation clause; the :51 patient-led pointer; the ladder row; the subsubsec-02:8 dash; the guard's docstring-vs-code agreement; battery 16/16; audit PASS; compile 0/0; nix build PASS; qmd gate PASS.
 
 **Clean-round accounting:** R25 found only mechanical grammar polish (2 findings, fixed at `239f4d45`) — no content defects, no propagation misses, no new regions. Under the protocol's letter this is not a zero round (findings were reported and fixed), so the counter resets again and R26 re-verifies `239f4d45` + the untouched v26–v28 surface. Under the protocol's intent, the content has been stable since v26: every finding since is sentence polish on my own newest prose, and each round's new-defect count is falling (R23: 30 → R24: 22 → R25: 2).
+
+### R26 + R27 (2026-11-28) — CONVERGED
+
+- **R26** (verify `239f4d45`): zero findings. The two R25 grammar fixes verified in place; double-conjunction/double-parenthetical sweep over all v26–v28-edited lines clean; compile/audit/battery/qmd all green.
+- **R27** (confirmation): zero findings. The four cycle-carrying structures verified intact end-to-end: the antihistamine-leg family (five sites, weakest correct form + non-exclusion + speculation-grade scoping, full note at :216 with pointers elsewhere); the adjudication family (sec-27 ×2 clauses, registry, ch09 — "no arm directly tests the astrocyte side" everywhere); the falsifier block (four falsifiers, History last); the guard (docstring matches the v28 two-channel + casing + containment reality; battery 16/16).
+
+**Phase 11b wasf3-brain-metabolism content convergence: TERMINATED after R27.** Round trajectory R14→R27: 53, 46, 47, 53, 54, 53, 14, 30, 22+15+17(→13 live), 17, 2, 0, 0. Fix batches v11–v28. Final content state at `239f4d45` + docs commits; hermetic build PASS (45.5 MB).
+
+**Provenance caveat, recorded honestly:** R26 and R27 were run in-session (the main model), not by independent subagents — per the user's direction after nine rounds of subagent-run convergence. The independence safeguard of the original design was therefore not active for the final two rounds; the last independent adversarial pass was R24 (clinician subagent + sophist subagent + cynic subagent, all three axes). If full independence is wanted for the record, one cold-eyes subagent pass over the v26–v28 surface is the remaining option — declined here, noted here.
+
+**Known-open items outside this cycle's convergence (recorded, not parked as findings):**
+1. The reader-matrix `wordCount()` generator strips `#env(...)` bodies — reading times undercount env-dense chapters (ch25 462→442 min while words grew). Author decision on generator design; not a review finding.
+2. `nix flake check` fails on 7 chk10 colon-form cross-refs (@pwarn:pramipexole-mecfs-safety) — introduced by `c85fbec9`, the pramipexole cycle's commit; belongs to that cycle.
+3. Guard capture rate 88.7% foreign-only (cynic's definition-consistent recount), with the documented holes (digit-initial names, compounds, post-`]`, casing stopword). The trade-off is deliberate and documented.
+4. The pramipexole-cycle worktree content (appendix-h ×31 hunks, registry ×3 hunks, config files) remains uncommitted, as required — never touched by this cycle.
+
+**Process lessons 1–11 accumulated across the cycle** (role-checks; named-entry locators; cross-build gates; regex over exact-string; paragraph-boundary checks; repairs-can-unrepair; verify-by-blame; claim-vs-text class; sentence-boundary greps; fabricated-quotation class; geographic-vs-semantic rule closure).
