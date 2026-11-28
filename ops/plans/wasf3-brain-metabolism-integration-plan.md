@@ -400,3 +400,18 @@ Accepted-with-mitigation (recorded): F-9 flush→hyper-reactivity at subsec-02:6
 **Gates at `f563c571`:** typst 0/0; nix build PASS; audit PASS (16/179); detection battery 11/11.
 
 **Convergence:** R23 ≠ 0 → counter reset. **R24 = verify `c5c89d8a` (v23) + `f563c571` (v24) only**, all three axes. cynic R23 still in flight — its report lands into this window.
+
+### R23 completed — cynic report in (`ses_ddeb1e1efffewxIknrQp18YBga`); v25 (`c0ce82fc`)
+
+Cynic R23: 9 findings, 4 verified-closed out-of-window (N1 alias case-sensitivity, N4 amplification-note attribution, N5 stopword mechanism — all closed by v24; N4's speculation-grade framing confirmed propagated to all three sites). Live items fixed in v25:
+
+- **N3 (the round's structural find):** the sec-10 reading rule's word list did not name the section's dominant claim grammar — `readout → diagnosis` arrows. Cynic's census: **67 unhedged arrow claims in 59 lines** survive after the :92 point fix. The rule now names the arrow grammar explicitly; one edit retires the class and the per-site hedge accumulation F9 measured (fixed lines run 5–30× their file baselines — the fingerprint of point-fixing).
+- **N2:** three audited entries carried compound-swallowed foreign mentions invisible to both channels (SkQ1 "warfarin-interaction"; Vitamin C + NAC "renal/oxalate/iron"; Niacin "NSAID/aspirin") — blessed manually with the mechanism documented; Niacin was already baselined in v24.
+- **N6:** phrase-channel allowed-check tightened to whole-name equality.
+- Cynic's own R22-number self-correction recorded: the "110/275, 60% missed" headline was not reproducible; the true v20 miss rate was ~65%, and the v22/v24 channels bring capture to 74% (252/342); the residual 26% is the documented holes (embedded compounds, stopword, self-mentions).
+- Phrase-channel false-positive census (baselines emptied): 73 hits, exactly 3 from the phrase channel, zero true-foreign — the one semantic false positive ("Vitamin C" inside "Vitamin C + NAC") is absorbed by design.
+- **N5's trade-off verdict recorded:** the stopword was inverted (suppressing a live entry to buy a clean PASS); v24's casing-gated form is the correct mechanism and was verified to keep the Omega-3 English-"same" PASS while detecting SAMe.
+
+**Gates at `c0ce82fc`:** typst 0/0; qmd gate PASS; audit PASS; regression battery 4/4.
+
+**Convergence:** R23 ≠ 0 → counter reset. **R24 = verify v23 (`c5c89d8a`) + v24 (`f563c571`) + v25 (`c0ce82fc`) only**, all three axes. The windows have been the same ~8 files for five rounds; every R23 finding was sibling-propagation or guard-precision, zero new regions.
