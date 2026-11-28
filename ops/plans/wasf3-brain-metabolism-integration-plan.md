@@ -489,3 +489,17 @@ Fresh-eyes walk of the combined v26+`716e0a9f`+`01a83181`+v27+v28 diff (12 files
 4. The pramipexole-cycle worktree content (appendix-h ×31 hunks, registry ×3 hunks, config files) remains uncommitted, as required — never touched by this cycle.
 
 **Process lessons 1–11 accumulated across the cycle** (role-checks; named-entry locators; cross-build gates; regex over exact-string; paragraph-boundary checks; repairs-can-unrepair; verify-by-blame; claim-vs-text class; sentence-boundary greps; fabricated-quotation class; geographic-vs-semantic rule closure).
+
+### Phase 11c — /review-typst (2026-11-28) — CONVERGED
+
+Scope: the 18 cycle-touched .typ files. Protocol: adversarial review-fix-build loop, convergence = two consecutive zero-finding rounds.
+
+- **R1:** mechanical audits (LaTeX remnants zero; bare-`<` hazards zero on cycle lines — the matches were pre-existing non-cycle lines and compile clean; TODO markers zero; citation keys subsumed by compile 0/0 — all resolve). Notation sweep found 1 finding: dose-range dash convention (my v21/v26 "75–100 mg" en dashes vs the anchor's "75--100 mg") — fixed (2 sites). Build 0/0.
+- **R2:** en-dash sweep over the cycle-authored text found 8 more digit–digit en dashes I had introduced in the v12-era price bands (subsec-01:8 ×6, subsubsec-02:8 ×2) plus 1 locator ("sec-01:170–174") — all normalized (ranges → `--`, locator → plain hyphen, matching each context's convention). Build 0/0 (git dirty-tree notice only; Typst warnings 0).
+- **R3:** zero-confirmation sweep — zero en-dash ranges remain in the cascade files; "75--100 mg" consistent at both sec-12 sites + the subsubsec-02:8 anchor; LaTeX remnants zero. Build 0/0.
+
+**Phase 11c: CONVERGED (R2=0, R3=0; R1's single finding class closed).**
+
+### Phase 12 — final record
+
+Phase 11b content convergence (R27) + Phase 11c typst convergence (R3) both terminated. The integration pipeline is complete: Phases 0–8, 10, 10a/b, 11a, 11b (R4–R27, batches v11–v28), 11c, and this record. Known-open non-blocking items are recorded in the R27 entry (reader-matrix generator question; flake chk10 cross-refs from the pramipexole cycle's commit; guard capture trade-off; the Phase-9 ledger gap — its flags were pre-fired per the Active Caps note and the phase was a documented no-op whose report was never appended; recorded here as the ledger correction). Backfilled phases (3–7) carry disk-verified artifacts, listed in their entries.
