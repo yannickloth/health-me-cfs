@@ -17,7 +17,7 @@
         "reasoning_effort": "high"
       }
     },
-    "haiku-general": {
+    "sergeant": {
       "model": "deepseek/deepseek-v4-flash"
     },
     "syntax-fixer": {
@@ -83,7 +83,7 @@
     "scope-qualifier-checker": {
       "model": "deepseek/deepseek-v4-flash"
     },
-    "sonnet-general": {
+    "warrant-officer": {
       "model": "deepseek/deepseek-v4-flash",
       "options": {
         "thinking": {
@@ -596,7 +596,7 @@
         "reasoning_effort": "high"
       }
     },
-    "opus-general": {
+    "lieutenant": {
       "model": "deepseek/deepseek-v4-pro",
       "options": {
         "thinking": {

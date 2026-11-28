@@ -245,12 +245,6 @@
     "git-historian": {
       "model": "proxy/warrant-officer"
     },
-    "haiku-general": {
-      "description": "Fast, cost-effective agent for mechanical tasks with no specialized agent available. Use when task requires speed over reasoning and involves no judgment calls or significant consequences. Explicit file paths required for modifications.",
-      "mode": "subagent",
-      "model": "proxy/sergeant",
-      "prompt": "{file:../llm-harness-plugins/tier-router/agents/haiku-general.md}"
-    },
     "hypothesis-compatibility-auditor": {
       "model": "proxy/lieutenant"
     },
@@ -329,6 +323,12 @@
       "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/latex-toolkit/agents/latex-xref-checker.md}"
     },
+    "lieutenant": {
+      "description": "High-capability agent for deep reasoning tasks with no specialized agent available. Use when the task requires analysis beyond the warrant-officer tier — mathematical proofs, sophisticated logical verification, detecting subtle flaws, or high-stakes decisions where errors would be very costly.",
+      "mode": "subagent",
+      "model": "proxy/lieutenant",
+      "prompt": "{file:../llm-harness-plugins/tier-router/agents/lieutenant.md}"
+    },
     "link-checker": {
       "model": "proxy/sergeant"
     },
@@ -394,12 +394,6 @@
     },
     "notation-consistency-checker": {
       "model": "proxy/sergeant"
-    },
-    "opus-general": {
-      "description": "High-capability agent for complex reasoning tasks with no specialized agent available. Use when task requires deep analysis beyond Sonnet's capabilities — mathematical proofs, sophisticated logical verification, detecting subtle flaws, or high-stakes decisions where errors would be very costly.",
-      "mode": "subagent",
-      "model": "proxy/lieutenant",
-      "prompt": "{file:../llm-harness-plugins/tier-router/agents/opus-general.md}"
     },
     "pacing-coach": {
       "model": "proxy/warrant-officer"
@@ -473,17 +467,17 @@
       "model": "proxy/lieutenant",
       "prompt": "{file:../llm-harness-plugins/scientific-writing/agents/scope-qualifier-checker.md}"
     },
+    "sergeant": {
+      "description": "Fast, cost-effective agent for mechanical tasks with no specialized agent available. Use when task requires speed over reasoning and involves no judgment calls or significant consequences. Explicit file paths required for modifications.",
+      "mode": "subagent",
+      "model": "proxy/sergeant",
+      "prompt": "{file:../llm-harness-plugins/tier-router/agents/sergeant.md}"
+    },
     "skimmer-auditor": {
       "description": "Adversarial auditor adopting the persona of a reader who only reads headings, first/last sentences, figures, boxed environments, and highlighted text — catches key points buried in paragraphs rather than surfaced structurally. Format-agnostic (Typst or LaTeX).",
       "mode": "subagent",
       "model": "proxy/lieutenant",
       "prompt": "{file:../llm-harness-plugins/scientific-writing/agents/skimmer-auditor.md}"
-    },
-    "sonnet-general": {
-      "description": "Balanced agent for general tasks with no specialized agent available. Use when task requires reasoning, analysis, judgment calls, or assessing trade-offs. Default choice for non-specialized work. Handles multi-step planning, cross-referencing, and coordination.",
-      "mode": "subagent",
-      "model": "proxy/lieutenant",
-      "prompt": "{file:../llm-harness-plugins/tier-router/agents/sonnet-general.md}"
     },
     "sophist-attacker": {
       "description": "Adversarial auditor that deliberately misreads claims, exploits ambiguous wording, constructs strawmen from loose phrasing, and deploys rhetorical fallacies — forces the text to be airtight against motivated misinterpretation by hostile commenters, blog posts, and conference hallway attacks. Format-agnostic (Typst or LaTeX).",
@@ -646,6 +640,12 @@
       "mode": "subagent",
       "model": "proxy/lieutenant",
       "prompt": "{file:../llm-harness-plugins/scientific-writing/agents/undergraduate-reader-auditor.md}"
+    },
+    "warrant-officer": {
+      "description": "Balanced agent for general tasks with no specialized agent available. Use when task requires reasoning, analysis, judgment calls, or assessing trade-offs. Default choice for non-specialized work. Handles multi-step planning, cross-referencing, and coordination.",
+      "mode": "subagent",
+      "model": "proxy/warrant-officer",
+      "prompt": "{file:../llm-harness-plugins/tier-router/agents/warrant-officer.md}"
     },
     "whataboutist-auditor": {
       "description": "Adversarial auditor that systematically asks \"But what about X?\" for domains, paradigms, scales, and edge cases the text implicitly ignores — catches missing scope qualifiers and undiscussed applicability boundaries. Format-agnostic (Typst or LaTeX).",

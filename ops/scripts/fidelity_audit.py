@@ -5,7 +5,7 @@ New capability — no fidelity audit tool existed before this script. It is the
 cheap first stage of translation review: it finds the objectively checkable
 defects (dropped numbers, lost citations, untranslated English, language
 register leakage, glossary-term drift) so the expensive semantic review
-(`sonnet-general`, one post at a time) only has reasoning left to do.
+(`warrant-officer`, one post at a time) only has reasoning left to do.
 
 Usage
 -----

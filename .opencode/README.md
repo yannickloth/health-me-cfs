@@ -14,25 +14,30 @@ Specialized subagents for this LaTeX ME/CFS documentation project.
 ---
 name: agent-name
 description: When to use this agent (router reads this to decide)
-model: haiku|sonnet|opus
+model: proxy/sergeant|proxy/warrant-officer|proxy/lieutenant
 ---
 
 System prompt / instructions for the agent...
 ```
 
-## Model Tiers
+## Model Ranks
 
-| Model | Cost | Use For |
-|-------|------|---------|
-| Haiku | 1x | Pattern matching, mechanical transforms |
-| Sonnet | ~10x | Moderate reasoning, cross-referencing |
-| Opus | ~75x | Deep reasoning, proofs, logic |
+| Rank | Relative cost | Use For |
+|------|---------------|---------|
+| Sergeant | 0.25x | Pattern matching, mechanical transforms |
+| Warrant-officer | ~1x | Moderate reasoning, cross-referencing |
+| Lieutenant | ~12x | Deep reasoning, proofs, logic |
+
+The rank is the agent name, the `proxy/<rank>` model name, and the tier label at
+once. Ranks and their prices are owned by the LiteLLM rank gateway, not by this
+doc. Above lieutenant the gateway also serves `captain`, `captain-commandant`,
+`major`, `lieutenant-colonel`, `brigadier-general` for skill-axis work.
 
 ## Available Specialized Agents
 
 **Quick lookup:** Find agent in `.opencode/agents/{name}.md` for full specs.
 
-### Haiku (mechanical)
+### Sergeant (mechanical)
 
 | Agent | Use when... |
 | --- | --- |
@@ -50,7 +55,7 @@ System prompt / instructions for the agent...
 | `production-readiness-checker` | TODO markers, placeholders, draft artifacts before submission |
 | `definition-use-checker` | Terms defined before first use, forward-reference detection |
 
-### Haiku — Typst (mechanical)
+### Sergeant — Typst (mechanical)
 
 | Agent | Use when... |
 | --- | --- |
@@ -62,7 +67,7 @@ System prompt / instructions for the agent...
 | `typst-notation-consistency-checker` | Symbol consistency in .typ files |
 | `typst-production-readiness-checker` | TODO markers, LaTeX remnants, draft artifacts in .typ |
 
-### SCM/Git (Sonnet)
+### SCM/Git (Warrant-officer)
 
 | Agent | Use when... |
 | --- | --- |
@@ -71,7 +76,7 @@ System prompt / instructions for the agent...
 | `git-historian` | Querying history, blame, "what changed", content evolution |
 | `release-manager` | Creating releases, tags, PRs, version management |
 
-### Sonnet (reasoning)
+### Warrant-officer (reasoning)
 
 | Agent | Use when... |
 | --- | --- |
@@ -107,7 +112,7 @@ System prompt / instructions for the agent...
 | `evidence-mapper` | Building citation→model-component reverse index for Part V |
 | `research-gap-synthesizer` | Harvesting open_question/hypothesis/speculation into research agenda |
 
-### Biomedical Review Agents (Sonnet)
+### Biomedical Review Agents (Warrant-officer)
 
 | Agent | Use when... |
 | --- | --- |
@@ -135,7 +140,7 @@ System prompt / instructions for the agent...
 | `tikz-illustration-pipeline` | Generating TikZ diagrams with compilation + spacing validation |
 | `review-illustrations` | Auditing existing figure files for layout, accuracy, rhetoric, and consistency |
 
-### Opus (deep analysis)
+### Lieutenant (deep analysis)
 
 | Agent | Use when... |
 | --- | --- |
@@ -146,13 +151,13 @@ System prompt / instructions for the agent...
 | `uncertainty-analyst` | Propagating certainty through model hierarchy, flagging overconfident claims |
 | `typst-proof-validator` | Formal proof soundness in .typ files |
 
-### Sonnet — Typst (reasoning)
+### Warrant-officer — Typst (reasoning)
 
 | Agent | Use when... |
 | --- | --- |
 | `typst-diagram-checker` | Diagram layout issues in .typ (overlaps, margins, contrast, print safety) |
 
-### Medical Agents (Sonnet)
+### Medical Agents (Warrant-officer)
 
 | Agent | Use when... |
 | --- | --- |
@@ -186,27 +191,27 @@ Each agent has limited tools to enforce focus:
 
 **Example 1: Specialized agent exists**
 - User: "The build is broken"
-- Route to: `syntax-fixer` (haiku) — LaTeX build errors match this agent
+- Route to: `syntax-fixer` (sergeant) — LaTeX build errors match this agent
 
 **Example 2: Research task**
 - User: "Add some citations for this claim about NK cells"
-- Route to: `literature-integrator` (sonnet) — finding and integrating papers
+- Route to: `literature-integrator` (warrant-officer) — finding and integrating papers
 
 **Example 3: Text quality**
 - User: "This paragraph sounds robotic"
-- Route to: `style-naturalizer` (sonnet) — AI-like text
+- Route to: `style-naturalizer` (warrant-officer) — AI-like text
 
 **Example 4: General task, simple**
 - User: "Rename all instances of `foo` to `bar` in file X"
-- Route to: `haiku-general` — simple replacement, explicit file, low risk
+- Route to: `sergeant` — simple replacement, explicit file, low risk
 
 **Example 5: General task, requires judgment**
 - User: "Clean up the old files in this directory"
-- Route to: `sonnet-general` — destructive, ambiguous ("old"?), no explicit paths → HIGH RISK
+- Route to: `warrant-officer` — destructive, ambiguous ("old"?), no explicit paths → HIGH RISK
 
 **Example 6: Complex reasoning**
 - User: "Verify the proof in section 3.2 is correct"
-- Route to: `opus-general` — mathematical verification needs deep reasoning
+- Route to: `lieutenant` — mathematical verification needs deep reasoning
 
 **Example 7: Workflow coordination**
 - User: "Find papers on mitochondrial dysfunction"
@@ -229,17 +234,17 @@ Each agent has limited tools to enforce focus:
 **Anti-Pattern 3: Wrong model tier for destructive operations**
 
 ❌ User: "Delete the old implementation files"
-❌ Router: "I'll use haiku-general for fast cleanup..."
-✅ Correct: Destructive + ambiguous → `sonnet-general` for analysis first
+❌ Router: "I'll use sergeant for fast cleanup..."
+✅ Correct: Destructive + ambiguous → `warrant-officer` for analysis first
 
 **Anti-Pattern 4: Using expensive models for simple tasks**
 
 ❌ User: "Change 'colour' to 'color' throughout the file"
-❌ Router: "This requires careful analysis..." → `opus-general`
-✅ Correct: Simple find-replace, explicit file → `haiku-general`
+❌ Router: "This requires careful analysis..." → `lieutenant`
+✅ Correct: Simple find-replace, explicit file → `sergeant`
 
 **Anti-Pattern 5: Skipping specialized agents**
 
 ❌ User: "This text needs better flow"
-❌ Router: Route to `sonnet-general`
+❌ Router: Route to `warrant-officer`
 ✅ Correct: Text quality → `style-naturalizer` exists, use it

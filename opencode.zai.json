@@ -8,7 +8,7 @@
     "4 tiers: glm-4.7-flash no-think (mechanical), glm-4.7+think (moderate reasoning), glm-5-turbo+think (fast capable), glm-5.1+think (deep reasoning). Default: glm-4.7."
   ],
   "agent": {
-    "haiku-general": {
+    "sergeant": {
       "model": "zai-coding-plan/glm-4.7-flash"
     },
     "syntax-fixer": {
@@ -74,7 +74,7 @@
     "scope-qualifier-checker": {
       "model": "zai-coding-plan/glm-4.7-flash"
     },
-    "sonnet-general": {
+    "warrant-officer": {
       "model": "zai-coding-plan/glm-4.7",
       "options": {
         "thinking": {
@@ -587,7 +587,7 @@
         }
       }
     },
-    "opus-general": {
+    "lieutenant": {
       "model": "zai-coding-plan/glm-5.1",
       "options": {
         "thinking": {

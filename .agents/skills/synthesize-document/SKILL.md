@@ -28,7 +28,7 @@ Scans the entire paper (or scoped subset) for scattered environments that collec
 **Agent:** multiple `explore` agents (one per chapter/part) | **Model:** proxy/warrant-officer (parallel — cloud rank; local ranks queue and time out) | **Execution:** parallel foreground (each writes its own output file)
 
 **Partitioning rule:**
-- Full-document scan (no scope argument) → single `sonnet-general` agent scans the full `src/main/typst/mecfs/` directory. This avoids the coordination overhead of 6 parallel agents and eliminates terminology drift entirely, since one agent reads everything. proxy/lieutenant (single agent, sequential) is used because accurate term extraction from 3,000+ environments across 6 parts requires domain judgment — the sergeant tier's higher error rate would create false negatives/positives that break the merge.
+- Full-document scan (no scope argument) → single `warrant-officer` agent scans the full `src/main/typst/mecfs/` directory. This avoids the coordination overhead of 6 parallel agents and eliminates terminology drift entirely, since one agent reads everything. proxy/lieutenant (single agent, sequential) is used because accurate term extraction from 3,000+ environments across 6 parts requires domain judgment — the sergeant tier's higher error rate would create false negatives/positives that break the merge.
 - Scoped scan (e.g., `ch07 ch14d ch15`) → one `explore` agent (proxy/warrant-officer) per chapter in the scope. Scoped scans have fewer environments, so the coordination overhead is acceptable and the speed gain from parallelism outweighs the inconsistency risk. Minimum 1, maximum 5 agents.
 - If a single chapter has >200 environments → split that chapter into two agents (first half, second half). The `appendices/` directory is its own agent.
 
@@ -62,7 +62,7 @@ Scans the entire paper (or scoped subset) for scattered environments that collec
 
 ## Phase 2 — Cluster Evaluation
 
-**Agent:** `sonnet-general` | **Model:** proxy/warrant-officer | **Execution:** foreground (report → main session decision)
+**Agent:** `warrant-officer` | **Model:** proxy/warrant-officer | **Execution:** foreground (report → main session decision)
 
 Read the Phase 1 master output file (`tmp/synthesis-inventory-master-<date>.md`). For each candidate cluster:
 
@@ -185,10 +185,10 @@ Build: PASS
 
 | Phase | Agent | Model | Why this model |
 |-------|-------|-------|----------------|
-| 1 (full doc) | `sonnet-general` | proxy/warrant-officer | Single agent, no coordination overhead, no terminology drift |
+| 1 (full doc) | `warrant-officer` | proxy/warrant-officer | Single agent, no coordination overhead, no terminology drift |
 | 1 (scoped) | `explore` × N (parallel) | proxy/warrant-officer | Per-chapter grep + term extraction — parallelizable; cloud rank keeps true concurrency |
 | 1 (merge) | main session | proxy/lieutenant | Deduplicate + merge + index + filter — mechanical |
-| 2 | `sonnet-general` | proxy/warrant-officer | Judgment-based cluster evaluation |
+| 2 | `warrant-officer` | proxy/warrant-officer | Judgment-based cluster evaluation |
 | 3 | main session | proxy/lieutenant | Composition + placement judgment |
 | 4 | review-convergence + review-adversarial | proxy/warrant-officer (adversarial personas: proxy/lieutenant) | Same as Phase 11 in integrate-topic |
 | 5 | main session | proxy/sergeant | Mechanical git operations |
