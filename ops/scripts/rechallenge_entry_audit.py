@@ -10,22 +10,22 @@ line-order instead of by entry landed one drug's rechallenge screen under
 another drug's heading (batch v14 — four misplaced screens, caught by
 manual audit).
 
-WHAT IT CHECKS: for every Rechallenge line under an entry whose name is in
-BASELINE, extract bare entry-name tokens (exact, case-insensitive, through
-a small alias map — "CoQ10" resolves to the entry "Coenzyme Q10") and fail
-on any foreign entry-name token outside that entry's baseline.
+WHAT IT CHECKS: two channels, both on the Rechallenge clauses of entries
+whose name is in BASELINE:
+1. bare entry-name tokens (exact, case-insensitive — lowercase
+   mid-sentence mentions like "niacin" are captured and matched — through
+   a small alias map: "CoQ10" resolves to the entry "Coenzyme Q10");
+2. multi-word entry names checked as case-insensitive substrings of the
+   clause ("Coenzyme Q10", "Aspirin / NSAIDs", "Vitamin C + NAC" — names
+   that cannot survive space-free tokenisation).
+Any hit outside that entry's baseline fails.
 
-DETECTION BLIND SPOTS (verified empirically, 2026-11-28 — the channel is
-single-token exact-match only):
-- Multi-word entry names are undetectable in full form: "Coenzyme Q10",
-  "Aspirin / NSAIDs", "Vitamin C + NAC" never tokenize as one bare token.
-  Only single-word names and alias short forms are detectable.
+DETECTION BLIND SPOTS (verified empirically, 2026-11-28):
+- Digit-initial entry names ("5-HTP") are never tokenised (the token
+  regex requires an alphabetic first character); the phrase channel
+  reaches them only if the full name appears verbatim in the clause.
 - A foreign name placed after the first "]" of the clause is invisible
   (the clause capture stops at "]").
-- Digit-initial entry names ("5-HTP") are never tokenized (the token
-  regex requires an uppercase first character).
-- Alias lookup is case-sensitive on the raw token: lowercase "coq10"
-  resolves through the name loop only if an entry is literally named that.
 
 WHAT IT CANNOT DO (stated plainly — this is a tripwire, not placement
 verification):
@@ -58,6 +58,11 @@ ALIASES = {
     "MitoQ": "MitoQ",
     "NMN": "NMN / NR",
     "NR": "NMN / NR",
+    "NMN/NR": "NMN / NR",
+    "Celecoxib": "Celecoxib / Etoricoxib",
+    "Etoricoxib": "Celecoxib / Etoricoxib",
+    "Aspirin": "Aspirin / NSAIDs",
+    "NSAIDs": "Aspirin / NSAIDs",
     "NADH": "NADH",
     "NAC": "NAC",
     # LDN has its own entry ("=== LDN (Low-Dose Naltrexone)"); the name
@@ -73,23 +78,26 @@ ALIASES = {
 # none is an entry name, so the allowed-check was never reached.
 BASELINE = {
     "ALA": set(),
-    "Coenzyme Q10": set(),
+    "Coenzyme Q10": {"Warfarin"},
     "Creatine": set(),
     "D-Ribose": set(),
-    "L-Carnitine": {"NAC"},
-    "MitoQ": {"CoQ10"},
-    "NAC": set(),
-    "NADH": {"CoQ10", "Coenzyme Q10", "NAC"},
+    "L-Carnitine": {"NAC", "Warfarin"},
+    "MitoQ": {"CoQ10", "Warfarin"},
+    "NAC": {"Vitamin C + NAC", "Vitamin C"},
+    "NADH": {"CoQ10", "Coenzyme Q10", "NAC", "Warfarin"},
     "Niacin": set(),
-    "NMN / NR": set(),
+    "NMN / NR": {"Quercetin"},
     "Omega-3": set(),
     "Pentoxifylline": set(),
     "Pregnenolone": {"LDN"},
     "Pyridostigmine": set(),
-    "SkQ1": {"NMN", "MitoQ"},
+    "SkQ1": {"NMN", "MitoQ", "NMN / NR"},
     "Vitamin C + NAC": {"NAC"},
 }
 
+# Ordinary English words that exactly collide with an entry name once
+# case-insensitive matching is on. "same"/"SAMe" is the live instance.
+ORDINARY_WORDS = {"same", "same."}
 
 def entry_name(heading: str) -> str:
     # works for both "== Name (...)" and "=== Name (...)" heading levels
@@ -131,9 +139,17 @@ def main() -> int:
         audited += 1
         allowed = BASELINE[entry]
         foreign = set()
+        multiword = {n for n in all_names if " " in n and n != entry}
         for clause in clauses:
+            low = clause.lower()
+            for name in multiword:
+                if name.lower() in low and not any(
+                        name in a or a in name for a in allowed):
+                    foreign.add(f'"{name}" (phrase)')
             # bare tokens: no spaces (so multi-word prose is not absorbed)
-            for tok in re.findall(r"\b([A-Z][A-Za-z0-9+/-]{1,40})\b", clause):
+            for tok in re.findall(r"\b([A-Za-z][A-Za-z0-9+/-]{1,40})\b", clause):
+                if tok.lower() in ORDINARY_WORDS:
+                    continue  # e.g. "same" (English) vs "SAMe" (entry)
                 name = canon(tok, all_names)
                 if name is None or name == entry:
                     continue
