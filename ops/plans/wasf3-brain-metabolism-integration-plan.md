@@ -377,3 +377,12 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 **Convergence:** R22 ≠ 0 → counter reset. **R23 = verify `7424318e` + v21 + v22 only.**
 
 **Pattern note:** the residual defect class is now exclusively "fix applied at the named site, not at the sibling clause" — each round's new findings are propagations of the previous round's fixes, not new regions. The window has been the same ~8 files for three rounds.
+
+### R23 in progress (2026-11-28) — clinician report in; fixes in v23 (`c5c89d8a`)
+
+- **clinician** `ses_ddeb20f4fffeW2ih6DNpH6Or5p` — 8 findings + 1 info: F-1 [High] celecoxib's label contraindication for asthma/urticaria/allergic-type reactions after aspirin or other NSAIDs missing at :502 — the screen that matters most for the book's own rechallenge path (bronchospasm-dominant aspirin worsening is phenotypically inseparable from aspirin sensitivity by history); F-2 etoricoxib's SmPC contraindication threshold (persistently >140/90 uncontrolled) missing — the check that precedes monitoring in the POTS population; F-3 sec-12:1887 and F-4 subsec-01:51 still carry the strong antihistamine-leg exclusion (the v22 commit message claimed the family aligned to 1887's form — 1887 was itself the strong form; four sites now aligned to the weakest correct form with the amplification-loop note); F-5 larazotide claim heading asserted the exclusion the body disclaims; F-6 subsec-05:25 aspirin trial instruction without the screen pointer; F-7 DMF protocol pre-treatment without the dose; F-8 :249 scope statement missing the two trial sites. All applied in v23.
+- Verified sound: matrix :76 disambiguation; per-source BP schedules; sulfonamide reaction-type discriminator; NSAID-avoidance action unaffected by the amplification note (it lives on the antihistamine leg; the worsening leg drives avoidance).
+- **sophist** `ses_ddeb2345effeUo0M00z7VZNqwO` — running
+- **cynic** `ses_ddeb1e1efffewxIknrQp18YBga` — running
+
+Registry rows added for the label fetches (DailyMed celecoxib; etoricoxib SmPC; Raijmakers arms re-check). The sulfonamide cross-reactivity papers (Strom 2003, Aers 2021) recorded as secondhand positions — NOT fetched, NOT cited in the book.
