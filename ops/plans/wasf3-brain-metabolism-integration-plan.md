@@ -562,3 +562,9 @@ The 7 `nix flake check` chk10 failures (colon-form `@pwarn:pramipexole-mecfs-saf
 **`nix flake check`: ALL CHECKS PASSED** — first fully green gate state since the pramipexole cycle's `c85fbec9`. This also closes known-open item 2 from the R27 entry.
 
 Remaining known-open (unchanged): reader-matrix generator — RESOLVED at `ab9c76e9` (item 1); guard capture trade-off (documented, deliberate — item 3); Phase-9 ledger gap — corrected (item 4). All four R27 known-open items now closed or consciously documented.
+
+### Item 6 — own-cycle R4/11b ledger rows verified and adopted (2026-11-28, `ba573ec9`)
+
+The 16 R4-pre-existing rows + 4 wasf3-11b-residual rows (recovered from the abolished ledger at f472b844) verified against current HEAD: 12 already fixed by the R14–R28 batches (each verified in text, cited in the commit), 4 fixed now (sec-27:9 convergence-bump caveat; sec-27:71 GLUT1 response-variability split; ch14j:215 "now documented" → review-level implication pointing at the sec-27:47 disclosure it contradicted; immune.bib Hoel note corrected to the R4-verified cohort facts) + the ch03 recovery-scenario research-only access note and the :157 catch-all falsification criterion. All 20 rows carry verdicts — none parked. Build 0/0.
+
+This closes item 6 (done in-session per user direction). The five other-session prompts are at `ops/plans/*session-prompt.md` with the recovered evidence at `ops/research/debt-ledger-recovered-f472b844.md`.
