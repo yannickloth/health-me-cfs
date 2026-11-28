@@ -1711,3 +1711,12 @@ Prevents re-processing of already-integrated content.
 | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=39765993 | pubmed/eutils | 2026-11-27 | 2026-11-27 | VanCampenEtAl2024 metadata (Healthcare 12:2566, PMC11675211) — 91% = 488/534 tilt patients with normal HR/BP |
 | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7044650/ | pmc-html | 2026-11-27 | 2026-11-27 | VanCampen 2020 full text — 90% = 384/429; >13% cut-off = 2 SD below control mean (6.7 ± 3.1%); subgroup 82/98/100%; 86% daily-life orthostatic intolerance; "did not enroll those who were bedbound … elected not to expose those with more severe functional impairments to tilt testing" |
 | DecodeME published locus list (book appendix-h:9777–9778, 21838) | in-book | 2026-11-27 | 2026-11-27 | ARFGEF2/CSE1L/STAU1, CA10, UNC13C, OLFM4, BTN2A2, RABGAP1L, FBXL4, CCPG1 — no WASF3 locus → published null, disclosed at subsubsec-04:14 |
+
+#### R22/R23 drug-label verification fetches (2026-11-28, by clinician auditor sessions)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af9d962a (celecoxib/Celebrex label) | dailymed | 2026-11-28 | 2026-11-28 | Celecoxib label §4 contraindications (sulfonamide allergic-type reactions; asthma/urticaria/allergic-type reactions after aspirin or other NSAIDs), §5.4 BP monitoring ("at initiation and throughout the course of therapy"), §5.7 sulfonamide statement — verified at sec-12:502 (Celecoxib/Etoricoxib entry) |
+| etoricoxib SmPC / data-sheet text (EMA Arcoxia referral-homogeneity wording; NZ MedSafe; Teva UK SmPC) | ema/medsafe | 2026-11-28 | 2026-11-28 | Etoricoxib contraindication (BP persistently >140/90 mmHg uncontrolled; control before starting) and BP monitoring wording ("within two weeks after initiation … periodically thereafter") — verified at sec-12:502 |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611501/ | pmc | 2026-11-28 | 2026-11-28 | Raijmakers 2022 (PMID 34815320) arm sizes re-verified: CFS n=9, QFS n=10, healthy subjects n=9 — basis for the 9-v-9 corrections |
+| Strom NEJM 2003; Aers CMAJ 2021 (sulfonamide cross-reactivity literature) | cited-secondhand | 2026-11-28 | — | Positions confirmed by the clinician auditor and recorded at sec-12:502 as the book's reading of literature not in the bibliography; the papers themselves were NOT fetched and are NOT cited in the book |
