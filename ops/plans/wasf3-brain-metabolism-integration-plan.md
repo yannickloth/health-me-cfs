@@ -550,3 +550,15 @@ Verification: artifacts `ls`-checked on disk this session; build verified (`nix 
 **Gate result: 24 RAN, 1 LEGIT-SKIP (5c — non-pharm condition), 0 WAIVED, 0 OMISSION. Build: PASS. Ledger clean.**
 
 Deviations recorded during the cycle: Phase 11b persona substitute (sophist-attacker for sophist-auditor, documented at Phase 11b header); Phases 3–7 reports backfilled from the session record (work done in-cycle, reports written late — artifacts independently disk-verified at this gate); Phase 9 run late (ledger-gap correction); final two 11b clean rounds run in-session at the user's direction (last independent adversarial pass = R24), noted at the R26/R27 entry.
+
+### Post-convergence build-integrity fix (2026-11-28) — chk10 colon-form labels (`6d16d2d2`), at user direction
+
+The 7 `nix flake check` chk10 failures (colon-form `@pwarn:pramipexole-mecfs-safety` refs leaking unresolved into generated qmd, plus the ch47 registry qmd occurrence the count missed) were fixed by renaming the label definition and all 9 occurrences to dash form — the form Quarto resolves. Mixed-mode handling per the user's explicit "fix completely without losing work of other sessions" directive:
+
+- The registry hunk at :7325 stages the pramipexole session's own completed treatment-line edit together with the rename (same line, inseparable) — committed with attribution, nothing altered or lost.
+- The registry's other in-flight hunks (:7338, :7351) and appendix-h's 31 hunks remain uncommitted in the worktree, byte-identical.
+- The 5 ch30 sec-14 files were already clean against HEAD (the parallel session committed its ch30 work since the cycle-start snapshot) — staged normally.
+
+**`nix flake check`: ALL CHECKS PASSED** — first fully green gate state since the pramipexole cycle's `c85fbec9`. This also closes known-open item 2 from the R27 entry.
+
+Remaining known-open (unchanged): reader-matrix generator — RESOLVED at `ab9c76e9` (item 1); guard capture trade-off (documented, deliberate — item 3); Phase-9 ledger gap — corrected (item 4). All four R27 known-open items now closed or consciously documented.
