@@ -114,7 +114,7 @@ public class QmdCitationKeyAuditTest {
         for (var e : used.entrySet()) {
             var k = e.getKey();
             var lower = k.toLowerCase(Locale.ROOT);
-            if (xrefPrefixes.stream().anyMatch(pfx -> lower.equals(pfx) || (lower.startsWith(pfx) && lower.length() > pfx.length() && Character.isDigit(k.charAt(pfx.length()))))) continue;
+            if (k.matches("(?i)(fig|tbl|sec|lst|eq)(-?\\d+)?")) continue; // Quarto xref forms: fig, fig1, fig-1
             if (!bibKeys.contains(k)) unresolved.put(k, e.getValue());
         }
         if (!unresolved.isEmpty()) {
