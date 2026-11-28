@@ -10,16 +10,22 @@ is in BASELINE, collect the OTHER entry names mentioned in that line; any
 foreign name outside the entry's baseline fails. This is a BASELINE REGRESSION
 TRIPWIRE, not placement verification:
 
-- it only audits entries that carry a baseline (15 of ~196; the rest are
-  counted as skipped);
+- it only audits entries that carry a baseline (16 of ~197 headings; the
+  rest are counted as skipped);
 - it only catches foreign-name mentions in Rechallenge clauses, not screen
   placement per se;
 - a misplaced screen naming an agent already in the target's baseline passes;
 - the baseline ratifies today's text: a misplacement already present when the
   baseline was recorded is blessed.
 
+Matching is EXACT-NAME (a foreign token must equal an entry's computed
+name, case-insensitive): tokens merely CONTAINING an entry name inside a
+longer phrase (e.g. "CoQ10 and NAC") do not match unless the entry's
+baseline allows them — a narrowing vs the earlier substring form. On the
+audited corpus both forms return identical results.
+
 The PASS line reports audited and skipped counts separately — read it as
-"15 audited, 180 skipped", not "195 verified".
+"16 audited, 179 skipped", not "195 verified".
 
 Known hole (documented, not fixed): `== `-level and `=== `-level headings are
 both resolved, but a heading whose computed name differs from the BASELINE key

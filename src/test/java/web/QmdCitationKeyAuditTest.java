@@ -19,8 +19,8 @@ import java.util.stream.*;
  *   1. Every citation key used in any .qmd file under src/main/quarto resolves
  *      to an entry in the bib corpus that _quarto.yml declares. Keys may contain
  *      hyphens, digits, underscores, and non-ASCII letters (Unicode classes).
- *      Quarto cross-reference prefixes (fig/tbl/sec/lst/eq + digits) are skipped,
- *      not bib keys.
+ *      Quarto cross-reference prefixes (fig/tbl/sec/lst/eq, bare or with an
+ *      optional -digits suffix: fig, fig1, fig-1, tbl-2) are skipped — not bib keys.
  *   2. The bibliography files declared in _quarto.yml all exist.
  *
  * Known limitation: a per-post frontmatter `bibliography:` override would make
@@ -110,11 +110,9 @@ public class QmdCitationKeyAuditTest {
 
         // ---- Check 1: resolution ----
         var unresolved = new TreeMap<String, List<String>>();
-        var xrefPrefixes = List.of("fig", "tbl", "sec", "lst", "eq");
         for (var e : used.entrySet()) {
             var k = e.getKey();
-            var lower = k.toLowerCase(Locale.ROOT);
-            if (k.matches("(?i)(fig|tbl|sec|lst|eq)(-?\\d+)?")) continue; // Quarto xref forms: fig, fig1, fig-1
+            if (k.matches("(?i)(fig|tbl|sec|lst|eq)(-?\\d+)?")) continue; // Quarto xref forms: fig, fig1, fig-1, tbl-2
             if (!bibKeys.contains(k)) unresolved.put(k, e.getValue());
         }
         if (!unresolved.isEmpty()) {
