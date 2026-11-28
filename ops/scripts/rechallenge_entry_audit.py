@@ -30,6 +30,9 @@ DETECTION BLIND SPOTS (verified empirically, 2026-11-28):
   alone) match nothing.
 - A foreign name placed after the first "]" of the clause is invisible
   (the clause capture stops at "]").
+- The phrase channel skips entry names contained in the audited entry's
+  own name (the self-embed rule): a mention of "Vitamin C + NAC" inside
+  the NAC entry is invisible to both channels unless baselined.
 - The casing-gated stopword suppresses an all-lowercase colliding token
   ("same", "iron") — a genuine lowercase mention of such an entry is
   therefore undetectable by design; the entry's own casing ("SAMe")
@@ -83,11 +86,14 @@ ALIASES = {
 # and sibling screens only). Keyed by entry_name()'s computed name.
 # Re-derived 2026-11-28 for the two-channel tokenizer (v22/v24): every
 # allowed name below is an entry name verified as a legitimate comparative
-# mention in that entry's clause text. Compound-swallowed mentions (bare
-# names inside slash/hyphen compounds are invisible to both channels) are
-# blessed manually: SkQ1 "warfarin-interaction" -> Warfarin; Vitamin C +
-# NAC "renal/oxalate/iron screen" -> Iron; Omega-3 "same as aspirin" ->
-# Aspirin / NSAIDs; Niacin "NSAID/aspirin safety screen" -> Aspirin / NSAIDs.
+# mention in that entry's clause text. Two blessing mechanisms:
+# - compound-blessed (bare name invisible inside a slash/hyphen compound;
+#   the baseline covers the day someone writes it bare): SkQ1
+#   "warfarin-interaction" -> Warfarin; Vitamin C + NAC
+#   "renal/oxalate/iron screen" -> Iron.
+# - load-bearing (the bare/lowercase token is live and flagged if removed):
+#   Omega-3 "same as aspirin" -> Aspirin / NSAIDs; Niacin "NSAID/aspirin
+#   safety screen" -> Aspirin / NSAIDs.
 BASELINE = {
     "ALA": set(),
     "Coenzyme Q10": {"Warfarin"},
@@ -111,8 +117,10 @@ BASELINE = {
 # case-insensitive matching is on. Suppression applies ONLY to all-lowercase
 # tokens (prose); the entry's own casing ("SAMe", "PEA", "GET") still canon-
 # matches. Re-scan this set whenever a heading is added.
-ORDINARY_WORDS = {"same", "iron", "zinc", "pacing", "get", "selenium", "pea",
-                  "claw", "mane"}
+ORDINARY_WORDS = {"same", "iron", "zinc", "pacing", "get", "selenium", "pea"}
+# (removed as inert: "claw", "mane" — the entries are "Devil's Claw"/"Lion's
+# Mane"; bare Claw/Mane tokens are absorbed into the possessive compound and
+# never canon-match, so suppressing them did nothing)
 
 def entry_name(heading: str) -> str:
     # works for both "== Name (...)" and "=== Name (...)" heading levels
@@ -179,7 +187,7 @@ def main() -> int:
                     continue
                 if name in allowed or tok in allowed:
                     continue
-                foreign.add(f"{tok} (-> {name})")
+                foreign.add(name)  # canonical: NMN/NR reports once, not thrice
         if foreign:
             findings.append(f"line {i}: entry '{entry}' rechallenge names: {sorted(foreign)}")
     if findings:
