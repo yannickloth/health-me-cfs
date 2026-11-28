@@ -262,3 +262,19 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 **v17 scope (held until sophist+cynic land):** the 17 clinician findings + sophist/cynic R18 findings, one batch, self-audit, then R19 confirmation on v17 regions.
 
 **Out-of-scope observations carried to v17:** rhDNase "zero bleeding risk" (:897 — inhaled DNase lists haemoptysis; token sibling), sec-12:1409/:2001/:2412 zero-risk tokens, Fluge duration conflict (subsubsec-02:10 "24 months" vs subsubsec-06:44 "24-week primary endpoint"), v16 commit message listed two v14 items as fixed "here" (message accuracy).
+
+### R18 results (2026-11-28) — three axes, 54 findings; fix batch v17 (`9cb957d4`)
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| sophist | `ses_de0ccfebfffe1M5fV0qdOIjWMK` | 22 | H-1/H-2: rule (6) zinc and pyridostigmine separation claimed in v16 but never applied (the SyntaxError batch); H-3 Fluge "recall bias recorded in appendix-h" unsupported; H-4 the rechallenge guard audits 15/195 lines and reports "195 within baseline" |
+| cynic | `ses_de0cc9fc4ffeH3PBQvxGUniouB` | 15 | F-5 fix introduced a false n=151 attribution (Fluge 2019 is rituximab-vs-placebo, no IVIG arm); guard coverage measured empirically (catches 1 of 4 simulated misplacements); falsifier yardstick nominal |
+| clinician | `ses_de0ccd2e3ffe35mJd3VLT39FYO` | 17 (3 critical) | Arm (1) assigns the mild dose to the moderate stratum (contradicts :75); rule (6) "validated" gate word disqualifies every readout; pyridostigmine separation not applied |
+
+**Convergence:** R18 ≠ 0 → counter reset. **R19 = verify v17 only.**
+
+**Fix batch v17:** falsifier final form (four falsifiers each naming its defeated claim; necessity/mild/very-severe declared uncovered; criterion (2) yardstick defined; asymmetry disclosed); arm (1) dose aligned to the moderate regime; adjudication carrier harmonised at five sites (no arm tests the astrocyte side; arm (1) is the only discriminator); rule (6) satisfiable carve-out + zinc applied; pyridostigmine contraindication/warning separation applied; pentoxifylline ghost-token removed; MitoQ modality restored to source hedge; niacin survivors (:68, :1245, :1815, :1887 self-contradiction) calibrated; rhDNase bleeding claim scoped; FODMAP/AIP tokens bound at entries; Fluge attribution corrected (self-report standard-for-ME/CFS; "strongest available evidence" replaces unscoped "definitive"); 24-month/24-week duration conflict flagged at the site where both figures meet; "same size" ×4 patient-arm specified; gate hyphen-form skip + stale comment fixed.
+
+**Delivered + verified:** rechallenge_entry_audit.py PASS (195 lines within baseline); qmd citation gate PASS; typst 0/0; nix build PASS (45.5 MB).
+
+**R18 meta-finding recorded (lesson 8):** commit-message-vs-text divergence is now a named defect class with three instances (v13 MitoQ, v14 checker, v16 two fixes). Root cause: fixes drafted in batches, some lost to a failed Python heredoc (SyntaxError) and never re-applied, while the commit message was written from the draft list. Countermeasure now standard: after the batch, re-read every claimed fix in the file before writing the message; run the rechallenge audit and the family greps as pre-commit gates.
