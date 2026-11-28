@@ -361,3 +361,19 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 **Gates at `fafe89d8`:** typst 0/0; nix build PASS (45.5 MB); qmd gate PASS; rechallenge audit PASS (16/179).
 
 **Convergence:** R21 ≠ 0 → counter reset. **R22 = verify v20 only.** The matrix-generator wordCount() observation (sophist 12/14) is flagged for author decision — not a review finding; it does not block convergence of this cycle.
+
+### R22 results (2026-11-28) — three axes, 17 findings; fixes in `7424318e` + v21 (`80c7b6cb`) + v22 (`e76fc50e`)
+
+| Axis | Session | Findings | Headline |
+|------|--------|----------|---------|
+| clinician | `ses_ddf0f14a5ffe6dpnJgUci1UwnG` | 3 + 2 info | **Critical: matrix :76 self-contradiction** (the v20 rename dropped "cutaneous" — the cell contraindicated and endorsed the same named subtype); BP schedule misattributed to celecoxib's label (it is etoricoxib's SmPC); sulfonamide caveat could be misread as clearing TMP-SMX reactions — repaired at `7424318e` |
+| sophist | `ses_ddf0f37f5ffeumHrO4aWPSqi1L` | 5 | "the entry above" points below (alphabetical compendium); guard docstring blind spots; inert baselines; false LDN comment; :502 clause scoping — v21 |
+| cynic | `ses_ddf0ee807ffeNnmo4Cg7snZE5J` | 9 | Tokenizer missed 60% of real mentions (uppercase-initial requirement); multi-word names invisible; subsec-01:92 "blocks PGD2 production" + "Severe flushing → active MCAS" sweep misses; :1405 exclusion arrows; :28/:216 "not PGD2" exclusions — v22 (F7/F3 already closed at HEAD by `7424318e`/v21) |
+
+**Fix batch v22 (`e76fc50e`):** sweep misses closed (F4/F5 — the line-level detection key cannot see a flat clause on a line that carries "presumed" elsewhere, nor an MCAS identity claim that names no prostaglandin; cynic's sweep-design note recorded for the next round); "not PGD2" exclusions weakened to the sibling form with the amplification-loop note; larazotide :1405 differentials softened; **guard widened to two channels** — lowercase-initial tokens + multi-word-name phrase matching, prose-form aliases, ordinary-word stopword ("same"/SAMe); baselines re-derived from the new channels; **detection re-verified: 8/8 simulated misplacements caught** (lowercase, spelled-out, prose-form, multi-word attacks included).
+
+**Gates at `e76fc50e`:** typst 0/0; nix build PASS (45.5 MB); qmd gate PASS; rechallenge audit PASS (16/179).
+
+**Convergence:** R22 ≠ 0 → counter reset. **R23 = verify `7424318e` + v21 + v22 only.**
+
+**Pattern note:** the residual defect class is now exclusively "fix applied at the named site, not at the sibling clause" — each round's new findings are propagations of the previous round's fixes, not new regions. The window has been the same ~8 files for three rounds.
