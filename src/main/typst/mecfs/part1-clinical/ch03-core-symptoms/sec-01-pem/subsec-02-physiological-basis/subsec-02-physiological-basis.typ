@@ -154,7 +154,7 @@ Beyond the primary mechanisms described above, several additional hypotheses hav
 
     - *Epigenetic reprogramming lag*: Exercise triggers histone modifications and DNA methylation changes requiring 24–72h to manifest as altered gene expression. Theoretically, this could reprogram cells into a dysfunctional metabolic state. However, whether such epigenetic changes are pathological or adaptive in ME/CFS remains unknown.
 
-These additional mechanisms are not mutually exclusive with the primary pathways described earlier. Multiple mechanisms likely operate simultaneously, with different mechanisms dominating in different patients or disease subtypes. Understanding this mechanistic diversity may explain individual variation in crash timing (12h vs. 72h) and suggest personalized intervention strategies (discussed in Chapter @ch:emerging-therapies).
+These additional mechanisms are not mutually exclusive with the primary pathways described earlier. Multiple mechanisms likely operate simultaneously, with different mechanisms dominating in different patients or disease subtypes — a book-generated parsimony statement, not a ranked list: no dominance ordering is asserted, and the list is falsifiable per patient by the same logic the crash-timing fork uses (whichever intervention targeting one mechanism changes the crash profile identifies that mechanism's contribution in that patient). Understanding this mechanistic diversity may explain individual variation in crash timing (12h vs. 72h) and suggest personalized intervention strategies (discussed in Chapter @ch:emerging-therapies).
 
 *Integrated Multi-Hit Model.*
 
@@ -344,7 +344,7 @@ Three potential intervention strategies emerge:
 
 Critical unresolved question: Is ME/CFS mitochondrial dysfunction _fixed but suppressible_ (like WASF3 overexpression) or _reversible_? Evidence suggests heterogeneity:
 
-    - *Potentially reversible mechanisms*: WASF3 knockdown in patient cells restored respiratory capacity @wang2023wasf3, suggesting dysfunction is suppressible. NAD#super[+] restoration, antioxidant support, and mitochondrial turnover acceleration target reversible deficits.
+    - *Potentially reversible mechanisms*: WASF3 knockdown in patient cells restored respiratory capacity @wang2023wasf3, suggesting dysfunction is suppressible in vitro (access note: WASF3 itself is measurable only by single-lab research biopsy — no clinic can order a WASF3 test; the clinical scenarios below are mechanistic expectations, not orderable work-ups). NAD#super[+] restoration, antioxidant support, and mitochondrial turnover acceleration target reversible deficits.
 
     - *Potentially irreversible mechanisms*: If years of ROS damage caused permanent mtDNA mutations, permanent epigenetic silencing of metabolic genes, or structural cellular damage, restoring function may be impossible without cellular regeneration.
 
@@ -379,7 +379,7 @@ Not all patients have equal reversibility potential. Predictors of higher recove
     - Post-viral trigger: Clear initiating mechanism potentially addressable
     - Younger age: Greater cellular regeneration capacity
     - Moderate vs. very severe: Severe patients may have crossed irreversibility threshold
-    - Documented reversible mechanism: WASF3+ patients, autoantibody+ patients with immunoadsorption access
+    - Documented reversible mechanisms: immunoglobulin-mediated pathology in autoantibody+ patients with immunoadsorption access; WASF3+ status is research-biopsy-only (no clinic-orderable WASF3 test exists — see the access note above)
     - Minimal comorbidities: Fewer compounding factors
 
 Conversely, very long duration (\>10 years), very severe baseline (\<10% function), older age (\>60), and multiple comorbidities suggest lower ceiling, though individual cases defy prediction.

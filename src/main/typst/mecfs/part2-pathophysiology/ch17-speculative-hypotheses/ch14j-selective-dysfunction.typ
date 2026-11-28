@@ -212,7 +212,7 @@ where $L_n$ = neuronal lactate uptake, $L_a$ = astrocyte lactate concentration, 
 
 *ME/CFS hypothesis:* Reduced $k_("MCT")$ or impaired $f(dot)$ $=>$ $L_n arrow.b$ despite normal $L_a$ $=>$ CNS-specific energy deficit.
 
-*Certainty:* 0.5 (plausible mechanism from neuroscience; ME/CFS-specific astrocytic glucose metabolism evidence now documented @Xu2026Neurovascular; originally 0.40, bumped +0.10 in Phase 6 retrospective adaptation)
+*Certainty:* 0.5 (plausible mechanism from neuroscience; review-level implication of astrocytic glucose metabolism involvement in ME/CFS (no direct ME/CFS measurement; @Xu2026Neurovascular) — per the disclosure at ch07 sec-27:47; originally 0.40, bumped +0.10 in Phase 6 retrospective adaptation)
 ] <spec:astrocyte-gate>
 
 Figure @fig:astrocyte-lactate-shuttle illustrates the ANLS mechanism and proposed dysfunction site.
