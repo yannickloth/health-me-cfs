@@ -322,3 +322,26 @@ Clinician verified sound: all 11 per-agent screens under their own entries (inde
 - **cynic** `ses_de04f689bffeDcV5hhenJNnV79` — running (R20 findings folded forward to HEAD)
 
 **v20 scope (held for sophist + cynic):** the 10 clinician items (N-6 rejected) + sophist/cynic R21 findings. Matrix :119 and subsec-01:25's niacin half are the sweep-completion items; the rest are sibling hedges and safety-wording precision.
+
+### R21 continued — sophist report in (`ses_ddf430f62ffexXyHT6il52ea0u`)
+
+**Verified closed (eliminated):** F-1 (fabricated quotation — paraphrase verified, 0 quote marks, source calibrated), F-3/F-4 (pool + antagonism tail presumed forms), F-7 (falsifier uncovered list walked conjunct-by-conjunct — judged exhaustive), N-a/N-b/N-c/N-e/N-f/N-g (worked example, explicit exclusion, audit counts+disclosure, gate dead code, DCA compartment note), F-5 (:1815). Build + tooling claims independently verified (typst 0/0, gate PASS 3928/568, audit PASS 16/179, reader-matrix ↔ generator zero drift).
+
+**12 new findings (all sweep-completion + precision):**
+1. [Medium-High] subsec-01:92 — the DMF-flush Pattern-2 **source site** uncalibrated: head asserts "Flushing is prostaglandin D2-mediated from mast cell degranulation" as fact + "the mechanism is mast-cell PGD2 release, confirming MCAS", tail disclaims separability. The reading rule covers "confirming"; it does not cover the head's mechanism assertion.
+2. [Medium] subsec-11:119 — **claim-vs-text** (the v19 message claims the SE-column calibration; the file is untouched since `8c287b17`; `grep presumed` = 0). Now the only uncalibrated SE readout of the niacin family. Fix text + correct the record.
+3. [Medium] sec-12:247 vs :249 — intra-entry contradiction ("PGD2 was tonically inhibiting" unqualified two lines above the presumed-form).
+4. [Medium] ch24 sec-04:34 — "PGD2 was compensatory" uncalibrated (direct sibling of the calibrated subsec-01:25).
+5. [Medium-Low] subsec-01:25 tail — "mast cell PGD2 hyper-reactivity in skin" / "cutaneous PGD2 hyper-reactivity (niacin flush prevention)" uncalibrated (head calibrated).
+6. [Low-Medium] subsec-01:51 — "implies mast cell PGD2 hyper-reactivity … releases disproportionate PGD2" uncalibrated.
+7. [Low] sec-12:1885 label + :1883 body — label/body form mismatch ("Mast cell PGD2 pool not responsive"; "→ PGD2 release → flush" beside the presumed label).
+8. [Low] subsec-14:218 + matrix :76 — "cutaneous PGD2 hyper-reactivity" / "cutaneous PGD2 subtype" unqualified subtype naming.
+9. [Low] subsubsec-02:8 pre-treatment clause — "blocks PGD2-mediated flushing" mixed form at the source site.
+10. [Low-Medium] sec-12:1407 — larazotide SE still "rules out … as the dominant mechanism" (F-6 half-done: W was lowered, SE left over-strong; exposure-control absence noted). Adjacent :1405 "confirms gut barrier dysfunction is the source" therapeutic-proof fallacy.
+11. [Low] sec-12:249 — celecoxib BP qualifier (the preference axis is not etoricoxib-exclusive; celecoxib is not BP-neutral).
+12. [Low] sec-27:77 — add the book-level-premise marker to (ii)'s asymmetry (matches the :17 convention; error direction conservative).
+13. [Low] N-h judged defensible with the marker from 12.
+14. [Info/author-decision] **reader-matrix generator design**: `GenerateReaderData.wordCount()` strips bracketed content and `#env(...)` bodies, so ch25's published reading time FELL (462→442 min) while raw words grew (+12k since 6d517faf, 63% of which is env bodies). Matrix ↔ generator is faithful; matrix ↔ visible book volume is not. Generator predates this cycle — author decision, not a v19 repair. Flagged.
+15. [Info] Pre-existing, out of v19 authorship: ch24 sec-04:33 "IVIG → … confirmed"; antagonism:8 COX-2-derived-PGD2 emphasis (mast-cell PGD2 is predominantly COX-1-derived).
+
+**v20 = clinician's 10 live items + sophist's 12, one batch.** cynic R21 (`ses_de04f689bffeDcV5hhenJNnV79`) still running — held so its window isn't destabilised mid-read (lesson 6).
