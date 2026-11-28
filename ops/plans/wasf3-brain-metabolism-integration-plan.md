@@ -445,3 +445,24 @@ Sophist R24: 12 findings. All R23 items verified closed (F-1 family consistent a
 **Gates at `0e38234b`:** typst 0/0; audit PASS (16/179); canonical-reporting battery 5/5.
 
 **Convergence:** R24 ≠ 0 → counter reset. **R25 = verify `62bee717` (v26) + `716e0a9f` + `01a83181` + `0e38234b` (v27) only.** cynic R24 still in flight.
+
+### R24 completed — cynic report in (`ses_dde768b3affeQAplgz2Mr8uZA3`); v28 (`69093515`)
+
+Cynic R24: 10 findings (1 High, 5 Medium, 4 Low); 8 R23 items verified closed; claw/mane already removed by v27 (closed out-of-window). Fixed in v28:
+
+- **H1:** the :249 "every aspirin site" enumeration was incomplete — three genuine sites outside it (subsec-01:51 niacin OTC readout; sec-12:1245 H1-antihistamines aspirin arm, a sibling inconsistency with the montelukast entry; appendix-j:79 graded AERD challenge at 650 mg — the book's highest aspirin exposure). Enumeration completed; screen pointers added at all three sites; the appendix-j row marked supervised/FEV1-monitored with the non-diagnostic-use screen pointer.
+- **F2:** the :502 "all label content" wrapper claimed more than the block has (prioritizations, the phenotypic-inseparability reasoning, the POTS-population note, and the US-availability fact are the book's reading) — wrapper corrected to state the interleaving.
+- **F3:** the arrow rule's shape swept in pharmacology cascades (cynic's reach: 1,286 arrows, of which the 67-claim census justified a fraction) — shape narrowed to patient-readout→patient-level claims, cascade arrows explicitly out.
+- **F4:** the phrase channel's containment exclusion was two-directional; the longer-name direction now detectable and baseline-governed (verified empirically: unblessed compound mention DETECTED).
+- **F5/F6:** the blessing comment now states the invisibility mechanism and names the compound-swallowed census at five sites (two more than the three the plan recorded — both already baselined).
+- **F7:** closed by v27. **F8:** :92 trimmed to the evidence-count clause (the rule-restating half removed — the plan's "no hedge stacking" verdict corrected). **F9:** :1887 gains the record's positive half. **F10:** speculation grade now carries 0.35 at the full-note and compendium sites.
+
+**Capture correction (cynic's definition-consistent recount, adopted over the stale 74%):** v22 guard+v22 corpus 91.9% foreign-only → HEAD 88.7%. The v24 stopword extension net-decreased capture (18 new suppressions vs 6 alias fixes) — the intended trade-off (ordinary prose over entry names), now stated with the real numbers.
+
+**Battery artifact delivered:** `ops/scripts/rechallenge_detection_battery.sh` — 16 scenarios reproducible from the repo (10 detection incl. lowercase alias, phrase channel, casing stopword; 6 documented-hole/blessed pass). The commits' "11/11"/"15/15" heredoc citations are replaced by a runnable gate.
+
+**Also noted by cynic (pre-existing, out of window):** `nix flake check` fails on 7 chk10 colon-form cross-refs (@pwarn:pramipexole-mecfs-safety) from `c85fbec9` — that is the other cycle's commit; recorded here so it is not mistaken for this cycle's.
+
+**Gates at `69093515`:** typst 0/0; qmd gate PASS; audit PASS; battery 16/16.
+
+**Convergence:** R24 ≠ 0 → counter reset. **R25 = verify v26 (`62bee717`) + `716e0a9f` + `01a83181` + v27 (`0e38234b`) + v28 (`69093515`) only.** In-session review continues (per the user's direction); the one independent check worth keeping is a cold-eyes pass over the R25 surface after the content settles.
