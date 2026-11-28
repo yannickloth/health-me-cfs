@@ -7,7 +7,7 @@ Rituximab (anti-CD20 monoclonal antibody) targets B cells — the source of anti
 
 Fluge 2011 Phase II (n=30, @Fluge2011rituximab) showed a signal — 67% response at 10 months vs 13% placebo. This was sufficient to justify a Phase III trial.
 
-Fluge 2019 Phase III (n=151, @Fluge2019RituximabPhase3) found no difference between rituximab and placebo at 24 months. This was a properly powered, multi-centre, double-blind trial with an adequate duration to capture B-cell repopulation kinetics.
+Fluge 2019 Phase III (n=151, @Fluge2019RituximabPhase3) found no difference between rituximab and placebo at 24 months. This was a properly powered, multi-centre, double-blind trial; whether its duration was adequate to capture B-cell repopulation kinetics is contested in this section (subsubsec-06 raises that the endpoint may have been too early).
 
 The logical structure is:
 
@@ -17,7 +17,7 @@ The logical structure is:
 4. Result: Null (no difference from placebo).
 5. Inference: The hypothesis, as stated, is falsified — GPCR autoantibodies from CD20+ B cells are not the dominant driver.
 
-*Certainty: 0.90 (the trial's stated limitations — a self-reported primary outcome, standard for ME/CFS but subject to recall effects, plus a possible placebo-confound and the endpoint-duration question noted below — are recorded in appendix-h and are the reason this is not priced higher).* The RCT is the strongest available evidence for the negative-control inference. The inference chain from "no clinical improvement" to "hypothesis falsified" carries its own certainty, moderated by the remaining alternatives.
+*Certainty: 0.90 (the trial's stated limitations — a self-reported primary outcome, standard for ME/CFS, plus a possible placebo-confound — are recorded in appendix-h and are the reason this is not priced higher; the endpoint-duration question lives at subsubsec-06, not in appendix-h).* The RCT is the strongest available evidence for the negative-control inference. The inference chain from "no clinical improvement" to "hypothesis falsified" carries its own certainty, moderated by the remaining alternatives.
 
 *Consequence:* The rituximab null eliminates an entire class of therapeutic strategies — B-cell depletion — from the first-line treatment toolkit. It does NOT eliminate all autoantibody mechanisms: plasma-cell-driven AAb (daratumumab-sensitive), non-IgG AAb, or intracellular AAb compartments remain viable. But the null establishes that whatever is producing the autoantibodies, it isn't CD20+ B cells. This is the most expensive negative result in ME/CFS research (\$5M, \approximately 10 years) — and the most informative.
 (Origin: literature-derived — Fluge2019.)
