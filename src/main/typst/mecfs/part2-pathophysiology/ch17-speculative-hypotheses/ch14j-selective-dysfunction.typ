@@ -173,7 +173,7 @@ Table @tab:process-classification classifies biological processes by their pred
 <obs:demand-response>
 ME/CFS patients consistently show _preserved baseline function_ with _impaired challenge response_:
 
-    - Orthostatic challenge: 91–100% show abnormal CBF reduction during tilt-table testing, with 3-fold greater reduction than controls @VanCampenEtAl2020
+    - Orthostatic challenge: abnormal CBF reduction (>13%, 2 SD below the control mean) during tilt-table testing in 90% of the 429-patient cohort — subgroups: 82% with normal resting HR/BP, 98% with delayed orthostatic hypotension, 100% with POTS; mean reduction 26% vs 7% in controls (3.7×) @VanCampenEtAl2020. The cohort is a specialty-cardiology referral population, so the rate is not transferable to unselected ME/CFS
     - Exercise challenge: 2-day CPET reveals decline on day 2 (vs. improvement in controls) @keller2024cpet
     - Cognitive challenge: Fatigue elevated 24–48h post-cognitive task @VanCampen2023PEM
 
@@ -212,7 +212,7 @@ where $L_n$ = neuronal lactate uptake, $L_a$ = astrocyte lactate concentration, 
 
 *ME/CFS hypothesis:* Reduced $k_("MCT")$ or impaired $f(dot)$ $=>$ $L_n arrow.b$ despite normal $L_a$ $=>$ CNS-specific energy deficit.
 
-*Certainty:* 0.5 (plausible mechanism from neuroscience; ME/CFS-specific astrocytic glucose metabolism evidence now documented @Xu2026Neurovascular; originally 0.40, bumped +0.10 in Phase 6 retrospective adaptation)
+*Certainty:* 0.5 (plausible mechanism from neuroscience; review-level implication of astrocytic glucose metabolism involvement in ME/CFS (no direct ME/CFS measurement; @Xu2026Neurovascular) — per the disclosure at ch07 sec-27:47; originally 0.40, bumped +0.10 in Phase 6 retrospective adaptation)
 ] <spec:astrocyte-gate>
 
 Figure @fig:astrocyte-lactate-shuttle illustrates the ANLS mechanism and proposed dysfunction site.
@@ -430,7 +430,7 @@ ME/CFS can be classified into subtypes based on which compartment shows primary 
     - $x_2$: Orthostatic CBF reduction (% decline from supine to upright)
     
         - Measurement: Transcranial Doppler during tilt-table test
-        - Reference: Controls show $tilde$5–10% reduction; ME/CFS shows $tilde$20–30% (3-fold greater) @VanCampenEtAl2020
+        - Reference: Controls show $tilde$7% reduction at end-tilt; ME/CFS shows $tilde$26% (3.7$times$ greater) in the 429-patient specialty-referral tilt cohort @VanCampenEtAl2020
     
     - $x_3$: Muscle ATP deficit at rest (% below control mean)
     
@@ -715,7 +715,7 @@ Exercise requires simultaneous CNS coordination of motor output and autonomic sc
 
 *Relationship to parent hypothesis:* Explains why demand-response fails specifically during combined motor-autonomic challenges.
 
-*Mechanism:* Motor coordination and autonomic scaling both demand CNS energy. Two-day cardiopulmonary exercise testing documents that ME/CFS patients show reproducibly greater metabolic impairment on day 2 than day 1, consistent with exhaustion of CNS coordination capacity under repeated demand @keller2024cpet. Impaired cerebral blood flow regulation during orthostatic challenge—found in 91–100% of patients @VanCampenEtAl2020—further supports failure of CNS-mediated cardiovascular coordination under demand. At rest or with single tasks, the residual energy budget suffices. During exercise, when motor and autonomic coordination occur simultaneously, total demand exceeds the budget $\to$ coordination failure $\to$ PEM @walitt2024deep.
+*Mechanism:* Motor coordination and autonomic scaling both demand CNS energy. Two-day cardiopulmonary exercise testing documents that ME/CFS patients show reproducibly greater metabolic impairment on day 2 than day 1, consistent with exhaustion of CNS coordination capacity under repeated demand @keller2024cpet. Impaired cerebral blood flow regulation during orthostatic challenge—reported in 90% of a 429-patient specialty-referral cohort (subgroups 82–100% by orthostatic phenotype; bedbound patients were not enrolled and the most severely affected were not exposed to tilt testing, so the rate is not transferable to unselected ME/CFS) @VanCampenEtAl2020—further supports failure of CNS-mediated cardiovascular coordination under demand. At rest or with single tasks, the residual energy budget suffices. During exercise, when motor and autonomic coordination occur simultaneously, total demand exceeds the budget $\to$ coordination failure $\to$ PEM @walitt2024deep.
 
 *Testable prediction:* ME/CFS patients show greater impairment on combined motor+autonomic tasks (exercise) than either task in isolation (cognitive challenge or paced breathing).
 

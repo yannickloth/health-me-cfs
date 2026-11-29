@@ -9,7 +9,7 @@
 
 - *Endothelial dysfunction.* Impaired endothelial-dependent vasodilation; patient serum impairs endothelial cell function in vitro; reduced eNOS activity and NO bioavailability @serum2022endothelial.
 
-- *Cerebral hypoperfusion.* 91% of ME/CFS patients show abnormally reduced cardiac output and cerebral blood flow during tilt testing despite normal heart rate-blood pressure response — absent compensatory cerebral vasodilation, a functional signature of endothelial dysfunction specifically in cerebral vessels @vanness2024cbf.
+- *Cerebral hypoperfusion.* 91% of ME/CFS patients show abnormally reduced cardiac output and cerebral blood flow during tilt testing despite normal heart rate-blood pressure response — absent compensatory cerebral vasodilation, a functional signature of endothelial dysfunction specifically in cerebral vessels @VanCampenEtAl2024 (488/534; specialty-referral tilt cohort, not transferable to unselected ME/CFS). (An earlier draft cited this figure to a stub entry, `vanness2024cbf`, whose title describes exercise CBF and whose journal field is unrecorded; that entry does not support a tilt-test figure and is no longer cited here.)
 
 - *Impaired cerebrovascular autoregulation.* The cerebral vasculature fails to maintain perfusion pressure during orthostatic stress; cannot compensate for reduced cardiac output.
 

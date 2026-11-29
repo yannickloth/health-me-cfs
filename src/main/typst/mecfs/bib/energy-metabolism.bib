@@ -115,6 +115,7 @@
   pmcid={PMC10450651},
   url={https://www.pnas.org/doi/10.1073/pnas.2302738120},
   keywords={ME/CFS, WASF3, mitochondrial dysfunction, ER stress, exercise intolerance, post-exertional malaise, respiratory supercomplex, PNAS},
+  note={Primary source verified against PMC10450651. Patient S1 = 38-y-old woman with Li-Fraumeni syndrome (germline TP53 P152L), two treated early-onset breast cancers, fatigue onset after mononucleosis at 16, suspected Sjogren/connective-tissue disease; control S2 = her 34-y-old TP53-matched sibling. Knockdown experiments used S1 skin fibroblasts (OCR n=7-10; spare respiratory capacity n=14-17), not the n=14 ME/CFS biopsy cohort (immunoblots only). Lactate measured in mouse tail blood; the human resting blood-lactate/PEM-severity correlation is cited by Wang from other work (its ref. 21), not measured here, and is blood, not muscle. Transgenic line built from a human BAC clone "to allow WASF3 to be expressed under endogenous regulatory control with respect to its levels and tissue specificity" — extra copies under native regulation, not a constitutive transgene. "Male mice were used for all experiments" (Fig. 2). SC III2+IV in-gel COX (DAB) activity reduced ~50% (Fig. 3D).},
   research_stream = {energy-metabolism}
 }
 
@@ -134,6 +135,25 @@
   keywords = {mitochondrial dysfunction, ME/CFS, WASF3, ER stress, respiratory complexes, cytochrome c oxidase, ATP, energy metabolism, post-exertional malaise},
   note = {Comprehensive review from NIH authors. Published in Physiology (American Physiological Society). Available in PMC.},
   research_stream = {energy-metabolism}
+}
+
+@article{Syed2026WASF3Brain,
+  author = {Syed, Abu M and Ma, Jin and Wang, Ping-Yuan and Son, Youlim and Penjweini, Rozhin and Mattu, Nikhil and Knutson, Jay R and Nakamori-Yamashita, Sachiko and Springer, Danielle A and Ganguly, Ananya and Liu, Chengyu and Hwang, Paul M},
+  title = {Stress-inducible {WASF3} regulates brain metabolism and cognitive function},
+  journal = {Proceedings of the National Academy of Sciences},
+  year = {2026},
+  month = {November},
+  day = {3},
+  volume = {123},
+  number = {44},
+  pages = {e2617198123},
+  doi = {10.1073/pnas.2617198123},
+  pmid = {42945241},
+  pmcid = {PMC13732061},
+  url = {https://www.pnas.org/doi/10.1073/pnas.2617198123},
+  keywords = {ME/CFS, WASF3, brain metabolism, ATPIF1, mitochondria, ER stress, MAMs, cognitive impairment, hippocampus, oxidative phosphorylation},
+  certainty = {0.50},
+  research_stream = {wasf3-brain-metabolism}
 }
 
 % ============================================================================
@@ -3561,4 +3581,48 @@
   keywords = {Alzheimer's disease, FDG-PET, glucose hypometabolism, aging, cerebral metabolism, biomarker},
   research_stream = {adhd-dementia-energy-deficit},
   certainty = {0.60}
+}
+
+% ============================================================================
+% WASF3 Brain Metabolism — Supporting Papers — 2026-11-21
+% ============================================================================
+
+@article{EsparzaMolto2021ATPIF1,
+  author = {Esparza-Moltó, Pedro B and Romero-Carramiñana, Irene and Núñez de Arenas, C and Pereira, M P and Blanco, N and Pardo, B and Bates, G R and Sánchez-Castillo, C and Artuch, R and Murphy, M P and Esteban, J A and Cuezva, J M},
+  title = {Generation of mitochondrial reactive oxygen species is controlled by {ATPase} inhibitory factor 1 and regulates cognition},
+  journal = {PLOS Biology},
+  year = {2021},
+  month = {May},
+  volume = {19},
+  number = {5},
+  pages = {e3001252},
+  doi = {10.1371/journal.pbio.3001252},
+  pmid = {33983919},
+  pmcid = {PMC8148373},
+  url = {https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001252},
+  keywords = {ATPIF1, IF1, ATP5IF1, mitochondrial ROS, cognition, learning, memory, synaptic transmission, mitohormesis, neurons},
+  note = {Genetic ablation of IF1 in forebrain neurons impairs memory; IF1 overexpression enhances synaptic transmission and learning. IF1 dose defines the fraction of active/inactive ATP synthase in vivo, controlling mtROS production. Quenching IF1-mediated mtROS reduces synaptic transmission and learning advantage. Directly supports Syed2026WASF3Brain's claim that ATPIF1 modulation affects cognition.},
+  research_stream = {wasf3-brain-metabolism, energy-metabolism},
+  tier = {animal/genetic},
+  certainty = {0.70}
+}
+
+@article{Teng2016ATAD3A,
+  author = {Teng, Yongbo and Ren, Xiaohui and Li, Huan and Shull, Anne and Kim, Jungwon and Cowell, James K},
+  title = {Mitochondrial {ATAD3A} combines with {GRP78} to regulate the {WASF3} metastasis-promoting protein},
+  journal = {Oncogene},
+  year = {2016},
+  month = {January},
+  volume = {35},
+  number = {3},
+  pages = {333--343},
+  doi = {10.1038/onc.2015.86},
+  pmid = {25823022},
+  pmcid = {PMC4828935},
+  url = {https://www.nature.com/articles/onc201586},
+  keywords = {ATAD3A, GRP78, BiP, WASF3, mitochondria-associated membranes, ER stress, metastasis, ER-mitochondria},
+  note = {Mass spectrometry demonstrated ATAD3A interacts with WASF3. Knockdown of ATAD3A decreases WASF3 protein levels. ATAD3A present in WASF3-GRP78 complex. N-terminal end of WASF3 located within mitochondria (interaction site with N-terminal end of ATAD3A). ATAD3A-GRP78-WASF3 complex provides a bridge between ER and mitochondria. Syed2026WASF3Brain uses ATAD3 as the MAM marker; this paper establishes the ATAD3A-WASF3 physical interaction.},
+  research_stream = {wasf3-brain-metabolism},
+  tier = {cell-biochemistry},
+  certainty = {0.65}
 }

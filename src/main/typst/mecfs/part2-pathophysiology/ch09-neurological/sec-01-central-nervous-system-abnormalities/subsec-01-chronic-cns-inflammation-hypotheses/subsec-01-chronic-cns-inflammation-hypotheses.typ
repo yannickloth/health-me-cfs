@@ -128,7 +128,7 @@ binders and cannot be extended to mixed or low-affinity binders without evidence
 Whether the earlier ME/CFS TSPO studies were genotype-restricted is moot, because
 they used first-generation [11C]PK11195, which is not rs6971-sensitive; genotype
 cannot explain the Nakatomi-positive versus Raijmakers-negative discrepancy
-@Nakatomi2014neuroinflammation @Raijmakers2021neuroinflammation. The confound
+@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation. The confound
 therefore applies to second-generation tracers such as DPA-714 and PBR28 — that is,
 to the Visser cohort and to any future replication of it. TSPO heterogeneity across
 second-generation studies may partly reflect genotype composition rather than

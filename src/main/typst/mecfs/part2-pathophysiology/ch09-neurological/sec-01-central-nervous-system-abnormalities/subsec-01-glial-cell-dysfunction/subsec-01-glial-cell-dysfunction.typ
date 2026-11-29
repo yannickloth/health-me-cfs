@@ -7,10 +7,10 @@ Beyond neurons and neurotransmitters, glial cells play critical support roles in
 
 ==== Microglial Activation and Neuroinflammation
 
-Microglia, the resident immune cells of the central nervous system, have emerged as key players in ME/CFS neuroinflammation. Evidence for microglial activation includes elevated CSF markers (soluble CD14, chitotriosidase) and PET imaging showing increased translocator protein (TSPO) binding in specific brain regions in one small cohort @Nakatomi2014neuroinflammation; a second cohort of the same size found no difference and a negative correlation with symptom severity @Raijmakers2021neuroinflammation. Human data on persistence after the trigger resolves do not exist; the chronicity evidence is animal-only (Section @sec:chronic-cns-inflammation).
+Microglia, the resident immune cells of the central nervous system, have emerged as key players in ME/CFS neuroinflammation. Evidence for microglial activation includes elevated CSF markers (soluble CD14, chitotriosidase) and PET imaging showing increased translocator protein (TSPO) binding in specific brain regions in one small cohort @Nakatomi2014neuroinflammation; a second patient cohort of the same size (9 CFS patients, 9 healthy subjects) found no difference and a negative correlation with symptom severity @Raijmakers2022neuroinflammation. Human data on persistence after the trigger resolves do not exist; the chronicity evidence is animal-only (Section @sec:chronic-cns-inflammation).
 
 #warning-env(title: [Replication Status and Specificity of TSPO-PET Findings])[
-The Nakatomi et al.\ 2014 study (n=9) reported 45--199% higher TSPO binding in six brain regions @Nakatomi2014neuroinflammation. However, Raijmakers et al.\ (2022) found _no_ significant differences in TSPO binding between 9 CFS patients and 9 controls using the same tracer @Raijmakers2021neuroinflammation\ ---and observed a _negative_ correlation between binding and symptom severity, opposite to Nakatomi's findings. Both studies used only 9 patients with a first-generation tracer known for poor signal-to-noise ratio.
+The Nakatomi et al.\ 2014 study (n=9) reported 45--199% higher TSPO binding in six brain regions @Nakatomi2014neuroinflammation. However, Raijmakers et al.\ (2022) found _no_ significant differences in TSPO binding between 9 CFS patients and 9 controls using the same tracer @Raijmakers2022neuroinflammation\ ---and observed a _negative_ correlation between binding and symptom severity, opposite to Nakatomi's findings. Both studies used only 9 patients with a first-generation tracer known for poor signal-to-noise ratio.
 
 Beyond replication failure, the interpretation of TSPO signal as "neuroinflammation" faces fundamental specificity concerns. Nutma et al.\ (2023) demonstrated that TSPO is a reliable marker of activated microglia in rodent models but _not_ in human neurodegenerative diseases @Nutma2023TSPO. In human MS lesions, only approximately 40% of TSPO signal originates from microglia/macrophages; the remainder comes from astrocytes, endothelial cells, and other cell types. TSPO elevation indicates metabolic changes and energy production, not necessarily classical inflammation. No truly TSPO-negative brain reference region exists, complicating quantification. These limitations apply to all ME/CFS TSPO-PET studies and mean that even positive findings cannot be interpreted as definitive evidence of microglial activation. Table @tab:tspo-chronic-studies compares the three human studies.
 ]
@@ -26,7 +26,7 @@ PET imaging in a post-COVID fatigue cohort reports a subtype-level, possibly par
 vascular TSPO signal without overt neurodegeneration; the group difference did not
 survive false-discovery-rate correction @Visser2025TSPOfatigue. In ME/CFS
 itself, the small positive and null TSPO cohorts disagree
-@Nakatomi2014neuroinflammation @Raijmakers2021neuroinflammation.
+@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation.
 Two qualifications now travel with that sentence. The elevation is subtype-level and
 possibly partly vascular (Section @sec:chronic-cns-inflammation), and every
 second-generation TSPO inference inherits the genotype composition of its cohort

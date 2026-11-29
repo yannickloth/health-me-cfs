@@ -13,7 +13,7 @@ A primeira parte desta série examinou a PHDA como uma desordem de energia préf
 
 As duas ideias não estão em competição. Elas descrevem pacientes diferentes e mecanismos diferentes, e distinguir entre elas é extremamente importante para o tratamento.
 
-A série separa **o que sabemos** de **o que nossa pesquisa acrescenta**. Aqui, os resultados estabelecidos são o sinal de neuroinflamação na PHDA [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] e a elevação pró-inflamatória compartilhada na PHDA e na fadiga crónica [@Quadt2024neurodivergentfatigue]. Uma outra evidência — a neuroinflamação na fadiga crónica em si — está *relatada* mas *contestada*: um estudo a encontrou [@Nakatomi2014neuroinflammation], uma replicação não o fez [@Raijmakers2021TSPOCFS]. O que nossa pesquisa acrescenta é a mesma interpretação de origem comum — que a falha de energia impulsionada pela inflamação pode ser uma etiologia compartilhada, com o fenótipo de PHDA aparecer quando o compartimento afetado é o cérebro — o que é uma especulação registada, não um achado estabelecido.
+A série separa **o que sabemos** de **o que nossa pesquisa acrescenta**. Aqui, os resultados estabelecidos são o sinal de neuroinflamação na PHDA [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] e a elevação pró-inflamatória compartilhada na PHDA e na fadiga crónica [@Quadt2024neurodivergentfatigue]. Uma outra evidência — a neuroinflamação na fadiga crónica em si — está *relatada* mas *contestada*: um estudo a encontrou [@Nakatomi2014neuroinflammation], uma replicação não o fez [@Raijmakers2022neuroinflammation]. O que nossa pesquisa acrescenta é a mesma interpretação de origem comum — que a falha de energia impulsionada pela inflamação pode ser uma etiologia compartilhada, com o fenótipo de PHDA aparecer quando o compartimento afetado é o cérebro — o que é uma especulação registada, não um achado estabelecido.
 
 ---
 
@@ -38,7 +38,7 @@ Quatro descobertas aprofundam o caso:
 
 **1. A neuroinflamação está documentada na PHDA.** Evidências significativas apoiam a neuroinflamação na fisiopatologia da PHDA, incluindo o aumento de citocinas pró-inflamatórias em crianças com PHDA e a ativação de microglia em estudos post-mortem e de imagem [@Dunn2019neuroinflammationadhd]. A tomografia de emissão de positrons demonstrou uma reduzida disponibilidade dos recetores D1 de dopamina, localizada com a ativação de microglia na PHDA — os dois fenómenos no mesmo cérebro [@Yokokura2021D1Rmicroglia].
 
-**2. A neuroinflamação está documentada na fadiga crónica — mas é contestada.** Um estudo relatou um aumento significativo em marcadores de ativação de microglia em seis regiões do cérebro [@Nakatomi2014neuroinflammation], mas um estudo subsequente, utilizando o mesmo traçador, não encontrou tal aumento [@Raijmakers2021TSPOCFS]. A base da neuroinflamação para o mesmo modelo de origem é, portanto, **contestada, não estabelecida**; todas as afirmações posteriores herdam esta incerteza.
+**2. A neuroinflamação está documentada na fadiga crónica — mas é contestada.** Um estudo relatou um aumento significativo em marcadores de ativação de microglia em seis regiões do cérebro [@Nakatomi2014neuroinflammation], mas um estudo subsequente, utilizando o mesmo traçador, não encontrou tal aumento [@Raijmakers2022neuroinflammation]. A base da neuroinflamação para o mesmo modelo de origem é, portanto, **contestada, não estabelecida**; todas as afirmações posteriores herdam esta incerteza.
 
 **3. O sinal inflamatório comum.** As características da PHDA aos 9 anos predizem um risco duplo de fadiga crónica aos 18 anos, e esta associação é mediada pelo marcador inflamatório IL-6 [@Quadt2024neurodivergentfatigue]. Este é o único elemento de evidência mais direto que liga o estado inflamatório da PHDA à fadiga posterior — mas estabelece uma mediação estatística, não um mecanismo comprovado.
 
@@ -93,7 +93,7 @@ Vários mecanismos adjacentes possuem artigos dedicados neste blog:
 
 Este framework é **explicitamente especulativo**, com baixa certeza.
 
-- A premissa da neuroinflamação na fadiga crónica é **contestada** — um estudo a confirmou, mas outra replicação não [@Nakatomi2014neuroinflammation @Raijmakers2021TSPOCFS].
+- A premissa da neuroinflamação na fadiga crónica é **contestada** — um estudo a confirmou, mas outra replicação não [@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation].
 - Nenhum estudo mediu o mesmo painel inflamatório e microglial simultaneamente em PHDA, fadiga crónica e controlos saudáveis.
 - A mesma hipótese de raiz baseia-se em designs transversais e retrospectivos; nenhum estudo prospectivo rastreou o surgimento de sintomas semelhantes à PHDA *após* um gatilho inflamatório numa coorte caracterizada antes da doença.
 - O framework abrange um **subconjunto** de características semelhantes à PHDA, não a condição inteira. A maioria da PHDA é desenvolvimental e estável, não adquirida.

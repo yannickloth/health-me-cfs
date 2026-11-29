@@ -7,8 +7,11 @@ import java.util.regex.*;
 /// Reading Guide matrix.
 ///
 /// For each chapter under part1-5, this:
-///   1. counts words across the chapter's Typst sources (stripping markup,
-///      comments, code, and includes) and derives a reading time at ~238 wpm;
+///   1. counts the words a reader sees across the chapter's Typst sources
+///      (top-level prose plus the content of every content block `[...]` —
+///      table cells and environment bodies — after stripping markup, math,
+///      labels, function names, comments, and includes) and derives a
+///      reading time at ~238 wpm;
 ///   2. parses the chapter's #roadmap box and classifies each reader group
 ///      (patients / caregivers / clinicians / researchers) as Essential,
 ///      Recommended, Optional, Skip, or — (no guidance) from the roadmap's
@@ -222,18 +225,65 @@ public class GenerateReaderData {
             var files = stream.filter(Files::isRegularFile)
                 .filter(p -> p.toString().endsWith(".typ")).toList();
             for (var f : files) {
-                var text = Files.readString(f);
-                text = text.replaceAll("#include\\s+\"[^\"]+\"", " ");
-                text = text.replaceAll("//[^\\n]*", " ");
-                text = text.replaceAll("#[a-zA-Z][\\w-]*\\([^)]*\\)", " ");
-                text = text.replaceAll("#[a-zA-Z][\\w-]*", " ");
-                text = text.replaceAll("\\[[^\\]]*\\]", " ");
-                text = text.replaceAll("<[^>]*>", " ");
-                text = text.replaceAll("[@$*/_=\\-()\\.,;:!?<>]", " ");
-                words += text.trim().split("\\s+").length;
+                words += countRenderedWords(Files.readString(f));
             }
         }
         return words;
+    }
+
+    /// Count the words a reader actually sees: top-level prose + the content
+    /// of every content block `[...]` (table cells, environment bodies).
+    /// The previous implementation STRIPPED `[...]` blocks and `#env(...)`
+    /// calls, which removed most rendered prose in table- and environment-
+    /// dense chapters (measured 63% of ch25's words) and made published
+    /// reading times understate those chapters.
+    private static int countRenderedWords(String src) {
+        // strip includes and line comments (a stray bracket in either would
+        // corrupt the bracket walk)
+        String t = src.replaceAll("#include\\s+\"[^\"]+\"", " ");
+        t = t.replaceAll("//[^\\n]*", " ");
+        // drop labels `<...>` (never rendered as prose)
+        t = t.replaceAll("<[^>\\n]*>", " ");
+        // drop math spans (formulas carry negligible reading load)
+        t = t.replaceAll("\\$[^$\\n]*\\$", " ");
+        // drop citation/refs to a single placeholder word each (they render
+        // as a compact name)
+        t = t.replaceAll("@[A-Za-z][A-Za-z0-9_:.-]*", " REF ");
+        // drop function names and parameter keys — keep brackets and content
+        t = t.replaceAll("#[A-Za-z][\\w.-]*", " ");
+        t = t.replaceAll("\\b(claim|explanation|certainty|level|title|evidence|mechanism|type|chapter-ref|treatment|columns|rows|align|stroke|fill|inset)\\s*:", " ");
+        // walk characters, keeping only text inside balanced content blocks
+        // `[...]` at any depth, plus everything outside brackets (top-level
+        // prose). Leaf spans only: a parent span whose text still contains a
+        // `[` had its children emitted already — skip it to avoid double
+        // counting.
+        StringBuilder kept = new StringBuilder();
+        Deque<Integer> stack = new ArrayDeque<>();
+        for (int i = 0; i < t.length(); i++) {
+            char c = t.charAt(i);
+            if (c == '[') {
+                stack.push(i);
+            } else if (c == ']') {
+                if (!stack.isEmpty()) {
+                    int start = stack.pop();
+                    String span = t.substring(start + 1, i);
+                    if (!span.contains("[")) {
+                        kept.append(' ').append(span).append(' ');
+                    }
+                }
+            } else if (stack.isEmpty()) {
+                kept.append(c);
+            }
+        }
+        // strip emphasis/markup markers and residual punctuation
+        String out = kept.toString()
+            .replaceAll("[*/_`#\\[\\]<>]", " ")
+            .replaceAll("[@$*=\\-()\\.,;:!?&|]", " ");
+        int n = 0;
+        for (var w : out.trim().split("\\s+")) {
+            if (w.matches(".*\\p{L}.*")) n++;  // count word-like tokens only
+        }
+        return n;
     }
 
     private static String cleanTitle(String raw) {

@@ -2,7 +2,7 @@
 name: notation-consistency-checker
 mode: subagent
 description: Audit LaTeX source files for notation consistency against `NOTATION_RECONCILIATION.md`; catch symbol drift across chapters and volumes.
-model: proxy/captain
+model: proxy/sergeant
 ---
 
 # notation-consistency-checker Agent

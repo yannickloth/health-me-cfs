@@ -13257,5 +13257,73 @@
   "label": "PQSymp-12",
   "category": "method",
   "definition": "Questionnaire des symptômes post-COVID à 12 items : mesure de résultat rapportée par le patient des douze symptômes persistants les plus fréquents après la COVID-19, incluant fatigue, essoufflement et troubles cognitifs."
+ },
+ "ATPIF1": {
+  "label": "ATPIF1",
+  "category": "protein",
+  "definition": "Factor Inhibitorio 1 de la ATPasa (gen ATP5IF1; también llamado IF1): subunidad reguladora de la ATP sintasa mitocondrial que modula el recambio de ATP y el ROS mitocondrial. Abundante en neuronas, donde su nivel controla la transmisión sináptica y el aprendizaje. La elevación de WASF3 degrada ATPIF1 (vía p38 a IEX-1); un ATPIF1 circulante reducido es un candidato de etapa de descubrimiento como lectura del estado de energía cerebral / niebla mental del ME/CFS."
+ },
+ "ATP5IF1": {
+  "label": "ATP5IF1",
+  "category": "gene",
+  "definition": "Gen que codifica ATPIF1 (Factor Inhibitorio 1 de la ATPasa); también llamado IF1. La ablación específica del prosencéfalo de ATPIF1 deteriora el aprendizaje en ratones, mientras que la sobreexpresión mejora la transmisión sináptica y la memoria a largo plazo."
+ },
+ "MAM": {
+  "label": "Membrana asociada a mitocondrias (MAM)",
+  "category": "anatomy",
+  "definition": "Membrana asociada a mitocondrias: sitio de contacto especializado entre el retículo endoplásmico y la mitocondria que transfiere calcio, lípidos y señales entre ambos orgánulos. WASF3 se localiza en MAMs en el cerebro; la integridad de MAMs es un nodo medible candidato en la falla energética del ME/CFS (línea de sitio de contacto RE-mitocondria / gap-g13 del artículo)."
+ },
+ "ATAD3A": {
+  "label": "ATAD3A",
+  "category": "protein",
+  "definition": "ATAD3A: proteína de membrana mitocondrial que une físicamente WASF3 en la superficie mitocondrial y se usa como marca de membranas asociadas a mitocondrias (MAMs)."
+ },
+ "MTCO1": {
+  "label": "MTCO1",
+  "category": "protein",
+  "definition": "MTCO1 (subunidad central 1 del complejo IV / citocromo c oxidasa): marca del complejo respiratorio IV. La sobreexpresión de WASF3 reduce la proteína MTCO1 y la actividad de la citocromo c oxidasa, causa candidata del déficit de energía cerebral en ME/CFS."
+ },
+ "IEX-1": {
+  "label": "IEX-1",
+  "category": "protein",
+  "definition": "IEX-1 (eIF2C1): chaperona del RE inducida por la señalización p38-MAPK que promueve la degradación de ATPIF1. En el modelo cerebral de WASF3 conecta el estrés del RE con la reducción de ATPIF1 y el aprendizaje deteriorado."
+ },
+ "p38 MAPK": {
+  "label": "p38 MAPK",
+  "category": "enzyme",
+  "definition": "Proteína quinasa activada por mitógeno p38: quinasa activada por estrés. En el modelo cerebral de WASF3, WASF3 induce la fosforilación de p38 MAPK, que impulsa la producción de IEX-1 y la degradación posterior de ATPIF1."
+ },
+ "Complex IV": {
+  "label": "Complejo IV (citocromo c oxidasa)",
+  "category": "enzyme",
+  "definition": "Complejo IV (citocromo c oxidasa): enzima terminal de la cadena de transporte de electrones mitocondrial que reduce el oxígeno a agua. La sobreexpresión de WASF3 reduce el ensamblaje y la actividad del complejo IV en la membrana asociada a mitocondrias, causa candidata del déficit de energía cerebral en ME/CFS."
+ },
+ "Fructose 1,6-bisphosphate": {
+  "label": "Fructosa 1,6-bisfosfato",
+  "category": "metabolite",
+  "definition": "Fructosa 1,6-bisfosfato (F-1,6-BP): intermediario clave de la glucólisis. Agotado hasta 0,68× el tipo silvestre en el hipocampo del ratón con sobreexpresión de WASF3, como parte de la firma «hipometabólica» observada en modelos de energía cerebral de ME/CFS."
+ },
+ "pramipexole": {
+  "label": "Pramipexole",
+  "category": "medication",
+  "definition": "Agonista dopaminérgico completo con preferencia por D2/D3 (actividad D1 despreciable), aprobado para el síndrome de las piernas inquietas (SPI) y la enfermedad de Parkinson. En EM/SFC se encuentra a través de la comorbilidad SPI a 0,125–0,5 mg/día; su agonismo D2/D3 completo puede empeorar los síntomas nucleares en el fenotipo de hipersensibilidad D2 incluso mientras trata el SPI. No existe ningún ensayo en EM/SFC.",
+  "generic": "Pramipexole",
+  "brand": "Mirapexin (IR), Sifrol (ER)",
+  "class": "Agonista dopaminérgico (agonista completo con preferencia D2/D3)",
+  "rx": "Con receta",
+  "sources": [
+   {
+    "label": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pramipexole%5BMeSH%5D"
+   },
+   {
+    "label": "DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Pramipexole"
+   },
+   {
+    "label": "PubChem",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Pramipexole"
+   }
+  ]
  }
 }

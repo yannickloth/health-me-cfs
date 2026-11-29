@@ -31,7 +31,7 @@ Examples:
 - Fludrocortisone worsening orthostatic symptoms → connective-tissue-driven venous pooling, not hypovolemic POTS
 - IVIG causing transient immune-activation flare before improvement → GPCR autoantibody-mediated pathology confirmed; flare resolves 48--72h if complement system intact
 - Allopregnanolone causing anxiety at low dose → paradoxical anxiogenic at the high-affinity GABA-A site; skip to higher concentration
-- Aspirin worsening MCAS → prostaglandin-mediated mast cell stabilization was active; PGD2 was compensatory, not pathogenic
+- Aspirin worsening MCAS → prostaglandin-mediated mast cell stabilization was active; a COX-1-derived prostaglandin (presumed PGD2 — COX-1 products are not separable by this probe) is compensatory, not pathogenic
 
 === Pattern 3 — Unexpected Off-Target Effect <sec:pattern-3-off-target>
 

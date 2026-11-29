@@ -13,7 +13,7 @@ Teil 1 dieser Serie untersuchte ADHS als präfrontale Energiestörung — einen 
 
 Die beiden Ideen stehen nicht in Konkurrenz. Sie beschreiben verschiedene Patienten und verschiedene Mechanismen, und ihre Unterscheidung ist für die Behandlung enorm wichtig.
 
-Die Serie trennt **was wir wissen** von **was unsere Forschung hinzufügt**. Hier sind die etablierten Befunde das neuroinflammatorische Signal bei ADHS [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] und die gemeinsame proinflammatorische Erhöhung bei ADHS und chronischer Fatigue [@Quadt2024neurodivergentfatigue]. Ein weiteres Element — Neuroinflammation bei chronischer Fatigue selbst — ist *berichtet*, aber *umstritten*: Eine Studie fand sie [@Nakatomi2014neuroinflammation], eine Replikation nicht [@Raijmakers2021TSPOCFS]. Was unsere Forschung hinzufügt, ist die Gleichwurzel-Lesart — dass entzündungsgetriebenes Energieversagen eine gemeinsame Ätiologie sein könnte, wobei der ADHS-Phänotyp erscheint, wenn das betroffene Kompartiment das Gehirn ist — die eine registrierte Spekulation ist, kein etablierter Befund.
+Die Serie trennt **was wir wissen** von **was unsere Forschung hinzufügt**. Hier sind die etablierten Befunde das neuroinflammatorische Signal bei ADHS [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] und die gemeinsame proinflammatorische Erhöhung bei ADHS und chronischer Fatigue [@Quadt2024neurodivergentfatigue]. Ein weiteres Element — Neuroinflammation bei chronischer Fatigue selbst — ist *berichtet*, aber *umstritten*: Eine Studie fand sie [@Nakatomi2014neuroinflammation], eine Replikation nicht [@Raijmakers2022neuroinflammation]. Was unsere Forschung hinzufügt, ist die Gleichwurzel-Lesart — dass entzündungsgetriebenes Energieversagen eine gemeinsame Ätiologie sein könnte, wobei der ADHS-Phänotyp erscheint, wenn das betroffene Kompartiment das Gehirn ist — die eine registrierte Spekulation ist, kein etablierter Befund.
 
 ---
 
@@ -38,7 +38,7 @@ Vier Befunde schärfen den Fall:
 
 **1. Neuroinflammation ist bei ADHS dokumentiert.** Erhebliche Evidenz unterstützt Neuroinflammation in der ADHS-Pathophysiologie, einschließlich erhöhter proinflammatorischer Zytokine bei Kindern mit ADHS und Mikroglia-Aktivierung in Post-Mortem- und Bildgebungsstudien [@Dunn2019neuroinflammationadhd]. Die Positronenemissionstomographie hat eine reduzierte Dopamin-D1-Rezeptor-Verfügbarkeit nachgewiesen, die mit Mikroglia-Aktivierung bei ADHS kolokalisiert ist — die beiden Phänomene im selben Gehirn [@Yokokura2021D1Rmicroglia].
 
-**2. Neuroinflammation ist bei chronischer Fatigue dokumentiert — aber umstritten.** Eine Studie berichtete eine erhebliche Erhöhung der Mikroglia-Aktivierungsmarker über sechs Gehirnregionen [@Nakatomi2014neuroinflammation], aber eine nachfolgende Studie mit demselben Tracer fand keine solche Erhöhung [@Raijmakers2021TSPOCFS]. Die neuroinflammatorische Grundlage des Gleichwurzel-Modells ist daher **umstritten, nicht etabliert**; jede nachgelagerte Behauptung erbt diese Unsicherheit.
+**2. Neuroinflammation ist bei chronischer Fatigue dokumentiert — aber umstritten.** Eine Studie berichtete eine erhebliche Erhöhung der Mikroglia-Aktivierungsmarker über sechs Gehirnregionen [@Nakatomi2014neuroinflammation], aber eine nachfolgende Studie mit demselben Tracer fand keine solche Erhöhung [@Raijmakers2022neuroinflammation]. Die neuroinflammatorische Grundlage des Gleichwurzel-Modells ist daher **umstritten, nicht etabliert**; jede nachgelagerte Behauptung erbt diese Unsicherheit.
 
 **3. Das gemeinsame entzündliche Signal.** ADHS-Merkmale im Alter von 9 Jahren sagen ein verdoppeltes Risiko für chronische Fatigue im Alter von 18 Jahren voraus, und diese Assoziation wird durch den entzündlichen Marker IL-6 vermittelt [@Quadt2024neurodivergentfatigue]. Dies ist der direkteste Beweis, der den entzündlichen Zustand von ADHS mit späterer Fatigue verbindet — aber er etabliert eine statistische Vermittlung, keinen bewiesenen Mechanismus.
 
@@ -93,7 +93,7 @@ Mehrere angrenzende Mechanismen haben eigene Beiträge in diesem Blog:
 
 Dieses Rahmenwerk ist **explizit spekulativ**, mit niedriger Gewissheit.
 
-- Die Kernprämisse der Neuroinflammation bei chronischer Fatigue ist **umstritten** — eine Studie fand sie, eine Replikation nicht [@Nakatomi2014neuroinflammation @Raijmakers2021TSPOCFS].
+- Die Kernprämisse der Neuroinflammation bei chronischer Fatigue ist **umstritten** — eine Studie fand sie, eine Replikation nicht [@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation].
 - Keine Studie hat dasselbe entzündliche und Mikroglia-Panel gleichzeitig über ADHS, chronische Fatigue und gesunde Kontrollen hinweg gemessen.
 - Die Gleichwurzel-Hypothese beruht auf Querschnitts- und retrospektiven Designs; keine prospektive Studie hat die Entstehung ADHS-ähnlicher Symptome *nach* einem entzündlichen Auslöser in einer vorerkrankten Kohorte verfolgt.
 - Das Rahmenwerk deckt eine **Untergruppe** ADHS-ähnlicher Merkmale ab, nicht die gesamte Erkrankung. Das meiste ADHS ist entwicklungsbedingt und stabil, nicht erworben.

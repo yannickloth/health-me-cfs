@@ -13224,5 +13224,81 @@
  },
  "FRN": {
   "alias": "feedback-related negativity"
+ },
+ "pramipexole": {
+  "label": "Pramipexole",
+  "category": "medication",
+  "definition": "A D2/D3-preferring full dopamine agonist (negligible D1 activity) approved for restless legs syndrome (RLS) and Parkinson's disease. In ME/CFS it is encountered through the RLS comorbidity at 0.125-0.5 mg/day; its full D2/D3 agonism can worsen core symptoms in the D2-supersensitive phenotype even while treating RLS. No ME/CFS trial exists.",
+  "generic": "Pramipexole",
+  "brand": "Mirapexin (IR), Sifrol (ER)",
+  "class": "Dopamine agonist (D2/D3-preferring full agonist)",
+  "rx": "Rx",
+  "sources": [
+   {
+    "label": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pramipexole%5BMeSH%5D"
+   },
+   {
+    "label": "DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Pramipexole"
+   },
+   {
+    "label": "PubChem",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Pramipexole"
+   }
+  ]
+ },
+ "ATPIF1": {
+  "label": "ATPIF1",
+  "category": "protein",
+  "definition": "ATPase Inhibitory Factor 1 (gene ATP5IF1; also called IF1): a regulatory subunit of the mitochondrial ATP synthase that tunes ATP turnover and mitochondrial ROS. It is abundant in neurons, where its level gates synaptic transmission and learning. WASF3 elevation degrades ATPIF1 (via p38 to IEX-1), and reduced circulating ATPIF1 is a discovery-stage candidate read-out of the ME/CFS brain-energy / brain-fog state.",
+  "also": "Also known as IF1; encoded by ATP5IF1"
+ },
+ "ATP5IF1": {
+  "label": "ATP5IF1",
+  "category": "gene",
+  "definition": "Gene encoding ATPIF1 (ATPase Inhibitory Factor 1); also called IF1. Forebrain-specific ATPIF1 ablation impairs learning in mice, while overexpression enhances synaptic transmission and long-term memory.",
+  "also": "Encodes IF1 (ATPase inhibitory factor 1)"
+ },
+ "MAM": {
+  "label": "Mitochondria-associated membrane (MAM)",
+  "category": "anatomy",
+  "definition": "Mitochondria-associated membrane: a specialised contact site between the endoplasmic reticulum and the mitochondrion that transfers calcium, lipids and signals between the two organelles. WASF3 localises to MAMs in the brain; MAM integrity is a candidate measurable node in ME/CFS energy failure (the paper's ER-mitochondria contact-site / gap-g13 line).",
+  "also": "MAM"
+ },
+ "ATAD3A": {
+  "label": "ATAD3A",
+  "category": "protein",
+  "definition": "ATAD3A: a mitochondrial membrane protein that physically binds WASF3 at the mitochondrial surface and is used as a marker for mitochondria-associated membranes (MAMs)."
+ },
+ "MTCO1": {
+  "label": "MTCO1",
+  "category": "protein",
+  "definition": "MTCO1 (core 1 subunit of Complex IV / cytochrome c oxidase): a marker of respiratory Complex IV. WASF3 overexpression reduces MTCO1 protein and cytochrome-c-oxidase activity, a candidate cause of the ME/CFS brain energy deficit.",
+  "also": "Also COX subunit 1; CYC1"
+ },
+ "IEX-1": {
+  "label": "IEX-1",
+  "category": "protein",
+  "definition": "IEX-1 (eIF2C1): an ER chaperone induced by p38-MAPK signalling that promotes degradation of ATPIF1. In the WASF3 brain model it links ER stress to reduced ATPIF1 and impaired learning.",
+  "also": "Also eIF2C1; IEX1"
+ },
+ "p38 MAPK": {
+  "label": "p38 MAPK",
+  "category": "enzyme",
+  "definition": "p38 mitogen-activated protein kinase: a stress-activated kinase. In the WASF3 brain model, WASF3 induces p38 MAPK phosphorylation, which drives IEX-1 production and subsequent ATPIF1 degradation.",
+  "also": "p38 MAPK, p38α, MK2"
+ },
+ "Complex IV": {
+  "label": "Complex IV (cytochrome c oxidase)",
+  "category": "enzyme",
+  "definition": "Complex IV (cytochrome c oxidase): the terminal enzyme of the mitochondrial electron transport chain that reduces oxygen to water. WASF3 overexpression reduces Complex IV assembly and activity at the mitochondria-associated membrane, a candidate cause of the ME/CFS brain energy deficit.",
+  "also": "Also COX; cytochrome c oxidase; MTCO1 (core 1 subunit)"
+ },
+ "Fructose 1,6-bisphosphate": {
+  "label": "Fructose 1,6-bisphosphate",
+  "category": "metabolite",
+  "definition": "Fructose 1,6-bisphosphate (F-1,6-BP): a key glycolytic intermediate. Depleted to 0.68× wild-type in the WASF3-overexpression mouse hippocampus as part of the 'hypometabolic' signature observed in ME/CFS brain-energy models.",
+  "also": "F-1,6-BP, FBP, phosphofructokinase substrate"
  }
 }

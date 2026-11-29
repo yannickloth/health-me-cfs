@@ -1,6 +1,6 @@
 ---
 name: review-translation
-description: Use this skill to audit translated content in this repo (en→de/fr/es/pt) — coordinates deterministic gate scripts and two auditor subagents covering fidelity, calques, glossary terminology, and safety polarity. Read-only audit; findings become drafts or debt-ledger rows. Use for "review translation", "audit [de/fr] translation", "translation QA".
+description: Use this skill to audit translated content in this repo (en→de/fr/es/pt) — coordinates deterministic gate scripts and two auditor subagents covering fidelity, calques, glossary terminology, and safety polarity. Read-only audit; findings are fixed in the audited files or flagged for human review. Use for "review translation", "audit [de/fr] translation", "translation QA".
 ---
 
 Translation QA for this repo. Orchestrate gates + auditor agents. Read-only.
@@ -12,7 +12,7 @@ Translation QA for this repo. Orchestrate gates + auditor agents. Read-only.
 - ✗ Never fabricate findings — verbatim quote pairs required.
 - ✗ Never audit without the source text — request it if missing.
 - ✗ Scope: only the translated files named in the request.
-- Detect ≠ fixed: unfixed findings → row in `ops/debt-ledger.md` (norm 4).
+- Detect ≠ fixed: every finding is fixed in the current batch or flagged for human review — no ledger of open findings exists (norm 4, AGENTS.md).
 
 ## Inputs
 
@@ -32,7 +32,7 @@ Translation QA for this repo. Orchestrate gates + auditor agents. Read-only.
 | 3 | Calque + idiom sweep | `translation-auditor` subagent (built-in) | idioms, metaphors, false friends, register — exhaustive sweep; one defect implies a class |
 | 4 | Semantic fidelity | `translation-fidelity-auditor` subagent (global) | completeness, claim strength, negation, quantifiers, causal, conditionals, comparisons, numbers, warnings, fragments |
 | 5 | Safety polarity | main session | patient-facing warnings (PEM/overexertion, medication cautions, "stop if / do not") keep full force; softening = critical |
-| 6 | Close-out | main session | dedupe cross-agent overlap (register, inversions); verdict; debt-ledger rows with close condition |
+| 6 | Close-out | main session | dedupe cross-agent overlap (register, inversions); verdict; every finding fixed or flagged for human review |
 
 Both agents in steps 3–4 are `mode: subagent` — invoke via the Task tool, never as primary agent.
 

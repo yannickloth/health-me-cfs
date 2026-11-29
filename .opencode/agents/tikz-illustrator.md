@@ -2,7 +2,7 @@
 name: tikz-illustrator
 mode: subagent
 description: Create TikZ diagrams with spatial awareness and proper positioning. Use when generating flowcharts, causal diagrams, hierarchies, system architecture, or any TikZ illustration.
-model: proxy/captain
+model: proxy/warrant-officer
 ---
 
 ## Context Efficiency (MANDATORY)

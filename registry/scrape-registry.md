@@ -1644,3 +1644,79 @@ Prevents re-processing of already-integrated content.
 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10368521.1/PMC10368521.1.pdf (Fox 2023 Cochrane, PMID 37491597) | PMC OA S3 | 2026-10-26 | — | Literature/reviews/Cochrane2023Plasmapheresis/ — bib/vascular.bib (@Cochrane2023Plasmapheresis) |
 | https://pubmed.ncbi.nlm.nih.gov/42274123/ (Saleem 2026 review) | pubmed/europepmc | 2026-10-26 | already in bib (@Saleem2026MicroclotProfiling) | Literature/reviews/Saleem2026TEGreview/ — PDF unavailable (not OA); DOI discrepancy noted in search log |
 | https://pubmed.ncbi.nlm.nih.gov/42419335/ (STIMULATE-ICP 2026 RCT) | pubmed/europepmc | 2026-10-26 | — | Literature/treatments/StimulateICP2026rivaroxaban/ — bib/vascular.bib (@StimulateICP2026rivaroxaban) — PDF unavailable (Lancet Infect Dis paywall) |
+
+---
+
+## Recent ME/CFS & Related Papers Monitoring Sweep (recent-mecfs-sweep-2026-11-21)
+| Source | Last Scraped | Notes |
+|--------|--------------|-------|
+| PubMed (E-utilities esearch/esummary/efetch) | 2026-11-21 | Periodic monitoring sweep, window 2026-10-20 → 2026-11-21 (last literature search 2026-10-27: Naik 2026 LDN + circadian subtype depression). 10 date-bounded queries (core ME/CFS, PEM, Long-COVID fatigue, energy/mitochondria, POTS/autonomic, biomarkers, treatments, immune, neuro, pediatric). 66 unique PMIDs; 1 false positive excluded (PMID 42936493). Abstracts efetch'd for 26 top candidates. |
+| Europe PMC (REST search + resultType=core DOI lookups) | 2026-11-21 | FIRST_PDATE window query (81 hits) + 13 per-DOI core lookups for preprints not yet in PubMed (medRxiv, preprints.org, Research Square). ~15 EPMC-only records triaged. preprints.org blocks direct fetch (403) — EPMC core lookup used. |
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/ (10 esearch + esummary + efetch, 66 PMIDs) | pubmed/eutils | 2026-11-21 | — | `ops/research/search-log-recent-mecfs-sweep-2026-11-21.md` — monitoring sweep; candidates listed, nothing integrated this cycle |
+| https://www.ebi.ac.uk/europepmc/webservices/rest/search (window query + 13 DOI lookups) | europepmc | 2026-11-21 | — | same search log |
+
+---
+
+## Pramipexole × ME/CFS Topic Integration (pramipexole-mecfs)
+| Source | Last Scraped | Notes |
+|--------|--------------|-------|
+| PubMed (E-utilities esearch/esummary/efetch) | 2026-11-21 | Topic cycle pramipexole-mecfs. 43 queries (pramipexole/aripiprazole/aripiprazole efficacy+PK+safety, RLS augmentation/DAWS, caffeine interaction, bromocriptine-CFS history, combo check, co-prescription, D3-motivation). Hit counts in search log. 21 PMIDs efetch'd (docsum XML + abstracts) for metadata verification. |
+| Europe PMC (REST search + OA checks) | 2026-11-21 | bromocriptine-CFS history probes (no primary records found); isOpenAccess checks for 21 final candidates. |
+| Crossref API (api.crossref.org) | 2026-11-21 | title/author probes for classic bromocriptine-CFS trials (Nijens/Richardson, Cloer, McKendrick) — unresolvable, recorded as citation-hygiene null. |
+| PMC OA PDF mirror (eutils.ncbi.nlm.nih.gov webclient + europepmc oa packages) | 2026-11-21 | 4 OA PDFs downloaded (Cui, Ventorp, Takahashi, Tundo); 3 renders returned HTML (Wills, Winkelman, Morita) → abstract-only. |
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/ (43 esearch + esummary + efetch, 21 PMIDs docsum+abstract) | pubmed/eutils | 2026-11-21 | 2026-11-21 | bib/treatments.bib (21 keys) + appendix-h `<sec:bib-pramipexole-mecfs>`; search-log-pramipexole-mecfs-2026-11-21.md |
+| https://www.ebi.ac.uk/europepmc/webservices/rest/search (bromocriptine-CFS probes + OA status) | europepmc | 2026-11-21 | 2026-11-21 | same — null recorded (no primary bromocriptine-CFS trials) |
+| https://api.crossref.org/works (title/author probes) | crossref | 2026-11-21 | 2026-11-21 | same — null recorded |
+| PMC OA PDF fetches: PMC11788464 (Cui), Nat Med OA (Ventorp), PMC5366317 (Takahashi), MDPI OA (Tundo) | pmc-oa / publisher | 2026-11-21 | 2026-11-21 | Literature/treatments/<BibKey>/<BibKey>.pdf (4 PDFs) |
+
+## WASF3 Brain Metabolism — Cross-Disease Relevance for ME/CFS (wasf3-brain-metabolism)
+
+| Source | Last Scraped | Notes |
+|--------|--------------|-------|
+| PubMed (E-utilities esearch/esummary/efetch) | 2026-11-21 | 20 queries across 5 rival framings: WASF3 brain cognition, ATPIF1 brain, MAMs brain, ME/CFS neuroinflammation PET, cerebral blood flow ME/CFS, torpor hypometabolism, WASF3 cancer/actin. All PubMed E-utilities returned bot challenge; fell back to web search. |
+| Web Search (Google Scholar via websearch tool) | 2026-11-21 | 20 queries across rival framings. Driving paper: Syed 2026 PNAS (PMCID PMC13732061). 14 included papers across all framings. |
+| PMC (PMC13732061) | 2026-11-21 | Full-text HTML read (PMC13732061). PDF blocked by Cloudflare. |
+| PNAS OA | 2026-11-21 | PDF download attempted via curl — blocked by Cloudflare bot challenge (5716 bytes, HTML response). Requires browser automation. |
+| Europe PMC REST API | 2026-11-21 | Query returned bot challenge; no data retrieved. |
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC13732061/ | pmc-html | 2026-11-21 | 2026-11-21 | Driving paper full text (HTML). `bib/energy-metabolism.bib` (@Syed2026WASF3Brain), appendix-h, `ops/research/` files |
+| https://pubmed.ncbi.nlm.nih.gov/42945241/ | pubmed | 2026-11-21 | 2026-11-21 | Metadata verification for Syed 2026 PNAS |
+| https://www.pnas.org/doi/10.1073/pnas.2617198123 | publisher | 2026-11-21 | 2026-11-21 | OA paper; PDF blocked by Cloudflare — requires browser automation |
+| https://www.pnas.org/doi/pdf/10.1073/pnas.2617198123 | publisher | 2026-11-21 | 2026-11-21 | PDF download BLOCKED — Cloudflare bot challenge (5716 bytes HTML). Main session to download via browser. |
+| https://pubmed.ncbi.nlm.nih.gov/33983919/ | pubmed/eutils | 2026-11-21 | — | EsparzaMolto2021ATPIF1 — PMID 33983919 verified; PLoS Biol 2021; ATPIF1 forebrain ablation impairs memory, overexpression enhances learning |
+| https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001252 | plos | 2026-11-21 | — | OA PDF downloaded from PLoS (5.1 MB, %PDF-1.6); filed at `Literature/neurological/EsparzaMolto2021ATPIF1/` |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC8148373/ | pmc | 2026-11-21 | — | PMC8148373; PDF blocked by PMC Cloudflare challenge |
+| https://pubmed.ncbi.nlm.nih.gov/25823022/ | pubmed/eutils | 2026-11-21 | — | Teng2016ATAD3A — PMID 25823022 verified; Oncogene 2016; ATAD3A-WASF3-GRP78 complex at mitochondrial membrane |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4828935/ | pmc | 2026-11-21 | — | PMC4828935; PDF blocked by PMC Cloudflare challenge |
+| https://pubmed.ncbi.nlm.nih.gov/40076522/ | pubmed/eutils | 2026-11-21 | — | Bansal2025cognitive — PMID 40076522 verified; IJMS 2025; ME/CFS cognitive dysfunction review (updates existing entry with correct authors, PMID, PMCID) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC11899462/ | pmc | 2026-11-21 | — | PMC11899462; MDPI PDF blocked by "Access Denied" challenge |
+
+#### R12/R13 primary-source verification scrapes (2026-11-27)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=12810781 | pubmed/eutils | 2026-11-27 | 2026-11-27 | Siessmeier 2003 metadata (JNNP 74:922, PMID 12810781, PMC1738575) — verified the 12/26-normal figure and "no specific pattern for CFS" |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12810781&rettype=abstract&retmode=text | pubmed/eutils | 2026-11-27 | 2026-11-27 | Siessmeier 2003 abstract — basis for the rewritten `siessmeier2003pet` note in `bib/general.bib` and the ch10 subsec-05:7 correction |
+| https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMID:12810781&resultType=core&format=json | europe-pmc | 2026-11-27 | 2026-11-27 | Siessmeier 2003 record (abstract + OA flags) — Europe PMC recovered after the 2026-11-21 bot challenge |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10450651/ | pmc-html | 2026-11-27 | 2026-11-27 | Wang 2023 full text — patient S1 = 38-y-old woman with Li-Fraumeni syndrome (germline TP53 P152L); control S2 = TP53-matched sibling; knockdown in skin fibroblasts (OCR n=7–10, SRC n=14–17); lactate from mouse tail blood; "Male mice were used for all experiments"; BAC construct "under endogenous regulatory control"; Fig. 3D ~50% = in-gel COX (DAB) activity of SC III2+IV |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12435251/ | pmc-html | 2026-11-27 | 2026-11-27 | Zhu 2025 abstract only (article full text not indexed; received 2026-11-27) — the quote the strawman axis attributed to this paper is NOT verifiable, so no quotation was written into the book |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=39765993 | pubmed/eutils | 2026-11-27 | 2026-11-27 | VanCampenEtAl2024 metadata (Healthcare 12:2566, PMC11675211) — 91% = 488/534 tilt patients with normal HR/BP |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7044650/ | pmc-html | 2026-11-27 | 2026-11-27 | VanCampen 2020 full text — 90% = 384/429; >13% cut-off = 2 SD below control mean (6.7 ± 3.1%); subgroup 82/98/100%; 86% daily-life orthostatic intolerance; "did not enroll those who were bedbound … elected not to expose those with more severe functional impairments to tilt testing" |
+| DecodeME published locus list (book appendix-h:9777–9778, 21838) | in-book | 2026-11-27 | 2026-11-27 | ARFGEF2/CSE1L/STAU1, CA10, UNC13C, OLFM4, BTN2A2, RABGAP1L, FBXL4, CCPG1 — no WASF3 locus → published null, disclosed at subsubsec-04:14 |
+
+#### R22/R23 drug-label verification fetches (2026-11-28, by clinician auditor sessions)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af9d962a (celecoxib/Celebrex label) | dailymed | 2026-11-28 | 2026-11-28 | Celecoxib label §4 contraindications (sulfonamide allergic-type reactions; asthma/urticaria/allergic-type reactions after aspirin or other NSAIDs), §5.4 BP monitoring ("at initiation and throughout the course of therapy"), §5.7 sulfonamide statement — verified at sec-12:502 (Celecoxib/Etoricoxib entry) |
+| etoricoxib SmPC / data-sheet text (EMA Arcoxia referral-homogeneity wording; NZ MedSafe; Teva UK SmPC) | ema/medsafe | 2026-11-28 | 2026-11-28 | Etoricoxib contraindication (BP persistently >140/90 mmHg uncontrolled; control before starting) and BP monitoring wording ("within two weeks after initiation … periodically thereafter") — verified at sec-12:502 |
+| https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611501/ | pmc | 2026-11-28 | 2026-11-28 | Raijmakers 2022 (PMID 34815320) arm sizes re-verified: CFS n=9, QFS n=10, healthy subjects n=9 — basis for the 9-v-9 corrections |
+| Strom NEJM 2003; Aers CMAJ 2021 (sulfonamide cross-reactivity literature) | cited-secondhand | 2026-11-28 | — | Positions confirmed by the clinician auditor and recorded at sec-12:502 as the book's reading of literature not in the bibliography; the papers themselves were NOT fetched and are NOT cited in the book |

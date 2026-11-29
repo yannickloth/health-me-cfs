@@ -12,7 +12,7 @@ Part 1 of this series examined ADHD as a prefrontal energy disorder — a state 
 
 The two ideas are not in competition. They describe different patients and different mechanisms, and telling them apart matters enormously for treatment.
 
-The series separates **what we know** from **what our research adds**. Here, the established findings are the neuroinflammatory signal in ADHD [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] and the shared pro-inflammatory elevation in ADHD and chronic fatigue [@Quadt2024neurodivergentfatigue]. A further piece — neuroinflammation in chronic fatigue itself — is *reported* but *contested*: one study found it [@Nakatomi2014neuroinflammation], a replication did not [@Raijmakers2021TSPOCFS]. What our research adds is the same-root reading — that inflammation-driven energy failure may be a shared etiology, with the ADHD phenotype appearing when the compartment affected is the brain — which is a registered speculation, not an established finding.
+The series separates **what we know** from **what our research adds**. Here, the established findings are the neuroinflammatory signal in ADHD [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] and the shared pro-inflammatory elevation in ADHD and chronic fatigue [@Quadt2024neurodivergentfatigue]. A further piece — neuroinflammation in chronic fatigue itself — is *reported* but *contested*: one study found it [@Nakatomi2014neuroinflammation], a replication did not [@Raijmakers2022neuroinflammation]. What our research adds is the same-root reading — that inflammation-driven energy failure may be a shared etiology, with the ADHD phenotype appearing when the compartment affected is the brain — which is a registered speculation, not an established finding.
 
 ---
 
@@ -37,7 +37,7 @@ Four findings sharpen the case:
 
 **1. Neuroinflammation is documented in ADHD.** Substantial evidence supports neuroinflammation in ADHD pathophysiology, including elevated pro-inflammatory cytokines in children with ADHD and microglial activation in post-mortem and imaging studies [@Dunn2019neuroinflammationadhd]. Positron-emission tomography has demonstrated reduced dopamine D1-receptor availability co-localized with microglial activation in ADHD — the two phenomena in the same brain [@Yokokura2021D1Rmicroglia].
 
-**2. Neuroinflammation is documented in chronic fatigue — but contested.** One study reported substantial elevation in microglial-activation markers across six brain regions [@Nakatomi2014neuroinflammation], but a subsequent study using the same tracer found no such elevation [@Raijmakers2021TSPOCFS]. The neuroinflammation foundation for the same-root model is therefore **contested, not established**; every downstream claim inherits this uncertainty.
+**2. Neuroinflammation is documented in chronic fatigue — but contested.** One study reported substantial elevation in microglial-activation markers across six brain regions [@Nakatomi2014neuroinflammation], but a subsequent study using the same tracer found no such elevation [@Raijmakers2022neuroinflammation]. The neuroinflammation foundation for the same-root model is therefore **contested, not established**; every downstream claim inherits this uncertainty.
 
 **3. The shared inflammatory signal.** ADHD traits at age 9 predict doubled chronic-fatigue risk at age 18, and this association is mediated by the inflammatory marker IL-6 [@Quadt2024neurodivergentfatigue]. This is the single most direct piece of evidence linking the inflammatory state of ADHD to later fatigue — but it establishes a statistical mediation, not a proven mechanism.
 
@@ -92,7 +92,7 @@ Several adjacent mechanisms have dedicated articles in this blog:
 
 This framework is **explicitly speculative**, with low certainty.
 
-- The core neuroinflammation premise in chronic fatigue is **contested** — one study found it, a replication did not [@Nakatomi2014neuroinflammation @Raijmakers2021TSPOCFS].
+- The core neuroinflammation premise in chronic fatigue is **contested** — one study found it, a replication did not [@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation].
 - No study has measured the same inflammatory and microglial panel simultaneously across ADHD, chronic fatigue, and healthy controls.
 - The same-root hypothesis rests on cross-sectional and retrospective designs; no prospective study has tracked ADHD-like symptom emergence *after* an inflammatory trigger in a pre-illness-characterized cohort.
 - The framework covers a **subset** of ADHD-like features, not the entire condition. Most ADHD is developmental and stable, not acquired.

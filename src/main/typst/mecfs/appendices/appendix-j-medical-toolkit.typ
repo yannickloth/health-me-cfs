@@ -76,7 +76,7 @@ Apply controlled stress; measure whether the system produces normal homeostatic 
     [DBPC food challenge], [Graded food antigen doses], [Symptoms, tryptase, specific IgE], [Food allergy (gold standard)],
     [Capsaicin cough challenge], [Inhaled capsaicin graded doses], [Cough count, urge-to-cough], [Cough hypersensitivity syndrome],
     [CO#sub[2] rebreathing], [Rebreath 7% CO#sub[2]/93% O#sub[2]], [Minute ventilation, P#sub[0.1]], [Respiratory drive (central hypoventilation, CHF, COPD)],
-    [Aspirin challenge], [Graded aspirin doses (up to 650 mg)], [FEV#sub[1], nasal symptoms], [AERD (Samter's triad)],
+    [Aspirin challenge], [Graded aspirin doses (up to 650 mg) — a supervised, FEV1-monitored diagnostic procedure, not open use; the compendium's Aspirin entry carries the safety screen for non-diagnostic aspirin use], [FEV#sub[1], nasal symptoms], [AERD (Samter's triad)],
     [Exercise laryngoscopy], [Exercise + continuous laryngoscopy], [Vocal fold movement, laryngeal obstruction], [EILO (exercise-induced laryngeal obstruction)],
     [Hyperventilation + EEG], [Forced hyperventilation 3-5 min], [EEG spike-wave activity], [Absence seizures, generalized epilepsy],
     [Photic stimulation + EEG], [Stroboscopic light at 1-30 Hz], [EEG photoparoxysmal response], [Photosensitive epilepsy],

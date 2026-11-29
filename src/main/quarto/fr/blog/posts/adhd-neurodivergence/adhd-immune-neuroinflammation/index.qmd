@@ -13,7 +13,7 @@ La partie 1 de cette série a examiné le TDAH comme un trouble de l'énergie pr
 
 Les deux idées ne sont pas en concurrence. Elles décrivent différents patients et différents mécanismes, et les distinguer importe énormément pour le traitement.
 
-La série sépare **ce que nous savons** de **ce que nos recherches ajoutent**. Ici, les découvertes établies sont le signal neuro-inflammatoire dans le TDAH [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] et l'élévation pro-inflammatoire partagée dans le TDAH et la fatigue chronique [@Quadt2024neurodivergentfatigue]. Un élément supplémentaire — la neuro-inflammation dans la fatigue chronique elle-même — est *rapporté* mais *contesté* : une étude l'a trouvé [@Nakatomi2014neuroinflammation], une réplication non [@Raijmakers2021TSPOCFS]. Ce que nos recherches ajoutent est la lecture de racine commune — que l'échec énergétique induit par l'inflammation pourrait être une étiologie partagée, le phénotype TDAH apparaissant lorsque le compartiment affecté est le cerveau — qui est une spéculation enregistrée, pas une découverte établie.
+La série sépare **ce que nous savons** de **ce que nos recherches ajoutent**. Ici, les découvertes établies sont le signal neuro-inflammatoire dans le TDAH [@Dunn2019neuroinflammationadhd @Yokokura2021D1Rmicroglia] et l'élévation pro-inflammatoire partagée dans le TDAH et la fatigue chronique [@Quadt2024neurodivergentfatigue]. Un élément supplémentaire — la neuro-inflammation dans la fatigue chronique elle-même — est *rapporté* mais *contesté* : une étude l'a trouvé [@Nakatomi2014neuroinflammation], une réplication non [@Raijmakers2022neuroinflammation]. Ce que nos recherches ajoutent est la lecture de racine commune — que l'échec énergétique induit par l'inflammation pourrait être une étiologie partagée, le phénotype TDAH apparaissant lorsque le compartiment affecté est le cerveau — qui est une spéculation enregistrée, pas une découverte établie.
 
 ---
 
@@ -38,7 +38,7 @@ Quatre découvertes affinent le dossier :
 
 **1. La neuro-inflammation est documentée dans le TDAH.** Des preuves substantielles soutiennent une neuro-inflammation dans la physiopathologie du TDAH, notamment des cytokines pro-inflammatoires élevées chez les enfants atteints de TDAH et une activation microgliale dans les études post-mortem et d'imagerie [@Dunn2019neuroinflammationadhd]. La tomographie par émission de positions a démontré une disponibilité réduite des récepteurs D1 de la dopamine co-localisée avec une activation microgliale dans le TDAH — les deux phénomènes dans le même cerveau [@Yokokura2021D1Rmicroglia].
 
-**2. La neuro-inflammation est documentée dans la fatigue chronique — mais contestée.** Une étude a rapporté une élévation substantielle des marqueurs d'activation microgliale dans six régions cérébrales [@Nakatomi2014neuroinflammation], mais une étude ultérieure utilisant le même traceur n'a trouvé aucune élévation de ce type [@Raijmakers2021TSPOCFS]. La fondation neuro-inflammatoire du modèle de racine commune est donc **contestée, pas établie** ; chaque revendication en aval hérite de cette incertitude.
+**2. La neuro-inflammation est documentée dans la fatigue chronique — mais contestée.** Une étude a rapporté une élévation substantielle des marqueurs d'activation microgliale dans six régions cérébrales [@Nakatomi2014neuroinflammation], mais une étude ultérieure utilisant le même traceur n'a trouvé aucune élévation de ce type [@Raijmakers2022neuroinflammation]. La fondation neuro-inflammatoire du modèle de racine commune est donc **contestée, pas établie** ; chaque revendication en aval hérite de cette incertitude.
 
 **3. Le signal inflammatoire partagé.** Les traits de TDAH à 9 ans prédisent un risque doublé de fatigue chronique à 18 ans, et cette association est médiée par le marqueur inflammatoire IL-6 [@Quadt2024neurodivergentfatigue]. C'est la preuve la plus directe reliant l'état inflammatoire du TDAH à une fatigue ultérieure — mais elle établit une médiation statistique, pas un mécanisme prouvé.
 
@@ -93,7 +93,7 @@ Plusieurs mécanismes adjacents ont des articles dédiés dans ce blog :
 
 Ce cadre est **explicitement spéculatif**, avec une faible certitude.
 
-- La prémisse centrale de neuro-inflammation dans la fatigue chronique est **contestée** — une étude l'a trouvée, une réplication non [@Nakatomi2014neuroinflammation @Raijmakers2021TSPOCFS].
+- La prémisse centrale de neuro-inflammation dans la fatigue chronique est **contestée** — une étude l'a trouvée, une réplication non [@Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation].
 - Aucune étude n'a mesuré le même panel inflammatoire et microglial simultanément à travers le TDAH, la fatigue chronique et les témoins sains.
 - L'hypothèse de racine commune repose sur des conceptions transversales et rétrospectives ; aucune étude prospective n'a suivi l'émergence de symptômes de type TDAH *après* un déclencheur inflammatoire dans une cohorte caractérisée avant la maladie.
 - Le cadre couvre un **sous-ensemble** de caractéristiques de type TDAH, pas la condition entière. La plupart des TDAH sont développementaux et stables, pas acquis.

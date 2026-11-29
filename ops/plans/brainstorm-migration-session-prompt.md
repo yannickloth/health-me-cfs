@@ -105,7 +105,7 @@ Stubs with brainstorm files to migrate (42 files, 2 shared):
 
 ## Agent Prompt Template
 
-For each stub, spawn a `sonnet-general` agent with this prompt (fill in the blanks):
+For each stub, spawn a `warrant-officer` agent with this prompt (fill in the blanks):
 
 ```
 TASK: Migrate brainstorm file content into hypothesis-tree stub.
