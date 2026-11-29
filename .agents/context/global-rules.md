@@ -182,7 +182,7 @@ Fastest, least expensive approach always.
 | Automate repeated actions | Script/loop, not N manual steps |
 | Batch operations | Group similar actions |
 | Parallel execution | Concurrent tool calls + background agents |
-| Cheapest sufficient model | deepseek-v4-flash=mechanical, deepseek-v4-pro=judgment/deep reasoning |
+| Default rank doctrine | `lieutenant` does everything by default (capable rank: "master's degree with seniority"); higher ranks only for really complex/SOTA tasks — escalation is per-task evidence, never agent identity or window size. Context is a partitioning problem: organize the task to fit 262K, never buy a bigger window. Mechanical work: `sergeant`/`warrant-officer` |
 | Minimize round-trips | One-pass info gathering |
 | Avoid redundant work | Check done before doing; don't re-read files in context |
 

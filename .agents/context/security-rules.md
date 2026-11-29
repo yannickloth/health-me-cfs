@@ -129,11 +129,13 @@ Extreme caution required.
 
 | Context | Model | Notes |
 |---------|-------|-------|
-| Protected files | `deepseek/deepseek-v4-pro` | Careful reasoning required |
-| Destructive ops | `deepseek/deepseek-v4-pro` | Careful reasoning required |
-| Judgment needed | NOT `deepseek-v4-flash` | Avoid flash for judgment |
-| In doubt | More capable | Default upward |
-| Safe + mechanical | `deepseek/deepseek-v4-flash` | Only with explicit paths + clear safety |
+| Protected files | `proxy/major` | Careful reasoning required |
+| Destructive ops | `proxy/major` | Careful reasoning required |
+| Judgment needed | NOT a mechanical rank (`captain` and below) | Avoid low tiers for judgment |
+| In doubt | More capable rank | Default upward |
+| Safe + mechanical | `proxy/captain` | Only with explicit paths + clear safety |
+
+> **Doctrine exception (deliberate):** the `proxy/major` rows above are a **risk posture** for safety-critical contexts, not a capability claim — the default-rank doctrine (global-rules.md: lieutenant does everything by default) is overridden here on purpose. Security policy is allowed to be paranoid.
 
 ---
 
