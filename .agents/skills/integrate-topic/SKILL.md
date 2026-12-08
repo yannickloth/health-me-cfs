@@ -5,7 +5,12 @@ description: Use this skill to evaluate and integrate a new topic into the ME/CF
 
 # Evaluate and Integrate New Topic into the ME/CFS-Centered Paper
 
-End-to-end: research (+ full-text PDF filed under `Literature/<category>/<BibKey>/`) → synthesize → **integration decision** → develop → **safety gate** → brainstorm → **drug-interaction check** → triage → integrate (tiered) → pathway-to-drug tracing → falsifiability sweep → retroactive adaptation → cross-hypothesis compatibility → build → quality assessment → cross-chapter coherence → high-level synthesis → strategic-framing propagation → review convergence → plan-record (Phase 12) → **completion gate (Phase Ledger)** → commit.
+End-to-end: research (+ full-text PDF filed under `Literature/<category>/<BibKey>/`) → synthesize → **integration decision** → **G0 decision review** → develop → **safety gate** → **G1 layer review** → brainstorm → **drug-interaction check** → triage → integrate (tiered) → pathway-to-drug tracing → **G2 cascade review** → falsifiability sweep → retroactive adaptation → cross-hypothesis compatibility → build → quality assessment + **G3 adaptation review** → cross-chapter coherence → high-level synthesis → strategic-framing propagation → **G4 framing review** → **review convergence (integration seal)** → plan-record (Phase 12) → **completion gate (Phase Ledger)** → commit.
+
+**Review gates are not optional phases.** G0–G4 are scoped review-fix rounds at the layer
+boundaries (see **Review Gates G0–G4** below). Each gate's findings are fixed in its own batch;
+an open finding blocks the phase that consumes that layer. They exist so that Phase 11 reviews the
+assembled argument, and not the cycle's first real audit.
 
 **Null hypothesis:** The default outcome is *non-integration*. The burden of proof is on demonstrating that the topic has sufficient evidence and relevance to warrant inclusion. Integration must be earned by passing evidence gates — not assumed.
 
@@ -75,15 +80,21 @@ Multiple `/integrate-topic` cycles may run against the same repo concurrently. H
 
 Checkpoints give phase-boundary rollback. To avoid the history-rewrite hazard entirely, use a **scratch branch**, never shared-branch WIP commits that later get squashed:
 
-- **CLEAN mode (tree clean at start, no other cycle active):** before Phase 3 and before Phase 6, create a scratch tag/branch pointer: `git branch wip/<topic-slug>-preN` (or `git tag wip/<topic-slug>-preN`). This is a pointer, not a commit on the shared branch — nothing to squash later. To roll back: `git checkout wip/<topic-slug>-preN -- <files>` (restore files) — NOT `git reset`. Delete the scratch pointers at Phase 13 (`git branch -D` / `git tag -d`); deleting a pointer rewrites no history.
+- **CLEAN mode (tree clean at start, no other cycle active):** before Phase 3, before Phase 5, before Phase 6, and before Phase 10a, create a scratch tag/branch pointer: `git branch wip/<topic-slug>-preN` (or `git tag wip/<topic-slug>-preN`). These are the rollback targets for gates G1 (pre-3), G2 (pre-5), G3 (pre-6), and G4 (pre-10a). This is a pointer, not a commit on the shared branch — nothing to squash later. To roll back: `git checkout wip/<topic-slug>-preN -- <files>` (restore files) — NOT `git reset`. Delete the scratch pointers at Phase 13 (`git branch -D` / `git tag -d`); deleting a pointer rewrites no history.
 - **MIXED / CONCURRENT mode:** no checkpoint pointers needed beyond `git reflog`; rollback = `git checkout <reflog-ref> -- <explicit-files>`. Never `git reset`.
 
 **Rollback mechanism (all modes):** restore specific files from a checkpoint ref with `git checkout <ref> -- <path...>`. This is non-destructive to history and to other cycles. **Never** roll back with `git reset`.
+
+**Newly created files are not restorable from a ref (gate rollbacks depend on this).** `git checkout <ref> -- <newfile>` fails when the file does not exist at `<ref>` — which is the normal case for gate rollbacks, because gate layers are mostly *new* content (Phase 3 environments, Phase 5 `subsec-*` cascade directories, the `#synthesis` box). Rollback by content class:
+- **File created by the phase being rolled back** → delete it (and unstage it); remove its `#include` line from the parent file.
+- **File modified by that phase** (parent `sec-*.typ` include lists, registry, framing layers, chapter prose) → `git checkout <ref> -- <file>`.
+- **Shared file** (bib, appendix-h, registry, trees, queue) → restore only your tracked entries by key/label (Shared-File Ownership), never the whole file from a ref — a ref restore would drop a parallel cycle's committed entries.
 
 **Rollback triggers:**
 - Phase 11 hits max rounds with >5 unresolved findings → offer file-level restore from pre-Phase-6 checkpoint ref
 - Phase 8 build fails after 5 iterations → offer file-level restore from pre-Phase-3 checkpoint ref
 - Phase 3.5 identifies consequence gaps requiring substantive rework of Phase 3 → offer restore from pre-Phase-3 checkpoint ref
+- A **gate** (G0–G4) reaches its round cap with findings open and the defect class is foundational — G0 certainty inflation that invalidates the integration decision, G1 refuting a Phase 3 claim, G3 an unanchored Phase 6 deletion → offer restore from the checkpoint ref taken before that layer's phase, then re-run the affected phases and the gate
 - Any phase produces results the user rejects → offer restore from previous checkpoint ref
 
 ---
@@ -137,6 +148,235 @@ this skill, and subscription quota is always drawn before pay-per-token cash.
 6. Never name a raw model id (`deepseek-v4-pro`, `glm-5.3`, …) in a phase spec, prompt, or plan — name the rank and let the ladder's standing deployment order pick the model.
 
 
+## Review Gates G0–G4 — Layer-Boundary Review-Fix Rounds
+
+**Principle.** Downstream phases consume upstream phases' output as premises:
+
+| Written at | Consumed as premise by |
+|-----------|------------------------|
+| Phase 2 (discounted certainties, Active Caps) | 3 (env type @0.45), 5 (Tier @0.45), 5d (cascade gates @0.30 / @0.10), 6 (evidence floor @0.40 / 0.60 / 0.70), 9 (`WEAK-EVIDENCE`) |
+| Phase 3 (environments, ch30 category) | 4 (brainstorm), 4a (tree), 5 (Tier-1 sub-research), 5c, 5d (cascade + sec-12/09/13), 6 (edits committed corpus), 7, 10, 10a, 10b |
+| Phase 5/5c/5d (cascades, sec-12/13, ch24) | 6, 7, 10, 10a, 10b |
+| Phase 6+7 (adaptations, deletions, bumps, registry) | 9, 10, 10a, 10b |
+| Phase 10a (`#synthesis`) | 10b (abstract, ch16 intro + root causes, reading guide, ch13) |
+
+A defect that survives to Phase 11 has been replicated into every artifact derived from it. A
+Phase 3 claim refuted at Phase 3.5 costs **one edit**. The same claim refuted at Phase 11 costs an
+edit in every derived file — cascade branch files, sec-12 `*Appears in:*` lines, the sec-13 matrix
+row, the registry row, the `#synthesis` box, the abstract sentence, the ch16 paragraph — inside the
+cycle's largest diff, in its most exhausted context (the skill mandates a session hand-off at
+context >35%). Measured cost of the end-only shape, from `ops/plans/`:
+`episwitch-epigenetic-test-integration-plan.md` (6 rounds; recorded root cause: *"the escaped
+defect was one repeated wording class across four files"* — amplification, not content);
+`pharmacodiagnostic-corpus-integration-plan.md` (11a, 8 rounds);
+`common-fatigue-biology-integration-plan.md` (11a, 6 rounds);
+`global-perspectives-mecfs-integration-plan.md` (11c R3 spent 17 fixes, 16 of them UK→US spellings).
+
+`review-convergence` makes the placement argument directly: its round-1 broad pass *"is the only
+complete pass. Its quality sets the floor for everything the window eliminates."* Run at Phase 11,
+that pass covers the union of Phases 3–7, 10, 10a, 10b — the largest diff of the cycle, at the
+weakest context. Its self-audit demands family-grep (fix every site stating the same readout), and
+the family is largest when the scope is largest. Four small homogeneous round-1 passes at fresh
+context beat one giant round-1 pass at exhausted context.
+
+| Gate | Position (execution order) | Scope = regions | Passes | Termination |
+|------|--------------------------|-----------------|--------|-------------|
+| **G0** | after Phase 2, before Phase 3 | `tmp/synthesis-*.md`, search log, plan `## Active Caps` | `/review-convergence` + cynic/sophist (read-only) | 2 clean rounds, cap 3 |
+| **G1** | after Phase 3.5, before Phase 4 | Phase 3 `.typ` files + Phase 3 registry rows | mechanical pass + 5a citation battery + `/review-typst` + cynic/sophist/strawman | 2 clean rounds, cap 4 |
+| **G2** | after Phase 5b, before Phase 5a | Phase 5/5c/5d files: ch30 `subsec-*`, sec-12, sec-09, sec-13, ch24 | `/review-typst` + `/review-convergence` + clinician/sophist | 2 clean rounds, cap 4 |
+| **G3** | inside Phase 9, before Phase 10 | Phase 6/7 diff: touched committed chapters + `hypothesis-registry.typ` + bump log | `/review-convergence` + cynic/reductionist/devil-advocate + honesty-lint adjudication | 2 clean rounds, cap 3 |
+| **G4** | after Phase 10b, before Phase 11 | new `#synthesis` + `shared/abstract.typ`, ch16 intro + root-cause sections, `shared/reading-guide.typ`, ch13 | `/review-typst` + `/review-convergence` + cynic | 2 clean rounds, cap 3 |
+
+**Gate type.** G0–G3 are **premise gates**: they certify properties later phases cannot invalidate,
+so their seals survive the edits those phases make. G4 is the **text gate**: it sits at the
+stabilization point (after 10b) and is the cycle's only prose audit before Phase 11. See **Premise
+gates vs text gates** below.
+
+**Chapter-number mapping (verify before writing — the source tree is ground truth).** This skill
+names chapters by their pre-2026 numbers. Current source paths: cascade tracing
+`part3-treatment/ch25-mechanistic-cascade-tracing/` (this skill's "ch30"); causal hierarchy and
+root-cause sections `part2-pathophysiology/ch19-causal-hierarchy/` ("ch16"); integrative models
+`part2-pathophysiology/ch15-integrative-models/` ("ch13"); medication response reference
+`part3-treatment/ch24-medication-response-reference/` ("ch24", matches); framing layers
+`shared/abstract.typ`, `shared/reading-guide.typ`; registry
+`part4-research/hypothesis-registry.typ`. Gate scopes below name the current paths. A gate that
+audits a file list built from a stale chapter number audits the wrong files — resolve the path with
+`ls` before collecting the region set.
+
+**Rank.** Every gate pass runs at `proxy/lieutenant` (Model Policy rule 1) and passes the rank
+explicitly to each spawned reviewer. Mechanical sub-steps run at `proxy/warrant-officer`. Gates
+inherit the abstention and independence rules from Phase 11: a persona with insufficient evidence
+for its lens abstains; no persona verifies its own output.
+
+**How to invoke a persona subset (gate passes are scoped, `/review-adversarial` is not).**
+`/review-adversarial` runs all six personas in a fixed order over the scope given. Gates name a
+subset (G1: cynic, sophist, strawman; G2: clinician, sophist; G3: cynic, reductionist,
+devil-advocate; G4: cynic). Invoke the **named persona agents directly** as read-only reviewers at
+`proxy/lieutenant` with the gate's file list — do not invoke `/review-adversarial` and then discard
+the other personas' output. Reserve `/review-adversarial` (all six, whole scope) for Phase 11b.
+Persona agents are harness-registered except `clinician-auditor` (repo-local) — verify each resolves
+before delegating (Agent Output Validation), and record the rank + counts in the gate report.
+
+**Tier mapping.**
+
+| Integration tier (Phase 11 tier test) | Gates that run |
+|--------------------------------------|----------------|
+| **Full** — multi-chapter, PROCEED with >3 environments, or any treatment/clinical content | G0, G1, G2, G3, G4 |
+| **Lightweight** — single chapter, PARTIAL, ≤3 environments, no treatment/clinical | G1, plus G4 when Phase 10a wrote a synthesis. The Lightweight passes in Phase 11 remain the seal. |
+| **REJECT / DEFER** — cycle ends at Phase 2 | G0. G1 runs on the `#limitation`/`#open-question` text if the REJECT branch wrote more than one environment. |
+
+**Scope discipline — what a gate certifies, and what it must not re-open.** A gate certifies the
+layer's *premises*: evidence-to-claim calibration (#1), causation framing (#2), translation and
+compartment gaps (#3, Instruction C), competing mechanisms (#4), biomarker inference (#7),
+certainty ↔ environment type, overclaim wording, falsifiability, citation existence and fragment
+fidelity, cross-reference resolution, and the layer's internal consistency. A gate does **not**
+judge the assembled cross-chapter argument — Phase 10 and Phase 11b do that. A gate does **not**
+re-review files an earlier gate sealed: it reviews their *seams* only when its own fixes touch
+them. A gate finding that changes a sealed region re-opens it with clean history reset (the
+`review-convergence` re-add rule) — expect re-entry; that is the model working.
+
+**Premise gates vs text gates (the anti-churn rule).** Content written early is routinely rewritten
+by later phases. Chapter prose has seven writers after Phase 3: 3b (veto/reclassify), 3.5
+(consequence fields), 5 (strengthen an existing environment; add `@sec:` cross-refs to existing
+environment text), 6 (cite insertions, inline caveats, bump text — the cycle's *own* Phase 3
+environments are pre-existing content for Phase 6), 7 (certainty values written into claim text), 10
+(bridging sentences, terminology harmonization, cross-reference updates), 10a (condensing
+environments). Observed in `ops/plans/`: Phase 10 fixing a Phase 6 certainty inflation in ch14d;
+Phase 10 harmonizing terminology across chapters; Phase 10 with "7 files, 4 findings; 1 fix-now
+(ch35 cert 0.45→0.40)"; Phase 10a condensing 8 and 17 environments; Phase 11 fixing 13 findings via
+8 edits. A gate that certifies **final wording** before the text stabilizes re-opens nearly every
+cycle — that shape is a churn generator, and is not what these gates are.
+
+Split every gate check by whether a later phase can invalidate it:
+
+| Property | Invalidated by a later phase? | Certified at |
+|----------|------------------------------|--------------|
+| Citation exists; claim matches its source fragment (4 axes) | No | **premise gate** (G1, G2) |
+| Certainty ↔ environment type; tier and cascade-gate legality | No, if the certainty is right | **premise gate** |
+| Causation framing, translation/compartment gap, severity coverage, falsifiability, consequence honesty, biomarker inference | No | **premise gate** |
+| Label/xref resolution, formatting, spelling, glossary-key presence | No | **premise gate** (mechanical) |
+| Wording, cross-chapter coherence, redundancy, framing-propagation scope | **Yes — routinely** | **text gate** (Phase 10, G4, Phase 11) |
+
+**G0, G1, G2, G3 are premise gates. There is exactly one text gate (G4) plus Phase 10 and the Phase
+11 seal.** G1 certifies that a Phase 3 claim is *earned by its evidence* and correctly typed; it
+does not certify the final sentence. G3 certifies that adaptations are *legal and anchored*; it does
+not certify prose. No gate audits finished prose between Phase 5 and Phase 10a, because that prose is
+still volatile there.
+
+**Stabilization map (last writer per file class).** Certify text at the last writer, premises at the
+first stable point:
+
+| File class | Writers, in order | Text stabilizes after |
+|-----------|-----------------|----------------------|
+| Chapter environments (Phase 3/5 files) | 3 → 3b → 3.5 → 5 → 6 → 7 → 10 → 10a | **Phase 10a** |
+| ch30 cascade `subsec-*`/`subsubsec-*` | 5d → 5c → 10 → 10a (condense) | **Phase 10a** |
+| sec-12 entries, sec-13 matrix | 5d → 5c → 10 → 10b (treatment-strategy propagation to sec-12) | **Phase 10b** |
+| `hypothesis-registry.typ` | 3 → 5 → 7 → 10a | **Phase 10a** |
+| `#synthesis` box | 10a | **Phase 10a** |
+| Framing layers (abstract, causal-hierarchy intro + root causes, reading guide, ch13) | 10b | **Phase 10b** |
+| `tmp/synthesis-*.md` + plan `## Active Caps` + `## Certainty Bump Log` (G0's scope) | 2 → 6/7 (bump log) → 9 (quality summary appended) | **Phase 9** — so G0 seals the *decision*, and its region re-opens at 6/7/9 by design (ledger records it; the Re-open rule's scripted checks apply) |
+
+This map is why G4 sits after 10b and why Phase 10 (coherence) sits where it does: they are the text
+gates, placed at the stabilization point.
+
+**Re-open rule (bounded churn, MANDATORY).** When a sealed region changes in a later phase:
+1. Re-review **the introduced diff plus the seam properties**, not the whole region. Region granularity
+   and window bookkeeping stay per `review-convergence`; the re-open round reviews the new edit.
+2. Re-verify the stable premise properties **by script, not by adversarial pass**: `honesty_lint.java`,
+   `fragment_drift.java`, label/xref greps, `*Consequence:*` presence, certainty presence, severity
+   coverage presence. A script check costs no reasoning tokens and no context.
+3. Re-run **adversarial depth only when claim content changed** — new claim, new evidence, changed
+   certainty, changed environment type, added/removed mechanistic step, changed drug→node inference.
+   A citation insertion, a cross-reference, a certainty value, a hedged adjective, or a terminology
+   swap is not claim-content change: it gets diff + seam review and the script battery.
+4. Re-seal at 2 consecutive clean rounds over the new content. Record the re-open in the ledger with
+   the phase that caused it, so the cycle's ledger shows *which* phases destabilize *which* layers —
+   that is the data that tells us whether a gate earns its place.
+
+**Cost asymmetry, stated so the gates stay honest.** Re-open cost scales with **files changed** (1
+scoped round per changed file, mostly script-verified). Late-fix cost scales with **derived artifacts**
+(cascade branch files, sec-12 `*Appears in:*` lines, sec-13 row, registry row, `#synthesis` box,
+abstract sentence, causal-hierarchy paragraph) reviewed inside the full union. Worst case for a
+20-file Phase 3 set with a 100 % re-open rate: 20 single-file scoped rounds, most of them scripted.
+Observed late-fix batches: 8-file fix batches inside a 20-file review set, 6–8 rounds
+(`episwitch-epigenetic-test`, `pharmacodiagnostic-corpus`).
+
+**Gate-earning test.** A gate earns its place only if its scope is (a) premise-certifying, (b) stable
+under later edits, and (c) cheaper than the late-fix batch it prevents. Record per gate: rounds spent,
+re-opens caused by later phases, and late-fix batch size at Phase 11. A gate whose re-opens exceed the
+late-fix batches it prevented is churn, and comes out — G2 and G4 are the first candidates (narrowest
+scope, most stabilization after them), G1 and G3 are the last (seven-writer and committed-corpus
+layers).
+
+**Convergence Ledger (MANDATORY artifact).** Append to
+`ops/plans/<topic-slug>-integration-plan.md` (the plan file is a tracked `ops/` artifact, so the
+ledger ships with the commit):
+
+```markdown
+## Convergence Ledger
+| Region (file) | Gate | Round | Findings | Fixed | Clean rounds | Sealed? | Re-opened by (phase) | Re-open scope |
+|---------------|------|-------|----------|-------|--------------|---------|----------------------|---------------|
+| ch08-immune-dysfunction/ | G1 | R2 | 3 | 3 | 2 | yes | 6 (cite insertion) | diff+seam, scripted |
+| hypothesis-registry.typ | G3 | R1 | 2 | 2 | 1 | no | — | — |
+```
+
+Update it at the end of every gate. It is (a) the seed for Phase 11a's round-1 review set, (b) the
+payload of every continuation prompt, (c) the per-layer evidence base for Model Policy rule 2b
+escalation and for the `SLOW-CONVERGENCE` flag. **Never park an open finding in the ledger.** A
+region with an open finding is not converged and its gate has not finished (`AGENTS.md` findings
+discipline — no debt ledger).
+
+**Caps and escalation.** A gate stops at 2 consecutive clean rounds. At its cap with findings open,
+STOP and report to the user: the finding class, rounds spent, and file list. Ask: (a) continue the
+gate, (b) address as a Gate C topic, (c) roll the layer back to its checkpoint, (d) waive the gate
+with a recorded reason. Never silently roll a finding forward into Phase 11.
+
+**Gate C carry-forward.** A gate finding naming a missing mechanism/pathway/body of evidence
+follows the Phase 11 Gate C protocol: ask the user — address inline, queue as
+`/integrate-topic <gap>`, or ignore — and record in `ops/queued-topics.md`. Early detection is the
+point: the queue discipline ("finish before starting") stops content from being generated on top of
+the gap.
+
+**Checkpoint pairing (rollback targets, see Git Checkpoint Protocol).** Pre-Phase-3 covers G1;
+pre-Phase-5 covers G2; pre-Phase-6 covers G3; `wip/<topic-slug>-pre10a` covers G4. Gate rollback uses
+the content-class rule (new files are deleted, modified files restored from the ref, shared files
+restored per entry) — see **Rollback mechanism** in the Git Checkpoint Protocol.
+
+**Mechanical classes are cleared at gates, not at Phase 11.** US spelling, formatting,
+`@label`/`@sec:`/`@fig:` resolution, glossary-key presence, and the honesty-lint script run per
+layer at G1 and G2. 11c is then a thin seam pass. If 11c returns a mechanical finding, record it in
+the ledger as a gate omission (the G1/G2 mechanical sub-step did not run) — that is where the gap
+must become visible, not a late-round fix that hides it.
+
+**Deduplication (no double-check, no dropped check).**
+
+| Check | Runs at | Effect on later phases |
+|-------|---------|------------------------|
+| Stage 1 citation-existence + Stage 2 fragment four-axis battery — **Phase 3 content** | G1 | Phase 5a runs the battery for Phase 5 content only + a 3-key spot-check over the union |
+| Falsifiability of Phase 3 hypotheses | Phase 3 (inline) + G1 (independent) | 5a keeps the Phase 5 scope |
+| Mechanical (spelling, formatting, labels/xrefs, glossary keys, honesty lint) | G1, G2 | 11c is a thin seam pass |
+| Honesty-lint adjudication + Phase 9 flag fixes | G3 (inside Phase 9) | Phase 9 keeps metric computation |
+| Cross-chapter seams (certainty agreement, terminology, xref web) | Phase 10 (unchanged) + 11a seam pass | G4 covers the 10a/10b tail Phase 10 cannot reach — it writes after Phase 10 runs |
+| Adversarial depth on the assembled argument | Phase 11b (whole scope, unchanged) | Personas spend findings on the argument, not on defects the gates already fixed |
+
+**Known friction, stated honestly.**
+- Gates add four scoped passes. They cost `proxy/lieutenant` local time (zero quota, zero cash) and
+  save Phase 11 rounds, fix-batch size, and re-reads of the union diff.
+- Net-win condition is measured, not assumed: track Phase 11 rounds per pass, findings per Phase 11
+  round, and mean files touched per finding. Baseline = the three most recent completed cycles. If
+  Phase 11 rounds do not fall within three cycles, revert G2 and G4 and keep G1 and G3.
+- Mid-pipeline fixers defend the draft they just wrote. The abstention and independence rules apply
+  verbatim at gates: personas read files, the main session applies fixes, and a verdict is not
+  sealed by the agent that produced it.
+- Layer scope cannot see cross-layer defects. Phase 11 is not replaced and its criteria are not
+  relaxed.
+- Gates do not review tracking artifacts. `/review-convergence` stays banned on plan/subtree
+  tracking documents (Phase 0 rule) — the ledger is a record, not publishable content.
+- Per-gate `review-convergence` runs must name their checkpoint file
+  `$XDG_RUNTIME_DIR/review-convergence-<topic-slug>-<gate>.md`. The single default path collides
+  across the gates of one cycle.
+
+
 ## Phase 0 — Plan Maintenance
 
 **Agent:** main session | **Model:** current
@@ -158,28 +398,34 @@ Before starting any other phase:
       - **Tracking table** — columns: `# | Idea / hypothesis | Tier | Certainty | Status | Notes`; one row per brainstorm idea, status `⬜ pending`
       - **Certainty bump log** — empty at creation; populated by Phases 6 and 7. Table: `Hypothesis | Phase | Old cert | New cert | Δ | Reason`. This is the single source of truth for bump-rate enforcement — the per-cycle "one bump per hypothesis" guard checks this log before applying any new bump. Bump log entries also serve as the audit trail for the Phase 9 G-UNSUSTAINED-CERTAINTY flag (≥2 bumps in one cycle triggers the flag).
       - **Notes** — constraints, links to related plans, parent topic
+      - **Convergence Ledger** — empty at creation; populated by gates G0–G4 and by Phase 11. Table: `Region (file) | Gate | Round | Findings | Fixed | Clean rounds | Sealed? | Re-opened by (phase) | Re-open scope`. See **Review Gates G0–G4**. It seeds Phase 11a's round-1 review set, drives the Re-open rule, and is carried by every continuation prompt.
    Then validate the plan file mechanically: all required fields present, no empty statuses. Tracking table must have at least one row — for recursive invocations, populate with the parent cycle's queued idea(s) as initial rows (status `⬜ pending`); for standalone invocations, the table may be empty at creation and populated after Phase 1. Do NOT run `/review-convergence` on a tracking document — it is a coordination artifact, not publishable content. Only proceed to Phase 1 when validation passes.
 4. **After every subsequent phase**, update the tracking table row(s) and any notes in the plan:
    - Phase 1 → papers found, bib entries added, search log path
    - Phase 2 → synthesis verdict, evidence quality summary, integration decision (PROCEED / PARTIAL / REJECT / DEFER), standing epistemic checklist (#1–#6 status)
+   - Phase 2.5 (**G0**) → rounds, findings fixed (certainty inflation / threshold justifications / caps completeness), decision confirmed; ledger updated
     - Phase 3 → environments added, chapters touched, standing epistemic checklist per-claim (#1–#6), population-relevance discount applied per paper
     - Phase 3b → N environments gated, M passed, K warnings, J blocked/reclassified
     - Phase 3.5 → N environments verified, M missing consequence fields added
+    - Phase 3c (**G1**) → rounds, findings fixed by class (mechanical / citation battery / typst / adversarial), files certified; ledger updated
    - Phase 4 → brainstorm file path, idea count
     - Phase 4a → subtree file path, N nodes written, root index updated
      - Phase 5 → ideas integrated (by tier); ch30 tiers (full cascade / drug-indexed / citation only / none); queued topics from Gates A/B with one-line rationale
       - Phase 5d → N cascade branches traced, M drug→node pairs, K discriminating probes; trace at `ops/integration-guides/pathway-drug-trace-<slug>.md`; ch30 cascades modified (sec-01–sec-08 files and subsec-* directories); sec-12 entries updated/created; sec-09 convergence patterns added/updated; sec-13 matrix rows/columns added; pruned branches count
      - Phase 5c → differential entry generated for <medication> (inference certainty: H/M/L), ch24 sections modified
+     - Phase 5g (**G2**) → rounds, findings fixed by class (cascade logic / 5c↔5d conflicts / sec-12+13 integrity / typst), files certified; ledger updated
      - Phase 5a → N hypotheses audited (K fully falsifiable, L weakly, M unfalsifiable fixed/flagged)
      - Phase 5z → N glossary entries added, M terms filtered; [skipped — no file modifications / ran clean]
     - Phase 6 → M matches examined, N adapted (R reinforced, T contradicted, A ambiguous, S deferred); bump log updated with K bumps
     - Phase 7 → R reinforcement pairs, F feed-in pairs, C conflict pairs, I independents; J certainty bumps, K reductions, L tensions flagged; bump log updated with J+K adjustments
    - Phase 8 → build status
    - Phase 9 → quality metrics summary, quality flags
+    - Phase 9b (**G3**) → rounds, findings fixed by class (deletion dependents / bump legality / reclassification sync / contingencies / flags adjudicated); ledger updated
     - Phase 10 → cross-chapter coherence status
     - Phase 10a → synthesis environment added (label, chapter), environments condensed
     - Phase 10b → framing layers updated (abstract, ch16 intro, root cause sections, reading guide, ch13)
-    - Phase 11 → review convergence status per pass
+    - Phase 10c (**G4**) → rounds, findings fixed by class (propagation scope / synthesis constraints / overclaim), files certified; ledger updated
+    - Phase 11 → review convergence status per pass; **Convergence Ledger** final state (region / gate / sealed)
    - Phase 12 → plan-record summary (integration summary, no changelog.typ)
    - Phase 13 → row status `✅ done`; Notes: integration guide path, chapters updated, commit hash
 
@@ -238,7 +484,7 @@ Literature/<category>/<AuthorYEARkeyword>/<AuthorYEARkeyword>.pdf
 
 **Report line:** "PDFs filed: N/M papers — `<key>` → `Literature/<category>/<key>/<key>.pdf` (…); PDF unavailable: [papers + reason]."
 
-- Add entries to the **topic-appropriate split bib file** under `src/main/typst/mecfs/bib/<topic-area>.bib` (e.g. `bib/immune.bib`, `bib/treatments.bib`, `bib/vascular.bib`). **There is NO `references.bib`** — the build wires the 27 `bib/*.bib` files into `#bibliography((...))` in `loth2026-mecfs.typ`. Entries written outside these listed files are invisible to the build → every `@Citation` to them silently fails. If a topic has no matching file, add to `bib/general.bib` (do NOT create a new `.bib` without also adding it to the `#bibliography(...)` tuple in `loth2026-mecfs.typ`).
+- Add entries to the **topic-appropriate split bib file** under `src/main/typst/mecfs/bib/<topic-area>.bib` (e.g. `bib/immune.bib`, `bib/treatments.bib`, `bib/vascular.bib`). **There is NO `references.bib`** — the build wires every `bib/*.bib` file into the `#bibliography((...))` tuple in `loth2026-mecfs.typ` (read that tuple for the current list; do not assume a count). Entries written outside these listed files are invisible to the build → every `@Citation` to them silently fails. If a topic has no matching file, add to `bib/general.bib` (do NOT create a new `.bib` without also adding it to the `#bibliography(...)` tuple in `loth2026-mecfs.typ`).
   - Standard BibTeX fields + `certainty = {0.XX}` + `research_stream = {topic-slug}` + `tier = {guideline|meta-analysis|systematic-review|rct|non-randomized|prospective|retrospective|case-series|case-report|animal|in-vitro|in-silico|narrative|preprint|unknown}` (deterministic evidence tier — see ladder below; applies to NEW entries; existing entries get a tier lazily when Phase 6 overlap touches them)
   - **Bib key convention (MANDATORY):** Format `AuthorYEARkeyword` — surname capitalized, no spaces/punctuation/Unicode (e.g. `Batham2024MECFSAutoimmunity`, `Sotzny2022postcovid`, `Loebel2016`). This matches the existing corpus (~91% of keys contain uppercase). Do **NOT** lowercase or "normalize" keys — mixed case is the convention. Phase 1 report includes a "bib keys produced" list, but it is advisory only.
   - **Bib is ground truth (MANDATORY, HARD):** The agent's key list HAS been observed to contain typos/omissions. The `.bib` file is the ONLY authority. Before Phase 3 writes any `@` reference, extract the actual keys from the bib (`grep '^@' bib/<file>.bib` or `awk '/^@/{print} /research_stream = \{<slug>\}/{print}' bib/<file>.bib`) and cite ONLY verified keys — preserving their exact case. At each build check, confirm every `@CiteKey` in new `.typ` files is present in the bib (grep each key). Never transcribe or re-case keys from the report.
@@ -333,7 +579,7 @@ The raw certainty from the scale above measures study quality. It does not measu
 | In vitro / cell culture | 0.40 | No organism-level validation |
 | In silico / computational only | 0.30 | No empirical validation |
 
-**Application:** `discounted_certainty = raw_certainty × population_weight` (round to 2 decimal places, minimum 0.05). The discounted certainty is used in Phase 2 integration decision (PROCEED thresholds) and Phase 3 environment-type selection (`#hypothesis-box` vs `#speculation`). The raw certainty and population weight are retained in the environment body: "`(Raw certainty: 0.70, from general population → discounted to 0.52.)`"
+**Application:** `discounted_certainty = raw_certainty × population_weight` (round to 2 decimal places, minimum 0.05). The discounted certainty is used in Phase 2 integration decision (PROCEED thresholds) and Phase 3 environment-type selection (`#hypothesis` vs `#speculation`). The raw certainty and population weight are retained in the environment body: "`(Raw certainty: 0.70, from general population → discounted to 0.52.)`"
 
 **Example:** A well-replicated general-population study (n=500, top journal, replicated → raw cert 0.80) → discounted 0.80 × 0.75 = 0.60. This falls from "high-certainty hypothesis" to "medium-certainty speculation" territory, accurately reflecting the translation gap.
 
@@ -398,7 +644,7 @@ Read all Phase 1 outputs. Produce a synthesis assessment:
    |----------|----------|--------|
    | **REJECT** | All evidence is null, OR (0 papers with certainty ≥ 0.40 AND no paper with certainty ≥ 0.60), OR evidence actively contradicts the topic's premise | Stop. Write a `#limitation` or `#open-question` in the appropriate chapter documenting why the evidence does not support this mechanism. **Run a mini-build check** (`git add <file>` then `nix build`) on the limitation text only — catches Typst-breaking syntax before commit. Update plan: status `🚫 rejected`. If a subtree file exists for this topic, update its status. If this is a recursive invocation, update the parent topic's subtree node status from `⏭️` to `🚫`. Then skip to Phase 8 (build verification) → Phase 12 (record the rejection with reason and evidence summary in the plan) → Phase 13 (commit). Phases 3–7, 9–11 are skipped. Report to user. |
     | **DEFER** | Insufficient evidence to decide — literature sparse but not null. **Before applying: verify zero meaningful indirect pathway evidence exists.** If the topic's known biochemistry intersects with mechanisms documented in ME/CFS (Phase 1 indirect-link search returned ≥2 papers with certainty ≥0.40), and those intersections support a testable mechanistic model → do NOT defer; override to PARTIAL (for speculative indirect evidence) or PROCEED (if indirect evidence is strong) and document the override rationale. If indirect links were searched and returned null/absent → DEFER applies. | Stop. Update plan: status `↩️ deferred`. If a subtree file exists for this topic, update its status. If this is a recursive invocation, update the parent topic's subtree node status from `⏭️` to `↩️`. **Write to `ops/deferred-topics.md`:** topic slug, date deferred, evidence summary, and the threshold evidence that would move it to PROCEED (e.g., "≥2 papers with discounted certainty ≥0.40"). **Write a minimal plan record** (Phase 12 light): "Deferred: [topic] — insufficient evidence." Then Phase 13 (commit plan file + deferred-topics). Report to user. |
-   | **PARTIAL** | Some evidence supports integration but >50% of papers have certainty <0.40 (even if one paper has certainty ≥ 0.60), OR evidence is mixed (some supporting, some null) | Proceed with `#speculation`/`#open-question` environments only — this cap applies across ALL downstream phases (3, 5, 7): no `#hypothesis-box` or `#fhypothesis` environments even if individual idea certainty ≥ 0.45 or if a Phase 7 bump crosses 0.45. Brainstorm limited to categories 1–2 (hypotheses, research directions) and 10–12 (critical categories). Categories 3–9 (drug/supplement/intervention ideas) are deferred because weak evidence for the mechanism makes therapeutic brainstorming premature — ideas without a validated target risk misleading readers. Flag as `WEAK-EVIDENCE` preemptively. |
+   | **PARTIAL** | Some evidence supports integration but >50% of papers have certainty <0.40 (even if one paper has certainty ≥ 0.60), OR evidence is mixed (some supporting, some null) | Proceed with `#speculation`/`#open-question` environments only — this cap applies across ALL downstream phases (3, 5, 7): no `#hypothesis` or `#fhypothesis` environments even if individual idea certainty ≥ 0.45 or if a Phase 7 bump crosses 0.45. Brainstorm limited to categories 1–2 (hypotheses, research directions) and 10–12 (critical categories). Categories 3–9 (drug/supplement/intervention ideas) are deferred because weak evidence for the mechanism makes therapeutic brainstorming premature — ideas without a validated target risk misleading readers. Flag as `WEAK-EVIDENCE` preemptively. |
    | **PROCEED** | ≥2 papers with certainty ≥ 0.40, OR ≥1 paper with certainty ≥ 0.60; evidence is not uniformly null; AND ≤50% of papers have certainty <0.40 | Continue to Phase 3 |
 
    **Guard:** PARTIAL decision → this will trigger `WEAK-EVIDENCE` flag in Phase 9. Phase 9's trigger condition is: "Phase 2 decision was PARTIAL, OR >50% of papers have certainty <0.40" — either condition alone fires the flag. This is by design — the sufficiency gate and quality flag are aligned.
@@ -408,7 +654,7 @@ Read all Phase 1 outputs. Produce a synthesis assessment:
    ```markdown
    ## Active Caps (set by Phase 2 — decision: <DECISION>)
    - Environments allowed: <all | speculation/open-question/limitation ONLY (PARTIAL)>
-   - #hypothesis-box / #fhypothesis: <allowed | FORBIDDEN even if idea cert ≥0.45 or Phase 7 bump crosses 0.45 (PARTIAL)>
+   - #hypothesis / #fhypothesis: <allowed | FORBIDDEN even if idea cert ≥0.45 or Phase 7 bump crosses 0.45 (PARTIAL)>
    - Brainstorm categories (Phase 4): <all 1–12 | 1–2 + 10–12 ONLY (PARTIAL — skip 3–9)>
    - Certainty bumps (Phases 6–7): <per normal rules | capped: no bump may cross 0.45 (PARTIAL)>
    - Phase 9 flags pre-fired: <none | WEAK-EVIDENCE (PARTIAL)>
@@ -417,6 +663,32 @@ Read all Phase 1 outputs. Produce a synthesis assessment:
 
 **Output:** `tmp/synthesis-<topic-slug>-<date>.md`
 **Report:** "Phase 2 complete: N papers strong, M weak, K null, J missing. Decision: [PROCEED / PARTIAL / REJECT / DEFER]. Clinical relevance: [HIGH/MEDIUM/LOW/NONE]. Healing relevance: [treatment choice/diagnostic/pacing·management/none]. Contradictions: [none / N pairs]. Decision auditability: [PRISMA-lite complete / ⚠ gaps: ...]. Standing epistemic checklist: [#1 ✓/⚠/N/A] / [#2 ✓/⚠/N/A] / [#3 ✓/⚠/N/A] / [#4 ✓/⚠/N/A] / [#5 ✓/⚠/N/A] / [#6 ✓/⚠/N/A] / [#7 ✓/⚠/N/A]."
+
+---
+
+## Phase 2.5 — Gate G0: Decision Review (before Phase 3 writes anything)
+
+**Agent:** main session + `cynic-auditor` + `sophist-auditor` (read-only) | **Model:** `proxy/lieutenant`
+
+**Scope:** `tmp/synthesis-<topic-slug>-<date>.md`, `ops/research/search-log-<topic-slug>-<date>.md`, and the `## Active Caps` block in the plan. No `.typ` file is in scope — the paper has not been touched. Run `/review-convergence` on these files (Markdown scope: no `nix build` validation step, per the skill's own rule). Name the checkpoint `review-convergence-<topic-slug>-G0.md`.
+
+**Phase 0 ban, reconciled:** Phase 0 forbids `/review-convergence` on *tracking* documents (tracking table, statuses, subtree nodes — coordination artifacts, not publishable content). G0 reads the `## Active Caps` block as **decision text** because the caps are the enforceable output of the decision; findings are fixed in the plan file, and the pass does not audit the tracking table's formatting or statuses. The ban keeps its full force: no convergence loop runs on a plan's tracking table, at any gate.
+
+**Why here, before Phase 3:** every downstream number is a function of this file. Discounted certainty from Phase 2 sets the environment type (0.45), the Phase 5 triage tier (0.45 — which decides whether Tier-1 sub-research and a full ch30 cascade run at all), the ch30 chapter-integration gates (0.30 / 0.10), the Phase 6 evidence floor (0.40 / 0.60 / 0.70), and the Phase 9 `WEAK-EVIDENCE` flag. A 0.05 certainty error here is a one-line fix. The same error discovered at Phase 11 has already flipped environment types, triage tiers, cascade gates, and certainty bumps across the corpus, and has been propagated into the `#synthesis` box and the framing layers.
+
+**Checks (adversarial, on the decision itself):**
+
+1. **Certainty inflation** — shared-cohort papers counted as independent replications (Instruction B); "several sources converge" where the sources cite each other (Phase 2 step 2a: sources that cite each other count once); tier caps breached (case-report 0.45, animal/in-vitro 0.40, preprint 0.50, unknown 0.40); population-relevance discount omitted.
+2. **Threshold proximity** — any discounted certainty within 0.05 of a gate threshold (0.40, 0.45, 0.60, 0.70) requires a written justification for which side of the threshold it lands on and why. Borderline values must not decide a tier, an environment type, or a cascade gate silently.
+3. **Post-hoc criteria** — inclusion/exclusion criteria written after screening (PRISMA-lite ⚠): confirm the log dates, not the prose.
+4. **Decision-rule order** — first matching row wins (REJECT → DEFER → PARTIAL → PROCEED). For DEFER: confirm the indirect-evidence override was evaluated before deferring (≥2 indirect papers with certainty ≥0.40 → override to PARTIAL/PROCEED, documented).
+5. **Framing balance** — the rival framing from Phase 1 Step 0 that contradicts the consensus is present in the evidence summary, not dropped from it. Null findings are listed.
+6. **Caps completeness** — `## Active Caps` present and complete (PROCEED: "all/allowed/none"); the PARTIAL environment cap, brainstorm-category cap, and bump cap are stated as text, not implied.
+7. **REJECT/DEFER branch** — G0 runs on these decisions too: the rejection rationale and the DEFER threshold evidence are the decision under review.
+
+**Gate:** the decision is not actionable until G0 is clean. Phase 3 does not write from an unreviewed decision; Phase 4 does not brainstorm from it.
+
+**Report:** "Phase 2.5 (G0) complete: N rounds, M findings fixed (certainty inflation: a, threshold justifications: b, criteria auditability: c, caps: d). Decision confirmed: <DECISION>. Ledger updated."
 
 ---
 
@@ -466,18 +738,23 @@ GATE DECISION: if the mechanism has a specifiable causal chain with ≥3 biochem
 
 | Content type | Environment |
 |-------------|-------------|
-| Novel discovery, well-supported | `#achievement[Title][ ... ]` |
-| Hypothesis (certainty ≥ 0.45) | `#hypothesis-box[Title][ ... ]` |
-| Hypothesis (certainty ≥ 0.45, equally-evidenced competing mechanism) | `#open-question[Title][ ... ]` — override per `@rule:competing-mechanism-elevation` (Standing Epistemic Checklist #4: when a competing mechanism is equally well-evidenced — certainty diff ≤ 0.10, comparable methodology — the claim is elevated to `#open-question` rather than `#hypothesis-box`) |
+| Novel discovery, well-supported | `#achievement(title: [Title])[ ... ]` |
+| Hypothesis (certainty ≥ 0.45) | `#hypothesis(title: [Title])[ ... ]` |
+| Hypothesis (certainty ≥ 0.45, equally-evidenced competing mechanism) | `#open-question(title: [Title])[ ... ]` — override per `@rule:competing-mechanism-elevation` (Standing Epistemic Checklist #4: when a competing mechanism is equally well-evidenced — certainty diff ≤ 0.10, comparable methodology — the claim is elevated to `#open-question` rather than `#hypothesis`) |
 | Hypothesis with explicit falsifiability fields | `#fhypothesis(title: [...], falsifiability: "...", justification: "...")[ ... ]` |
-| Speculation (certainty < 0.45) | `#speculation[Title][ ... ]` |
-| Testable prediction | `#prediction[Title][ ... ]` |
-| Clinical finding | `#clinical-finding[Title][ ... ]` |
-| Clinical finding (off-label clinical experience) | `#clinical-finding[Title][ ... ]` — checklist #6: preclinical rationale + accumulated off-label clinical experience (case series, clinician consensus, patient-reported outcomes) qualifies as `#clinical-finding` with certainty ≤ cap, not `#speculation` |
-| Safety/risk | `#practical-warning[Title][ ... ]` or `#warning-box[Title][ ... ]` |
-| Open research question | `#open-question[Title][ ... ]` |
-| Limitation | `#limitation[Title][ ... ]` |
+| Speculation (certainty < 0.45) | `#speculation(title: [Title])[ ... ]` |
+| Testable prediction | `#prediction(title: [Title])[ ... ]` |
+| Clinical finding | `#clinical-finding(title: [Title])[ ... ]` |
+| Clinical finding (off-label clinical experience) | `#clinical-finding(title: [Title])[ ... ]` — checklist #6: preclinical rationale + accumulated off-label clinical experience (case series, clinician consensus, patient-reported outcomes) qualifies as `#clinical-finding` with certainty ≤ cap, not `#speculation` |
+| Safety/risk | `#practical-warning(title: [Title])[ ... ]` or `#warning-env(title: [Title])[ ... ]` |
+| Open research question | `#open-question(title: [Title])[ ... ]` |
+| Limitation | `#limitation(title: [Title])[ ... ]` |
 | Background prose | regular paragraph with `@CitationKey` |
+
+**Environment names and invocation form (verified 2026-12-08, typst 0.14.2, against `src/main/typst/mecfs/shared/environments.typ`):**
+- The file's `#let` exports are the only legal names. Regenerate before writing: `grep -oE '^#let [a-z0-9-]+' src/main/typst/mecfs/shared/environments.typ`.
+- Form is `#name(title: [Title])[ body ]` — **one** content argument, title passed by name. `#name[Title][ body ]` fails: `error: unexpected argument`. `#fhypothesis` also takes named `falsifiability:` and `justification:`.
+- No `-box` aliases and no `-star` variants exist. `hypothesis-box`, `warning-box`, `requirement-box`, `axiom-box`, `assumption-box`, `protocol-box`, `continuation-box`, `keypoint`, `model-unique`, and every `*-star` name fail: `error: unknown variable`. The unnumbered sibling is `<name>-unnumbered` (`warning-env` → `warning-unnumbered`). Names in this file map to exports; if a name here is absent from the export list, the export list wins.
 
 **For every new hypothesis, speculation, prediction, or open-question:**
 - Add entry to `src/main/typst/mecfs/part4-research/hypothesis-registry.typ` (match existing format)
@@ -489,13 +766,13 @@ GATE DECISION: if the mechanism has a specifiable causal chain with ≥3 biochem
 - Limitations for all findings
 - Note replication status (fully / partially / not yet replicated)
 - Never present mechanistic hypothesis as clinical recommendation
-- Treatment content: use `#warning-box` or `#limitation` to flag hypothetical rationale
+- Treatment content: use `#warning-env` or `#limitation` to flag hypothetical rationale
 - Add cross-references (`@sec:related-section`, `@fig:diagram-label`) where relevant (Typst: `@` = citations + cross-references; difference is what the label resolves to)
 - **Contradiction framing:** If Phase 2 identified contradictions, integrate both sides using the framing decided in Phase 2 (open-question, weighted, or user-decided)
-- **Falsifiability:** Every `#hypothesis-box`, `#fhypothesis`, and `#speculation` written in Phase 3 must include a falsifiable prediction, same as Phase 5's inline requirement. If unfalsifiable: retain the environment type and certainty; add explicit note "Critique: structurally unfalsifiable." Only reclassify to `#open-question` if the claim is also poorly evidenced (certainty < 0.30). This rule is consistent with Phase 5a's reclassification constraint.
+- **Falsifiability:** Every `#hypothesis`, `#fhypothesis`, and `#speculation` written in Phase 3 must include a falsifiable prediction, same as Phase 5's inline requirement. If unfalsifiable: retain the environment type and certainty; add explicit note "Critique: structurally unfalsifiable." Only reclassify to `#open-question` if the claim is also poorly evidenced (certainty < 0.30). This rule is consistent with Phase 5a's reclassification constraint.
 - **Clinical labelling:** Every treatment-related environment must state whether the evidence is preclinical, general-population, or ME/CFS-specific. If `#clinical-finding` is used, state the evidence type: case report, observational study, RCT, meta-analysis, or expert opinion.
 - **Severity applicability (UNIVERSAL — not just Part 3):** ALL clinical findings, biomarkers, treatment claims, and symptom-related environments must state severity applicability (mild / moderate / severe / very severe). If evidence doesn't specify: `(Severity applicability: unknown — study population not stratified by severity.)` This applies across ALL chapters, not just treatment chapters. A biomarker finding in ch20 that doesn't specify whether it applies to severe patients is incomplete.
-- **Non-specialist consequence (MANDATORY):** Every `#hypothesis-box`, `#fhypothesis`, `#speculation`, `#synthesis`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, and `#limitation` must end with a plain-language consequence sentence explaining why the finding matters. Format: `*Consequence:* [one sentence — what does this change for understanding, treatment, diagnosis, or research direction? Answer in terms an educated non-specialist can grasp. Never overstate. Never fabricate. If the finding has zero current practical consequence, state that honestly.]` Scientific precision is preserved — this is translation, not simplification. The mechanism description and certainty remain untouched. The consequence field translates significance, not the mechanism itself.
+- **Non-specialist consequence (MANDATORY):** Every `#hypothesis`, `#fhypothesis`, `#speculation`, `#synthesis`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, and `#limitation` must end with a plain-language consequence sentence explaining why the finding matters. Format: `*Consequence:* [one sentence — what does this change for understanding, treatment, diagnosis, or research direction? Answer in terms an educated non-specialist can grasp. Never overstate. Never fabricate. If the finding has zero current practical consequence, state that honestly.]` Scientific precision is preserved — this is translation, not simplification. The mechanism description and certainty remain untouched. The consequence field translates significance, not the mechanism itself.
 
 **Additional rules for Part 3 (ch14a–ch19):**
 - State expected time-to-response if known
@@ -555,7 +832,7 @@ This check is also run after Phase 5 (see Phase 5b below — the intermediate bu
 
 **Scope:** All `.typ` files modified/created in Phase 3.
 
-1. Read every new `#hypothesis-box`, `#fhypothesis`, `#speculation`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, and `#limitation` environment.
+1. Read every new `#hypothesis`, `#fhypothesis`, `#speculation`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, and `#limitation` environment.
 2. For each: verify a `*Consequence:* [sentence]` field is present inside the environment body.
 3. If missing or consisting only of technical restatement with no accessible translation:
    - Write a one-sentence consequence that answers: what changes for understanding, treatment, diagnosis, or research direction because of this finding?
@@ -573,6 +850,42 @@ This check is also run after Phase 5 (see Phase 5b below — the intermediate bu
 **Gate:** Every new environment from Phase 3 must have a consequence field before Phase 4 begins.
 
 **Report:** "Phase 3.5 complete: N environments verified, M missing consequence fields added, K existing fields accepted as-is."
+
+---
+
+## Phase 3c — Gate G1: Evidence→Content Layer Review
+
+**Agent:** main session + `/review-typst` + `/review-adversarial` (cynic, sophist, strawman — read-only) | **Model:** `proxy/lieutenant` (mechanical sub-steps: `proxy/warrant-officer`)
+
+**Runs:** after Phase 3a (build PASS), Phase 3b (safety gate), Phase 3.5 (consequence fields) — **before Phase 4 brainstorms on top of this content.** Full and Lightweight tiers both run G1.
+
+**Scope:** every `.typ` file created/modified in Phase 3, plus the `hypothesis-registry.typ` rows added in Phase 3. Use the explicit Phase 3 report file list (Invariants — tree-mode discipline: `git diff` in MIXED/CONCURRENT mode sweeps other cycles' files). Name the checkpoint `review-convergence-<topic-slug>-G1.md`.
+
+**Why here:** Phase 3 is the most-consumed layer of the pipeline. Phase 4 brainstorms from its claims; Phase 5 integrates Tier-1 ideas on top of them; 5c/5d derive cascade branches, sec-12 `*Appears in:*` lines, sec-09 convergence patterns, and sec-13 matrix rows from its mechanisms and category assignment; Phase 6 edits the committed corpus against them; 7, 10, 10a, 10b inherit them. It is also the freshest context in the cycle — the pass whose quality sets the floor for every later
+elimination runs here, where full-file reading is still affordable.
+
+**What G1 certifies, and what it explicitly does not.** G1 is a **premise gate**. It certifies that
+each Phase 3 claim is earned by its cited evidence, correctly typed for its certainty, honest about
+gap/coverage/falsifiability/consequence, and wired with resolving labels. It does **not** certify the
+final wording of those environments: Phases 5, 6, 7, 10, and 10a all write into Phase 3 files (cite
+insertions, caveats, certainty values, terminology harmonization, condensing). Expect re-opens of
+Phase 3 regions; handle them by the **Re-open rule** — diff + seam review plus the scripted premise
+battery, adversarial depth only if claim content changed. G1's value is that a refuted claim is
+removed before Phases 5/5c/5d/6/7/10a/10b derive artifacts from it, not that Phase 3 prose is final.
+
+**Passes, in order:**
+
+1. **Mechanical, no judgment (fix before reviewing):** `nix build` clean (Phase 3a); `java ops/scripts/honesty_lint.java <phase-3-files>`; the `typst-xref-checker` pass on new labels and `@sec:`/`@fig:` references; `typst-formatting-fixer` (US spelling, formatting). `typst-xref-checker` and `typst-formatting-fixer` are **harness-registered** (no repo file) — verify they resolve in the `subagent` tool's list before delegating, per Agent Output Validation, and invoke them at the rank. Documented cost of skipping this step: `ops/plans/global-perspectives-mecfs-integration-plan.md` spent a full Phase 11c round (R3, 17 fixes) on 16 UK→US spellings plus one escape.
+2. **Citation battery — Phase 3 content (moved here from Phase 5a):** Stage 1 (deterministic, no LLM): resolve each new `@CitationKey`'s DOI/PMID via Crossref → PubMed → ClinicalTrials.gov; `FABRICATED` → BLOCK and mark [refuted]; `unresolvable` → retry, then hand-check; `unparseable` → manual verification, never auto-pass. Stage 2: `java ops/scripts/fragment_drift.java ops/research/fragments-<slug>-<date>.md`, then the four axes (direction / cohort / endpoint / arm) on every figure-bearing claim. Any axis mismatch → fix the claim now, before Phase 4 builds ideas on it. Phase 5a keeps the battery for Phase 5 content.
+3. **`/review-typst`** on the Phase 3 files → 2 consecutive zero-finding rounds.
+4. **Adversarial, scoped:** cynic (cherry-picking, overconfidence, advocacy-as-science), sophist (correlation-as-causation, non sequiturs, unfalsifiability), strawman (strawmanned competing mechanisms, missing steelman). Checklist coverage on this layer: #1 evidence-to-claim, #2 association vs causation, #3 translation gap, #4 competing explanations, #7 biomarker inference; Instruction A (severity coverage), Instruction C (compartment gap), Instruction D (diagnostic-era anchoring), Instruction E (GET/BPS hygiene), Instruction F (consequence honesty floor).
+5. **Falsifiability confirmation** — every new `#hypothesis`/`#fhypothesis`/`#speculation` carries a testable prediction or the explicit "Critique: structurally unfalsifiable" note (Phase 3 rule). Phase 5a audits Phase 5 content; Phase 3 content is audited here.
+
+**Gate:** Phase 4 does not launch until G1 is clean. Brainstorming over an unverified Phase 3 claim manufactures Tier-1 ideas, sub-research runs, cascade branches, and drug→node inferences from it. That is the amplification this gate exists to stop.
+
+**Gate C carry-forward:** a G1 finding naming a missing mechanism/body of evidence follows the Phase 11 Gate C protocol (address inline / queue `/integrate-topic` / ignore) and is recorded in `ops/queued-topics.md`.
+
+**Report:** "Phase 3c (G1) complete: N rounds, M findings fixed (mechanical: a, citation battery: b refuted of c checked, typst: d, adversarial: e, falsifiability: f). Files certified: <list>. Ledger updated."
 
 ---
 
@@ -730,7 +1043,7 @@ Per idea, map reassessed certainty → environment:
 
 | Certainty | Evidence type | Environment | Certainty in body |
 |-----------|---------------|-------------|-------------------|
-| ≥ 0.45 | Direct ME/CFS data | `#hypothesis-box` (or `#fhypothesis` if falsifiability fields are used) | `(Certainty: 0.XX)` |
+| ≥ 0.45 | Direct ME/CFS data | `#hypothesis` (or `#fhypothesis` if falsifiability fields are used) | `(Certainty: 0.XX)` |
 | 0.20–0.44 | Indirect / cross-disease / mechanistic inference | `#speculation` | `(Certainty: 0.XX)` |
 | < 0.20 | Highly speculative, analogy only | `#speculation` | `(Certainty: 0.XX)` |
 | No mechanistic anchor | Pure research question, tool proposal | `#open-question` | no certainty needed |
@@ -1100,7 +1413,7 @@ Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and d
 
 ## Phase 5b — Intermediate Build Check
 
-**Note:** Phase 5b (build check, `b` = build) runs after Phase 5d (pathway-to-drug + ch30 cascade integration, `d` = drug/ch30) and Phase 5c (differential analysis, `c` = clinical), before Phase 5a (falsifiability, `a` = audit) and Phase 5z (glossary review, `z` = glossary). The lettering reflects content type, not execution order. Execution sequence: 5 → 5d → 5c → 5b → 5a → 5z. Phase 5d is the ch30 integration phase — it includes cascade section creation, sec-12 entry updates, sec-09 convergence checks, and sec-13 matrix updates. Phase 5d runs before 5c so that cascade-to-drug mappings are complete when 5c writes per-medication differential entries; if a topic triggers both, 5d's cascade nodes are available for 5c to cross-reference. Phase 5z (glossary review) runs after 5a when all chapter content is finalized. When new ch30 sec-12 entries are created by 5d, Phase 5z MUST also verify the glossary has corresponding entries (or add them).
+**Note:** Phase 5b (build check, `b` = build) runs after Phase 5d (pathway-to-drug + ch30 cascade integration, `d` = drug/ch30) and Phase 5c (differential analysis, `c` = clinical), before Phase 5a (falsifiability, `a` = audit) and Phase 5z (glossary review, `z` = glossary). The lettering reflects content type, not execution order. Execution sequence: 5 → 5d → 5c → 5b → **G2 (Phase 5g)** → 5a → 5z. Phase 5d is the ch30 integration phase — it includes cascade section creation, sec-12 entry updates, sec-09 convergence checks, and sec-13 matrix updates. Phase 5d runs before 5c so that cascade-to-drug mappings are complete when 5c writes per-medication differential entries; if a topic triggers both, 5d's cascade nodes are available for 5c to cross-reference. Phase 5z (glossary review) runs after 5a when all chapter content is finalized. When new ch30 sec-12 entries are created by 5d, Phase 5z MUST also verify the glossary has corresponding entries (or add them).
 
 **Agent:** main session | **Model:** current
 
@@ -1108,11 +1421,11 @@ Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and d
 2. **Mechanical structural gate (run BEFORE the build — grep, not judgment).** These checks mechanically enforce requirements the prose rules already impose (Phase 3 integration rules, Invariants). Count added gated environments vs added mandatory fields in this cycle's diff:
    ```bash
    # a) Non-specialist consequence (Invariant): every gated environment carries *Consequence:*
-   envs=$(git diff HEAD -- '*.typ' | grep -cE '^\+.*#(hypothesis-box|fhypothesis|speculation|prediction|clinical-finding|synthesis|achievement|open-question|limitation)\[' || true)
+   envs=$(git diff HEAD -- '*.typ' | grep -cE '^\+.*#(hypothesis|fhypothesis|speculation|prediction|clinical-finding|synthesis|achievement|open-question|limitation)\(' || true)
    cons=$(git diff HEAD -- '*.typ' | grep -cE '^\+.*\*Consequence:\*' || true)
    # b) Falsifiability (Phase 3 rule): every new hypothesis/speculation carries a
    #    *Falsifiable prediction* OR the explicit *Critique: structurally unfalsifiable* note
-   hyps=$(git diff HEAD -- '*.typ' | grep -cE '^\+.*#(hypothesis-box|fhypothesis|speculation)\[' || true)
+   hyps=$(git diff HEAD -- '*.typ' | grep -cE '^\+.*#(hypothesis|fhypothesis|speculation)\(' || true)
    fals=$(git diff HEAD -- '*.typ' | grep -cE '^\+.*(\*Falsifiable prediction|Critique: structurally unfalsifiable)' || true)
    ```
    This is a **tripwire, not the authoritative audit** (multi-line environments make the counts approximate — a FAIL means "inspect by hand", a PASS does not certify). The semantic audits remain in Phases 3.5, 5a, and 11. Any FAIL → fix or explain in the report before building. **MIXED/CONCURRENT mode:** run the same greps against the explicit per-phase file list from the plan, not `git diff` — the diff would count other cycles' environments (Invariants: tree-mode discipline).
@@ -1121,8 +1434,41 @@ Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and d
    nix build > tmp/build-5b.log 2>&1 || grep -E "error" tmp/build-5b.log | head -40
    ```
    Common Phase 5 errors: new `@CitationKey` references not matching bib, `<` in prose, new `#include` directives to files not yet staged, new ch30 `#include` directives in parent sec-*.typ files referencing unstaged subsec-* files, incorrect Typst syntax in cascade entry files (missing `#import`, broken `@sec:` labels)
-4. Fix ALL errors before proceeding to Phase 5z (glossary review)
+4. Fix ALL errors before proceeding to Phase 5g (gate G2) and Phase 5z (glossary review)
 5. Report: "Phase 5b build: PASS / FAIL (N errors fixed). Structural gate: [PASS / FAIL — inspected]. Intermediate build checks at Phase 3a: [PASS/FAIL], Phase 5b: [PASS/FAIL]."
+
+---
+
+## Phase 5g — Gate G2: Cascade / ch30 Layer Review
+
+**Agent:** main session + `/review-typst` + `/review-convergence` + clinician/sophist personas (read-only) | **Model:** `proxy/lieutenant`
+
+**Runs:** after the Phase 5b build check, before Phase 5a. Full tier; Lightweight skips it (no 5c/5d output on the Lightweight path — record the condition, do not self-waive).
+
+**Scope:** every file created/modified in Phases 5, 5c, 5d — new cascade `subsec-*`/`subsubsec-*` files under `part3-treatment/ch25-mechanistic-cascade-tracing/` (this skill's "ch30"), the parent `sec-*.typ` `#include` lists, `sec-12-*` medication entries, `sec-09-cross-hypothesis-convergence-patterns/` updates, the `sec-13-pharmacodiagnostic-matrix/` table, and `part3-treatment/ch24-medication-response-reference/` differential entries. Name the checkpoint `review-convergence-<topic-slug>-G2.md`.
+
+**Why here:** cascade content is pure derivation — drug→node inference certainties, off-target analyses, discriminating probes, pruning arithmetic — built from Phase 3 mechanisms and Phase 5 reassessed certainties. Nothing downstream re-derives it: Phase 6 cites it, Phase 7 inherits its certainties, 10a condenses it, 10b propagates it. The sec-13 matrix is format-fragile (`#table(columns: N, ...)`, minimal-diff rule). Phase 5d's own quality gates are a self-check; this is the independent pass over the same material, at the point where a fix is still one file.
+
+**Gate type: premise.** Cascade chain validity, per-inference certainty discipline, off-target
+analysis, pruning arithmetic, and label/include integrity are properties later phases do not
+invalidate. Text is not certified here: cascade files are touched by 10a (condensing) and sec-12/13 by
+10b (treatment-strategy propagation), so those regions re-open by design — handle them by the Re-open
+rule.
+
+**Checks:**
+
+1. **Cascade chain validity** — ≥4 biochemical steps per branch; every step carries `Intercept` / `If works` / `If does NOT work`; inference certainties are per-inference with written justification, never inherited from the parent hypothesis; off-target analysis present for every intercepting drug and the inference stated as surviving or not surviving under off-target explanation; pruning arithmetic recomputed (cumulative cert = cascade × drug cert × specificity factor), gray-zone (0.04–0.06) decisions documented; "no clean discriminator exists" statements carry a rationale.
+2. **5c ↔ 5d conflict check** (joint-trigger rule) — do 5c's drug-level differential predictions contradict 5d's cascade-level predictions for the same drug? Consistency note in both outputs.
+3. **sec-12 / sec-13 integrity** — every `@sec:` label verified by grep, never guessed; matrix column count matches the added header separator cell and every extended data row; existing rows not re-indented or reformatted; new sec-12 entries complete (`+`, `−`, `SE`, `W`, `Severity`).
+4. **Include integrity** — new `subsec-*` present in the parent `sec-*.typ` `#include` list in the correct position; new sec-* parents wired into `ch30-mechanistic-cascade-tracing.typ`.
+5. **Cross-reference to the Phase 3 `@sec:` label** present in every cascade file.
+6. **Mechanical classes** (same list as G1 step 1: spelling, formatting, label/xref resolution, honesty lint) run on the Phase 5/5c/5d file list.
+7. **Adversarial, scoped** — clinician-auditor (is the cascade usable at the bedside, or is it a mechanism diagram with no decision attached?) and sophist-auditor (does the "if works / if fails" inference follow from the node it names?).
+8. `/review-typst` → 2 consecutive zero-finding rounds.
+
+**Gate:** Phase 6 does not sweep the corpus with cascade-derived citations, and 10a does not condense cascades into a `#synthesis`, until G2 is clean. Phase 6's Evidence Quality Floor and certainty bumps inherit cascade certainties verbatim — an unverified cascade certainty propagates into registry bumps.
+
+**Report:** "Phase 5g (G2) complete: N rounds, M findings fixed (cascade logic: a, 5c↔5d conflicts: b, sec-12/13 integrity: c, include integrity: d, typst: e, adversarial: f). Files certified: <list>. Ledger updated."
 
 ---
 
@@ -1130,10 +1476,10 @@ Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and d
 
 **Agent:** `falsifiability-auditor` | **Model:** `proxy/lieutenant` (see Model Policy) | **Execution:** foreground (report → main session fixes)
 
-**Run after all Phase 5 integration is complete.** This is a verification sweep — most falsifiability work should have been done inline during Phases 3 and 5. Scope: all `.typ` files modified/created in Phases 3 and 5 (Phase 3 hypotheses also need independent verification — the inline check in Phase 3 is a self-check with no agent-based verification).
+**Run after gate G2 (Phase 5g), before Phase 5z.** This is a verification sweep — most falsifiability work should have been done inline during Phases 3 and 5. Scope: `.typ` files modified/created in Phases 3 and 5. **Dedup with G1:** Phase 3 content already carries gate G1 (Phase 3c: citation battery Stage 1 + Stage 2, typst pass, adversarial pass, falsifiability confirmation). Do not re-run Stage 1/Stage 2 on files G1 sealed — run the battery on Phase 5/5c/5d content, and spot-check 3 keys at random across the union. Any Phase 3 defect found here is recorded in the Convergence Ledger as a **gate omission** (G1's battery did not run, or ran shallow) — not absorbed silently into this phase's counts.
 
 1. Invoke `falsifiability-auditor` at `proxy/lieutenant` (harness-registered — see Agent Registry) on the changed files (CLEAN mode: `git diff --name-only HEAD | grep '\.typ$'` + `git ls-files --others --exclude-standard | grep '\.typ$'`; MIXED mode: use the explicit file list from plan reports — `git diff` would include unrelated files). Scope the auditor to the new section(s) of this cycle, not the whole changed file if the file is shared/pre-existing.
-2. **Gate:** Every `#hypothesis-box()`, `#fhypothesis()`, `#speculation()`, and `#prediction()` that was newly integrated must have at least one falsifiable prediction.
+2. **Gate:** Every `#hypothesis()`, `#fhypothesis()`, `#speculation()`, and `#prediction()` that was newly integrated must have at least one falsifiable prediction.
 3. Fix any that slipped through inline checking:
    - Criterion: "weakly" or missing falsifiability → add a specific, testable prediction (what observation would refute the hypothesis)
     - If a hypothesis is structurally unfalsifiable (accommodates any outcome) → add explicit note: "Critique: structurally unfalsifiable." Retain current environment type and certainty — unfalsifiability is a *methodological* property, not an *evidential* one. A well-evidenced but vague claim stays at its evidence-based certainty with the unfalsifiability flag. Only reclassify to `#open-question` if the claim is also poorly evidenced (certainty < 0.30, same as the Phase 3 falsifiability rule above).
@@ -1417,7 +1763,7 @@ Review the reinforcement builder's proposals. For each approved adjustment:
 - **Update hypothesis registry:** Directly edit `src/main/typst/mecfs/part4-research/hypothesis-registry.typ` to change the certainty value, type, and label reference in the relevant entry row. Match existing format exactly.
 - **Update chapter text:** Write the new certainty value into the claim's text with self-documenting provenance (e.g., `*Certainty: 0.50.* (0.45→0.50: reinforced by convergence with [hypothesis Y])`), same format as Phase 6 adjustments. This applies to ALL adjustments, not just threshold-crossing ones.
 - **Cross-phase bump cap check:** Before approving any bump, verify whether the same hypothesis already received a Phase 6 bump in this cycle. If it did, reject the Phase 7 bump (per-cycle cap: max one bump across Phases 6 and 7 combined).
-- If a bump crosses an environment threshold (speculation 0.45 → hypothesis), also reclassify the environment in the chapter text (e.g., `#speculation` → `#hypothesis-box`) and update the registry type column
+- If a bump crosses an environment threshold (speculation 0.45 → hypothesis), also reclassify the environment in the chapter text (e.g., `#speculation` → `#hypothesis`) and update the registry type column
 
 **Gate:** All proposed certainty adjustments — both bumps and reductions — must be explicitly approved by the main session before application. Do not silently bump or lower.
 
@@ -1507,10 +1853,43 @@ nix build > tmp/build-8.log 2>&1 || grep -E "error" tmp/build-8.log | head -40
 
 **Note on net certainty direction:** Negative net certainty change is a *successful correction*, not a failure. Report direction without valence judgment: "Net certainty change: −0.15 (corrections predominated)." Positive direction is not inherently better than negative.
 
-**Actionability:** If `BLOAT`, `WEAK-EVIDENCE`, or `CLINICAL-RISK` flags fire, address before Phase 10 (coherence) and Phase 11 (review convergence). BLOAT → condense verbose sections. WEAK-EVIDENCE → ensure all weak claims carry appropriate caveats. CLINICAL-RISK → verify adverse effect search was done; add missing safety caveats; ensure severity applicability is stated.
+**Actionability:** If `BLOAT`, `WEAK-EVIDENCE`, or `CLINICAL-RISK` flags fire, address them in **gate G3 (Phase 9b, below)** — before Phase 10 (coherence) and Phase 11 (review convergence). BLOAT → condense verbose sections. WEAK-EVIDENCE → ensure all weak claims carry appropriate caveats. CLINICAL-RISK → verify adverse effect search was done; add missing safety caveats; ensure severity applicability is stated. Phase 9 computes; G3 fixes under independent review.
 
 **Output:** Append quality summary to `tmp/synthesis-<topic-slug>-<date>.md`
 **Report:** "Phase 9 complete: [metrics summary]. Honesty lint: [N findings, M fixed, K stamped, J justified]. Quality flags: [flags or NONE]."
+
+---
+
+## Phase 9b — Gate G3: Adaptation & Certainty Review
+
+**Agent:** main session + `/review-convergence` + `/review-adversarial` (cynic, reductionist, devil-advocate — read-only) | **Model:** `proxy/lieutenant`
+
+**Runs:** immediately after the Phase 9 metrics and flags, **before Phase 10 (coherence) and before 10a/10b write new content from these adaptations.** Full tier; Lightweight folds it into its single review pass. Skip condition: Phase 6 and Phase 7 made zero edits (zero adapted overlaps, zero adjustments) — record the condition with the Phase 6/7 report lines.
+
+**Scope:** the Phase 6/7 diff — every pre-existing chapter file Phase 6 touched, `src/main/typst/mecfs/part4-research/hypothesis-registry.typ`, the plan's `## Certainty Bump Log`, and every environment Phase 6/7 reclassified. The scope is small by construction: Phase 6 is budgeted at 30 examined matches and Phase 7 caps at 200 pairs with ≤1 bump per hypothesis. Name the checkpoint `review-convergence-<topic-slug>-G3.md`.
+
+**Why here — the irreversible layer.** Phase 6 edits and deletes claims in the **committed corpus** ("Remove or rewrite the claim … Leave a one-line note: '[Claim] removed — refuted by [source, n=X, journal]'"). Phase 7 moves registry certainties, creates `contingent on H_a cert ≥ 0.50` dependencies, and reclassifies environments when a bump crosses 0.45. Phase 10 then reads certainties for consistency, 10a condenses them into a `#synthesis`, and 10b propagates that synthesis into the abstract and the ch16 root-cause sections. An unanchored deletion or an unjustified bump found at Phase 11 has already become framing text in the most-read part of the paper. No other position audits this class cheaply.
+
+**Gate type: premise (legality and anchoring), not prose.** G3 certifies that each adaptation is
+permitted by the evidence-quality floor and the bump/reduction guards, that deletions are anchored to
+their dependent sites, and that certainty changes are synchronized across chapter text, registry, and
+tree. It does not certify the wording of the edited chapters: Phase 10 harmonizes terminology across
+these same files and 10a/10b write new text from them, so wording re-opens downstream and is audited
+at Phase 10, G4, and Phase 11.
+
+**Checks:**
+
+1. **Deletion integrity (the defect class this gate exists for).** For every Phase 6 removal, grep the deleted claim's labels, title terms, and mechanism terms across the tree; list every site that referenced it (chapter prose, cascade file, sec-12 `*Appears in:*`, sec-09 convergence pattern, sec-13 matrix cell, registry row, subtree node) and confirm each was updated or explicitly flagged. Phase 6's own escalation rule requires this; G3 verifies it.
+2. **Visibility symmetry.** For every supporting citation added to chapter text, a contradicting citation at the same certainty tier is in chapter text too — not relegated to a transient report. Safety/inefficacy caveats below the 0.40 quality floor are present (safety override).
+3. **Bump/reduction legality.** Per-cycle cap: ≤1 bump per hypothesis across Phases 6+7 (check the bump log, not the report prose). Diminishing returns: 3+ prior bumps ⇒ ≥0.70 incoming certainty. Instruction I mirror guard on reductions: N ≥ 3 prior reductions ⇒ ≥0.70 incoming, floor 0.05. Every adjustment self-documented in claim text with provenance. `G-UNSUSTAINED-CERTAINTY` adjudicated, not recorded.
+4. **Reduction guard re-run.** Reductions applied before bump evaluation; every `contingent on H_a ≥ 0.50` annotation consistent with H_a's post-cycle certainty; invalidated contingent bumps removed.
+5. **Reclassification completeness.** A bump crossing 0.45 updated the environment in chapter text **and** the registry type column **and** the subtree `Env` column **and** the plan tracking row. Four-way sync, checked by grep on the label.
+6. **Adversarial depth on the adaptation set.** cynic: does the cited paper support the bump, or does the narrative want it? reductionist: is a reinforcement chain mutual support or mutual speculation (the "both < 0.30 → no bump" rule)? devil-advocate: attack the strongest post-cycle claim — the one whose certainty just rose.
+7. **Adjudicate Phase 9 findings and flags here** — the honesty-lint findings, plus the fixes Phase 9's Actionability row calls for. This is the fix step Phase 9 computes but does not perform.
+
+**Gate:** Phase 10 does not run until G3 is clean. Coherence auditing over certainties this gate has not validated produces coherence findings *about numbers that are themselves wrong*, and 10a/10b then propagate them into the framing layers.
+
+**Report:** "Phase 9b (G3) complete: N rounds, M findings fixed (deletion dependents: a, bump/reduction legality: b, reclassification sync: c, contingencies: d, visibility symmetry: e, flags adjudicated: f). Files certified: <list>. Ledger updated."
 
 ---
 
@@ -1519,6 +1898,8 @@ nix build > tmp/build-8.log 2>&1 || grep -E "error" tmp/build-8.log | head -40
 **Agent:** main session | **Model:** `proxy/lieutenant` (see Model Policy rule 1) — inline execution, no agent delegation, **two-pass architecture** (below). See Agent Registry for the rationale on why no `cross-section-coherence-auditor` agent exists. If the session model is below lieutenant → STOP and ask the user (same options as the Phase 5d Model note).
 
 **Purpose:** Phases 5 and 6 modify content across multiple chapters. This phase verifies the cross-chapter narrative is still coherent after scattered modifications.
+
+**Scope boundary with the gates:** G3 (Phase 9b) has validated the Phase 6/7 adaptations this phase reads, so coherence findings here are about *relationships*, not about certainties that are themselves unverified. This phase runs **before** 10a/10b — the last two content writers of the cycle. The `#synthesis` box and every framing layer they touch are audited at **G4 (Phase 10c)**, not here; do not treat their absence from this audit as coverage.
 
 **Input:** All `.typ` files modified in Phases 3, 5, 6, and 7 (Phase 7 may reclassify environments and update certainty values in chapter text), **plus their cross-reference targets** (chapters that reference the modified content).
 
@@ -1599,7 +1980,7 @@ Index budget: extraction lines only. If the index exceeds ~1500 lines → split 
    - Never place in the hypothesis registry or appendix — synthesis belongs in the narrative body
 
 5. **Environment constraints:**
-    - Must use `#synthesis` (not `#hypothesis-box`, `#speculation`, or `#achievement` — synthesis aggregates evidence, it doesn't present a new claim)
+    - Must use `#synthesis` (not `#hypothesis`, `#speculation`, or `#achievement` — synthesis aggregates evidence, it doesn't present a new claim)
     - Must cross-reference at least two integrated environments via `@spec:`, `@hyp:`, `@oq:`, or `@lim:` labels
     - Must state the most important open question(s) — synthesis is not triumphalism
     - Must distinguish what the evidence supports from what remains speculative
@@ -1717,6 +2098,36 @@ Same scope-boundary rule as retroactive Phase 10a: edits another cycle's committ
 
 ---
 
+## Phase 10c — Gate G4: Synthesis & Framing Review
+
+**Agent:** main session + `/review-typst` + `/review-convergence` + `cynic-auditor` (read-only) | **Model:** `proxy/lieutenant`
+
+**Runs:** after Phase 10b — including the "no framing propagation needed" outcome (the decision is audited, not skipped). Skip condition: Phase 10a wrote no `#synthesis` (single standalone environment) — quote the Phase 10a trigger condition.
+
+**Scope (small, high exposure):** the new `#synthesis` environment, plus every framing-layer file Phase 10b touched — `src/main/typst/mecfs/shared/abstract.typ`, `src/main/typst/mecfs/part2-pathophysiology/ch19-causal-hierarchy/` (intro prose + the trigger-capable root-cause sections; this skill's "ch16"), `src/main/typst/mecfs/shared/reading-guide.typ`, and `src/main/typst/mecfs/part2-pathophysiology/ch15-integrative-models/` ("ch13"). Resolve each path with `ls` before collecting the region set — Phase 10b's table names chapters by the pre-2026 numbering. Name the checkpoint `review-convergence-<topic-slug>-G4.md`. Rollback target: `wip/<topic-slug>-pre10a`.
+
+**Why here:** this is the last content the cycle writes, and it is the most-visible content in the document. Phase 10's coherence audit runs before 10a/10b exist as writers, so today the abstract and ch16 intro are audited only inside Phase 11 — in the most exhausted context of the cycle, at the tail of a 20-file review set. The gate is ~6 files and a handful of sentences: the best benefit/cost ratio available in the pipeline.
+
+**Gate type: text — the only prose gate before Phase 11.** G4 runs at the stabilization point: 10a and
+10b are the last writers of the synthesis box and the framing layers, so nothing in G4's scope is
+rewritten by a later phase in the same cycle. Its seal does not re-open. It inherits the premise seals
+(G1/G2/G3) and audits what they cannot see: what the assembled claim says in the paper's most-read
+text.
+
+**Checks:**
+
+1. **Propagation discipline** — framing text introduces no claim, citation, or certainty beyond what the synthesis establishes; the synthesis's caveats and limitations travel with the propagation; concision limits respected (one sentence in abstract, one paragraph in ch16 intro, 2–4 sentences in a root-cause section); PARTIAL-decision integrations get lighter propagation (abstract may skip).
+2. `@syn:` cross-reference present and resolving in every propagated layer.
+3. **Synthesis integrity** — `#synthesis` used (not `#hypothesis`/`#speculation`/`#achievement`); ≥2 integrated environments cross-referenced via `@spec:`/`@hyp:`/`@oq:`/`@lim:`; the most important open questions stated; supports-vs-speculative distinction present; `*Consequence:*` field present and honest (Instruction F phrase bans); no new citations; placement rules respected (never in registry/appendix).
+4. **Cynic pass on the framing sentences** — does the abstract say more than the evidence behind it supports? Register and tone per Instruction G: the paper's patient-commissioned identity is not a strike; the claim must stand on its own terms.
+5. `nix build` PASS after any fix (Phase 10b step 6 already builds — rebuild after every G4 fix).
+
+**Gate:** Phase 11 does not run until G4 is clean. 11b's whole-scope adversarial pass should inherit framing text that has already been attacked at its own layer.
+
+**Report:** "Phase 10c (G4) complete: N rounds, M findings fixed (propagation scope: a, synthesis constraints: b, overclaim: c, label: d). Files certified: <list>. Build: PASS. Ledger updated."
+
+---
+
 ## Phase 11 — Review to Convergence
 
 **Scope tier (choose based on integration size):**
@@ -1727,6 +2138,8 @@ Same scope-boundary rule as retroactive Phase 10a: edits another cycle's committ
 | **Full** | Multi-chapter integration OR PROCEED with **>3** new environments OR any treatment/clinical content | Run the full convergence loop below (11a/11b/11c skills to 2 consecutive zero-finding rounds). |
 
 **Lightweight-tier bar (raised):** Previously the lightweight tier allowed ≤10 new environments. That let multi-environment, multi-claim integrations escape the full adversarial loop. The bar is now **≤3 environments AND a single chapter AND no treatment/clinical content**. Anything integrating 4+ environments, spanning chapters, or touching treatment/clinical content forces the Full tier. When PARTIAL decision interacts with a multi-environment integration, default to Full — the weak-evidence cap itself argues for heavier review, not lighter.
+
+**Gate mapping:** Lightweight tier = **G1** (Phase 3c) + **G4** (Phase 10c, when 10a wrote a synthesis), then the focused passes below as the seal. G1 is not optional on this tier: a 3-environment integration is small, but Phase 5, 6, and 10a consume its claims exactly as they consume a Full-tier integration's.
 
 State which tier you chose and why in the Phase 11 report. The lightweight tier still requires zero CRITICAL and zero HIGH before proceeding.
 
@@ -1743,13 +2156,19 @@ Refresh this list between passes 11a, 11b, 11c.
 
 Pass combined list (space-separated paths) to each review skill.
 
-| Pass | Skill | Convergence criterion |
-|------|-------|-----------------------|
-| 11a | `/review-convergence <changed-files>` | 2 consecutive zero-finding rounds |
-| 11b | `/review-adversarial <changed-files>` | all 6 personas; 2 consecutive passes with zero HIGH or CRITICAL severity findings (LOW/MEDIUM findings documented but do not block convergence) |
-| 11c | `/review-typst <changed-files>` | 2 consecutive zero-finding rounds |
+| Pass | Skill | Convergence criterion | Gate interaction |
+|------|-------|-----------------------|------------------|
+| 11a | `/review-convergence <changed-files>` | 2 consecutive zero-finding rounds | Round 1 seeded from the Convergence Ledger (below) |
+| 11b | `/review-adversarial <changed-files>` | all 6 personas; 2 consecutive passes with zero HIGH or CRITICAL severity findings (LOW/MEDIUM findings documented but do not block convergence) | Whole-scope, unchanged: the assembled argument is what no layer gate sees |
+| 11c | `/review-typst <changed-files>` | 2 consecutive zero-finding rounds | Mechanical classes cleared at G1/G2 → thin seam pass, expect 1–2 rounds |
 
-**Rank enforcement (11a–11c):** none of the three review skills set a model themselves — their spawned reviewers run on harness defaults unless the invocation carries the rank. Every 11a/11b/11c invocation therefore **passes model `proxy/lieutenant` explicitly** to the spawned agents (Agent Output Validation: rank + gate telemetry). Escalation per Model Policy rule 2 only, with the gate counts recorded.
+**Seed 11a round 1 from the Convergence Ledger.** Read `## Convergence Ledger` in the plan. Regions sealed by a gate (2 clean rounds) whose content has not changed since get a **seam pass**, not a content re-audit: check their cross-references, their certainty against content written later in the cycle, and their terminology against the Phase 10 harmonization — the Phase 10 check list applied at the edges. Regions with no clean history get a full pass. **Guard — this narrows scope, not depth.** `review-convergence` warns that a shallow round-1 broad pass eliminates under-reviewed regions; the seam pass is therefore mandatory and specific, never a skim. Any seam finding re-opens the region with clean history reset (its own re-add rule) and expects a full pass next round. Regions re-opened by a later phase are reviewed per the **Re-open rule** — introduced diff + seam properties + the scripted premise battery, adversarial depth only where claim content changed; the ledger's `Re-opened by (phase)` column is what tells 11a which regions to scope, and Phase 11 is where a region that re-opened three times gets reported as churn, not quietly re-sealed.
+
+**Mechanical findings at 11c are a gate omission, not a late round.** If 11c returns spelling, formatting, label/xref, glossary-key, or honesty-lint findings, record them in the ledger as G1/G2 mechanical sub-steps that did not run, then fix them. Recording is the point: a late round that silently absorbs a skipped gate hides the gap and re-opens the same regions next cycle.
+
+**Rank enforcement (11a–11c):** none of the three review skills sets a model themselves — their spawned reviewers run on harness defaults unless the invocation carries the rank. Every 11a/11b/11c invocation therefore **passes model `proxy/lieutenant` explicitly** to the spawned agents (Agent Output Validation: rank + gate telemetry). Escalation per Model Policy rule 2 only, with the gate counts recorded.
+
+**Routing note (skill-scope mismatch, resolved 2026-12-08):** `/review-convergence` describes itself as the loop for non-Typst/non-LaTeX content and routes Typst to `/review-typst`, but 11a has always passed it `.typ` files. Run 11a as the **window protocol** (per-region sliding window + Convergence Ledger seeding + the round-1 broad pass) over the `.typ` scope, taking review depth from `/review-typst`; run `/review-convergence` as written on Markdown scopes (G0's synthesis/search-log/caps). Each per-run invocation names its checkpoint file (`review-convergence-<topic-slug>-<gate|pass>.md`) — one cycle runs this loop at G0, G2, G3, G4, and 11a, and the single default path collides.
 
 **Abstention rule (all personas, 11b and the lightweight adversarial pass):** A persona whose lens finds insufficient evidence for a finding ABSTAINS on that axis — it reports "abstain: insufficient evidence for <lens>" instead of manufacturing a finding. An abstention is not a finding and does not block convergence; a persona may abstain on all axes for a file (recorded in the pass report, not a failure). Independence rule: a persona never verifies its own output, and a verifier's verdict is not sealed by the agent it checked — verify across different agents.
 
@@ -1761,9 +2180,9 @@ Between passes: run `nix build` — confirm no regressions from fixes.
 
 **Gate C — Review surfaces missing topic:** If any review finding identifies a missing mechanism, pathway, or body of evidence that constitutes a *distinct ME/CFS-relevant topic* (not just a missing citation or clarification) → pause and ask the user: "Review identified a missing topic (`<topic-gap>`). Address inline, queue as `/integrate-topic <topic-gap>`, or ignore?" Add any queued topic to `ops/queued-topics.md`. Wait for answer before continuing.
 
-**Context:** Pipeline is long. Context >35% before reviews complete → generate continuation prompt per CLAUDE.md; hand off to fresh session. Include: phases completed, files modified, review passes remaining, current HEAD hash + any scratch checkpoint pointers (`wip/<topic-slug>-preN`), queue file path.
+**Context:** Pipeline is long. Context >35% before reviews complete → generate continuation prompt per CLAUDE.md; hand off to fresh session. Include: phases completed, files modified, review passes remaining, current HEAD hash + any scratch checkpoint pointers (`wip/<topic-slug>-preN`), queue file path, **the Convergence Ledger path with each gate's state (which regions are sealed, at which gate, and which regions have no clean history)**, and the gates already run (G0–G4) so a fresh session does not re-run a sealed layer.
 
-**Post-convergence update:** Update Phase 9's `SLOW-CONVERGENCE` flag retroactively based on actual round counts.
+**Post-convergence update:** Update Phase 9's `SLOW-CONVERGENCE` flag retroactively from the round counts of Phase 11 **and of each gate (G0–G4)** recorded in the Convergence Ledger. Report per layer: a gate that spent 4 rounds identifies the layer whose content needs work — that is the signal Model Policy rule 2b escalates on. One cycle-level number hides which layer was weak; `ops/plans/episwitch-epigenetic-test-integration-plan.md` is the example (6 rounds, defect = one wording class replicated across four files by the phases that consumed it).
 
 **Additional review scope — non-specialist consequence audit:** During Phase 11a (review-convergence) and 11c (review-typst), the reviewer must also check: does every environment in the changed files include a `*Consequence:*` field? If not, flag as a finding. For pre-existing environments that lack consequence fields (written before this rule was added), flag as "retrofit-candidate: consequence field missing" — do not block convergence on these, but report them. For environments created in the current `/integrate-topic` cycle, missing consequence fields are blocking findings.
 
@@ -1784,6 +2203,7 @@ There is **no changelog file.** `src/main/typst/mecfs/shared/changelog.typ` does
 - Phase 9 quality flags if any (e.g., "WEAK-EVIDENCE — evidence base is preliminary.")
 - Phase 2 clinical relevance assessment
 - Explicit note if the driving anecdote/source was NOT integrated (no provenance) — e.g., "Anecdote NOT integrated — single unverifiable post."
+- Gate summary + convergence telemetry (for the net-win measurement in the Cost Model): gates run with round counts, Phase 11 rounds per pass, findings per Phase 11 round, mean files touched per finding, and any gate recorded as a mechanical omission by 11c.
 
 **Report:** "Phase 12 complete: plan record written (no changelog.typ)."
 
@@ -1820,14 +2240,17 @@ section. For **each** phase listed below, mark exactly one state:
 | 0 | always | plan file present + validated |
 | 1 | gap-fill scope w/ already-cited lit (record WHY) | search-log + bib entries + PDF filed at `Literature/<category>/<BibKey>/<BibKey>.pdf` (or recorded unavailability) |
 | 2 | always (REJECT/DEFER are RAN outcomes) | `tmp/synthesis-*` OR decision recorded (REJECT/DEFER branch) |
+| 2.5 (**G0**) | always — the decision is reviewed on every branch, REJECT/DEFER included | G0 report line + ledger rows |
 | 3 | always after PROCEED/PARTIAL | chapter envs + registry rows |
 | 3a | always after 3 | build PASS (report) |
 | 3b | non-treatment topic | `tmp/safety-gate-*` |
 | 3.5 | always | consequence fields present |
+| 3c (**G1**) | Phase 3 wrote 0 environments (REJECT/DEFER path) | G1 report line + ledger rows: every Phase 3 file sealed, citation battery counts present |
 | 4 | REJECT/DEFER terminator; PARTIAL still runs (limited) | `ops/brainstorms/*` |
 | 4a | standalone/gap-fill (record WHY) | subtree file + root index |
 | 5 | always after 3 | triage + environments |
 | 5b | always after 5/5c/5d | build PASS (report) |
+| 5g (**G2**) | Lightweight tier, OR Phases 5/5c/5d wrote no cascade and no medication content | G2 report line + ledger rows |
 | 5d | non-mechanistic / cert<0.10 / Major-tier escalation waived by user | cascade trace ops/ (if cascade) |
 | 5c | non-pharm / no-target-mech | ch24 differential entry |
 | 5a | always | falsifiability audit applied |
@@ -1836,9 +2259,11 @@ section. For **each** phase listed below, mark exactly one state:
 | 7 | always (zero-overlap still records) | registry adjustments + bump log |
 | 8 | always | build PASS |
 | 9 | always | quality flags |
+| 9b (**G3**) | Lightweight tier, OR Phases 6+7 made zero edits (zero adapted overlaps, zero adjustments) — quote the Phase 6/7 report lines | G3 report line + ledger rows |
 | 10 | always | coherence-audit + fixes |
 | 10a | single standalone env, or user-skipped | synthesis env |
 | 10b | no framing implication | framing edits OR explicit note |
+| 10c (**G4**) | Phase 10a wrote no synthesis (single standalone environment) | G4 report line + ledger rows + build PASS |
 | 11 | always (lightweight counts as RAN) | convergence report |
 | 12 | always | plan-record summary (no changelog.typ) |
 | 13 | always | commit hash |
@@ -1849,12 +2274,20 @@ section. For **each** phase listed below, mark exactly one state:
   `nix build` passes. A report line without a disk artifact = `OMISSION`.
 - Confirm the build passes with **no** `error:` lines: `nix build 2>&1 | grep -c 'error:'` → 0.
 - Independently confirm (even if the phase said it did): every new
-  `#hypothesis-box`/`#speculation`/`#prediction` has a falsifiability statement;
+  `#hypothesis`/`#speculation`/`#prediction` has a falsifiability statement;
   every new environment has a `*Consequence:*` field; the hypothesis registry was
   updated if any new claim environment was added; bib keys used in new content
   resolve (case-exact) in the split `bib/*.bib`; every Phase 1 included paper has
   a filed PDF (or a recorded unavailability reason) at
   `Literature/<category>/<BibKey>/<BibKey>.pdf`.
+- **Gate checks (G0–G4).** Open `## Convergence Ledger` in the plan and confirm: every
+  gate in scope has rows; every region a gate certified carries `Sealed? = yes` with
+  2 clean rounds; **no region carries an open finding** (an open finding means the gate
+  did not finish — that is an `OMISSION`, not a `RAN`); Phase 11's round-1 review set was
+  seeded from it. A gate row with a report line but no ledger rows = `OMISSION`.
+- Confirm G1's report line carries citation-battery counts (checked / refuted) and G2/G4
+  carry build PASS. A gate that reported "clean" with zero counts recorded did not run the
+  battery.
 
 **Actionable message on gate fail:** "Phase Ledger blocked: `<Phase N>` is OMISSION
 (no artifact, no documented skip). Run it or waive it with a reason before Phase 13."
@@ -1881,11 +2314,11 @@ git status --short <shared-file>                          # still pending in you
 ```
 If a shared file you modified is no longer in `git status` (committed by a parallel stream) BUT `git show HEAD` contains your entries → your entries shipped; note this in the Phase 13 report ("bib/appendix entries landed in commit <hash> of stream <X>"). If your entries are MISSING from both HEAD and your tree → they were lost; re-apply before committing.
 
-**Checkpoint cleanup (NO history rewrite):** Scratch checkpoint pointers (`wip/<topic-slug>-preN` branches/tags from the Git Checkpoint Protocol) are deleted at the end: `git branch -D wip/<topic-slug>-pre3 wip/<topic-slug>-pre6` (or `git tag -d ...`). Deleting a pointer removes no commits and rewrites no history. **NEVER** squash, rebase, `--amend`, or `git reset` to "clean up" — those operations have dropped parallel cycles' committed work. If earlier drafts exist as extra commits on the shared branch, leave them; they are harmless and history-rewriting to remove them is forbidden.
+**Checkpoint cleanup (NO history rewrite):** Scratch checkpoint pointers (`wip/<topic-slug>-pre*` branches/tags from the Git Checkpoint Protocol — pre-3, pre-5, pre-6, pre-10a; only the phases that ran created theirs) are deleted at the end: list them, then delete by name — `git branch --list 'wip/<topic-slug>-pre*'` / `git tag --list 'wip/<topic-slug>-pre*'`, then `git branch -D <name>` / `git tag -d <name>` for each. Deleting a pointer removes no commits and rewrites no history. **NEVER** squash, rebase, `--amend`, or `git reset` to "clean up" — those operations have dropped parallel cycles' committed work. If earlier drafts exist as extra commits on the shared branch, leave them; they are harmless and history-rewriting to remove them is forbidden.
 
 **Checkpoint validity test (before deletion):** Before deleting a scratch pointer, verify the checkpoint is actually reachable — a pointer that was never created (missed Phase 3/Phase 6 checkpoint) would silently fail to roll back later:
 ```bash
-# Verify at least one pointer exists (not both — only phases that ran created them)
+# Verify pointers exist (a subset — only the phases that ran created theirs)
 git branch --list 'wip/<topic-slug>-pre*' ; git tag --list 'wip/<topic-slug>-pre*'
 ```
 If zero pointers exist and the tree was CLEAN at cycle start → non-destructive: checkpoint creation was skipped (no pre-commit phases produced meaningful change). Warn: "No scratch checkpoints found — rollback unavailable for this cycle. Checkpoint creation may have been missed." If MIXED mode → expected (no pointers needed). If ≥1 pointer exists: proceed with deletion.
@@ -1907,28 +2340,45 @@ If `nix build` fails on a key that a parallel stream's rebase/reset may have dro
 |-------|---------------|-------|--------|
 | 1 | `literature-integrator` (agent) | `proxy/lieutenant` | Research synthesis needs judgment (local — zero quota, zero cash) |
 | 2 | main session | current | Evidence synthesis + integration decision at zero marginal cost |
+| 2.5 (**G0**) | `cynic-auditor` + `sophist-auditor` + `review-convergence` | `proxy/lieutenant` | Decision review on the synthesis/search-log/caps scope — local rank, one file set, no build. Cheapest gate, highest threshold leverage |
 | 3 | main session | current | Composition at zero marginal cost |
 | 3.5 | main session | current | Non-specialist consequence verification — read environments, add missing consequence fields |
+| 3c (**G1**) | `review-typst` + `review-adversarial` (cynic/sophist/strawman) + mechanical (`warrant-officer`) | `proxy/lieutenant` | Evidence→content layer review; absorbs Phase 5a's battery for Phase 3 content (no added cost — it moves, it does not duplicate) |
 | 4 | `scientific-insight-generator` (agent) | `proxy/lieutenant` | Creative cross-domain synthesis (constructive + critical categories) |
 | 4a | main session | current | Mechanical tree write |
 | 5 | `literature-integrator` (agent, sub) | `proxy/lieutenant` | Per-idea research (Tier 1 only) |
 | 5 | main session | current | Development + integration |
 | 5a | `falsifiability-auditor` (agent) | `proxy/lieutenant` | Verification sweep (most work done inline in Phase 5) |
 | 5b | main session | current | Structural grep gate + intermediate build check |
+| 5g (**G2**) | `review-typst` + `review-convergence` + clinician/sophist personas | `proxy/lieutenant` | Cascade/ch30 layer review (Full tier only) |
 | 5c | `medication-differential-analysis` (skill → `medication-differential-analyst` agent) | `proxy/lieutenant` | Differential diagnostic reasoning for medication topics |
 | 5d | main session | `proxy/lieutenant` | Pathway-to-drug cascade tracing + ch30 integration (sec-* category assignment, cascade file creation, sec-12 entry updates, sec-09 convergence, sec-13 matrix). Partition per cascade branch — fits by construction; no window escalation (rule 2a). |
 | 5z | main session | `proxy/warrant-officer` | Mechanical glossary term extraction (free rank; grep/JSON gate enforces quality) |
 | 6 | main session | current | Evidence→claim retrospective adaptation |
 | 7 | main session (inline) | current | Compatibility audit + reinforcement chains + adjustments — all three steps |
 | 8 | main session | current | Build verification (quiet log) + pre-build staging. Intermediate checks at Phases 3 and 5 |
-| 9 | main session | current | Quality metrics — actionable before review convergence |
+| 9 | main session | current | Quality metrics — actionable in G3 |
+| 9b (**G3**) | `review-convergence` + `review-adversarial` (cynic/reductionist/devil-advocate) | `proxy/lieutenant` | Adaptation/certainty review on the Phase 6/7 diff (Full tier). Scope is small by construction (Phase 6 budget 30 matches) |
 | 10 | main session (inline) | `proxy/lieutenant` | Cross-chapter consistency audit — two-pass: mechanical grep index, then judgment over the index only; cluster-split fallback above index budget — partitioning always suffices, no window escalation |
 | 10a | main session | current | High-level synthesis → `#synthesis` environment condensing scattered environments into convergent model |
-| 11a | `review-convergence` (skill) | `proxy/lieutenant` | Consistency/logic checking |
-| 11b | `review-adversarial` (skill) | `proxy/lieutenant` | Adversarial personas (deep reasoning at the local rank) |
-| 11c | `review-typst` (skill) | `proxy/lieutenant` | Typst-specific review |
+| 10b | main session | current | Strategic-framing propagation — synthesis implications into abstract, ch16 intro, root-cause sections, reading guide, ch13 (row added 2026-12-08; the phase had no cost-model row) |
+| 10c (**G4**) | `review-typst` + `review-convergence` + `cynic-auditor` | `proxy/lieutenant` | Synthesis/framing review — ~6 files, highest reader exposure, best benefit/cost ratio of the gates |
+| 11a | `review-convergence` (skill) | `proxy/lieutenant` | Consistency/logic checking — integration seal; round 1 seeded from the Convergence Ledger (seam pass on sealed regions) |
+| 11b | `review-adversarial` (skill) | `proxy/lieutenant` | Adversarial personas (deep reasoning at the local rank) — whole-scope: the assembled argument |
+| 11c | `review-typst` (skill) | `proxy/lieutenant` | Typst-specific review — thin seam pass; mechanical classes cleared at G1/G2 |
 | 12 | main session | `proxy/warrant-officer` | Mechanical plan-record summary (free rank; no changelog.typ) |
 | 13 | `commit` (skill) | current | Git operations |
+
+**Gate cost accounting (net-win condition, measured).** Gates add four scoped passes at
+`proxy/lieutenant` — local deployment: zero quota, zero cash, no rate limit. They save Phase 11
+rounds, Phase 11 fix-batch size, and re-reads of the union diff. G1 re-runs no work: it *moves*
+Phase 5a's citation battery for Phase 3 content to the point where the content is fresh. Track three
+numbers per cycle in the plan's Phase 12 record: Phase 11 rounds per pass, findings per Phase 11
+round, mean files touched per finding. Compare against the three most recent completed cycles
+(baseline convention, Model Policy rule 2b). **If Phase 11 rounds do not fall within three cycles,
+revert G2 and G4 and keep G1 and G3** — G1 and G3 are the two gates whose scope is provably the
+amplification source (Phase 3 is consumed by seven later phases; Phase 6/7 is the only writer of the
+committed corpus).
 
 ### Agent Output Validation (NEW — mandatory for every delegated phase)
 
@@ -1970,33 +2420,37 @@ These are cross-cutting constraints that apply regardless of phase. Phase-specif
 - **Build must pass** — do not declare completion if `nix build` fails
 - **Full-text PDFs are filed** — every included paper's PDF lives at `Literature/<category>/<BibKey>/<BibKey>.pdf` (folder == stem == bib key); BrowserOS neo is the fallback when curl/PMC hits a bot challenge; abstract-only is allowed only with a recorded per-paper unavailability reason
 - **Queue persistence** — all queued topics written to `ops/queued-topics.md`; survives context rotation
-- **Non-specialist consequence required** — every `#hypothesis-box`, `#fhypothesis`, `#speculation`, `#synthesis`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, and `#limitation` must carry a `*Consequence:*` field translating why the finding matters in language an educated non-specialist can grasp. This is translation of significance — scientific precision is preserved, not diluted. If the finding has zero current practical consequence, that is the honest answer.
+- **Non-specialist consequence required** — every `#hypothesis`, `#fhypothesis`, `#speculation`, `#synthesis`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, and `#limitation` must carry a `*Consequence:*` field translating why the finding matters in language an educated non-specialist can grasp. This is translation of significance — scientific precision is preserved, not diluted. If the finding has zero current practical consequence, that is the honest answer.
 - **Tree-mode discipline** — run the Working-Tree State Check first; never use `git add -A`, and in MIXED/CONCURRENT mode never scope phases by `git diff` (use explicit plan file lists); use scratch-pointer checkpoints (not shared-branch WIP commits); NEVER `git reset`/`rebase`/`--amend`/squash/force-push — history rewriting has dropped parallel cycles' work; ask before any destructive-looking git step
 - **Shared-file ownership** — track your entries in shared files (bib, appendix-h, registry, trees, queue) by key/label in plan reports; re-verify at Phase 13 that none were lost to a parallel commit
 - **Bib is ground truth, not the agent's report** — bib entries live in the split `bib/*.bib` files (there is NO `references.bib`); cite only keys verified present in the `.bib` file, preserving their exact `AuthorYEARkeyword` case; never lowercase/normalize keys and never trust a transcribed key list
 - **No duplicate integration** — Phase 5 must dedup brainstorm ideas against Phase 3 environments before integrating
 - **Ch30 cascade overlap prevention** — Phase 5d must check for identical or partially-overlapping cascades in existing ch30 sections before creating new files; duplicate cascade entries waste context and confuse the differential diagnostic model
 - **Ch30 category routing required** — every mechanistic claim must be classified into a ch30 sec-* category (Phase 3 Category Router); category assignment determines file placement, #include structure, and sec-09 convergence eligibility
+- **Layer gates precede their consumers** — G0 before Phase 3, G1 before Phase 4, G2 before Phase 6, G3 before Phase 10, G4 before Phase 11. A phase may not write content that a later phase consumes as premise while the layer it derives from is unreviewed. A gate's findings are fixed in its own batch; an open finding blocks its downstream phase (findings discipline — no debt ledger, `AGENTS.md`). Phase 11 is the seal over the assembled argument, never the cycle's first real audit.
+- **Gates certify premises early, text once** — G0–G3 certify properties no later phase can invalidate (evidence fidelity, certainty/type legality, gap and falsifiability coverage, anchoring of adaptations). Prose is certified at the stabilization point only: Phase 10 (cross-chapter), G4 (post-10b text gate), Phase 11 (seal). No gate audits finished prose between Phase 5 and Phase 10a, because that prose is volatile there. Re-opens are handled by the Re-open rule: diff + seam + scripted premise battery; adversarial depth only on claim-content change; 2 clean rounds to re-seal.
+- **Convergence Ledger is the review state of record** — every gate appends region rows (gate / round / findings / fixed / clean rounds / sealed). It seeds Phase 11a round 1, it is carried by every continuation prompt, and it is where a skipped mechanical sub-step becomes visible. No open finding is parked in it: a region with an open finding is not converged.
 - **Commit scope is per-topic** — Phase 13 stages only this topic's files by explicit list; never commit transient review-skill artifacts (review-checkpoint files) or unrelated WIP
 
 ---
 
 ## Standing Epistemic Checklist
 
-**Scope:** Phases 2, 3, 5, 6, 7, 10, 10a (all claim-writing / integration-decision phases). Every claim, environment, and certainty adjustment is implicitly subject to these boundaries.
+**Scope:** Phases 2, 3, 5, 6, 7, 10, 10a (all claim-writing / integration-decision phases) and gates **G0, G1, G2, G3, G4** (each gate confirms the checklist against the layer it certifies). Every claim, environment, and certainty adjustment is implicitly subject to these boundaries.
 
 **Role:** AI retrieves connections and generates hypotheses quickly but tends to smooth over uncertainty and confuse plausibility with proof. These boundaries are the human-researcher verification layer — continuously checking that evidence actually supports claims, association isn't mistaken for causation, model-system findings aren't translated directly to patients, competing explanations remain visible, and inferences are clinically testable.
 
 **Enforcement:**
 - Phases 2, 3: must explicitly confirm every item in their report template (see below). Cross-check: Phase 5a falsifiability auditor verifies checklist items #1–#2 against the agent's own cited evidence (grep each `@CitationKey` in new environments, confirm existence in bib, sample 3 keys at random for claim-fidelity spot-check).
 - Phases 5, 6, 7, 10, 10a: must include a one-line confirmation in their phase report, even when clean: `"Standing epistemic checklist: no violations."` A boundary crossing uses the format: `"Standing epistemic checklist — [#N <boundary>: <description>]"` and must be resolved before Phase 11 review convergence. No phase may omit the confirmation line — silence is non-compliance, not evidence of cleanliness.
+- Gates G0–G4: the gate report line carries the same one-line confirmation for the layer it certifies. A gate is the independent verifier for the #1–#4 and #7 checks on that layer (G1 on Phase 3 content; G3 on Phase 6/7 adjustments) — the writing phase's own ✓ is a self-check, and the gate's ✓ is the independent one. A gate finding on a checklist boundary is fixed in the gate's batch, never deferred to Phase 11.
 
 | # | Boundary | Check | Failure mode | Phase 2 check | Phase 3 check |
 |---|----------|-------|--------------|---------------|---------------|
 | 1 | **Evidence-to-claim calibration** | Does the cited evidence *actually support* the claim being made? Does the claim's scope match the evidence's scope (population, outcome, effect size)? | Cargo-cult citation: a paper is cited as support for a claim it doesn't make, or a claim is stated more broadly than the evidence permits. | Confirm: every Phase 1 paper's key findings are faithfully summarized before assigning certainty. | Confirm: every `@CitationKey` in new environments is verified against the paper's actual findings (not just the bib's `certainty` field). |
 | 2 | **Association vs. causation** | Has correlation/association been presented as mechanistic causality? Is the direction of causality established or inferred? | "X is elevated in ME/CFS" → "X causes symptom Y" without establishing whether X drives Y, Y drives X, or both are downstream of Z. | For each mechanistic pathway proposed: classify evidence as correlational, causal (intervention, RCT with adequate power, knockdown experiments), or unknown. Mendelian randomization is treated as quasi-causal (MR rests on untestable assumptions; state: "MR evidence — causal inference contingent on instrument validity.") | Every mechanistic claim must state the evidence type for causation (intervention / longitudinal / cross-sectional / in vitro only). If purely correlational → must say so. Also enumerate potential reverse-causation and common-cause candidates (e.g., deconditioning, medication effects, activity level). |
 | 3 | **Translation gap: model system → patient** | Has animal, in vitro, or computational evidence been translated directly to patients without acknowledging the gap? Is a preclinical finding presented as though it were clinical? | "TRPM3 knockout mice show PEM-like behavior → TRPM3 dysfunction causes PEM in ME/CFS" without noting species/complexity gap. | For each evidence source: classify as human ME/CFS, human general-population, animal model, in vitro, in silico, or anecdotal. | Every claim whose primary evidence is non-human must carry a `(Translation gap: [model system → human]. Not yet validated in ME/CFS patients.)` annotation. Preclinical-only therapeutic claims → `#speculation`, not `#clinical-finding`. (Complements Instruction C: compartment gap is intra-human; translation gap is cross-species/system.) |
-| 4 | **Competing explanations** | Has the paper acknowledged that the same observations could be explained by a different mechanism? Are alternative hypotheses visible alongside the favored one? | Monocausal framing: the pipeline picks the most narratively satisfying mechanism and ignores others that explain the same data equally well. | For each major mechanistic claim: enumerate at least one alternative explanation from Phase 1 competing-mechanism search. If none found → state "no competing mechanism identified in literature search." (Phase 4 categories 10–11 generate additional alternatives after Phase 2 — not retroactively gated but noted as enrichment in Phase 5.) | Every `#hypothesis-box` must enumerate competing mechanisms in the Phase 2 report (not inline in every box — avoids boilerplate). Competing mechanisms that are *equally* well-evidenced (certainty diff ≤ 0.10 with comparable methodology) → `#open-question`, not `#hypothesis-box`. (See Phase 3 environment table for this override — cross-ref `@rule:competing-mechanism-elevation`.) |
+| 4 | **Competing explanations** | Has the paper acknowledged that the same observations could be explained by a different mechanism? Are alternative hypotheses visible alongside the favored one? | Monocausal framing: the pipeline picks the most narratively satisfying mechanism and ignores others that explain the same data equally well. | For each major mechanistic claim: enumerate at least one alternative explanation from Phase 1 competing-mechanism search. If none found → state "no competing mechanism identified in literature search." (Phase 4 categories 10–11 generate additional alternatives after Phase 2 — not retroactively gated but noted as enrichment in Phase 5.) | Every `#hypothesis` must enumerate competing mechanisms in the Phase 2 report (not inline in every box — avoids boilerplate). Competing mechanisms that are *equally* well-evidenced (certainty diff ≤ 0.10 with comparable methodology) → `#open-question`, not `#hypothesis`. (See Phase 3 environment table for this override — cross-ref `@rule:competing-mechanism-elevation`.) |
 | 5 | **Clinical testability** | Can the proposed inference be tested in a clinical setting? | A mechanism is presented as clinically relevant when no measurement method exists, or a treatment is discussed as though trials are imminent when basic science is decades from application. | For each proposed clinical implication: state whether testable now or not testable with current methods (binary). | `*Consequence:*` fields inherit testability statements per Phase 3.5 quality criteria. No additional horizon clause needed — Phase 3.5's "concrete, specific, honest" rules already require temporal honesty. If consequence = none (per Instruction F), testability is N/A. |
 | 6 | **Clinical utility** | Does this content inform a patient or clinician decision? Would checklist-driven demotion to `#speculation` or `#open-question` remove content that has clinical value despite falling short of epistemic standards? | A paper so epistemically pure it is clinically useless — the checklist is a one-way ratchet toward demotion without a balancing term for utility. A symmetric "clinical hazard" override: content that fails epistemic standards AND carries clinical risk (incorrectly elevated environment type could mislead patients/clinicians) should face *stricter* demotion — flag ⚠ with "clinical-hazard tension." | For clinical claims: if a checklist item (esp. #3 or #5) would demote or caveat content that an educated clinician would find actionable → flag ⚠ with "clinical-utility tension" and let human decide. For clinical claims that carry risk if overstated (treatment efficacy implied from preclinical evidence, unvalidated diagnostic claims): if checklist items would normally permit the current environment type, override to demote OR flag with "clinical-hazard tension." | Same. Off-label clinical experience (case series, clinician consensus, patient-reported outcomes) is a legitimate evidence class for ME/CFS — claims with preclinical rationale + off-label experience → `#clinical-finding` with certainty ≤ cap, not `#speculation`. |
 | 7 | **Biomarker-inference integrity** | Does a biomarker/statistics claim respect what the study design can support? | "Marker X predicts response" claimed from a single-arm study; an omics signature called "validated" on its own discovery cohort; PPV/NPV quoted without the prevalence they assume. | For each biomarker claim: classify prognostic vs predictive — a single-arm study CANNOT support "predictive" (requires a control arm or a treatment×biomarker interaction). "Validated" requires an external cohort with model + threshold locked beforehand. Red-flag sweep: variable selection outside the CV loop · per-sample (not per-patient) splits · threshold tuned on the test set · no calibration · no CI · few events per candidate variable · site/batch confounded with outcome. State PPV/NPV only with their assumed prevalence. Utility test: which decision changes, at what threshold? | Every environment with a biomarker/diagnostic claim carries: (a) prognostic-or-predictive label, (b) validation status (discovery-only / external replication / locked threshold), (c) the red-flag sweep result, or N/A if the claim makes no predictive or diagnostic inference. |
@@ -2029,9 +2483,9 @@ These are not bugs — they are correctness improvements driven by what this doc
 
 ### C. Biomarker-to-Functional Claim Gap (Phase 3, Phase 5)
 
-**Problem:** The most common error in ME/CFS research is: "blood marker X is elevated" → "therefore tissue/system X is dysfunctional." Most ME/CFS biomarkers are peripheral (blood, PBMCs, plasma), but the claims target central systems (brain, muscle tissue, mitochondria in situ). The pipeline writes `#hypothesis-box` content that elides this gap.
+**Problem:** The most common error in ME/CFS research is: "blood marker X is elevated" → "therefore tissue/system X is dysfunctional." Most ME/CFS biomarkers are peripheral (blood, PBMCs, plasma), but the claims target central systems (brain, muscle tissue, mitochondria in situ). The pipeline writes `#hypothesis` content that elides this gap.
 
-**Rule:** Every environment making a claim about a system whose evidence comes from a different compartment must explicitly bridge the gap: state where the evidence was measured, state where the claim is about, and state whether the link is direct (measured the target system) or indirect (measured in blood, inferred for target). Format: `(Evidence source: PBMC — Inference target: brain tissue. Link is indirect: [rationale or "no validation of PBMC-to-brain correlation in this pathway."])` If the inference gap is large (blood → brain without CSF or imaging), the claim may not be written as `#hypothesis-box` — it's `#speculation` regardless of how high the certainty of the blood finding is.
+**Rule:** Every environment making a claim about a system whose evidence comes from a different compartment must explicitly bridge the gap: state where the evidence was measured, state where the claim is about, and state whether the link is direct (measured the target system) or indirect (measured in blood, inferred for target). Format: `(Evidence source: PBMC — Inference target: brain tissue. Link is indirect: [rationale or "no validation of PBMC-to-brain correlation in this pathway."])` If the inference gap is large (blood → brain without CSF or imaging), the claim may not be written as `#hypothesis` — it's `#speculation` regardless of how high the certainty of the blood finding is.
 
 ### D. Study-Date Anchoring (Phase 1, Phase 3)
 
