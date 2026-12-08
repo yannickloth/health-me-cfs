@@ -81,8 +81,8 @@ pipeline's summary. For each phase, independently:
 - `nix build` must pass (target pipeline scopes `git ls-files`, so must-run
   content phases leave a building tree).
 - For integrate-topic specifically: check the hypothesis registry was updated if
-  any `#hypothesis-box`/`#speculation`/`#prediction`/`#open-question` was added;
-  check every new `#hypothesis-box`/`#speculation` has a falsifiability statement;
+  any `#hypothesis`/`#speculation`/`#prediction`/`#open-question` was added;
+  check every new `#hypothesis`/`#speculation` has a falsifiability statement;
   check every new environment has a `*Consequence:*` field.
 
 ## Step 4 — Re-run omitted phases

@@ -9,7 +9,7 @@ Run all 20 review categories sequentially. Each pass = one specialized auditor a
 
 ## Arguments
 
-- `$ARGUMENTS` — file path(s) or glob (e.g., `typst/contents/part2-pathophysiology/ch07.typ`, `contents/part2-pathophysiology/ch07.tex`, `typst/**/*.typ`)
+- `$ARGUMENTS` — file path(s) or glob (e.g., `src/main/typst/mecfs/part2-pathophysiology/`, `contents/part2-pathophysiology/ch07.tex`, `src/main/typst/mecfs/**/*.typ`)
 
 **Guard:** `$ARGUMENTS` empty/blank/literal → ask user for scope; do not start without concrete path/glob.
 **Guard:** Glob resolves to zero files → report empty match; ask user to refine; do not start with empty file set.
@@ -94,7 +94,7 @@ Run only agents relevant to file scope. Before launching each, grep target files
 | 6.1 | `publication-preparer` | 10. Publication Readiness | License, AI disclosure, metadata |
 | 6.2 | `math-verifier` | 7. Mathematical Models | Units, parameters, notation — **Part V only** |
 
-Step 6.2: runs only if scope includes `contents/part5-modeling/` or `typst/contents/part5-modeling/`.
+Step 6.2: runs only if scope includes `contents/part5-modeling/` or `src/main/typst/mecfs/part5-modeling/`.
 
 ## Execution Protocol
 

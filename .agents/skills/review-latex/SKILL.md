@@ -19,7 +19,7 @@ For non-LaTeX files (Markdown, YAML, config) → use `/review-convergence` inste
 ## Gotchas
 
 - `nix build` must pass before proceeding to next round. Build failures count as findings in the current round — do not advance the round counter until the build passes.
-- Do not add `\cite{}` keys without verifying the key exists in `references.bib`. Unsure about a citation → flag, don't add.
+- Do not add `\cite{}` keys without verifying the key exists in `src/main/typst/mecfs/bib/*.bib`. Unsure about a citation → flag, don't add.
 - Unsure about medical or scientific claim → flag for human review; do not change the claim itself.
 - Convergence = 2 consecutive zero-finding rounds. A build failure or any correction resets the counter.
 
@@ -29,7 +29,7 @@ Per round (R1, R2, ...):
 
 1. **REVIEW** — Read all files in scope. Audit for:
    - Scientific rigor: unsupported claims, missing citations, overclaimed certainty
-   - Citation accuracy: every `\cite{}` key exists in `references.bib`
+   - Citation accuracy: every `\cite{}` key exists in `src/main/typst/mecfs/bib/*.bib`
    - Notation consistency: terms, abbreviations, units used consistently
    - LaTeX correctness: broken refs, undefined commands, environment nesting
    - Logical coherence: contradictions, circular reasoning, non sequiturs

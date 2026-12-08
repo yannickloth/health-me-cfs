@@ -16,7 +16,7 @@ Run all 6 adversarial personas sequentially on the specified scope. Each adopts 
 
 ## Arguments
 
-- `$ARGUMENTS` — file path(s) or glob (e.g., `typst/contents/part2-pathophysiology/ch07-immune-dysfunction.typ` or `typst/**/*.typ`)
+- `$ARGUMENTS` — file path(s) or glob (e.g., `src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/` or `src/main/typst/mecfs/**/*.typ`)
 
 **Guard:** `$ARGUMENTS` empty/blank/literal → ask user for scope.
 **Guard:** Glob resolves to zero files → report empty match; ask user to refine.

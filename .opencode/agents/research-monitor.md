@@ -16,8 +16,8 @@ model: proxy/warrant-officer
 ### Query-First
 ```bash
 find Literature -name "*.pdf" -type f -mtime -7 | head -20
-grep -E "year.*202[45]" references.bib | head -20
-grep -i "NK cell.*202[45]" references.bib
+grep -E "year.*202[45]" src/main/typst/mecfs/bib/*.bib | head -20
+grep -i "NK cell.*202[45]" src/main/typst/mecfs/bib/*.bib
 ```
 ✗ Never load entire files for lookups.
 

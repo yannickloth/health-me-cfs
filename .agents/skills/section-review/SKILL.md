@@ -5,7 +5,7 @@ description: Use this skill for a full review pipeline on one Typst section — 
 
 Full review pipeline for one section. Execute stages in order.
 
-**Scope**: $ARGUMENTS (file path or glob, e.g. `src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ`)
+**Scope**: $ARGUMENTS (file path or glob, e.g. `src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/`)
 
 **Guard:** If `$ARGUMENTS` is empty, ask for a section path before proceeding.
 

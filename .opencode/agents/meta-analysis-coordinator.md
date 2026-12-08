@@ -30,7 +30,7 @@ Cross-paper synthesis after `literature-integrator` finds individual papers. Pro
 
 - Does NOT download papers → use `literature-integrator` first
 - Does NOT perform statistical meta-analysis (descriptive synthesis only)
-- Does NOT edit references.bib
+- Does NOT edit src/main/typst/mecfs/bib/*.bib
 - No paywalled paper access → works from key-findings.md + open access
 
 ## Tools

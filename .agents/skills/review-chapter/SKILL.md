@@ -5,14 +5,14 @@ description: Use this skill for comprehensive chapter review — run all review 
 
 Full audit of a book chapter: all review agents in sequence → consolidated report.
 
-**Scope**: $ARGUMENTS (e.g., `typst/contents/part2-pathophysiology/ch07-immune-dysfunction.typ`, `contents/part2-pathophysiology/ch07-immune-dysfunction.tex`, `typst/contents/part1-clinical/`)
+**Scope**: $ARGUMENTS (e.g., `src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/`, `src/main/typst/mecfs/part1-clinical/`; LaTeX examples: `contents/part2-pathophysiology/ch07-immune-dysfunction.tex`)
 
 ## Format Detection
 
 | Signal | Mode | Agents |
 |--------|------|--------|
 | `.tex` or path under `contents/` | LaTeX | `xref-checker`, `citation-checker`, `figure-caption-auditor`, etc. |
-| `.typ` or path under `typst/` | Typst | `typst-xref-checker`, `typst-citation-checker`, `typst-figure-caption-auditor`, etc. |
+| `.typ` or path under `src/main/typst/` | Typst | `typst-xref-checker`, `typst-citation-checker`, `typst-figure-caption-auditor`, etc. |
 
 ## Gotchas
 
@@ -99,7 +99,7 @@ Phases in order; each builds on previous. Report findings per phase; produce con
 | Format | Command |
 |--------|---------|
 | LaTeX | `nix build` |
-| Typst | `typst compile typst/ms.typ` |
+| Typst | `nix build` (quiet: `nix build > tmp/build-chapter.log 2>&1 \|\| grep -E "error" tmp/build-chapter.log \| head -40`) |
 
 **Report:** "Phase 5: Build PASS/FAIL"
 

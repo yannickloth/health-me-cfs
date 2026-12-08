@@ -43,7 +43,7 @@ Scans the entire paper (or scoped subset) for scattered environments that collec
 
 **Per-agent task:**
 
-1. **`rg -U`** within assigned directory to find all `#speculation`, `#hypothesis-box`, `#fhypothesis`, `#open-question`, `#achievement`, `#clinical-finding`, `#limitation` environments. The `-U` (multiline) flag ensures environments with arguments on subsequent lines are matched.
+1. **`rg -U`** within assigned directory to find all `#speculation`, `#hypothesis`, `#fhypothesis`, `#open-question`, `#achievement`, `#clinical-finding`, `#limitation` environments. The `-U` (multiline) flag ensures environments with arguments on subsequent lines are matched.
 
 2. For each environment found, **read ≥10 lines of context** to understand the claim. Record in a structured table:
 

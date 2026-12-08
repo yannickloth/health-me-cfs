@@ -20,7 +20,7 @@ Grep first → read only what's found.
 ✓ Correct:
 ```bash
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 ```
 
 ✗ Wrong: loading entire documents for lookups.

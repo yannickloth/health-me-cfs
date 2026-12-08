@@ -243,7 +243,7 @@ After creative analysis, provide:
 
 1. **Document update suggestions:**
    - Which chapters should incorporate these insights?
-   - Should new `#hypothesis-box`, `#speculation`, or `#open-question` environments be added?
+   - Should new `#hypothesis`, `#speculation`, or `#open-question` environments be added?
    - Are existing sections contradicted or supported?
 
 2. **Certainty levels:**
@@ -333,7 +333,7 @@ Status: Creative analysis - requires expert review
 
 **Chapter X (Pathophysiology):**
 ```typst
-#hypothesis-box(title: [Immune Activation-Exhaustion Paradox])[
+#hypothesis(title: [Immune Activation-Exhaustion Paradox])[
   The combination of elevated immune signaling molecules with exhausted
   effector cells suggests a functional dissociation where upstream activation
   fails to translate into downstream immune responses @Che2025 @Hornig2015.
@@ -379,7 +379,7 @@ Status: Creative analysis - requires expert review
 
 ## Recommended Next Steps
 
-1. **Immediate**: Add `#hypothesis-box` blocks to Ch7 (Immune Dysfunction)
+1. **Immediate**: Add `#hypothesis` blocks to Ch7 (Immune Dysfunction)
 2. **Near-term**: Flag AHCC as low-risk intervention worth discussing with clinician
 3. **Research**: Propose NK phenotyping study to ME/CFS research consortium
 4. **Document**: Update Ch14 (Treatment) with nuanced discussion of immune modulation timing

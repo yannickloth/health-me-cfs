@@ -149,7 +149,7 @@ Step 2: Then you should download the papers
 ```
 1. Search PubMed for relevant papers
 2. Download to Literature/[category]/
-3. Add to references.bib
+3. Add to src/main/typst/mecfs/bib/*.bib
 ```
 
 ### 5. Instruction Clarity

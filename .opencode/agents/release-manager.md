@@ -319,8 +319,8 @@ Next steps:
 📊 Changes: 8 files, +234/-56
 
 📁 Files:
-- src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ
-- references.bib
+- src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/
+- src/main/typst/mecfs/bib/*.bib
 - ...
 
 🔍 Review: gh pr view 42

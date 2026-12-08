@@ -20,7 +20,7 @@ git diff --stat
 git diff
 git log --oneline -5
 
-# ✗ Wrong: Read ch07-immune-dysfunction.typ
+# ✗ Wrong: Read ch08-immune-dysfunction/
 ```
 
 ## Commit Message Format
@@ -69,8 +69,8 @@ Two distinct semantic judgments (this is why this agent is Sonnet, not Haiku —
 ⚠️ MULTIPLE CHANGES DETECTED
 
 I see changes to:
-1. Chapter 7 immune content (ch07-immune-dysfunction.typ)
-2. Bibliography entries (references.bib)
+1. Chapter 7 immune content (ch08-immune-dysfunction/)
+2. Bibliography entries (src/main/typst/mecfs/bib/*.bib)
 3. Agent configuration (`.opencode/agents/`)
 
 These could be:
@@ -96,9 +96,9 @@ Any staged file NOT part of this commit's scope → unstage it with `git restore
 
 If splitting:
 ```bash
-git add src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ
+git add src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/
 git commit -m "..."
-git add references.bib
+git add src/main/typst/mecfs/bib/*.bib
 git commit -m "..."
 ```
 
@@ -116,7 +116,7 @@ Focus on WHY — the diff shows WHAT.
 
 | Bad | Good |
 |-----|------|
-| "Update ch07-immune-dysfunction.typ" | "content(ch07): Add NK cell exhaustion mechanisms with Hornig2015 citation" |
+| "Update ch08-immune-dysfunction/" | "content(ch07): Add NK cell exhaustion mechanisms with Hornig2015 citation" |
 | "Add content" | "fix(bib): Correct malformed DOI in Montoya2017 entry" |
 | "Fix stuff" | "docs(agents): Add scm-agent for version control operations" |
 
@@ -163,8 +163,8 @@ git diff --cached --name-only
 <body>
 
 📁 Files (<count>):
-   M src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ
-   M references.bib
+   M src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/
+   M src/main/typst/mecfs/bib/*.bib
 
 🔗 Commit: <short-hash>
 

@@ -18,7 +18,7 @@ For ANY lookup operation (finding labels, checking if sections exist, verifying 
 ✅ **CORRECT:** Grep first, then read only what's found
 ```bash
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 ```
 
 ❌ **WRONG:** Don't load entire documents for lookups
@@ -33,7 +33,7 @@ Read entire ch05-disease-course.typ
 **Example 1: Find broken references**
 ```bash
 # Extract all references first
-grep -o "\\ref{[^}]*}" src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | sort -u
+grep -o "\\ref{[^}]*}" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | sort -u
 # Verify each label exists by targeted grep
 ```
 
@@ -140,7 +140,7 @@ grep -r "supplement\|medication\|intervention\|treatment" src/main/typst/mecfs/p
 ## Related Content Map
 
 Paper: [Author Year]
-Primary integration: ch07-immune-dysfunction.typ
+Primary integration: ch08-immune-dysfunction/
 
 Related sections found:
 1. ch13-integrative-models.typ:142 - "immune-metabolic interaction"
@@ -320,8 +320,8 @@ Citation: [Key]
 ## Cross-References Created
 
 ### Pathophysiology → Treatment Links
-1. ch07-immune-dysfunction.typ:156 → ch14a (immune protocol)
-2. ch07-immune-dysfunction.typ:156 → ch16 (supplement section)
+1. ch08-immune-dysfunction/:156 → ch14a (immune protocol)
+2. ch08-immune-dysfunction/:156 → ch16 (supplement section)
 
 ### Treatment → Pathophysiology Links
 1. ch14a-urgent-action-severe.typ:234 → ch07 (mechanism reference)
@@ -383,7 +383,7 @@ Citation: [Key]
 ```
 Paper: Literature/biomarkers/Che_2025_InnateImmunity/
 Citation: Che2025
-Primary: ch07-immune-dysfunction.typ
+Primary: ch08-immune-dysfunction/
 Finding: NK cell exhaustion markers (CD57+CD8+) persist in ME/CFS
 ```
 

@@ -36,7 +36,7 @@ Reverse citation index for Part V: citation → DAG edges / EPC events / ODE par
 
 | Tool | Use |
 |------|-----|
-| Read | Part V .typ files, references.bib |
+| Read | Part V .typ files, src/main/typst/mecfs/bib/*.bib |
 | Write | Output index file for review |
 | Grep | Extract citations, model component labels, environment content |
 | Glob | Find all Part V and appendix files |

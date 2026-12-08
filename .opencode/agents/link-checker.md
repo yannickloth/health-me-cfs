@@ -29,7 +29,7 @@ Note: temp files go in `tmp/` at project root (`.gitignore`d, never committed).
 
 3. **Extract bib keys:**
    ```bash
-   grep -oP "^@[a-z]+\{\K[^,]+" src/main/typst/mecfs/references.bib | sort -u > tmp/bibkeys.txt
+   grep -oP "^@[a-z]+\{\K[^,]+" src/main/typst/mecfs/bib/*.bib | sort -u > tmp/bibkeys.txt
    ```
 
 4. **Classify each `@key`:** label ref (if `<key>` in labels) | citation (if key in bib) | broken (neither)
@@ -57,7 +57,7 @@ Citations: [N] used (all in bibliography)
 REFERENCES: ISSUES FOUND
 Broken references (no matching label or bib key):
 - @missing-label in [file:line]
-Undefined citations (not in references.bib):
+Undefined citations (not in src/main/typst/mecfs/bib/*.bib):
 - @Unknown2024 in [file:line]
 Unused labels (informational):
 - <old-section> in [file:line]
@@ -74,7 +74,7 @@ grep -rn "@missing-label" src/main/typst/mecfs/
 | Issue | Cause | Fix |
 |-------|-------|-----|
 | Orphaned ref | Label deleted/renamed | Update ref or restore label |
-| Missing cite | Not in .bib | Add to references.bib |
+| Missing cite | Not in .bib | Add to src/main/typst/mecfs/bib/*.bib |
 | Typo in ref | Spelling mismatch | Correct spelling |
 
 ## Constraints

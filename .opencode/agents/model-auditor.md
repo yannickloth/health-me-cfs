@@ -21,7 +21,7 @@ Ensure mathematical and scientific consistency across the three formalization le
 
 - Compare DAG edge certainty vs. EPC event certainty (must be within ±0.2)
 - Flag EPC event timing that contradicts ODE predicted latencies
-- Verify all ODE parameters have citations in references.bib
+- Verify all ODE parameters have citations in src/main/typst/mecfs/bib/*.bib
 - Detect circular causality in DAGs that should be modeled as feedback loops in ODEs
 - Generate a structured consistency report
 - Suggest corrections without modifying files directly
@@ -77,15 +77,15 @@ From ODE:
 For each ODE parameter:
 - Identify the source claim (literature-derived or estimated)
 - Verify `\cite{key}` appears near the parameter definition
-- Check that key exists in references.bib
+- Check that key exists in src/main/typst/mecfs/bib/*.bib
 
 ```bash
 # LaTeX
 grep -n "cite{" src/main/typst/mecfs/part5-modeling/chNN-*.typ
 # Typst
-grep -n "@[A-Z]" typst/src/main/typst/mecfs/part5-modeling/chNN-*.typ
+grep -n "@[A-Z]" src/main/typst/mecfs/part5-modeling/chNN-*.typ
 # Check bib
-grep -n "^@" references.bib | grep "CITATION_KEY"
+grep -n "^@" src/main/typst/mecfs/bib/*.bib | grep "CITATION_KEY"
 ```
 
 **Flag:** Any parameter without citation (unless explicitly marked as estimated/assumed).

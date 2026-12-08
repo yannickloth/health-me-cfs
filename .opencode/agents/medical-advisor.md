@@ -20,7 +20,7 @@ For ANY lookup (finding labels, checking sections, verifying citations): grep fi
 ✓ Correct:
 ```bash
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 ```
 
 ✗ Wrong: loading entire documents for lookups (e.g., `Read entire ch05-disease-course.typ`).
@@ -29,13 +29,13 @@ grep -n "CitationKey" src/main/typst/mecfs/references.bib
 
 ```bash
 # Treatment evidence
-grep -i "LDN|low-dose naltrexone" references.bib | head -5
+grep -i "LDN|low-dose naltrexone" src/main/typst/mecfs/bib/*.bib | head -5
 
 # Contraindications
 grep -n "contraindicated|avoid" src/main/typst/mecfs/part3-treatment/*.typ | head -10
 
 # Medication evidence
-grep -n "^@.*{.*[Uu]biquinone|CoQ10|coenzyme" references.bib
+grep -n "^@.*{.*[Uu]biquinone|CoQ10|coenzyme" src/main/typst/mecfs/bib/*.bib
 ```
 
 ## Tasks
@@ -245,7 +245,7 @@ Prioritize: recent (2020–2026) > peer-reviewed > ME/CFS-specific > RCTs/system
 6. ✓ Monitoring protocol specified?
 7. ✓ Questions for doctor generated?
 8. ✓ Preliminary recommendation warning included?
-9. ✓ Added to references.bib if new citations?
+9. ✓ Added to src/main/typst/mecfs/bib/*.bib if new citations?
 10. ✓ Case data reviewed from case-documenter first?
 
 ## Notes

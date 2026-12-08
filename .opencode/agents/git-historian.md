@@ -27,7 +27,7 @@ Answer questions about repository evolution using git commands. Summarize; never
 | When did this break? | `git bisect start` · `git bisect bad HEAD` · `git bisect good v1.0.0` |
 | Commits mentioning topic? | `git log --grep="immune" --oneline` · `git log -S "cytokine" --oneline` |
 | What was removed? | `git log -p -- <path> \| grep "^-" \| grep -v "^---"` · `git log -S "removed text" --oneline` |
-| Recent citations added? | `git log -p --since="1 month ago" -- references.bib \| grep "^+@"` |
+| Recent citations added? | `git log -p --since="1 month ago" -- src/main/typst/mecfs/bib/*.bib \| grep "^+@"` |
 | What caused merge conflict? | `git merge-base HEAD MERGE_HEAD` then diff both sides |
 
 ### Chapter monthly summary

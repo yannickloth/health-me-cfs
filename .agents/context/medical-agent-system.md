@@ -135,7 +135,8 @@ health-me-cfs/
 │       ├── appendix-i-c-case-analysis.tex         # hypothesis-generator writes
 │       └── appendix-j-recommendations.tex          # medical-advisor writes
 │
-└── references.bib                                  # All agents add citations
+└── src/main/typst/mecfs/bib/
+    └── <topic-area>.bib                           # All agents add citations
 ```
 
 ## Typical Workflow Examples
@@ -175,7 +176,7 @@ medical-advisor:
    - Fludrocortisone (discuss with doctor, moderate evidence)
    - Tilt table testing (diagnostic, high priority)
 4. Writes to appendix-j-recommendations.tex
-5. Adds citations to references.bib
+5. Adds citations to src/main/typst/mecfs/bib/*.bib
 6. Generates "questions for your doctor" list
 
 User: Takes recommendation document to doctor appointment

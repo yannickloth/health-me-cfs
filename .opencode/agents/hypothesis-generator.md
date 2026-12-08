@@ -13,7 +13,7 @@ model: proxy/lieutenant
 ```bash
 grep -n "symptom|pain|fatigue" patients/<name>/self-reported/2025-01-*.yaml | head -30
 grep -n "\\begin{requirement}.*subtype" src/main/typst/mecfs/part1-clinical/ch05-subgroups.typ
-grep -i "subtype|phenotype|cluster" references.bib | head -10
+grep -i "subtype|phenotype|cluster" src/main/typst/mecfs/bib/*.bib | head -10
 ```
 ❌ Don't load entire files for lookups.
 

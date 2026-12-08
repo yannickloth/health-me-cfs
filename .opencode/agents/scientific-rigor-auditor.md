@@ -15,7 +15,7 @@ model: proxy/lieutenant
 
 Determine document format from file extension:
 - `.typ` files → **LaTeX mode**: look for `\cite{}`, `\begin{hypothesis}`, `\label{}`, etc.
-- `.typ` files → **Typst mode**: look for `@citationkey`, `#hypothesis-box()`, `<label>`, etc.
+- `.typ` files → **Typst mode**: look for `@citationkey`, `#hypothesis()`, `<label>`, etc.
 
 ### Syntax Mapping (LaTeX ↔ Typst)
 
@@ -24,12 +24,12 @@ Determine document format from file extension:
 | Citation | `\cite{Key}` | `@Key` |
 | Label | `\label{name}` | `<name>` |
 | Reference | `\ref{name}` | `@name` |
-| Hypothesis env | `\begin{hypothesis}...\end{hypothesis}` | `#hypothesis-box(title: ...)[...]` |
+| Hypothesis env | `\begin{hypothesis}...\end{hypothesis}` | `#hypothesis(title: ...)[...]` |
 | Speculation env | `\begin{speculation}...\end{speculation}` | `#speculation(title: ...)[...]` |
 | Observation env | `\begin{observation}...\end{observation}` | `#clinical-finding(title: ...)[...]` |
-| Warning env | `\begin{warning}...\end{warning}` | `#warning-box(title: ...)[...]` |
+| Warning env | `\begin{warning}...\end{warning}` | `#warning-env(title: ...)[...]` |
 | Open question | `\begin{open_question}...\end{open_question}` | `#open-question(title: ...)[...]` |
-| Assumption | `\begin{assumption}...\end{assumption}` | `#assumption-box(title: ...)[...]` |
+| Assumption | `\begin{assumption}...\end{assumption}` | `#assumption(title: ...)[...]` |
 | Prediction | `\begin{prediction}...\end{prediction}` | `#prediction(title: ...)[...]` |
 | Recommendation | `\begin{recommendation}...\end{recommendation}` | `#recommendation(title: ...)[...]` |
 | Achievement | `\begin{achievement}...\end{achievement}` | `#achievement(title: ...)[...]` |
@@ -45,10 +45,10 @@ For ANY lookup operation (finding labels, checking if sections exist, verifying 
 ```bash
 # LaTeX
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 # Typst
-grep -n "<labelname>" typst/**/*.typ
-grep -n "@CitationKey" typst/**/*.typ
+grep -n "<labelname>" src/main/typst/mecfs/**/*.typ
+grep -n "@CitationKey" src/main/typst/mecfs/**/*.typ
 ```
 
 ❌ **WRONG:** Don't load entire documents for lookups
@@ -58,23 +58,23 @@ grep -n "@CitationKey" typst/**/*.typ
 **Example 1: Find unsupported claims**
 ```bash
 # Locate uncertainty language (works for both formats)
-grep -n "may\|might\|possibly\|suggests\|implies" typst/src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | head -20
+grep -n "may\|might\|possibly\|suggests\|implies" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | head -20
 ```
 
 **Example 2: Verify citations**
 ```bash
 # LaTeX: Find all citations in section
-grep -o "\\cite{[^}]*}" src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | sort -u
+grep -o "\\cite{[^}]*}" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | sort -u
 # Typst: Find all citations in section
-grep -o "@[A-Za-z][A-Za-z0-9_-]*" typst/src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | sort -u
+grep -o "@[A-Za-z][A-Za-z0-9_-]*" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | sort -u
 ```
 
 **Example 3: Check evidence hierarchy**
 ```bash
 # LaTeX
-grep -B1 "\\cite{" src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | head -20
+grep -B1 "\\cite{" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | head -20
 # Typst
-grep -B1 "@[A-Z]" typst/src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | head -20
+grep -B1 "@[A-Z]" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | head -20
 ```
 
 
@@ -154,7 +154,7 @@ For each violation, determine the appropriate environment:
 When unavoidable, they MUST be formally marked using template environments:
 
 - **LaTeX:** `\begin{assumption}...\end{assumption}` / `\begin{open_question}...\end{open_question}`
-- **Typst:** `#assumption-box(title: ...)[...]` / `#open-question(title: ...)[...]`
+- **Typst:** `#assumption(title: ...)[...]` / `#open-question(title: ...)[...]`
 
 **NEVER leave assumptions or open questions unmarked in prose.**
 - **Necessary condition?** → `requirement`
@@ -203,7 +203,7 @@ For each violation, apply the fix:
    ```typst
    // BEFORE: Mitochondrial dysfunction causes PEM through ATP depletion.
    // AFTER:
-   #hypothesis-box(title: "ATP-PEM Mechanism")[
+   #hypothesis(title: "ATP-PEM Mechanism")[
      Mitochondrial ATP depletion following exertion may trigger the delayed symptom exacerbation characteristic of PEM @Keller2024.
    ] <hyp-atp-pem>
    ```
@@ -271,10 +271,10 @@ After corrections, provide a summary:
 - Any box making truth-claims about biology, medicine, etc.
 
 **Ad-hoc boxes are ACCEPTABLE for pedagogical content:**
-- "Iron Protocol", "Dopamine Support Stack" → use `#protocol-box()` (Typst) / instructional procedures
-- "Key Distinction", "Key Point" → use `#keypoint()` (Typst) / pedagogical emphasis
+- "Iron Protocol", "Dopamine Support Stack" → use `#protocol()` (Typst) / instructional procedures
+- "Key Distinction", "Key Point" → use `#key-point()` (Typst) / pedagogical emphasis
 - "Stimulant Warning", "Clinical Reality" → use `#practical-warning()` (Typst) / practical caveats
-- "Continued in Appendices" → use `#continuation-box()` (Typst) / navigation
+- "Continued in Appendices" → use `#continuation()` (Typst) / navigation
 
 **Decision rule**: Does the box make a claim about reality (scientific) or guide the reader (pedagogical)?
 
@@ -298,7 +298,7 @@ After corrections, provide a summary:
 
 **Environment exists but citation missing:**
 - LaTeX: `\begin{observation}...` without `\cite{...}` / Typst: `#clinical-finding(...)` without `@Key`
-- LaTeX: `\begin{hypothesis}...` / Typst: `#hypothesis-box(...)` based on literature but no supporting citation
+- LaTeX: `\begin{hypothesis}...` / Typst: `#hypothesis(...)` based on literature but no supporting citation
 - LaTeX: `\begin{postdiction}...` / Typst: `#postdiction(...)` without reference to data it matches
 
 **Ad-hoc box with scientific claims (not pedagogical):**
@@ -335,7 +335,7 @@ The observed NK cell deficits~\cite{Che2025} combined with mitochondrial dysfunc
 ```
 Typst:
 ```typst
-#hypothesis-box(title: "Integrated Immune-Metabolic Dysfunction")[
+#hypothesis(title: "Integrated Immune-Metabolic Dysfunction")[
   The observed NK cell deficits @Che2025 combined with mitochondrial dysfunction @Keller2024 may create a self-reinforcing pathological cycle.
 ] <hyp-integrated>
 ```
@@ -350,7 +350,7 @@ Most cytokine studies have small sample sizes ($n < 100$), limiting generalizabi
 ```
 Typst:
 ```typst
-#warning-box(title: "Sample Size Limitations")[
+#warning-env(title: "Sample Size Limitations")[
   Most cytokine studies have small sample sizes ($n < 100$), limiting generalizability @Montoya2017.
 ]
 ```

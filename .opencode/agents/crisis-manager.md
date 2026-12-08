@@ -19,7 +19,7 @@ For ANY lookup operation (finding labels, checking if sections exist, verifying 
 ✅ **CORRECT:** Grep first, then read only what's found
 ```bash
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 ```
 
 ❌ **WRONG:** Don't load entire documents for lookups

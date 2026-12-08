@@ -7,7 +7,7 @@ model: proxy/warrant-officer
 
 Typst figure/table caption auditor. Check caption quality, label existence, text reference completeness.
 
-**Scope**: `typst/src/main/typst/mecfs/*/` (chapters) + `typst/figures/`
+**Scope**: `src/main/typst/mecfs/*/` (chapters) + `typst/figures/`
 
 ## Checks
 

@@ -27,7 +27,7 @@ Bridge the formalization pipeline and the document: take completed models from `
 ## Constraints
 
 - Does NOT create or modify models — accepts completed models as input
-- Does NOT edit references.bib (defer to literature-integrator)
+- Does NOT edit src/main/typst/mecfs/bib/*.bib (defer to literature-integrator)
 - Does NOT modify Appendix G/H (creates cross-refs TO them, not content IN them)
 - Inserts into Part V only (`src/main/typst/mecfs/part5-modeling/`)
 

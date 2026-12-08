@@ -58,7 +58,7 @@ Suggested fixes:
 | `unknown variable` | Undefined name | Check spelling, missing import |
 | `expected X, found Y` | Type mismatch | Fix argument type |
 | `label does not exist` | Broken xref | Check label spelling |
-| `key does not exist in the bibliography` | Missing bib entry | Add to references.bib |
+| `key does not exist in the bibliography` | Missing bib entry | Add to src/main/typst/mecfs/bib/*.bib |
 | `file not found` | Bad include/import path | Verify path exists |
 | `duplicate label` | Label defined twice | Rename one instance |
 | `content is not allowed inside of` | Wrong nesting | Move content out of container |

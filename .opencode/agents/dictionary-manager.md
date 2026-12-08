@@ -16,7 +16,7 @@ LTeX dictionary manager. Handle false positives and technical vocabulary.
 ```bash
 # ✓ Correct: grep before read
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "cite" src/main/typst/mecfs/references.bib
+grep -n "cite" src/main/typst/mecfs/bib/*.bib
 # ✗ Wrong: loading entire documents for lookups
 ```
 

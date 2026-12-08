@@ -45,7 +45,7 @@ Coordinator (workflow in main session)
 │
 ├── Phase 2: literature-manager
 │   └── Task: Download, organize, bibliography, appendix
-│   └── Output: Literature/ folders, references.bib updates, integration guides
+│   └── Output: Literature/ folders, src/main/typst/mecfs/bib/*.bib updates, integration guides
 │
 ├── Phase 3: chapter-integrator (NEW)
 │   └── Task: ONLY edit chapter .tex files
@@ -88,7 +88,7 @@ ls Literature/biomarkers/Che_2025_InnateImmunity/{abstract.txt,notes.md,key-find
 # All files must exist
 
 # Verification 2: Bibliography
-grep "@article{Che2025" references.bib
+grep "@article{Che2025" src/main/typst/mecfs/bib/*.bib
 # Entry must exist
 
 # Verification 3: Appendix
@@ -125,7 +125,7 @@ for cite_key in Che2025 Wang2023 Esfandyarpour2019; do
   ls Literature/*/${cite_key}_*/
 
   # 2. In bibliography?
-  grep "@article{$cite_key" references.bib
+  grep "@article{$cite_key" src/main/typst/mecfs/bib/*.bib
 
   # 3. In appendix?
   grep "cite{$cite_key}" contents/appendices/appendix-h*.tex
@@ -273,7 +273,7 @@ grep "## Proposed Research Studies" scientific-insights.md
 ```markdown
 Before declaring COMPLETE, verify:
 1. ls Literature/.../key-findings.md → exists
-2. grep "@article{KEY}" references.bib → found
+2. grep "@article{KEY}" src/main/typst/mecfs/bib/*.bib → found
 3. grep "cite{KEY}" appendix-h*.tex → found
 4. ls Literature/.../integration-guide.md → exists and substantial
 

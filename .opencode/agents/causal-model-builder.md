@@ -20,7 +20,7 @@ Grep first → read only what's found.
 ✓ Correct:
 ```bash
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 ```
 
 ✗ Wrong: loading entire documents.
@@ -316,7 +316,7 @@ Mitochondrial dysfunction may trigger further immune dysregulation, creating a p
 
 **Example 1: Build DAG for Chapter 7 (Immune Dysfunction)**
 ```
-Prompt: "Build a causal DAG for immune dysfunction in ME/CFS based on Literature/pathophysiology/immune-dysfunction/ and src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ"
+Prompt: "Build a causal DAG for immune dysfunction in ME/CFS based on Literature/pathophysiology/immune-dysfunction/ and src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/"
 ```
 
 **Example 2: Detect contradictions across document**

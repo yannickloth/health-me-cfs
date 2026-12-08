@@ -24,7 +24,7 @@ Verify readiness for public distribution: personal identifiers handled, metadata
 - Check title page fields: author, ORCID, email, DOI
 - Validate abstract structure (background, methods/scope, findings, implications)
 - Confirm license section present + complete
-- Check patient case data excluded (commented out in ms.typ)
+- Check patient case data excluded (commented out in `src/main/typst/mecfs/loth2026-mecfs.typ`)
 - Generate submission checklist with PASS/FAIL per item
 - Detect hardcoded personal info bypassing anonymization macro
 
@@ -39,7 +39,7 @@ Verify readiness for public distribution: personal identifiers handled, metadata
 
 | Tool | Use |
 |------|-----|
-| Read | ms.typ, abstract, license, author-bio, ai-disclosure (.typ variants) |
+| Read | `src/main/typst/mecfs/loth2026-mecfs.typ`, `shared/metadata.typ`, abstract, license, author-bio, ai-disclosure |
 | Grep | Hardcoded personal identifiers, macro usage |
 | Glob | Front matter + shared content files |
 
@@ -48,29 +48,29 @@ Verify readiness for public distribution: personal identifiers handled, metadata
 ### Step 1: Anonymization Check
 
 ```bash
-# Check for personal info leakage across both formats
-grep -rn "Yannick\|Loth\|yl@infolead\|infolead.eu" src/main/typst/mecfs/shared/ typst/src/main/typst/mecfs/shared/ ms.typ typst/ms.typ
+# Check for personal info leakage (Typst corpus)
+grep -rn "Yannick\|Loth\|yl@infolead\|infolead.eu" src/main/typst/mecfs/shared/ src/main/typst/mecfs/loth2026-mecfs.typ
 
-# Typst-specific: check template.typ for author variables
-grep -n "author-name\|Yannick\|Loth" typst/template.typ
+# Identity variables live in shared/metadata.typ: doc-author, doc-email, doc-doi, doc-orcid
+grep -n "doc-author\|doc-email\|doc-doi\|doc-orcid" src/main/typst/mecfs/shared/metadata.typ
 ```
 
 Flag: real name/email outside controlled author definition block.
 
 ### Step 2: Metadata Validation
 
-**Typst:** Read `typst/template.typ` + `typst/ms.typ`, check:
-- `mecfs-doi` → valid Zenodo DOI
-- `author-name` → set
-- ORCID link present in document metadata
-- `#set document(title: ..., author: ...)` configured
+**Typst:** Read `src/main/typst/mecfs/shared/metadata.typ` + `src/main/typst/mecfs/loth2026-mecfs.typ`, check:
+- `doc-doi` → valid Zenodo DOI (`doc-doi-url` is derived from it)
+- `doc-author` → set
+- `doc-orcid` → present and linked in `shared/front-matter.typ`
+- `#set document(title: …, author: …)` configured in the root file
 
-**LaTeX:** Read `ms.typ`, check `\MECFSPaperDOI`, `\hypersetup` fields.
+**LaTeX (legacy tree, not present in this repo):** Read `ms.tex`, check `\MECFSPaperDOI`, `\hypersetup` fields.
 
 ### Step 3: Front Matter Check
 
 ```bash
-glob "typst/src/main/typst/mecfs/shared/*.typ"
+ls -1 src/main/typst/mecfs/shared/*.typ
 ```
 
 Required files (present + non-empty):
@@ -83,17 +83,18 @@ Required files (present + non-empty):
 | author-bio.typ | present |
 | ai-disclosure.typ | present |
 | version-notice.typ | present |
-| changelog.typ | present |
+| metadata.typ | `doc-doi`, `doc-author`, `doc-orcid`, `doc-version` set |
+| changelog-*.typ | present if the release notes a changelog section (there is no plain `changelog.typ`) |
 
 ### Step 4: Patient Data Exclusion Check
 
 ```bash
-# Typst
-grep -n "^#include.*patients" typst/ms.typ
-grep -n "^// #include.*patients" typst/ms.typ
-# LaTeX
-grep -n "^\\\\include{patients" ms.typ
-grep -n "^% \\\\include{patients" ms.typ
+# Typst — patient-derived shared content that must not ship in a public build
+grep -n "^#include.*patient" src/main/typst/mecfs/loth2026-mecfs.typ
+grep -n "^// #include.*patient" src/main/typst/mecfs/loth2026-mecfs.typ
+# LaTeX (legacy tree, not present in this repo)
+grep -n "^\\\\include{patients" ms.tex
+grep -n "^% \\\\include{patients" ms.tex
 ```
 
 Verify: all patient data includes commented out or absent.
@@ -105,15 +106,15 @@ PUBLICATION READINESS CHECKLIST
 Generated: [date]
 
 ANONYMIZATION
-  [✓/✗] \yannickloth macro defined in ms.typ
-  [✓/✗] Real name/email not found outside macro definition
-  [✓/✗] Patient data files excluded (commented out)
+  [✓/✗] Identity is centralized in shared/metadata.typ (doc-author, doc-email)
+  [✓/✗] Real name/email not found outside metadata.typ
+  [✓/✗] Patient data includes commented out or absent
 
 METADATA
-  [✓/✗] DOI defined and syntactically valid
-  [✓/✗] ORCID link present
-  [✓/✗] PDF title/author metadata set in \hypersetup
-  [✓/✗] \date{\today} set
+  [✓/✗] DOI defined and syntactically valid (`doc-doi` in shared/metadata.typ)
+  [✓/✗] ORCID link present (`doc-orcid`, rendered in shared/front-matter.typ)
+  [✓/✗] PDF title/author metadata set (`#set document(title:, author:)` in the root file)
+  [✓/✗] Compile date supplied (`--input compile-date=YYYY-MM-DD`, else `doc-date-fallback`)
 
 FRONT MATTER
   [✓/✗] abstract.typ — present and non-empty

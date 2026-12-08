@@ -15,9 +15,9 @@ Guide Typst environment selection: use existing template > add to template > pro
 
 ✅ Grep first, read only matches:
 ```bash
-grep -n "^#let.*box\|^#let.*environment\|achievement\|hypothesis" src/main/typst/mecfs/lib/environments.typ | head -20
+grep -nE "^#let [a-z0-9-]+\(" src/main/typst/mecfs/shared/environments.typ | head -20
 grep -rn "#achievement\|achievement(" src/main/typst/mecfs/ | head -5
-grep -n "#import" src/main/typst/mecfs/lib/*.typ | head -10
+grep -n "#import" src/main/typst/mecfs/shared/*.typ | head -10
 ```
 ❌ Don't load entire documents for lookups.
 
@@ -38,21 +38,21 @@ grep -n "#import" src/main/typst/mecfs/lib/*.typ | head -10
 | `achievement` | Novel findings unique to work |
 | `prediction` | Testable, falsifiable predictions |
 | `postdiction` | Matches already-known data |
-| `hypothesis-box` | Unproven assumptions requiring validation |
+| `hypothesis` | Unproven assumptions requiring validation |
 | `fhypothesis` | Formal hypothesis with structured fields |
-| `axiom-box` | Foundational statements taken as given |
-| `assumption-box` | Working assumptions |
-| `warning-box` | Caveats, limitations, scope boundaries |
+| `axiom` | Foundational statements taken as given |
+| `assumption` | Working assumptions |
+| `warning-env` | Caveats, limitations, scope boundaries |
 | `open-question` | Unresolved problems |
-| `requirement-box` | Necessary conditions |
+| `requirement` | Necessary conditions |
 | `consistency-check` | Verifies reproduction of known results |
 | `limitation` | Known limitations of analysis/approach |
 | `speculation` | Speculative hypotheses (certainty < 0.45) |
-| `model-unique` | Unique model contributions |
+| `model-insight` | Unique model contributions |
 
-**Unnumbered variants (starred):** `achievement-star`, `prediction-star`, `hypothesis-star`, `warning-star`, `open-question-star`, `axiom-star`, `assumption-star`, `limitation-star`, `fhypothesis-star`
+**Unnumbered variants (suffix `-unnumbered`; there is no `-star` form in this repo):** `achievement-unnumbered`, `prediction-unnumbered`, `hypothesis-unnumbered`, `warning-unnumbered`, `open-question-unnumbered`, `axiom-unnumbered`, `assumption-unnumbered`, `limitation-unnumbered`, `fhypothesis-unnumbered`
 
-**Clinical/Medical:** `recommendation` · `protocol-box` · `clinical-finding` · `keypoint` · `practical-warning` · `continuation-box`
+**Clinical/Medical:** `recommendation` · `protocol` · `clinical-finding` · `key-point` · `practical-warning` · `continuation`
 
 **Structural:** `chapter-abstract` · `roadmap` · `qa`
 
@@ -63,11 +63,11 @@ grep -n "#import" src/main/typst/mecfs/lib/*.typ | head -10
   Content here with @citations and `@cross-refs`.
 ]
 
-#hypothesis-box(title: "Hypothesis Name")[
+#hypothesis(title: "Hypothesis Name")[
   Hypothesis content...
 ]
 
-#warning-box[
+#warning-env[
   Warning content without explicit title...
 ]
 ```
@@ -76,7 +76,7 @@ grep -n "#import" src/main/typst/mecfs/lib/*.typ | head -10
 
 | LaTeX | Typst |
 |-------|-------|
-| `\begin{hypothesis}[Title]...\end{hypothesis}` | `#hypothesis-box(title: "Title")[...]` |
+| `\begin{hypothesis}[Title]...\end{hypothesis}` | `#hypothesis(title: "Title")[...]` |
 | `\begin{achievement}...\end{achievement}` | `#achievement(title: "Title")[...]` |
 | `\cite{Key2024}` | `@Key2024` |
 | `\ref{fig:name}` | `@fig-name` |
@@ -86,18 +86,18 @@ grep -n "#import" src/main/typst/mecfs/lib/*.typ | head -10
 
 | Content type | Environment |
 |--------------|-------------|
-| Clinical criteria | `requirement-box` or definition blocks |
-| Diagnostic guidelines | `protocol-box` or `requirement-box` |
+| Clinical criteria | `requirement` or definition blocks |
+| Diagnostic guidelines | `protocol` or `requirement` |
 | Symptom descriptions | project-specific |
-| Treatment protocols | `protocol-box` or `recommendation` |
-| Research findings | `hypothesis-box`, `achievement`, or `postdiction` |
+| Treatment protocols | `protocol` or `recommendation` |
+| Research findings | `hypothesis`, `achievement`, or `postdiction` |
 | Biomarker data | `clinical-finding` or project-specific |
 | Speculative ideas (< 0.45) | `speculation` |
-| Speculative ideas (≥ 0.45) | `hypothesis-box` |
+| Speculative ideas (≥ 0.45) | `hypothesis` |
 
 ## Process
 
-1. Grep `src/main/typst/mecfs/lib/environments.typ` and `template.typ` for available environments
+1. Grep `src/main/typst/mecfs/shared/environments.typ` for available environments (`grep -oE '^#let [a-z0-9-]+' src/main/typst/mecfs/shared/environments.typ`). There is no `template.typ` in this repo — the shared modules live in `src/main/typst/mecfs/shared/`.
 2. Analyze request → existing fit? new template? project-specific?
 3. Recommend with justification
 4. If new environment needed: specify name, color scheme, counter behavior, which module file

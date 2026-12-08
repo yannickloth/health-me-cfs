@@ -178,7 +178,7 @@ Always build EPC before ODE: EPC events become ODE boundary conditions.
 **Agent:** `model-integrator` (sonnet)
 
 1. Add DAG figures to relevant chapters (ch13 for full DAG; individual chapters for subsystem DAGs)
-2. Add quantitative models as `#model-unique` environments
+2. Add quantitative models as `#model-insight` environments
 3. Annotate prose with certainty levels:
    - Before: "Mitochondrial dysfunction causes fatigue"
    - After: "Mitochondrial dysfunction appears causally linked to fatigue (certainty: 0.65, @Syed2025)"
@@ -262,7 +262,7 @@ models/
 
 **Single chapter (quick start):**
 ```
-/formalization-pipeline ch07-immune-dysfunction, level 1
+/formalization-pipeline ch08-immune-dysfunction, level 1
 ```
 
 **Full pathophysiology:**

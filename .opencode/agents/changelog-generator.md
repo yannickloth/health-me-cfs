@@ -50,7 +50,7 @@ Write for readers: what's new/improved/fixed in content — not file names, not 
 ### 4. Track Citations (project-specific)
 
 ```bash
-git diff <range> -- references.bib | grep "^+@"
+git diff <range> -- src/main/typst/mecfs/bib/*.bib | grep "^+@"
 ```
 
 Include as: `### New Citations` with author+year+topic.

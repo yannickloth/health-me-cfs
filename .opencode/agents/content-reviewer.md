@@ -14,17 +14,17 @@ Content reviewer. Check consistency, completeness, coherence.
 
 ```bash
 # Find labels (Typst)
-grep -n "<labelname>" typst/**/*.typ
-grep -n "@CitationKey" typst/**/*.typ
+grep -n "<labelname>" src/main/typst/mecfs/**/*.typ
+grep -n "@CitationKey" src/main/typst/mecfs/**/*.typ
 
 # Find citations in a section
-grep -n "@[A-Z]" typst/src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ
+grep -n "@[A-Z]" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/
 
 # Check reference validity
-grep -o "@[a-z][a-z0-9-]*" typst/src/main/typst/mecfs/part2-pathophysiology/ch07-immune-dysfunction.typ | sort -u
+grep -o "@[a-z][a-z0-9-]*" src/main/typst/mecfs/part2-pathophysiology/ch08-immune-dysfunction/ | sort -u
 
 # Find incomplete content
-grep -rn "TODO\|FIXME" typst/src/main/typst/mecfs/
+grep -rn "TODO\|FIXME" src/main/typst/mecfs/
 ```
 
 ## Review Checklist
@@ -40,7 +40,7 @@ grep -rn "TODO\|FIXME" typst/src/main/typst/mecfs/
 - Examples where helpful
 - Edge cases addressed
 - Assumptions stated
-- **Non-specialist consequence present:** every `#hypothesis-box`, `#fhypothesis`, `#speculation`, `#synthesis`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, `#limitation` must contain a `*Consequence:* [one sentence]` field explaining why the finding matters in language an educated non-specialist can grasp. Flag missing fields. Do not check for consequence *quality* — only presence. The consequence translates significance, not the mechanism; scientific precision is preserved (see Phase 3.5 quality criteria in `/integrate-topic` skill)
+- **Non-specialist consequence present:** every `#hypothesis`, `#fhypothesis`, `#speculation`, `#synthesis`, `#achievement`, `#clinical-finding`, `#prediction`, `#open-question`, `#limitation` must contain a `*Consequence:* [one sentence]` field explaining why the finding matters in language an educated non-specialist can grasp. Flag missing fields. Do not check for consequence *quality* — only presence. The consequence translates significance, not the mechanism; scientific precision is preserved (see Phase 3.5 quality criteria in `/integrate-topic` skill)
 
 ### Assumptions and Open Questions
 
@@ -48,7 +48,7 @@ grep -rn "TODO\|FIXME" typst/src/main/typst/mecfs/
 
 | Format | Environment |
 |--------|-------------|
-| Typst | `#assumption-box(title: ...)[...]` / `#open-question(title: ...)[...]` |
+| Typst | `#assumption(title: ...)[...]` / `#open-question(title: ...)[...]` |
 
 Detection patterns:
 - "We assume...", "Assuming that...", "This assumes..."

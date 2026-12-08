@@ -16,7 +16,7 @@ LaTeX syntax specialist. Fix compilation errors, warnings, and visual issues.
 ```bash
 # ✓ Correct: grep before read
 grep -n "<label-name>" src/main/typst/mecfs/**/*.typ
-grep -n "CitationKey" src/main/typst/mecfs/references.bib
+grep -n "CitationKey" src/main/typst/mecfs/bib/*.bib
 # ✗ Wrong: loading full file for lookups
 ```
 
