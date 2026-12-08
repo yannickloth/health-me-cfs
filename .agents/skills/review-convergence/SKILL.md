@@ -9,7 +9,11 @@ Adversarial review-fix loop. Round 1 covers the full scope; every later round
 covers only regions changed in the previous two rounds that have not yet
 converged. The loop ends when the review set is empty.
 
-For Typst → `/review-typst`; for LaTeX → `/review-latex`.
+For Typst → `/review-typst`; for LaTeX → `/review-latex`. On a Typst scope, this skill's **window
+protocol** (region model, per-round review set, ledger state) is still the right loop — take review
+depth from `/review-typst` and keep this skill's window and reporting discipline. A pipeline skill
+may invoke this loop several times per cycle on disjoint scopes (`/integrate-topic` gates G0, G2,
+G3, G4, 11a); see the Checkpoint rule for per-run naming.
 
 ## Arguments
 
@@ -92,7 +96,7 @@ converged — current round, remaining findings, exact next steps) to an
 **ephemeral, out-of-repo** location — never into the working tree, `tmp/`, or
 any tracked config directory:
 
-- Prefer `$XDG_RUNTIME_DIR/review-convergence-checkpoint.md` (tmpfs, user-private).
+- Prefer `$XDG_RUNTIME_DIR/review-convergence-<run-id>.md` (tmpfs, user-private). `<run-id>` = `<topic-slug>-<gate|pass>` when a pipeline runs this loop more than once per cycle (e.g. `episwitch-epigenetic-test-G2`, `…-11a`); a bare `review-convergence-checkpoint.md` is acceptable for a single standalone run. Per-run names are required for multi-gate cycles: one shared path overwrites the previous gate's region state.
 - Fallback if `$XDG_RUNTIME_DIR` is unset: `$TMPDIR` or `~/.cache/review-convergence-checkpoint.md`.
 - Checkpoint is a throwaway resume aid. Do not commit it; delete it once the loop converges.
 
@@ -104,7 +108,12 @@ any tracked config directory:
 - Cleared ≠ permanent: a region cleared in earlier rounds can be changed in
   later rounds — directly, or because a fix elsewhere requires it. Every such
   change re-adds it as a review target. Expect eliminated regions to re-enter;
-  that is the model working, not a failure of it.
+  that is the model working, not a failure of it. When the caller's protocol
+  scopes a re-review to the introduced diff (a pipeline gate does this), review
+  the new edit plus the region's seam properties; re-check script-verifiable
+  properties by script, and re-run judgment passes only where the substance
+  changed. Record the re-open with its cause, so churn becomes visible instead
+  of absorbed.
 - A round with zero findings over a non-empty set eliminates those regions; the
   next set is whatever else is still in its window, else empty → stop.
 - For non-LaTeX/non-Typst file types (Markdown, YAML, config, agent files), do
