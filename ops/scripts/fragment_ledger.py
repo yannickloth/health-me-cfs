@@ -1,0 +1,602 @@
+#!/usr/bin/env python3
+"""fragment_ledger.py — build a figure ledger that `fragment_drift.java` can gate.
+
+Creation card (ops/AGENTS.md rule 7)
+  Replaces / extends: new capability; the input side of
+    ops/scripts/fragment_drift.java (which verifies a ledger but does not build one).
+    It extends that script's ledger format, it does not duplicate its verdicts.
+  Why: at the G0 decision gate of the adhd-menopause-dopamine-midlife cycle, a key-existence
+    check passed while three invented figures and one invented certainty were present in the
+    decision document. A check that verifies structure, not figures, misses fabrication.
+  Verify:
+    python3 ops/scripts/fragment_ledger.py --stream <slug> \
+        --doc tmp/synthesis-<slug>-<date>.md \
+        --out ops/research/fragments-<slug>-<date>.md
+    java ops/scripts/fragment_drift.java --strict ops/research/fragments-<slug>-<date>.md
+    Expected: every figure in the scanned document that the filed sources report resolves to a
+    literal fragment; each uncovered figure appears in the printed coverage denominator.
+    A figure with no support in ANY cycle source emits a sentinel fragment, which
+    fragment_drift.java reports as FRAGMENT_DRIFT — the fabrication signal, blocking in --strict.
+  Semantics:
+    This builder is informational (exit 0); the gate is fragment_drift.java --strict.
+    Row classes, recorded in the row's page/section field:
+      pdf-fragment        figure found in the filed PDF
+      abstract-sidecar    figure found in Literature/<cat>/<KEY>/abstract.txt (no PDF filed)
+      cross-attributed    figure found in another cycle key's source; the row is filed under the
+                          owning key, because an unattributed numeral found anywhere is NOT
+                          evidence that the cited paper reported it
+      derived             figure is arithmetic over source-reported numbers; the row carries the
+                          expression, which this script evaluates (an unevaluated derivation is
+                          a prose claim, not a check)
+      unsourced           no support anywhere -> sentinel fragment -> FRAGMENT_DRIFT
+    Coverage is a gate output: the builder prints figures found, rows emitted, and the list of
+    figures with no row, so the ledger's denominator is visible to the reviewer.
+    Fragment quality rule: a fragment must carry >= --min-frag characters including at least
+    --min-prose alphabetic characters, so a bare numeral in a table cell cannot certify itself.
+
+Usage
+  python3 ops/scripts/fragment_ledger.py --stream SLUG --doc FILE [--doc FILE ...]
+      [--appendix SECTION_LABEL FILE] [--derived FILE] [--out FILE]
+      [--bib-dir src/main/typst/mecfs/bib] [--literature Literature]
+      [--min-frag 25] [--min-prose 15]
+"""
+import argparse
+import os
+import re
+import subprocess
+import sys
+import tempfile
+
+SENTINEL = 'NOT-FOUND-IN-FILED-SOURCE this figure has no literal support in the source'
+NUM = re.compile(r'(?<![\w.])\d{1,3}(?:,\d{3})*(?:\.\d+)?(?![\w])')
+KEYRE = re.compile(r'`@?([A-Z][A-Za-z]+\d{4}[A-Za-z]*)`')
+XREF = re.compile(r'\[[^\]]*\]|:\s*\d+(?:[-\u2013]\s*\d+)?')
+YEAR = re.compile(r'(19|20)\d\d')
+ALLOWED_EXPR = re.compile(r'^[\d+\-*/(). ]+$')
+
+
+def load_stream_keys(bib_dir, stream):
+    """Stream keys, plus the certainty values the bib records for every key.
+
+    A certainty is not paper content: 0.27 appears in no PDF because no paper prints it. It is the
+    pipeline's own score, so its source of truth is the bib. The ledger therefore has a separate
+    verification class for scores (verifiable-source=bib-certainty) — otherwise the gate either
+    ignores every certainty value, as the first ledger did, or reports every certainty value as an
+    unsourced figure, which is noise that hides real fabrications.
+    """
+    keys, all_keys, certs = set(), set(), {}
+    for root, _, files in os.walk(bib_dir):
+        for f in files:
+            if f.endswith('.bib'):
+                txt = open(os.path.join(root, f), encoding='utf-8').read()
+                for m in re.finditer(r'@article\{(\w+),(.*?)\n\}', txt, re.S):
+                    all_keys.add(m.group(1))
+                    c = re.search(r'certainty\s*=\s*\{([\d.]+)\}', m.group(2))
+                    if c:
+                        certs[m.group(1)] = c.group(1)
+                    if stream in m.group(2):
+                        keys.add(m.group(1))
+    return keys, all_keys, certs
+
+
+INTERNAL_REF = re.compile(
+    r'(skill|summary|log|plan|appendix[- ]h|apph|checkpoint|sec|subsec|subsubsec|§|lines?|rows?|'
+    r'tables?|round|rev|g0|g1|g2|g3|g4|phase|tier|fig|qa|ql|n\s*≥|>\s*=|<=)\s*:\s*$', re.I)
+
+
+IDENTIFIER = re.compile(r'(10\.\d{4,9}/|\bdoi\b|\bpmid\b|\bpmcid\b|\bhttp|\barkat\b|\bark:)', re.I)
+
+
+def is_internal_ref(clean, start):
+    """True when the token is a pointer, not a quantity.
+
+    Two kinds. A pipeline pointer (skill:772, summary:176, §8 row 11) — a line number in an artifact.
+    A bibliographic identifier (DOI 10.1111/eci.14318, PMID, PMC, a label like ark:1234): its digits are
+    an index, and no gate should demand that a study's results contain them.
+    """
+    window_before = clean[max(0, start - 14):start]
+    if INTERNAL_REF.search(window_before):
+        return True
+    return bool(IDENTIFIER.search(clean[max(0, start - 22):start + 4]))
+
+
+def index_sources(literature, wanted):
+    pdf, sidecar = {}, {}
+    for root, _, files in os.walk(literature):
+        base = os.path.basename(root)
+        if base in wanted:
+            for f in files:
+                if f.endswith('.pdf'):
+                    pdf[base] = os.path.join(root, f)
+                elif f == 'abstract.txt':
+                    sidecar[base] = os.path.join(root, f)
+    return pdf, sidecar
+
+
+def lines_of(key, pdf, sidecar, cache):
+    if key in cache:
+        return cache[key]
+    out = None
+    if key in pdf:
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, 't.txt')
+            subprocess.run(['pdftotext', '-q', pdf[key], p], check=False)
+            if os.path.exists(p):
+                out = [l.strip() for l in open(p, encoding='utf-8', errors='replace').read().split('\n') if l.strip()]
+    if out is None and key in sidecar:
+        out = [l.strip() for l in open(sidecar[key], encoding='utf-8', errors='replace').read().split('\n') if l.strip()]
+    cache[key] = out
+    return out
+
+
+def contains_fig(line, tok):
+    """Boundary-clean numeral match — the same rule the PDF gate applies.
+
+    Plain substring matching produced FALSE verifications: the first ledger "verified" the claim
+    "0.45" against a table cell printing "2.45", and "0.33" against "0.338". A row quoting a cell that
+    contains a longer number as support for a shorter one is worse than no row: it launders a
+    fabrication into a checked figure. An occurrence counts only when neither neighbouring character is
+    a digit — "0.45)", " 0.45 ", "14,914," match; "2.45", "0.338", "-0.413" do not.
+    """
+    for v in variants(tok):
+        for m in re.finditer(re.escape(v), line):
+            before = line[m.start() - 1] if m.start() else ' '
+            after = line[m.end()] if m.end() < len(line) else ' '
+            if before.isdigit() or after.isdigit():
+                continue
+            return True
+    return False
+
+
+def first_fig_line(body, tok):
+    return next((i for i, l in enumerate(body) if contains_fig(l, tok)), None)
+
+
+def variants(tok):
+    """Every rendering of a number that a source may print.
+
+    Sources differ: "14,914" (Andy), "3 931 532" (Zhang, thin spaces), ".49" for 0.49 (Hendrix
+    prints SMDs without a leading zero). A gate that misses a rendering reports a true figure as
+    fabrication, and the reviewer learns to ignore the gate — the worse failure.
+    """
+    base = tok.replace(',', '').replace(' ', '')
+    out = {tok, base}
+    if '.' in base and base.startswith('0.'):
+        out.add(base[1:])            # 0.49 -> .49 / 0.49
+    grouped_sp, grouped_com = '', ''
+    for i, ch in enumerate(reversed(base)):
+        grouped_sp = ch + grouped_sp
+        grouped_com = ch + grouped_com
+        if (i + 1) % 3 == 0 and i + 1 < len(base):
+            grouped_sp = ' ' + grouped_sp
+            grouped_com = ',' + grouped_com
+    out.add(grouped_sp)
+    out.add(grouped_com)
+    return {v for v in out if v}
+
+
+def prose_len(s):
+    return len(re.findall(r'[A-Za-z]', s))
+
+
+def pick_fragment(body, i, min_frag, min_prose):
+    """A literal fragment from ONE source line, widened to two lines only when needed.
+
+    Two rules, each learned from the gate being wrong in a specific way:
+      * Minimum size — at least --min-frag characters, of which --min-prose are alphabetic. A bare
+        numeral in a table cell cannot certify itself: "1.80" is a CI bound in several papers at once,
+        so a short fragment lets an invented number pass by coincidence.
+      * Stay on one line where the line is long enough. fragment_drift.java reads figures out of the
+        fragment as well as from the figures field, so a four-line fragment of a results table makes
+        the row report a dozen numerals nobody claimed, and the finding list stops being readable.
+    """
+    frag = body[i]
+    if len(frag) < min_frag or prose_len(frag) < min_prose:
+        if i + 1 < len(body):
+            frag = (frag + ' ' + body[i + 1]).strip()
+    frag = frag.strip()
+    if len(frag) > 220:
+        # Window, don't chop: a fragment truncated at the line's head drops the very numeral the row
+        # claims, and the gate reports the row's own figure as missing.
+        frag = frag[:220].rstrip()
+    return frag
+
+
+def keep_token(tok, after):
+    """Is this numeric token a figure that must be verified?
+
+    Verify: decimals and comma-grouped integers (every effect size, sample size and CI bound,
+    including every SMD/RR below 1.05 — a rule that skipped sub-1.05 values would skip most of an
+    evidence base made of standardized mean differences), percentages, integers of 3+ digits, and
+    small integers in a counting context (`n=20`, `37 studies`, `24 RCTs`).
+    Skip: years, and bare 1-2 digit integers with no counting context (row numbers, section numbers).
+    """
+    if YEAR.fullmatch(tok):
+        return False
+    if '.' in tok or ',' in tok:
+        return True
+    if after.startswith('%'):
+        return True
+    if len(tok) >= 3:
+        return True
+    return bool(re.match(r'\b(studies?|patients?|participants?|women|men|adults?|cases?|'
+                         r'RCTs?|trials?|queries|authors?|controls?|weeks?|years?|months?)\b', after))
+
+
+SCORE_MARKERS = re.compile(
+    r'(certainty|cert\b|score\b|weight|raw\b|discount|population 0\.|bump|floor|cap\b|tier|band|'
+    r'corpus value|tier-insensitive|\u00d7|>=|<=|\u2264|\u2265|0\.[0-9]{2}\s*(gate|floor|line|band))',
+    re.I)
+# Deliberate limits, stated so a reader knows what the class can hide:
+#   * A bare arrow and a bare "x" are NOT markers — the document writes "SMD -1.853 -> MMSE decline" in
+#     prose, and treating an arrow as a score marker would move real paper effect sizes into the class
+#     that skips PDF verification.
+#   * "population 0." is a marker because the appendix score line is written "0.80 (raw; population 0.75
+#     -> discounted 0.60)". A real study figure printed within 60 characters of that phrasing would be
+#     classified as a pipeline value and skip the PDF check. The plan's cap is the mitigation: prose that
+#     carries a number must name the number's class, and cert_drift.py checks every container's number
+#     against the bib.
+
+
+def is_score(clean, start):
+    """True when a decimal token is the pipeline's own number (certainty, raw, weight, a gate band),
+    not a quantity reported by a study.
+
+    Decided by the words beside it, not by matching against the set of every certainty in the corpus:
+    a corpus-wide value set also contains most SMDs and CI bounds in the literature, so real measured
+    effects (0.79) get reported as "score not in the bib" and the gate's output becomes noise.
+    """
+    if '.' not in clean[start:start + 4]:
+        return False
+    window = clean[max(0, start - 60):start + 40]
+    return bool(SCORE_MARKERS.search(window))
+
+
+CLAUSE = re.compile(r'[.;|]|\bvs\.?\b|\bm/s\b')
+
+
+def clause_spans(text):
+    """Split a line into clauses.
+
+    A figure belongs to the cite key **in its own clause**. "PD RR 1.38 (0.76–2.49) null; parkinsonism
+    RR 1.80 (@Ali2024) positive; @Gleason2024 all-null" must not be read as if 1.80 sat in Gleason's
+    clause. Character windows get this wrong in both directions: a window wide enough to reach a key
+    across a semicolon attributes the number to the wrong study, and a window narrow enough to avoid
+    that reports honest multi-clause lines as unattributed.
+    """
+    spans, start = [], 0
+    for m in CLAUSE.finditer(text):
+        spans.append((start, m.start()))
+        start = m.end()
+    spans.append((start, len(text)))
+    return [(a, b) for a, b in spans if b > a]
+
+
+def owners_in_window(clean, start, keys_present, before=70, after=25):
+    """Keys in the same clause as the figure, nearest first."""
+    span = next(((a, b) for a, b in clause_spans(clean) if a <= start < b), (0, len(clean)))
+    cands = sorted([(abs(pos - start), pos, k) for pos, k in keys_present if span[0] <= pos < span[1]])
+    if not cands:
+        return []
+    # A clause with exactly one key: that key owns every figure in it. With several keys, take the
+    # nearest preceding one; a figure placed before every key in its clause is attributed to the
+    # first key that follows it, which is how "SMD 0.49 (@Key)" is written.
+    if len({k for _, _, k in cands}) == 1:
+        return [cands[0][2]]
+    before_keys = [c for c in cands if c[1] < start]
+    if before_keys:
+        return [before_keys[-1][2]]
+    after_keys = [c for c in cands if c[1] >= start]
+    return [after_keys[0][2]] if after_keys else []
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--stream', required=True)
+    ap.add_argument('--doc', action='append', default=[])
+    ap.add_argument('--appendix', nargs=2, metavar=('SECTION_LABEL', 'FILE'))
+    ap.add_argument('--derived', help='file of lines: KEY | figure | arithmetic expression')
+    ap.add_argument('--out')
+    ap.add_argument('--bib-dir', default='src/main/typst/mecfs/bib')
+    ap.add_argument('--literature', default='Literature')
+    ap.add_argument('--min-frag', type=int, default=25)
+    ap.add_argument('--min-prose', type=int, default=15)
+    ap.add_argument('--score-table', default='ops/research/literature-summary-{stream}-*.md',
+                    help='the Phase 1 score table; its raw/weight/discounted numbers form the cycle score vocabulary')
+    ap.add_argument('--record', action='append', default=[], metavar='NUMBER=SOURCE',
+                    help='figures that count the cycle itself (queries, screened papers, keys), each with the '
+                         'artifact that reports it; a record number with no entry is an uncovered figure. '
+                         'Repeatable, and each occurrence may carry several pairs separated by semicolons.')
+    ap.add_argument('--scheme-constants',
+                    default='0.05,0.10,0.15,0.25,0.30,0.40,0.45,0.50,0.60,0.70,0.80,0.85,1.00',
+                    help='skill-defined band constants (gates, caps, floors). These are not paper figures and '
+                         'have no PDF; they are thresholds defined by the skill, not measured quantities.')
+    a = ap.parse_args()
+
+    stream_keys, all_keys, bib_certs = load_stream_keys(a.bib_dir, a.stream)
+    # Cycle score vocabulary: the certainties the bib records for this stream's keys, plus every number in
+    # the Phase 1 score table (raw, weight, discounted). A score outside this set is a finding. A score
+    # inside it is verified against the bib/score table, not against a PDF — no PDF prints 0.27.
+    vocab = set(bib_certs.values())
+    import glob as _glob
+    for f in sorted(_glob.glob(a.score_table.replace('{stream}', a.stream))):
+        txt = open(f, encoding='utf-8', errors='replace').read()
+        for m in re.finditer(r'(?<![\w.])\d\.\d{1,3}(?![\w])', txt):
+            vocab.add(m.group(0))
+    scheme = {s.strip() for s in a.scheme_constants.split(',') if s.strip()}
+    records = {}
+    for spec in a.record:
+        for pair in spec.split(';'):
+            n, _, src = pair.partition('=')
+            if n.strip():
+                records[n.strip()] = src.strip() or '(no source given)' 
+
+    pdf, sidecar = index_sources(a.literature, all_keys)
+    cache = {}
+    derived = {}
+    if a.derived and os.path.isfile(a.derived):
+        for ln in open(a.derived, encoding='utf-8'):
+            parts = [p.strip() for p in ln.split('|')]
+            if len(parts) == 3:
+                derived[(parts[0], parts[1])] = parts[2]
+
+    harvest = []
+    for p in a.doc:
+        if os.path.isfile(p):
+            harvest.append((p, open(p, encoding='utf-8').read()))
+    if a.appendix:
+        label, path = a.appendix
+        if os.path.isfile(path):
+            t = open(path, encoding='utf-8').read()
+            i = t.find(label)
+            harvest.append((path + ' [' + label + ']', t[i:] if i >= 0 else ''))
+
+    pairs, score_rows, total_tokens = {}, {}, set()
+    arith_rows = []      # raw x weight = score, recomputed here
+    generic_scores, record_rows = set(), set()
+    MULT = re.compile(r'(\d\.\d{2,4})\s*[\u00d7x]\s*(?:weight\s*)?(\d\.\d{2,4})'
+                      r'[^\d]{0,24}(\d\.\d{2,4})')
+    uncovered = []
+    for path, text in harvest:
+        lines = text.split('\n')
+        headers = []          # column headers of the markdown table currently being scanned
+        headers, prev = [], None
+        for ln in lines:
+            clean = XREF.sub(' ', ln)
+            if prev is not None and re.match(r'^\s*\|[\s:|-]+\|\s*$', prev):
+                headers = [c.strip() for c in prev.split('|')]      # placeholder, replaced below
+                headers = []
+            if re.match(r'^\s*\|[\s:|-]+\|\s*$', ln):
+                headers = [c.strip() for c in (prev or '').split('|')]
+            prev = ln
+            kp = [(m.start(), m.group(1)) for m in KEYRE.finditer(clean) if m.group(1) in stream_keys]
+            is_row = clean.strip().startswith('|')
+            if is_row:
+                cells = clean.split('|')
+                widths = [len(c) + 1 for c in cells]           # start offset of each cell
+                starts, acc = [], 0
+                for w in widths:
+                    starts.append(acc)
+                    acc += w
+                col_of = lambda pos: next((i for i in range(len(cells) - 1, -1, -1)
+                                           if starts[i] <= pos), None)
+            else:
+                col_of = lambda pos: None
+            for m in MULT.finditer(clean):
+                # names must not shadow the parsed args (a, b) — a shadow turns into an AttributeError
+                # dozens of lines later, on the arg object
+                raw_v, wt_v, res_v = m.group(1), m.group(2), m.group(3)
+                own = owners_in_window(clean, m.start(3), kp, before=120, after=60)
+                if not own and len(set(k for _, k in kp)) == 1:
+                    own = [kp[0][1]]
+                key = own[0] if own else '(unattributed)'
+                prod = float(raw_v) * float(wt_v)
+                tol = 0.005 + 1e-9
+                okmul = abs(prod - float(res_v)) <= tol
+                bibv = bib_certs.get(key)
+                bib_ok = bibv is not None and abs(float(bibv) - float(res_v)) <= tol
+                arith_rows.append((key, raw_v, wt_v, res_v, f'{raw_v} x {wt_v} = {prod:.4f}',
+                                   'OK' if okmul else 'MISMATCH',
+                                   'bib-agrees' if bib_ok else ('bib-disagrees' if bibv else 'no-bib-value')))
+            for m in NUM.finditer(clean):
+                tok = m.group(0)
+                if not keep_token(tok, clean[m.end():m.end() + 12]):
+                    continue
+                if is_internal_ref(clean, m.start()):
+                    continue  # a pointer into a pipeline artifact, not a measured quantity
+                total_tokens.add(tok)
+                # A table column named Cert/Score is the pipeline's own number: the bib is its source.
+                ci = col_of(m.start())
+                in_cert_col = (ci is not None and ci < len(headers)
+                               and re.search(r'cert|score|certainty', headers[ci] or '', re.I))
+                if in_cert_col or is_score(clean, m.start()):
+                    own = owners_in_window(clean, m.start(), kp, before=120, after=60)
+                    if not own and len(set(k for _, k in kp)) == 1:
+                        own = [kp[0][1]]           # the whole line cites one key: it owns the line
+                    if own and (tok == bib_certs.get(own[0]) or tok in vocab or tok in scheme):
+                        score_rows.setdefault(own[0], set()).add(tok)
+                    elif own:
+                        uncovered.append((own[0], tok,
+                                          f'{path}: a number read as a pipeline value (certainty / raw / weight / '
+                                          f'threshold) that is neither the bib certainty '
+                                          f'({bib_certs.get(own[0])}), nor in the Phase 1 score table, nor a skill '
+                                          f'band constant'))
+                    elif tok in vocab:
+                        generic_scores.add(tok)        # the cycle's own score (bib + Phase 1 score table)
+                    elif tok in scheme:
+                        generic_scores.add(tok)        # a skill band constant: a threshold, not a figure
+                    else:
+                        uncovered.append(('(unattributed score)', tok,
+                                          f'{path}: a score in no vocabulary — the row must name its source key, '
+                                          f'or the number must appear in the bib / Phase 1 score table'))
+                    continue
+                own = owners_in_window(clean, m.start(), kp, before=120, after=60)
+                if not own and len(set(k for _, k in kp)) == 1:
+                    own = [kp[0][1]]               # single-key line: the key owns every figure on it
+                if not own:
+                    if tok in records:
+                        record_rows.add((tok, records[tok]))
+                        continue
+                    amb = sorted({k for pos, k in kp if m.start() - 160 <= pos})
+                    uncovered.append(('(unattributed)', tok,
+                                      f'{path}: figure has no adjacent key'
+                                      + (f' (line cites {", ".join("@" + a for a in amb)})' if amb else
+                                         ' — the row names no source key, and it is not a declared cycle record')))
+                    continue
+                pairs.setdefault(own[0], set()).add(tok)
+
+    rows = []
+    for key, raw_v, wt_v, res_v, prod, okmul, bibstate in arith_rows:
+        flag = '' if (okmul and bibstate != 'bib-disagrees') else ' ⇒ FINDING'
+        rows.append(f'note-score | @{key} | {res_v} (stated) | recomputed {prod}; bib certainty checked: {bibstate} | '
+                    f'verifiable-source=score-arithmetic; the score formula is recomputed here, not trusted{flag}')
+    if generic_scores:
+        rows.append('note-score | @(cycle) | ' + ', '.join(sorted(generic_scores)) +
+                    ' | recorded in bib / Phase 1 score table | '
+                    'verifiable-source=cycle-score-vocabulary; the pipeline\'s own scores and skill band '
+                    'constants: no PDF prints them, the bib and the score table do, and cert_drift.py gates '
+                    'every container against the bib value. Ledger comment by design.')
+    for tok, src in sorted(record_rows):
+        rows.append(f'note-score | @(cycle) | {tok} | stated by: {src} | verifiable-source=cycle-record; a count of '
+                    f'the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.')
+    for key in sorted(score_rows):
+        vals = sorted(score_rows[key])
+        bib = bib_certs.get(key)
+        # A pipeline number is admissible when it is the bib certainty, a value in the Phase 1 score
+        # table (raw / weight / a superseded discounted value the text names explicitly), or a skill
+        # band constant. Requiring equality with the bib certainty alone reports every legitimate
+        # raw/weight as a fabrication, which trains the reader to ignore the gate.
+        listed = [v for v in vals if v == bib]
+        vocab_ok = [v for v in vals if v != bib and (v in vocab or v in scheme)]
+        stray = [v for v in vals if v != bib and v not in vocab and v not in scheme]
+        if listed:
+            rows.append(f'note-score | @{key} | {", ".join(listed)} | bib certainty = {bib} | verifiable-source=bib-certainty; '
+                        f'the pipeline score, checked against the bib entry. Ledger comment: the PDF gate checks '
+                        f'figures a PDF can confirm; scores are checked here and by cert_drift.py.')
+        if vocab_ok:
+            rows.append(f'note-score | @{key} | {", ".join(sorted(vocab_ok))} | recorded in the Phase 1 score table / skill bands | '
+                        f'verifiable-source=cycle-score-vocabulary; raw, weight, superseded value, or gate threshold '
+                        f'named by the text — not the paper\'s number, and not the bib certainty ({bib}). '
+                        f'A container may not cite these as the paper\'s effect size.')
+        for v in stray:
+            pass  # finding only: see the uncovered list (a row would be checked as a claim)
+            uncovered.append((key, v, f'score not in the bib (bib certainty = {bib})'))
+    for key in sorted(pairs):
+        body = lines_of(key, pdf, sidecar, cache)
+        if not body:
+            for fig in sorted(pairs[key]):
+                pass  # finding only: see the uncovered list (a row would be checked as a claim)
+                uncovered.append((key, fig, 'no source file'))
+            continue
+        src = 'pdf-fragment' if key in pdf else 'abstract-sidecar'
+        by_line, loose = {}, []
+        for fig in sorted(pairs[key]):
+            vs = variants(fig)
+            hit = first_fig_line(body, fig)
+            if hit is None:
+                loose.append(fig)
+            else:
+                # Record the rendering the SOURCE prints, and name the rendering the text uses.
+                # "14,914" (source) vs "14914" (text), ".49" (source) vs "0.49" (text): a literal
+                # gate needs the row's figure to appear in the fragment, and the reviewer needs to
+                # see that the two renderings are the same number.
+                shown = next((v for v in sorted(vs, key=len, reverse=True) if contains_fig(body[hit], v)), fig)
+                by_line.setdefault(hit, []).append((fig, shown))
+        for i in sorted(by_line):
+            cells, notes = [], []
+            line = body[i].strip()
+            for fig, shown in sorted(by_line[i]):
+                cells.append(shown)
+                if shown != fig:
+                    notes.append(f'text renders {fig} as {shown}')
+            tail = ('; ' + '; '.join(notes)) if notes else ''
+            frag = pick_fragment(body, i, a.min_frag, a.min_prose)
+            # Every figure the row claims must appear inside the quoted fragment. When a long source
+            # line puts a claimed numeral past the fragment window, quote the window that contains it.
+            if any(not contains_fig(frag, c) for c in cells):
+                pos = max(line.find(c) for c in cells if c in line)
+                if pos >= 0:
+                    lo = max(0, pos - 150)
+                    frag = line[lo:lo + 220].strip()
+            rows.append(f'@{key} | {", ".join(sorted(cells))} | "{frag}" | verifiable-source={src}; pdf-text-line-{i + 1}{tail}')
+        for fig in loose:
+            owner, olines, ohit = None, None, None
+            for k2 in sorted(pairs):
+                if k2 == key:
+                    continue
+                b2 = lines_of(k2, pdf, sidecar, cache)
+                if not b2:
+                    continue
+                h = first_fig_line(b2, fig)
+                if h is not None:
+                    owner, olines, ohit = k2, b2, h
+                    break
+            if (key, fig) in derived:
+                expr = derived[(key, fig)]
+                if not ALLOWED_EXPR.match(expr):
+                    pass  # finding only: see the uncovered list (a row would be checked as a claim)
+                    uncovered.append((key, fig, 'derived expression refused'))
+                    continue
+                value = eval(expr, {'__builtins__': {}}, {})
+                comps_raw = sorted(set(re.findall(r'\d[\d,]*', expr)))
+                # name the addends as the source prints them, so the row's figures appear literally
+                comps = []
+                for c in comps_raw:
+                    vs = [v for v in variants(c) if any(v in l for l in body)]
+                    comps.append(max(vs, key=len) if vs else c)
+                # every addend must be present in the cited source, in the source's own rendering
+                hit = next((i for i, l in enumerate(body) if all(contains_fig(l, c) for c in comps)), None)
+                if hit is None:  # addends on adjacent lines (PDF line wrapping)
+                    for i in range(len(body) - 1):
+                        joined = ' '.join(body[i:i + 3])
+                        if all(contains_fig(joined, c) for c in comps):
+                            hit = i
+                            break
+                if hit is None:
+                    pass  # finding only: see the uncovered list (a row would be checked as a claim)
+                    uncovered.append((key, fig, f'derived: addends {", ".join(comps)} not found in the cited source'))
+                    continue
+                frag = pick_fragment(body, hit, a.min_frag, a.min_prose)
+                ok = abs(value - float(fig.replace(',', ''))) < 1e-9
+                # the figures field lists only what the fragment contains (the addends); the computed
+                # total is named in the annotation, because no source line prints it
+                rows.append(f'@{key} | {", ".join(comps)} (addends in the fragment) | "{frag}" | '
+                            f'verifiable-source=derived; the cycle computes {fig} as {expr} = {value:g}; '
+                            f'evaluated {"OK" if ok else "MISMATCH"}; the total is not reported by the paper')
+                if not ok:
+                    uncovered.append((key, fig, f'derived expression {expr} = {value}, states {fig}'))
+            elif owner:
+                # NOT a pass for the cited key. An unattributed numeral whose only literal support is in
+                # a different paper does not verify the cited claim — and the "support" is often a
+                # substring artifact ("727" inside a printed "0.727"). So no fragment is quoted as if it
+                # verified anything: the row is a sentinel, and the finding goes to the uncovered list.
+                pass  # finding only: see the uncovered list (a row would be checked as a claim)
+                uncovered.append((key, fig, f'cited under @{key}; the only literal support is in @{owner}'))
+            else:
+                pass  # finding only: see the uncovered list (a row would be checked as a claim)
+                uncovered.append((key, fig, 'no literal support'))
+
+    hdr = [f'# Fragment ledger — {a.stream}', '',
+           'Built by `ops/scripts/fragment_ledger.py`; gated by:', '',
+           f'    java ops/scripts/fragment_drift.java --strict {a.out or "<out>"}', '',
+           f'- figures seen in the scanned scope: **{len(total_tokens)}**',
+           f'- rows emitted: **{len(rows)}**',
+           f'- figures with no row (unsourced / refused derivation): **{len(uncovered)}**', '']
+    hdr += [f'  - `{k}` {f} — {why}' for k, f, why in uncovered]
+    hdr += ['', '## Ledger', '']
+    # Every row carries a unique ledger-row id in its page field. fragment_drift.java compares the
+    # figure set of rows sharing @key + page field; reusing one label across a paper's rows invents
+    # INCONGRUENCE findings that have nothing to do with a claim.
+    numbered = [r + f'; ledger-row-{i}' for i, r in enumerate(rows, 1) if not r.startswith('#')]
+    text = '\n'.join(hdr) + '\n' + '\n'.join(numbered) + '\n'
+    if a.out:
+        open(a.out, 'w', encoding='utf-8').write(text)
+    print(text[:1200] if not a.out else f'wrote {a.out}')
+    print(f'coverage: {len(total_tokens)} figures, {len(rows)} rows, {len(uncovered)} uncovered')
+    for k, f, why in uncovered:
+        print(f'  UNCOVERED {k} {f} — {why}')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""cert_drift.py — certainty-consistency gate for the integrate-topic pipeline.
+
+Rules enforced
+  1. CONTAINER_OVER_SOURCE  a container/inventory row states a certainty higher than the
+      bib certainty of a key it cites. A container may not out-score its source.
+  2. MISMATCH              a row cites a key and a certainty the bib does not carry, where
+      the row is the cycle's own inventory (the plan and synthesis must agree with the bib).
+  3. PROSE_NUMBER          a numeric effect size appears in a row whose container column is
+      empty/absent (prose carries evidence, not mechanisms).
+  4. BUMP_LOG_NOT_EMPTY    the plan's "Certainty Bump Log" table has rows while the active
+      caps say no bumps (checked only when --require-empty-bump-log is passed).
+
+Markdown tables are parsed by header name: a table with a `Cert` (or `cert`) column and a
+`Container` column is treated as an environment inventory; a row's keys are the
+`AuthorYEAR…` tokens it names.
+
+Usage
+  python3 ops/scripts/cert_drift.py --stream <slug> --doc FILE [--doc FILE ...]
+      [--plan FILE] [--bib-dir src/main/typst/mecfs/bib] [--require-empty-bump-log] [--strict]
+"""
+import argparse
+import os
+import re
+import sys
+
+TOKEN = re.compile(r'\b[A-Z][A-Za-z]{1,20}\d{4}[A-Za-z]*\b')
+NUM = re.compile(r'(?<![\w.])\d\.\d{2}(?![\w])')
+
+
+def load_bib(bib_dir):
+    out = {}
+    for root, _, files in os.walk(bib_dir):
+        for f in files:
+            if f.endswith('.bib'):
+                txt = open(os.path.join(root, f), encoding='utf-8').read()
+                for m in re.finditer(r'@article\{(\w+),(.*?)\n\}', txt, re.S):
+                    c = re.search(r'certainty\s*=\s*\{([\d.]+|n/a)\}', m.group(2))
+                    s = re.search(r'research_stream\s*=\s*\{([^}]*)\}', m.group(2))
+                    out[m.group(1)] = (float(c.group(1)) if c and c.group(1) not in (None, 'n/a') else None,
+                                       s.group(1) if s else '')
+    return out
+
+
+def tables(text):
+    rows, i = [], 0
+    lines = text.split('\n')
+    while i < len(lines) - 1:
+        if lines[i].strip().startswith('|') and re.match(r'^\|[\s:|-]+\|$', lines[i + 1].strip()):
+            header = [c.strip().lower() for c in lines[i].strip().strip('|').split('|')]
+            i += 2
+            while i < len(lines) and lines[i].strip().startswith('|'):
+                cells = [c.strip() for c in lines[i].strip().strip('|').split('|')]
+                rows.append((header, cells, i + 1))
+                i += 1
+        else:
+            i += 1
+    return rows
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--stream', required=True)
+    ap.add_argument('--doc', action='append', default=[])
+    ap.add_argument('--plan')
+    ap.add_argument('--bib-dir', default='src/main/typst/mecfs/bib')
+    ap.add_argument('--require-empty-bump-log', action='store_true')
+    ap.add_argument('--strict', action='store_true')
+    a = ap.parse_args()
+
+    bib = load_bib(a.bib_dir)
+    findings = []
+
+    for p in a.doc:
+        if not os.path.isfile(p):
+            findings.append(('MISSING_DOC', p))
+            continue
+        for header, cells, ln in tables(open(p, encoding='utf-8', errors='replace').read()):
+            cert_i = next((j for j, h in enumerate(header) if h.startswith('cert')), None)
+            cont_i = next((j for j, h in enumerate(header) if 'container' in h), None)
+            if cert_i is None or cert_i >= len(cells):
+                continue
+            raw = cells[cert_i]
+            m = re.search(r'(\d\.\d{2})', raw)
+            keys = [t for t in TOKEN.findall(' '.join(cells)) if t in bib]
+            if not m:
+                continue
+            stated = float(m.group(1))
+            container = cells[cont_i] if cont_i is not None and cont_i < len(cells) else ''
+            for k in keys:
+                bibc = bib[k][0]
+                if bibc is None:
+                    continue
+                if stated > bibc + 1e-9:
+                    findings.append(('CONTAINER_OVER_SOURCE',
+                                     f'{p}:{ln} row cites {k} at {stated:.2f}; bib carries {bibc:.2f}'))
+                elif 'finding' in container.lower() and abs(stated - bibc) > 1e-9:
+                    findings.append(('MISMATCH',
+                                     f'{p}:{ln} {container} row states {stated:.2f} for {k}; bib carries {bibc:.2f}'))
+            if not container and any(NUM.findall(c) for c in cells):
+                findings.append(('PROSE_NUMBER', f'{p}:{ln} effect size in a row with no container column'))
+
+    if a.plan and os.path.isfile(a.plan) and a.require_empty_bump_log:
+        t = open(a.plan, encoding='utf-8').read()
+        i = t.find('## Certainty Bump Log')
+        body = t[i:t.find('\n##', i + 1)] if i >= 0 else ''
+        data = [r for r in re.findall(r'^\|(.*)\|$', body, re.M)
+                if r.strip() and not set(r.strip()) <= set('-: |') and 'Hypothesis' not in r]
+        if data:
+            findings.append(('BUMP_LOG_NOT_EMPTY', f'{a.plan}: {len(data)} bump row(s) while the caps say no bumps'))
+
+    for kind, where in sorted(findings):
+        print(f'  [{kind}] {where}')
+    print(f'cert_drift: {len(findings)} finding(s)')
+    return 1 if (a.strict and findings) else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
