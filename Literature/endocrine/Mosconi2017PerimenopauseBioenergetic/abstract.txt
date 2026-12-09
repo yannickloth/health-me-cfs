@@ -1,0 +1,73 @@
+Title: Perimenopause and emergence of an Alzheimer's bioenergetic phenotype in brain and periphery.
+Authors: Mosconi L; Berti V; Quinn C; McHugh P; Petrongolo G; Osorio RS; Connaughty C; Pupi A; Vallabhajosula S; Isaacson RS; de Leon MJ; Swerdlow RH; Brinton RD
+Journal: PLoS One 2017; 12(10):e0185926
+DOI: 10.1371/journal.pone.0185926
+PMID: 29016679
+PMCID: PMC5634623
+URL: https://pubmed.ncbi.nlm.nih.gov/29016679/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+9. PLoS One. 2017 Oct 10;12(10):e0185926. doi: 10.1371/journal.pone.0185926. 
+eCollection 2017.
+
+Perimenopause and emergence of an Alzheimer's bioenergetic phenotype in brain 
+and periphery.
+
+Mosconi L(1)(2), Berti V(3), Quinn C(2), McHugh P(2), Petrongolo G(2), Osorio 
+RS(2), Connaughty C(2), Pupi A(3), Vallabhajosula S(4), Isaacson RS(1), de Leon 
+MJ(2), Swerdlow RH(5), Brinton RD(6).
+
+Author information:
+(1)Department of Neurology, Weill Cornell Medical College, New York, NY, United 
+States of America.
+(2)Department of Psychiatry, New York University School of Medicine, New York, 
+NY, United States of America.
+(3)Department of Clinical Pathophysiology, Nuclear Medicine Unit, University of 
+Florence, Florence, Italy.
+(4)Department of Radiology, Weill Cornell Medical College, New York, NY, United 
+States of America.
+(5)Department of Neurology, University of Kansas School of Medicine, Kansas 
+City, United States of America.
+(6)Departments of Pharmacology and Neurology, University of Arizona College of 
+Medicine, Tucson, AZ, United States of America.
+
+Erratum in
+    PLoS One. 2018 Feb 15;13(2):e0193314. doi: 10.1371/journal.pone.0193314.
+
+After advanced age, female sex is the major risk factor for Alzheimer's disease 
+(AD). The biological mechanisms underlying the increased AD risk in women remain 
+largely undetermined. Preclinical studies identified the perimenopause to 
+menopause transition, a neuroendocrine transition state unique to the female, as 
+a sex-specific risk factor for AD. In animals, estrogenic regulation of cerebral 
+glucose metabolism (CMRglc) falters during perimenopause. This is evident in 
+glucose hypometabolism and decline in mitochondrial efficiency which is 
+sustained thereafter. This study bridges basic to clinical science to 
+characterize brain bioenergetics in a cohort of forty-three, 40-60 year-old 
+clinically and cognitively normal women at different endocrine transition stages 
+including premenopause (controls, CNT, n = 15), perimenopause (PERI, n = 14) and 
+postmenopause (MENO, n = 14). All participants received clinical, laboratory and 
+neuropsychological examinations, 18F-fluoro-deoxyglucose (FDG)-Positron Emission 
+Tomography (PET) FDG-PET scans to estimate CMRglc, and platelet mitochondrial 
+cytochrome oxidase (COX) activity measures. Statistical parametric mapping and 
+multiple regression models were used to examine clinical, CMRglc and COX data 
+across groups. As expected, the MENO group was older than PERI and controls. 
+Groups were otherwise comparable for clinical measures and distribution of APOE4 
+genotype. Both MENO and PERI groups exhibited reduced CMRglc in AD-vulnerable 
+regions which was correlated with decline in mitochondrial COX activity compared 
+to CNT (p's<0.001). A gradient in biomarker abnormalities was most pronounced in 
+MENO, intermediate in PERI, and lowest in CNT (p<0.001). Biomarkers correlated 
+with immediate and delayed memory scores (Pearson's 0.26≤r≤0.32, p≤0.05). These 
+findings validate earlier preclinical findings and indicate emergence of 
+bioenergetic deficits in perimenopausal and postmenopausal women, suggesting 
+that the optimal window of opportunity for therapeutic intervention in women is 
+early in the endocrine aging process.
+
+DOI: 10.1371/journal.pone.0185926
+PMCID: PMC5634623
+PMID: 29016679 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing Interests: The authors have declared 
+that no competing interests exist.

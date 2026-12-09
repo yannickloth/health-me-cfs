@@ -1,0 +1,71 @@
+Title: Treating new-onset cognitive complaints after risk-reducing salpingo-oophorectomy: A randomized controlled crossover trial of lisdexamfetamine.
+Authors: Metcalf CA; Page CE; Stocker BOS; Johnson RL; Duffy KA; Sammel MD; Loughead J; Epperson CN
+Journal: Gynecol Oncol 2024 Nov; 190():62-69
+DOI: 10.1016/j.ygyno.2024.07.689
+PMID: 39146756
+PMCID: PMC11702344;manuscript-id: NIHMS2042003
+URL: https://pubmed.ncbi.nlm.nih.gov/39146756/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+10. Gynecol Oncol. 2024 Nov;190:62-69. doi: 10.1016/j.ygyno.2024.07.689. Epub
+2024  Aug 14.
+
+Treating new-onset cognitive complaints after risk-reducing 
+salpingo-oophorectomy: A randomized controlled crossover trial of 
+lisdexamfetamine.
+
+Metcalf CA(1), Page CE(1), Stocker BOS(2), Johnson RL(3), Duffy KA(1), Sammel 
+MD(3), Loughead J(2), Epperson CN(4).
+
+Author information:
+(1)Department of Psychiatry, Anschutz Medical Campus, University of Colorado, 
+Aurora, CO, United States.
+(2)Department of Psychiatry, Perelman School of Medicine, University of 
+Pennsylvania, Philadelphia, PA, United States.
+(3)Department of Biostatistics and Informatics, Colorado School of Public 
+Health, Aurora, CO, United States.
+(4)Department of Psychiatry, Anschutz Medical Campus, University of Colorado, 
+Aurora, CO, United States. Electronic address: neill.epperson@cuanschutz.edu.
+
+OBJECTIVE: To determine whether the psychostimulant lisdexamfetamine improves 
+subjective and objective measures of cognitive functioning among women 
+genetically at-risk for cancer who have undergone risk-reducing 
+salpingo-oophorectomy and report new-onset executive functioning difficulties.
+METHODS: 69 participants were assigned to a randomized controlled crossover 
+trial with 6-week trials of active medication (lisdexamfetamine) and placebo, 
+separated by a minimum 2-week washout in an intent-to-treat framework (clinical 
+trial registration number: NCT03187353). At trial baseline, midpoint, and 
+endpoint, participants completed a self-report measure of executive functioning 
+(Brown Attention Deficit Disorder Scale). At study baseline and trial endpoint, 
+participants completed sustained attention, attention/working memory, and verbal 
+learning/memory cognitive tasks. Side effects were assessed at 2, 3, 4, and 
+6 weeks for each trial.
+RESULTS: From trial baseline to trial endpoint, lisdexamfetamine - relative to 
+placebo - significantly improved total scores on the self-report Brown Attention 
+Deficit Disorder Scale (and scores on four of five subdomains) as well as 
+attention and working memory performance. Significantly more participants 
+endorsed side effects across the lisdexamfetamine trial versus placebo; however, 
+trial completion rates were similar, indicating that lisdexamfetamine was 
+nonetheless well-tolerated.
+CONCLUSIONS: Lisdexamfetamine improved both subjective and objective measures of 
+attention and working memory and could offer women experiencing cognitive 
+difficulties post-risk-reducing salpingo-oophorectomy an alternative therapeutic 
+option.
+
+Copyright © 2024. Published by Elsevier Inc.
+
+DOI: 10.1016/j.ygyno.2024.07.689
+PMCID: PMC11702344
+PMID: 39146756 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of Competing Interest The authors 
+declare the following financial interests/personal relationships which may be 
+considered as potential competing interests: CAM, CEP, BOSS, RLJ, KAD, MDS, and 
+JL report no conflicts of interest. CNE receives research grant support from 
+Sage Therapeutics and HealthRhythms. She is a member of the Executive Board for 
+Parthenon Management Group, for which she receives no consulting fees or equity. 
+She is a member of the Advisory Board for BabyScripts where she has equity, and 
+EmbarkNeuro where she receives consulting fees.

@@ -1,0 +1,57 @@
+Title: Differences between early-diagnosed and late-diagnosed ADHD: a follow-up study of former adolescent psychiatric inpatients.
+Authors: Haavisto R; Räsänen V; Jallow J; Riipinen P; Riala K; Hakko H; Säynäjäkangas V; Halt AH
+Journal: Nord J Psychiatry 2026 Aug; 80(6):404-412
+DOI: 10.1080/08039488.2026.2700405
+PMID: 42437387
+PMCID: n/a
+URL: https://pubmed.ncbi.nlm.nih.gov/42437387/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+13. Nord J Psychiatry. 2026 Aug;80(6):404-412. doi:
+10.1080/08039488.2026.2700405.  Epub 2026 Jul 12.
+
+Differences between early-diagnosed and late-diagnosed ADHD: a follow-up study 
+of former adolescent psychiatric inpatients.
+
+Haavisto R(1), Räsänen V(1), Jallow J(1)(2), Riipinen P(1), Riala K(1), Hakko 
+H(1), Säynäjäkangas V(1), Halt AH(1)(2)(3).
+
+Author information:
+(1)Research Unit of Clinical Medicine, Psychiatry, University of Oulu, Oulu, 
+Finland.
+(2)Medical Research Center Oulu, Oulu University Hospital and University of 
+Oulu, Oulu, Finland.
+(3)Department of Psychiatry, Oulu University Hospital, Oulu, Finland.
+
+OBJECTIVE: The study aimed to investigate whether participants with early- 
+versus late-diagnosed ADHD differed in relation to family, school, 
+sociodemographic, and clinical factors.
+METHOD: The study population consisted of 508 adolescents (aged 13-17) 
+hospitalized in a psychiatric unit at Oulu University Hospital between 
+2001-2006, with follow-up until 2023 via the Finnish Care Register for 
+Healthcare. Participants were grouped as follows: early-diagnosed ADHD 
+(diagnosed before the age of 18) (n = 29), late-diagnosed ADHD (diagnosed after 
+the age of 18) (n = 55), and no ADHD (n = 424). Differences between ADHD groups 
+were assessed using chi-squared, Fisher's exact, one-way ANOVA, or 
+Kruskal-Wallis tests. Associations were analyzed with logistic regression using 
+late-diagnosed ADHD as the outcome and comparing it separately with the no-ADHD 
+and early-diagnosed ADHD groups.
+RESULTS: Early-diagnosed ADHD was more prevalent in males, while late-diagnosed 
+ADHD was more common in females. The late-diagnosed ADHD group had more 
+psychiatric comorbidities and was found to report fewer ADHD symptoms in 
+adolescence than the group with no ADHD diagnosis. Female sex combined with 
+anxiety disorders increased the likelihood for late-diagnosed ADHD, whereas 
+conduct disorder was associated with early-diagnosed ADHD. The study also 
+revealed a sharp rise in new ADHD diagnoses during the COVID-19 pandemic in 
+2021-2022.
+CONCLUSION: This study suggests that female-majority late-diagnosed cases may 
+represent a distinct often underdiagnosed clinical group in adolescence. The 
+debate over whether late-diagnosed ADHD is equal to late-onset ADHD and it could 
+reflect a genuine neurodevelopmental variation or arises from comorbidities and 
+life circumstances highlights the need for further longitudinal research.
+
+DOI: 10.1080/08039488.2026.2700405
+PMID: 42437387 [Indexed for MEDLINE]

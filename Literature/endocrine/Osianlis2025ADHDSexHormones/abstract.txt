@@ -1,0 +1,55 @@
+Title: ADHD and Sex Hormones in Females: A Systematic Review.
+Authors: Osianlis E; Thomas EHX; Jenkins LM; Gurvich C
+Journal: J Atten Disord 2025 Jul; 29(9):706-723
+DOI: 10.1177/10870547251332319
+PMID: 40251875
+PMCID: PMC12145478
+URL: https://pubmed.ncbi.nlm.nih.gov/40251875/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+3. J Atten Disord. 2025 Jul;29(9):706-723. doi: 10.1177/10870547251332319. Epub 
+2025 Apr 18.
+
+ADHD and Sex Hormones in Females: A Systematic Review.
+
+Osianlis E(1), Thomas EHX(1), Jenkins LM(1), Gurvich C(1).
+
+Author information:
+(1)HER Centre Australia, Department of Psychiatry, School of Translational 
+Medicine, Monash University, Melbourne, VIC, Australia.
+
+OBJECTIVE: ADHD is a neurodevelopmental condition associated with elevated 
+symptoms of inattention and hyperactivity/impulsivity. Symptoms of ADHD 
+typically persist into adulthood and can impair functioning and overall quality 
+of life. In females (including women and people assigned female at birth), ADHD 
+is under-recognized, and knowledge about the relationship between ADHD symptoms 
+and sex hormones is lacking. This systematic review aimed to synthesize the 
+current evidence investigating the relationship between ADHD symptoms (including 
+medication effects) and sex hormones in females.
+METHOD: Searches were conducted within Ovid MEDLINE, Embase, and PsycINFO from 
+1980 to January 2025. Included studies investigated ADHD symptoms in the context 
+of hormonal changes in females, including studies specifically exploring ADHD 
+and sex hormones, as well as hormonal life stages (puberty, menstrual cycle, and 
+pregnancy). Narrative synthesis was utilized for data extraction, grouping 
+studies by hormonal phase.
+RESULTS: A total of 11 studies were included in this review. Evidence was 
+largely suggestive of a relationship between ADHD symptoms and sex hormones in 
+females, specifically in puberty and across the menstrual cycle. Findings were 
+limited by the small number of studies reviewed, often with small sample sizes 
+and considerable diversity in participant populations and outcome measures.
+CONCLUSION: Sex hormones and phases related to hormonal changes (such as puberty 
+and the menstrual cycle) may be associated with ADHD symptom changes in females. 
+Further research is needed to understand the relationship between sex hormones 
+and ADHD symptoms and requires investigation of a wider range of hormonal 
+milestones in females, including menopause.
+
+DOI: 10.1177/10870547251332319
+PMCID: PMC12145478
+PMID: 40251875 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of Conflicting InterestsThe 
+author(s) declared no potential conflicts of interest with respect to the 
+research, authorship, and/or publication of this article.

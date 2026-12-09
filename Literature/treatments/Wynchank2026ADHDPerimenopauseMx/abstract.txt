@@ -1,0 +1,69 @@
+Title: Pharmacological Management of ADHD in Women Across Perimenopause, Menopause and Post-Menopause.
+Authors: Wynchank D; Kooij S
+Journal: Drugs Aging 2026 May; 43(5):385-395
+DOI: 10.1007/s40266-026-01291-z
+PMID: 42018215
+PMCID: PMC13149623
+URL: https://pubmed.ncbi.nlm.nih.gov/42018215/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+5. Drugs Aging. 2026 May;43(5):385-395. doi: 10.1007/s40266-026-01291-z. Epub
+2026  Apr 22.
+
+Pharmacological Management of ADHD in Women Across Perimenopause, Menopause and 
+Post-Menopause.
+
+Wynchank D(1), Kooij S(2)(3).
+
+Author information:
+(1)PsyQ, Expertise Centre Adult ADHD, Carel Reinierszkade 197, 2593 HR, The 
+Hague, The Netherlands. d.wynchank@psyq.nl.
+(2)PsyQ, Expertise Centre Adult ADHD, Carel Reinierszkade 197, 2593 HR, The 
+Hague, The Netherlands.
+(3)Department of Psychiatry, Amsterdam University Medical Center, Amsterdam, The 
+Netherlands.
+
+Attention-deficit/hyperactivity disorder (ADHD) in women is frequently 
+underdiagnosed and undertreated, particularly during midlife when the 
+neuroendocrine changes of perimenopause, menopause and post-menopause can 
+exacerbate or unmask underlying symptoms. Clinical presentations of ADHD in the 
+(peri)menopause often include worsening inattention, emotional dysregulation, 
+and heightened anxiety or depressive symptoms, accompanied by vasomotor 
+disturbances, sleep disruption and subjective cognitive complaints such as brain 
+fog and memory impairment. This narrative review integrates current evidence 
+concerning the pharmacological management of ADHD in women across the final 
+reproductive hormonal transition. We outline diagnostic complexities arising 
+from a symptomatic overlap between ADHD and (peri)menopausal symptoms. Evidence 
+for the efficacy and safety of stimulant and non-stimulant medications in this 
+population is limited, with no randomised controlled trials specific to 
+(peri)menopausal women. Current practice relies on expert consensus, 
+extrapolation from younger cohorts and small observational studies. Practical 
+clinical guidance is provided for initiating and adjusting ADHD pharmacotherapy 
+during hormonal transitions, incorporating individualised dosing, cardiovascular 
+monitoring and consideration of comorbidities. The potential role of menopausal 
+hormone therapy as an adjunctive strategy for mood, sleep and cognitive symptoms 
+is discussed and practical guidance is provided for clinicians initiating 
+pharmacotherapy in (peri)menopausal and post-menopausal women with ADHD, with an 
+emphasis on interdisciplinary and collaborative patient-centred care. Research 
+priorities include controlled trials evaluating stimulant-menopausal hormone 
+therapy combinations and optimal dose adjustment protocols.
+
+© 2026. The Author(s).
+
+DOI: 10.1007/s40266-026-01291-z
+PMCID: PMC13149623
+PMID: 42018215 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declarations. Conflicts of interest/competing 
+interests: Dora Wynchank and Sandra Kooij are founders and owners of the ADHD 
+Powerbank, an online platform providing short evidence-based educational videos 
+on ADHD. Ethics approval: Not applicable. Consent to participate: Not 
+applicable. Consent for publication: Not applicable. Availability of data and 
+material: Not applicable. Code availability: Not applicable. Authors’ 
+contributions: DW conceived the study, conducted the literature review and 
+drafted the manuscript. SK contributed to the conceptual framework, clinical 
+interpretation and critical revision of the manuscript. Both authors approved 
+the final version for submission.

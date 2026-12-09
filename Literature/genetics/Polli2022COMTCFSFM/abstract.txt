@@ -1,0 +1,88 @@
+Title: Genetic and epigenetic regulation of Catechol-O-methyltransferase in relation to inflammation in chronic fatigue syndrome and Fibromyalgia.
+Authors: Polli A; Hendrix J; Ickmans K; Bakusic J; Ghosh M; Monteyne D; Velkeniers B; Bekaert B; Nijs J; Godderis L
+Journal: J Transl Med 2022 Oct 25; 20(1):487
+DOI: 10.1186/s12967-022-03662-7
+PMID: 36284330
+PMCID: PMC9598022
+URL: https://pubmed.ncbi.nlm.nih.gov/36284330/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+19. J Transl Med. 2022 Oct 25;20(1):487. doi: 10.1186/s12967-022-03662-7.
+
+Genetic and epigenetic regulation of Catechol-O-methyltransferase in relation to 
+inflammation in chronic fatigue syndrome and Fibromyalgia.
+
+Polli A(1)(2)(3), Hendrix J(4)(5), Ickmans K(4)(6)(7), Bakusic J(5), Ghosh 
+M(5)(6), Monteyne D(8), Velkeniers B(8), Bekaert B(9)(10), Nijs J(#)(4)(7)(11), 
+Godderis L(#)(5)(12).
+
+Author information:
+(1)Pain in Motion (PiM) international research group, Department of 
+Physiotherapy, Human Physiology and Anatomy, Faculty of Rehabilitation Sciences 
+& Physiotherapy, Vrije Universiteit Brussel, Laarbeeklaan 103, 1090, Jette, 
+Brussels, Belgium. andrea.polli@kuleuven.be.
+(2)Department of Public Health and Primary Care, Centre for Environment & 
+Health, KU Leuven, Kapucijnenvoer 35, 3000, Leuven, Belgium. 
+andrea.polli@kuleuven.be.
+(3)Flanders Research Foundation-FWO, Brussels, Belgium. 
+andrea.polli@kuleuven.be.
+(4)Pain in Motion (PiM) international research group, Department of 
+Physiotherapy, Human Physiology and Anatomy, Faculty of Rehabilitation Sciences 
+& Physiotherapy, Vrije Universiteit Brussel, Laarbeeklaan 103, 1090, Jette, 
+Brussels, Belgium.
+(5)Department of Public Health and Primary Care, Centre for Environment & 
+Health, KU Leuven, Kapucijnenvoer 35, 3000, Leuven, Belgium.
+(6)Flanders Research Foundation-FWO, Brussels, Belgium.
+(7)Department of Physical Medicine and Physiotherapy, University Hospital 
+Brussels, Brussels, Belgium.
+(8)Department of Internal Medicine and Endocrinology, University Hospital 
+Brussels, Brussels, Belgium.
+(9)Department of Forensic Medicine, Laboratory of Forensic Genetics and 
+Molecular Archaeology, University Hospitals Leuven, B-3000, Leuven, Belgium.
+(10)Department of Imaging & Pathology, KU Leuven, B-3000, Leuven, Belgium.
+(11)Institute of Neuroscience and Physiology, University of Gothenburg, 
+Gothenburg, Sweden.
+(12)External Service for Prevention and Protection at Work, IDEWE, Heverlee, 
+Belgium.
+(#)Contributed equally
+
+BACKGROUND: Catechol-O-methyltransferase (COMT) has been shown to influence 
+clinical pain, descending modulation, and exercise-induced symptom worsening. 
+COMT regulates nociceptive processing and inflammation, key pathophysiological 
+features of Chronic Fatigue Syndrome and Fibromyalgia (CFS/FM). We aimed to 
+determine the interactions between genetic and epigenetic mechanisms regulating 
+COMT and its influence on inflammatory markers and symptoms in patients with 
+CFS/FM.
+METHODS: A case-control study with repeated-measures design was used to reduce 
+the chance of false positive and increase the power of our findings. Fifty-four 
+participants (28 patients with CFS/FM and 26 controls) were assessed twice 
+within 4 days. The assessment included clinical questionnaires, 
+neurophysiological assessment (pain thresholds, temporal summation, and 
+conditioned pain modulation), and blood withdrawal in order to assess rs4818, 
+rs4633, and rs4680 COMT polymorphisms and perform haplotype estimation, DNA 
+methylation in the COMT gene (both MB-COMT and S-COMT promoters), and cytokine 
+expression (TNF-α, IFN-γ, IL-6, and TGF-β).
+RESULTS: COMT haplotypes were associated with DNA methylation in the S-COMT 
+promoter, TGF-β expression, and symptoms. However, this was not specific for one 
+condition. Significant between-group differences were found for increased DNA 
+methylation in the MB-COMT promoter and decreased IFN-γ expression in patients.
+DISCUSSION: Our results are consistent with basic and clinical research, 
+providing interesting insights into genetic-epigenetic regulatory mechanisms. 
+MB-COMT DNA methylation might be an independent factor contributing to the 
+pathophysiology of CFS/FM. Further research on DNA methylation in complex 
+conditions such as CFS/FM is warranted. We recommend future research to employ a 
+repeated-measure design to control for biomarkers variability and within-subject 
+changes.
+
+© 2022. The Author(s).
+
+DOI: 10.1186/s12967-022-03662-7
+PMCID: PMC9598022
+PMID: 36284330 [Indexed for MEDLINE]
+
+Conflict of interest statement: All authors have read the journal’s policy on 
+disclosure of potential conflicts of interest. The authors declare that they 
+have no conflict of interest.

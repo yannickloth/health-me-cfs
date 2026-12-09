@@ -46101,3 +46101,456 @@ this appendix, in the microclot literature section, and is not duplicated here.
     *Relevance to ME/CFS brain fog:*: Provides a 2025 synthesis of the neuroinflammation + mitochondrial dysfunction framework for ME/CFS cognitive impairment. Bridges the WASF3/ATPIF1 mitochondrial mechanism with the broader TSPO-PET neuroinflammation literature. Confirms both pathways are recognized in the ME/CFS field.
 
     *Limitations:*: Narrative review (not systematic); personal clinical observations; no new primary data; MDPI publisher (open access, lower barrier to publication).
+
+== ADHD × Menopause × Midlife Dopaminergic/Energetic Decline <sec:bib-adhd-menopause-dopamine-midlife>
+
+Research stream `adhd-menopause-dopamine-midlife` (2026-12-09). Twenty entries.
+Certainty scores are raw certainty × population-relevance weight, floored at 0.05.
+Search log and per-paper scoring:
+`ops/research/search-log-adhd-menopause-dopamine-midlife-2026-12-09.md`,
+`ops/research/literature-summary-adhd-menopause-dopamine-midlife-2026-12-09.md`.
+
+=== Jakobsdóttir Smári et al.\ 2025 — Perimenopausal Symptoms in Women With ADHD
+
+    *Full Citation:*: Jakobsdóttir Smári U, Valdimarsdóttir UA, Wynchank D, et al. Perimenopausal symptoms in women with and without ADHD: A population-based cohort study. _European Psychiatry_. 2025;68(1):e133. @JakobsdottirSmari2025PerimenopADHD
+    *DOI:*: #link("https://doi.org/10.1192/j.eurpsy.2025.10101")[10.1192/j.eurpsy.2025.10101]
+    *PMID:*: 40903825
+    *PMCID:*: PMC12538516
+    *Article Type:*: Prospective population-based cohort (Icelandic Stress-and-Gene-Analysis)
+    *Key Findings:*:
+        - Women with self-reported ADHD (n=535) vs without (n=4,857): total Menopause Rating Scale score 18.0 vs 13.0 (p \< 0.01)
+        - The symptom gap is largest at ages 35–39 (19.0 vs 12.5) — it opens before the usual menopausal window
+        - Severe perimenopausal symptoms 54.2% vs 30.1%; prevalence ratio 1.80 (95% CI 1.64–1.98)
+        - Subdimension PRs: psychological 1.63 (1.51–1.76), somatic 2.20 (1.88–2.57), urogenital 1.57 (1.40–1.77)
+        - Authors conclude symptoms present at an earlier age in ADHD, indicating earlier onset of perimenopause
+    *Conclusion:*: The largest and most direct population evidence that midlife menopausal symptom burden is elevated in ADHD women, and that it arrives early.
+    *Limitations:*: Self-reported ADHD (no interview validation); cross-sectional symptom measurement; no hormonal assay, cognitive testing, or dopaminergic measure — the mechanism is inferred. Larsson reports Shire grants and Medice/Shire-Takeda/Evolan fees.
+    *ME/CFS Relevance:*: Anchors the "midlife hormonal transition unmasks an attention/energy phenotype" framing that the book's neuro-energetic content needs a demographic anchor for.
+    *Certainty Assessment:*:
+        - *Quality:* Medium-high (population cohort, peer-reviewed, self-reported exposure)
+        - *Sample:* n=5,392 (535 ADHD)
+        - *Replication:* Not replicated — the direct test in an independent sample (@Chapman2025ADHDMenopauseNull) is null
+        - *Score:* 0.70 (raw; population 0.75 → discounted 0.53)
+
+=== Chapman et al.\ 2025 — ADHD Symptoms and Menopausal Experiences (Null)
+
+    *Full Citation:*: Chapman L, Gupta K, Hunter MS, Dommett EJ. Examining the Link Between ADHD Symptoms and Menopausal Experiences. _Journal of Attention Disorders_. 2025;29(14):1263–1277. @Chapman2025ADHDMenopauseNull
+    *DOI:*: #link("https://doi.org/10.1177/10870547251355006")[10.1177/10870547251355006]
+    *PMID:*: 40738484
+    *PMCID:*: PMC12569137
+    *Article Type:*: Cross-sectional survey with ANCOVA, FDR-corrected
+    *Key Findings:*:
+        - 656 women aged 45–60 y, 245 with an existing ADHD diagnosis
+        - No significant main effect of ADHD diagnosis on menopausal complaints after FDR correction
+        - No significant diagnosis × menopause-stage interaction
+        - Same null when grouping non-ADHD / ADHD-medicated / ADHD-unmedicated
+        - ADHD-symptom and menopausal-complaint correlations present across all participants but weaker at group level in ADHD — read by the authors as symptom-attribution differences
+    *Conclusion:*: Women with ADHD do not report greater menopausal complaints at any menopausal stage. The cohort-level hormonal-exacerbation claim is not supported here.
+    *Limitations:*: Cross-sectional; self-selected online sample; "existing diagnosis" ascertainment; medication status confounds reporting; the attribution interpretation is post-hoc.
+    *ME/CFS Relevance:*: The required counterweight. Any midlife-hormonal claim in the book must be stated alongside this null, not only the positive cohort.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (adequately powered for its own design, FDR-corrected)
+        - *Sample:* n=656
+        - *Replication:* First independent test of the cohort claim — negative
+        - *Score:* 0.60 (raw; population 0.75 → discounted 0.45)
+
+=== Osianlis et al.\ 2025 — ADHD and Sex Hormones in Females (Systematic Review)
+
+    *Full Citation:*: Osianlis E, Thomas EHX, Jenkins LM, Gurvich C. ADHD and Sex Hormones in Females: A Systematic Review. _Journal of Attention Disorders_. 2025;29(9):706–723. @Osianlis2025ADHDSexHormones
+    *DOI:*: #link("https://doi.org/10.1177/10870547251332319")[10.1177/10870547251332319]
+    *PMID:*: 40251875
+    *PMCID:*: PMC12145478
+    *Article Type:*: Systematic review (Ovid MEDLINE, Embase, PsycINFO, 1980–Jan 2025)
+    *Key Findings:*:
+        - 11 included studies; evidence "largely suggestive" of a relationship between ADHD symptoms and sex hormones in females
+        - Evidence concentrated at puberty and across the menstrual cycle
+        - Menopause explicitly named as not yet investigated
+        - Authors' own limits: few studies, small samples, heterogeneous populations and outcome measures
+    *Conclusion:*: The female ADHD–sex-hormone literature is suggestive at reproductive age and silent on midlife. Coverage map, not effect-size evidence.
+    *Limitations:*: No pooling (outcome heterogeneity); publication bias not quantified; reproductive-age scope only.
+    *ME/CFS Relevance:*: Defines the evidence gap the book must declare rather than fill by inference.
+    *Certainty Assessment:*:
+        - *Quality:* Medium-high (systematic, recent)
+        - *Sample:* 11 studies
+        - *Replication:* Pairs with @Camara2022SexHormonesADHD, which found contradicting information on the same question
+        - *Score:* 0.65 (raw; population 0.75 → discounted 0.49)
+
+=== Camara et al.\ 2022 — Sex Hormones, Reproductive Stages and ADHD (Contradicting)
+
+    *Full Citation:*: Camara B, Padoin C, Bolea B. Relationship between sex hormones, reproductive stages and ADHD: a systematic review. _Archives of Women's Mental Health_. 2022;25(1):1–8. @Camara2022SexHormonesADHD
+    *DOI:*: #link("https://doi.org/10.1007/s00737-021-01181-w")[10.1007/s00737-021-01181-w]
+    *PMID:*: 34487213
+    *Article Type:*: Systematic review with Oxford CEBM level-of-evidence rating
+    *Key Findings:*:
+        - Only 4 studies met inclusion criteria across sex hormones and all reproductive stages (adrenarche, menarche, pregnancy, postpartum, menopause)
+        - Included set: one negative study (Giotakos 2005 — no relationship between Wender Utah scores and sex hormone levels), one case report of premenstrual worsening (Quinn 2005), one narrative review, one exploratory pubertal-onset study
+        - Review conclusion as worded: the literature "is limited. Available studies present contradicting information."
+    *Conclusion:*: The hormonal ADHD mechanism rests on a handful of low-level, mutually contradicting studies. It caps how far the mechanism may be claimed.
+    *Limitations:*: Very small evidence base by necessity; abstract-level access (Springer paywall — full-text PDF unavailable).
+    *ME/CFS Relevance:*: Guards the book against stating a hormonal–dopaminergic ADHD mechanism as established.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (systematic, small base)
+        - *Sample:* 4 studies
+        - *Replication:* Superseded in breadth by @Osianlis2025ADHDSexHormones (11 studies) which reached a "suggestive" verdict
+        - *Score:* 0.55 (raw; population 0.75 → discounted 0.41)
+
+=== Gleason et al.\ 2024 — Long-Term Cognitive Effects of MHT (KEEPS Continuation, Null)
+
+    *Full Citation:*: Gleason CE, Dowling NM, Kara F, et al. Long-term cognitive effects of menopausal hormone therapy: Findings from the KEEPS Continuation Study. _PLoS Medicine_. 2024;21(11):e1004435. @Gleason2024KEEPSContinuation
+    *DOI:*: #link("https://doi.org/10.1371/journal.pmed.1004435")[10.1371/journal.pmed.1004435]
+    *PMID:*: 39570992
+    *PMCID:*: PMC11581397
+    *Article Type:*: Randomized exposure with observational continuation (2017–2022), latent growth models
+    *Key Findings:*:
+        - Original randomization: oral conjugated equine estrogens 0.45 mg/d, transdermal estradiol 50 µg/d, or placebo — each with micronized progesterone 200 mg/d for 12 d/month for 48 months, started within 3 y of the final menstrual period
+        - 299 of 622 invited women enrolled; 275 with paired cognitive data analysed
+        - Every test of hormone allocation on cognitive slopes during the trial and across ~10 y of follow-up was statistically non-significant
+        - Conclusion: no long-term cognitive harm, and no cognitive benefit or protection against decline
+    *Conclusion:*: Estradiol started in early menopause neither helps nor harms midlife-to-late-life cognition. The "estrogen protects midlife cognition" lever is not available.
+    *Limitations:*: ~48% of eligible women returned; cognitively healthy, highly educated participants; no attention/vigilance battery sensitive to ADHD phenotype. Kantarci reports Pfizer/Takeda DSMB roles and Avid research support.
+    *ME/CFS Relevance:*: Removes the simplest therapeutic symmetry from the hormonal hypothesis — replacing estradiol does not restore cognition in the trials that exist.
+    *Certainty Assessment:*:
+        - *Quality:* High (randomized exposure, ~10 y follow-up, preregistered cohort)
+        - *Sample:* n=275 (of 622 invited)
+        - *Replication:* Converges with @Andy2024MHTCognitionMeta (no overall effect)
+        - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
+
+=== Andy et al.\ 2024 — MHT and Cognition: Meta-Analysis of 34 RCTs
+
+    *Full Citation:*: Andy C, Nerattini M, Jett S, et al. Systematic review and meta-analysis of the effects of menopause hormone therapy on cognition. _Frontiers in Endocrinology_. 2024;15:1350318. @Andy2024MHTCognitionMeta
+    *DOI:*: #link("https://doi.org/10.3389/fendo.2024.1350318")[10.3389/fendo.2024.1350318]
+    *PMID:*: 38501109
+    *PMCID:*: PMC10944893
+    *Article Type:*: Random-effect meta-analysis + multi-level meta-regression of 34 RCTs
+    *Key Findings:*:
+        - 14,914 treated / 12,679 placebo. No overall effect of MHT on cognitive domain scores
+        - Surgical menopause (mostly estrogen-only) improved global cognition: SMD 1.575 (95% CI 0.228–2.921, p=0.043)
+        - Estrogen started in midlife/near menopause onset improved verbal memory: SMD 0.394 (95% CI 0.014–0.774, p=0.046); late-life initiation no effect
+        - Estrogen–progestogen for spontaneous menopause associated with DECLINE in MMSE: SMD −1.853 (95% CI −2.974 to −0.733, p=0.030), mostly late-life initiation
+        - Duration >1 y worsened visual memory
+    *Conclusion:*: MHT cognitive effects are timing- and formulation-dependent, with a possible harm signal, not a general cognitive benefit.
+    *Limitations:*: Sparse subgroup cells drive the largest effects; MMSE insensitive to attention/executive function; progestogen type not fully harmonized; Mosconi is a co-author, so this review is not independent of @Mosconi2017PerimenopauseBioenergetic.
+    *ME/CFS Relevance:*: The precise constraint on any hormone-based cognitive proposal in midlife women, stated at meta-analytic strength.
+    *Certainty Assessment:*:
+        - *Quality:* High (34 RCTs, meta-regression)
+        - *Sample:* 27,593 participants
+        - *Replication:* Overall null replicates @Gleason2024KEEPSContinuation; the surgical-menopause cell is unreplicated
+        - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
+
+=== Mosconi et al.\ 2017 — Perimenopause and an Alzheimer's Bioenergetic Phenotype
+
+    *Full Citation:*: Mosconi L, Berti V, Quinn C, et al. Perimenopause and emergence of an Alzheimer's bioenergetic phenotype in brain and periphery. _PLoS One_. 2017;12(10):e0185926. @Mosconi2017PerimenopauseBioenergetic
+    *DOI:*: #link("https://doi.org/10.1371/journal.pone.0185926")[10.1371/journal.pone.0185926]
+    *PMID:*: 29016679
+    *PMCID:*: PMC5634623
+    *Article Type:*: Prospective imaging + peripheral-biomarker cohort (FDG-PET + platelet mitochondrial COX)
+    *Key Findings:*:
+        - 43 clinically and cognitively normal women aged 40–60 y: premenopausal n=15, perimenopausal n=14, postmenopausal n=14
+        - Both perimenopausal and postmenopausal groups showed reduced cerebral glucose metabolism (CMRglc) in AD-vulnerable regions
+        - Reduced CMRglc correlated with reduced platelet mitochondrial cytochrome-oxidase activity (p \< 0.001)
+        - Biomarker gradient: postmenopause > perimenopause > premenopause (p \< 0.001), after matching for APOE4 and age covariates
+        - Biomarkers correlated with immediate and delayed memory (0.26 ≤ r ≤ 0.32, p ≤ 0.05)
+    *Conclusion:*: The perimenopause is a human neuroenergetic transition state — brain glucose hypometabolism with peripheral mitochondrial enzyme decline, not only a dopaminergic event.
+    *Limitations:*: n=43; platelet COX is a peripheral proxy; between-stage comparison, not longitudinal within women; modest memory correlations; no attention/ADHD measures.
+    *ME/CFS Relevance:*: The bridge from midlife hormonal transition to the book's central energy-deficit framing, with a measurable peripheral biomarker (platelet COX) the book already uses.
+    *Certainty Assessment:*:
+        - *Quality:* Medium-high (dual-modality, APOE4-matched)
+        - *Sample:* n=43
+        - *Replication:* The AD bioenergetic phenotype is replicated (@Mosconi2013GlucoseAD, @Swerdlow2014MitoCascadeAD); the perimenopausal stage gradient is not
+        - *Score:* 0.70 (raw; population 0.75 → discounted 0.53)
+
+=== Metcalf et al.\ 2024 — Lisdexamfetamine After Risk-Reducing Salpingo-Oophorectomy (RCT)
+
+    *Full Citation:*: Metcalf CA, Page CE, Stocker BOS, et al. Treating new-onset cognitive complaints after risk-reducing salpingo-oophorectomy: A randomized controlled crossover trial of lisdexamfetamine. _Gynecologic Oncology_. 2024;190:62–69. @Metcalf2024LisdexamfetamineRSO
+    *DOI:*: #link("https://doi.org/10.1016/j.ygyno.2024.07.689")[10.1016/j.ygyno.2024.07.689]
+    *PMID:*: 39146756
+    *PMCID:*: PMC11702344
+    *Article Type:*: Randomized controlled crossover trial (NCT03187353)
+    *Key Findings:*:
+        - 69 women after risk-reducing salpingo-oophorectomy reporting NEW-ONSET executive-functioning difficulties; 6-week lisdexamfetamine vs 6-week placebo, ≥2-week washout
+        - Lisdexamfetamine improved total Brown Attention Deficit Disorder Scale score and 4 of 5 subdomains vs placebo
+        - Improved attention and working-memory performance vs placebo
+        - Significantly more side effects endorsed on active drug, with similar completion rates
+    *Conclusion:*: The closest available randomized test of the treatment arm of the estrogen–dopamine claim: new-onset midlife executive complaints after surgical estrogen loss respond to a dopamine/noradrenaline stimulant.
+    *Limitations:*: No ADHD diagnosis required; surgical (not natural) menopause; BRCA-risk population; short exposure, no long-term safety; crossover unblinding likely from side effects. Epperson reports Sage/HealthRhythms grants, consulting, advisory-board equity.
+    *ME/CFS Relevance:*: A midlife, female, estrogen-loss–linked executive phenotype that responds to stimulant treatment — the clinical shape the book's arousal/reward content predicts, with the safety caveat attached.
+    *Certainty Assessment:*:
+        - *Quality:* High for design (randomized crossover), limited population match
+        - *Sample:* n=69
+        - *Replication:* Not replicated; the only randomized test of this question
+        - *Score:* 0.70 (raw; population 0.75 → discounted 0.53)
+
+=== Wynchank & Kooij 2026 — Pharmacological Management of ADHD in Menopausal Women
+
+    *Full Citation:*: Wynchank D, Kooij S. Pharmacological Management of ADHD in Women Across Perimenopause, Menopause and Post-Menopause. _Drugs & Aging_. 2026;43(5):385–395. @Wynchank2026ADHDPerimenopauseMx
+    *DOI:*: #link("https://doi.org/10.1007/s40266-026-01291-z")[10.1007/s40266-026-01291-z]
+    *PMID:*: 42018215
+    *PMCID:*: PMC13149623
+    *Article Type:*: Narrative clinical review
+    *Key Findings:*:
+        - Perimenopausal/postmenopausal neuroendocrine change can exacerbate or UNMASK underlying ADHD symptoms
+        - Described set: worsening inattention, emotional dysregulation, anxiety/depressive symptoms, vasomotor disturbance, sleep disruption, brain fog, memory complaints — symptomatic overlap that complicates diagnosis
+        - Authoritative evidence-gap statement: NO randomized controlled trials specific to (peri)menopausal women; practice rests on expert consensus, extrapolation from younger cohorts, small observational studies
+        - Recommends individualized dosing, cardiovascular monitoring, comorbidity consideration; MHT as adjunctive for mood/sleep/cognition; calls for stimulant–MHT combination trials
+    *Conclusion:*: The clinical community treats perimenopausal unmasking of ADHD as real and actionable, while conceding that no trial evidence exists.
+    *Limitations:*: Narrative, not systematic — no search strategy, eligibility criteria, or quality appraisal. COI: the authors are founders/owners of the commercial ADHD Powerbank platform, an advocacy interest in widening ADHD recognition in midlife women. Cite as consensus, never as evidence.
+    *ME/CFS Relevance:*: Supplies the clinical-practice framing and the explicit statement of the trial gap that the book must quote rather than paraphrase.
+    *Certainty Assessment:*:
+        - *Quality:* Low-medium (narrative review with commercial COI)
+        - *Sample:* n/a
+        - *Replication:* Its "no RCTs" claim is corroborated by this cycle's search: `estrogen therapy AND ADHD AND (trial)` → 2 records, no RCT
+        - *Score:* 0.50 (raw; population 0.75 → discounted 0.38)
+
+=== Bofill Rodriguez et al.\ 2025 — Long-Term Hormone Therapy (Cochrane Review)
+
+    *Full Citation:*: Bofill Rodriguez M, Yong LN, Mirkov S, Bekos C, Lethaby A, Farquhar C. Long-term hormone therapy for perimenopausal and postmenopausal women. _Cochrane Database of Systematic Reviews_. 2025;11(11):CD004143. @BofillRodriguez2025CochraneHT
+    *DOI:*: #link("https://doi.org/10.1002/14651858.CD004143.pub6")[10.1002/14651858.CD004143.pub6]
+    *PMID:*: 41307293
+    *PMCID:*: PMC12658958
+    *Article Type:*: Cochrane systematic review of 24 RCTs (harm anchor, guideline tier)
+    *Key Findings:*:
+        - 45,660 participants; ~70% of data from HERS and WHI; mean age >60 y in most studies; one included study in perimenopausal women; ~30% aged 50–59
+        - Combined continuous estrogen + medroxyprogesterone (n=16,608, mean 5.6 y): coronary event RR 1.17 (0.95–1.44, moderate); stroke RR 1.39 (1.09–2.09, low); venous thromboembolism RR 2.03 (1.55–6.64, low); breast cancer RR 1.27 (1.03–1.56, moderate); gallbladder disease requiring surgery RR 1.64 (1.30–2.06); all clinical fractures RR 0.78
+        - Oestrogen-only (n=10,739 post-hysterectomy, mean 7 y): coronary event RR 0.94 (0.78–1.13); VTE RR 1.32 (1.00–1.74); breast cancer RR 0.79 (0.61–1.01); stroke RR 1.33 (1.06–1.67, moderate); gallbladder RR 1.78; fractures RR 0.73
+        - Reviewers warn the estimates rest largely on oral formulations that may not represent current practice
+    *Conclusion:*: Long-term hormone therapy carries quantified stroke, thromboembolic, breast-cancer and gallbladder risks with modest fracture benefit. Guideline-tier constraint on any estradiol-as-cognitive-intervention proposal.
+    *Limitations:*: Trial populations are older than the midlife window; transdermal/micronized regimens under-represented; a Cochrane pub7 update appeared in September 2026 and must be checked before final citation of these magnitudes.
+    *ME/CFS Relevance:*: The harm side of any hormone-based recommendation to midlife women, who carry their own autonomic and thrombotic-risk questions.
+    *Certainty Assessment:*:
+        - *Quality:* High (Cochrane, GRADE-rated)
+        - *Sample:* 45,660 participants, 24 RCTs
+        - *Replication:* Risk directions converge with @Gu2024MHTCV
+        - *Score:* 0.85 (raw; population 0.75 → discounted 0.64)
+
+=== Zhang et al.\ 2022 — Cardiovascular Risk of ADHD Medications (Meta-Analysis)
+
+    *Full Citation:*: Zhang L, Yao H, Li L, et al. Risk of Cardiovascular Diseases Associated With Medications Used in Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-analysis. _JAMA Network Open_. 2022;5(11):e2243597. @Zhang2022ADHDMedCV
+    *DOI:*: #link("https://doi.org/10.1001/jamanetworkopen.2022.43597")[10.1001/jamanetworkopen.2022.43597]
+    *PMID:*: 36416824
+    *PMCID:*: PMC9685490
+    *Article Type:*: Systematic review and meta-analysis of 19 observational studies (harm anchor)
+    *Key Findings:*:
+        - 3,931,532 participants, 6 countries, median follow-up 1.5 y
+        - Pooled adjusted RR for any cardiovascular disease: children/adolescents 1.18 (0.91–1.53); young/middle-aged adults 1.04 (0.43–2.48); older adults 1.59 (0.62–4.05); stimulants 1.24 (0.84–1.83); nonstimulants 1.22 (0.25–5.97)
+        - Cardiac arrest/tachyarrhythmias 1.60 (0.94–2.72); cerebrovascular disease 0.91 (0.72–1.15); myocardial infarction 1.06 (0.68–1.65)
+        - No significant association in female patients: 1.88 (0.43–8.24) — interval too wide to inform
+        - Authors: no significant association across age groups, but a modest risk increase cannot be excluded, especially cardiac arrest/tachyarrhythmia
+    *Conclusion:*: Stimulant cardiovascular safety in midlife women is unanswerable from current data: the overall signal is null and the female-specific estimate is uninformative.
+    *Limitations:*: Observational; 1.5 y median follow-up is short for atherosclerotic outcomes; high heterogeneity outside the cerebrovascular analyses; confounding by indication.
+    *ME/CFS Relevance:*: The book's stimulant/arousal recommendations for midlife women with autonomic comorbidity must carry this, not a reassuring pooled estimate.
+    *Certainty Assessment:*:
+        - *Quality:* High (largest available synthesis, JAMA network)
+        - *Sample:* 3,931,532
+        - *Replication:* Consistent with the existing keys @Farhat2025CVsafety and @Hennissen2017CVmeta
+        - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
+
+=== Gu et al.\ 2024 — MHT Cardiovascular Benefits and Risks (Meta-Analysis)
+
+    *Full Citation:*: Gu Y, Han F, Xue M, Wang M, Huang Y. The benefits and risks of menopause hormone therapy for the cardiovascular system in postmenopausal women: a systematic review and meta-analysis. _BMC Women's Health_. 2024;24(1):60. @Gu2024MHTCV
+    *DOI:*: #link("https://doi.org/10.1186/s12905-023-02788-0")[10.1186/s12905-023-02788-0]
+    *PMID:*: 38263123
+    *PMCID:*: PMC10804786
+    *Article Type:*: Systematic review and meta-analysis (harm anchor)
+    *Key Findings:*:
+        - Documents both cardiovascular benefits and cardiovascular risks of menopause hormone therapy in postmenopausal women
+        - Initiation timing is the decisive modifier of the benefit/risk balance
+        - Read with @BofillRodriguez2025CochraneHT for stroke and venous-thromboembolism magnitudes, and with @Gleason2024KEEPSContinuation / @Andy2024MHTCognitionMeta for the null cognition base
+    *Conclusion:*: The cardiovascular risk–benefit profile of MHT must be weighed before estradiol is offered as a cognitive or attention intervention in midlife women.
+    *Limitations:*: Pools observational and trial sources; benefit framing must be read against the Cochrane risk estimates, which are the guideline-tier source.
+    *ME/CFS Relevance:*: Second, independent quantification of the treatment risk side for the midlife female population the cycle addresses.
+    *Certainty Assessment:*:
+        - *Quality:* Medium-high (meta-analysis, BMC series)
+        - *Sample:* pooled
+        - *Replication:* Converges with @BofillRodriguez2025CochraneHT; not an independent replication of it
+        - *Score:* 0.75 (raw; population 0.75 → discounted 0.56)
+
+=== Sasaki et al.\ 2022 — Late-Manifestation ADHD in Older Adults
+
+    *Full Citation:*: Sasaki H, Jono T, Fukuhara R, et al. Late-manifestation of attention-deficit/hyperactivity disorder in older adults: an observational study. _BMC Psychiatry_. 2022;22(1):354. @Sasaki2022LateManifestationADHD
+    *DOI:*: #link("https://doi.org/10.1186/s12888-022-03978-0")[10.1186/s12888-022-03978-0]
+    *PMID:*: 35610630
+    *PMCID:*: PMC9128193
+    *Article Type:*: Observational clinic series (mimicry anchor)
+    *Key Findings:*:
+        - 446 consecutive patients at a Japanese dementia clinic (Apr 2015–Mar 2017); 7 (1.6%) were ultimately diagnosed with ADHD
+        - 6 of the 7 had first been suspected of early-onset Alzheimer's disease
+        - Shared features: younger than the whole clinic population, predominantly inattention symptoms, latent manifestation, and a stressful life event preceding manifestation
+        - The authors rename "late-onset" as "late-manifestation" ADHD and advise considering it in the differential of suspected dementia
+    *Conclusion:*: A diagnostic-mimicry pathway running opposite to the ADHD→dementia association: late attention complaints can be ADHD presenting for the first time, and be mistaken for neurodegeneration.
+    *Limitations:*: Only 7 ADHD cases; single clinic; no formal cognitive follow-up; no menopause staging; childhood history reconstructed retrospectively.
+    *ME/CFS Relevance:*: Directly relevant to the book's differential-diagnosis discipline: midlife cognitive complaints are a three-way differential (neurodegenerative, neurodevelopmental, neuroenergetic), not a one-way risk statement.
+    *Certainty Assessment:*:
+        - *Quality:* Low-medium (clinic series, concept-defining)
+        - *Sample:* n=446 (7 ADHD)
+        - *Replication:* Not replicated; the concept rests on 7 cases
+        - *Score:* 0.50 (raw; population 0.75 → discounted 0.38)
+
+=== Haavisto et al.\ 2026 — Early- vs Late-Diagnosed ADHD (Register Follow-Up)
+
+    *Full Citation:*: Haavisto R, Räsänen V, Jallow J, et al. Differences between early-diagnosed and late-diagnosed ADHD: a follow-up study of former adolescent psychiatric inpatients. _Nordic Journal of Psychiatry_. 2026;80(6):404–412. @Haavisto2026LateDiagnosedADHD
+    *DOI:*: #link("https://doi.org/10.1080/08039488.2026.2700405")[10.1080/08039488.2026.2700405]
+    *PMID:*: 42437387
+    *Article Type:*: Register-based retrospective cohort follow-up (mimicry anchor)
+    *Key Findings:*:
+        - 508 adolescents aged 13–17 y hospitalized 2001–2006, linked to the Finnish Care Register for Healthcare through 2023
+        - Early-diagnosed ADHD (before 18 y) n=29, male-predominant; late-diagnosed ADHD (after 18 y) n=55, FEMALE-predominant; no ADHD n=424
+        - The late-diagnosed group carried more psychiatric comorbidity
+        - The late-diagnosed group reported FEWER adolescent ADHD symptoms than the no-ADHD group
+        - Female sex with anxiety disorders raised the likelihood of late diagnosis; conduct disorder predicted early diagnosis
+        - Sharp rise in new ADHD diagnoses during 2021–2022
+    *Conclusion:*: Female late-diagnosed ADHD is a distinct group whose label tracks comorbidity and ascertainment, not documented childhood symptoms — supporting a mimicry/ascertainment reading of midlife female ADHD diagnosis.
+    *Limitations:*: Register diagnoses, not structured interview; inpatient adolescent sample selected for comorbidity; no menopause staging; the "fewer adolescent symptoms" measure is itself vulnerable to the under-recording bias it is used to demonstrate. Full-text PDF unavailable (Taylor & Francis paywall) — abstract-level.
+    *ME/CFS Relevance:*: The strongest support in this set for treating "midlife ADHD" as a contested diagnostic category, which is the posture the book should take.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (national register, long follow-up, small group cells)
+        - *Sample:* n=508 (55 late-diagnosed)
+        - *Replication:* Not replicated; no comparable Nordic follow-up design found
+        - *Score:* 0.60 (raw; population 0.75 → discounted 0.45)
+
+=== Ali et al.\ 2024 — Bilateral Oophorectomy and Parkinson's Disease (Meta-Analysis)
+
+    *Full Citation:*: Ali A, Tabassum SA, Rehman Z, et al. Association of bilateral oophorectomy with incidence of Parkinson's disease: A systematic review and meta-analysis. _Parkinsonism & Related Disorders_. 2024;121:106025. @Ali2024OophorectomyPD
+    *DOI:*: #link("https://doi.org/10.1016/j.parkreldis.2024.106025")[10.1016/j.parkreldis.2024.106025]
+    *PMID:*: 38364624
+    *Article Type:*: Systematic review and meta-analysis of 4 observational studies
+    *Key Findings:*:
+        - Bilateral oophorectomy: NO significant association with Parkinson's disease, RR 1.38 (95% CI 0.76–2.49, I² = 89%)
+        - Significant association with parkinsonism: RR 1.80 (95% CI 1.29–2.52)
+        - Oophorectomy WITH hysterectomy: RR 1.40 (95% CI 1.13–1.74)
+        - Age at surgery not significant: RR 0.88 (95% CI 0.59–1.3)
+        - Post-menopausal hormone use: NO significant association with Parkinson's disease, RR 1.07 (95% CI 0.92–1.26)
+    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This sets the ceiling on estrogen-withdrawal → dopaminergic degeneration: the midlife dopaminergic story must be framed as functional modulation, not neurodegeneration.
+    *Limitations:*: Only 4 studies; I² = 89%; parkinsonism vs Parkinson's disease distinguished clinically, not by imaging; surgical indication confounds; HRT formulation/duration not stratified. Full-text PDF unavailable (Elsevier bot challenge, no open-access copy) — abstract-only.
+    *ME/CFS Relevance:*: Blocks the strongest available version of the hormonal dopaminergic hypothesis, forcing the book to state the weaker, testable one.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (meta-analysis, very high heterogeneity)
+        - *Sample:* 4 studies
+        - *Replication:* The PD null is consistent with older cohort work; the parkinsonism signal is unreplicated
+        - *Score:* 0.60 (raw; population 0.75 → discounted 0.45)
+
+=== Itagaki et al.\ 2024 — Reduced DAT in Drug-Naive Adult ADHD
+
+    *Full Citation:*: Itagaki S, Ohnishi T, Toda W, et al. Reduced dopamine transporter availability in drug-naive adult attention-deficit/hyperactivity disorder. _Psychiatry and Clinical Neurosciences Reports_. 2024;3(1):e177. @Itagaki2024DATDrugNaiveADHD
+    *DOI:*: #link("https://doi.org/10.1002/pcn5.177")[10.1002/pcn5.177]
+    *PMID:*: 38868484
+    *PMCID:*: PMC11114433
+    *Article Type:*: Controlled imaging study (I-123 β-CIT SPECT)
+    *Key Findings:*:
+        - 20 drug-naive adults with ADHD (mean 25.0 ± 3.4 y) vs 20 age/sex-matched controls
+        - Significantly reduced dopamine transporter availability in the bilateral nucleus accumbens in ADHD
+        - Inattentive-symptom severity correlated negatively with DAT availability in the bilateral caudate head
+    *Conclusion:*: In-vivo human evidence of reduced presynaptic dopaminergic signalling in medication-naive adult ADHD, in reward (accumbens) and fronto-striatal (caudate) territories that overlap the fatigue–attention phenotype.
+    *Limitations:*: n=20; mean age 25 y, not midlife; single site; coarse SPECT resolution; COI: co-author Ohnishi is a full-time Janssen employee; no estradiol/menopause stratification; no ME/CFS comparison.
+    *ME/CFS Relevance:*: The presynaptic half of the dopaminergic-substrate hypothesis, in unmedicated adults — the cleanest ADHD comparator available for the book's neurodivergent-spectrum content.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (drug-naive design is the point; small n)
+        - *Sample:* n=20 vs 20
+        - *Replication:* The accumbens result is unreplicated; direction is consistent with @Volkow2011adhddopamine
+        - *Score:* 0.45 (raw; population 0.75 → discounted 0.34)
+
+=== Oya et al.\ 2026 — Methylphenidate Lowers DAT and NET (Dual-Tracer PET)
+
+    *Full Citation:*: Oya M, Matsuoka K, Kubota M, et al. Effects of Extended-Release Methylphenidate on Dopamine and Norepinephrine Transporters in Adults With Attention-Deficit/Hyperactivity Disorder: A Longitudinal Dual-Tracer PET Study. _Psychiatry and Clinical Neurosciences_. 2026;80(1):48–54. @Oya2026MethylphenidateDATNET
+    *DOI:*: #link("https://doi.org/10.1111/pcn.13911")[10.1111/pcn.13911]
+    *PMID:*: 41128391
+    *PMCID:*: PMC12757760
+    *Article Type:*: Longitudinal dual-tracer PET ([18F]FEPE2I for DAT, (S,S)-[18F]FMeNER-D2 for NET)
+    *Key Findings:*:
+        - 21 adults with ADHD scanned before methylphenidate; 12 restudied after treatment stabilization
+        - Methylphenidate significantly DECREASED DAT binding in caudate and putamen and NET binding in thalamus and pons, while attention and multitasking improved
+        - Baseline pontine NET binding was higher in ADHD than in controls
+        - Higher baseline putaminal DAT binding predicted sustained-attention improvement; binding changes did not correlate with cognitive improvement
+        - At blood levels producing high striatal DAT occupancy, thalamic NET occupancy remained moderate
+    *Conclusion:*: Transporter signal in treated ADHD is medication-shaped. DAT/NET findings in medicated cohorts cannot be read as disease traits, so medicated and drug-naive cohorts must not be pooled.
+    *Limitations:*: n=21 (12 restudied); short follow-up; non-fixed stimulant dose; no women-specific stratification in the primary result.
+    *ME/CFS Relevance:*: The methodological guard for every dopaminergic claim the book makes about stimulant-treated patients, in ADHD and in ME/CFS off-label stimulant use.
+    *Certainty Assessment:*:
+        - *Quality:* Medium-high (longitudinal within-subject dual-tracer PET is rare)
+        - *Sample:* n=21 / 12 repeat
+        - *Replication:* Not replicated; direction consistent with known stimulant-induced transporter regulation
+        - *Score:* 0.55 (raw; population 0.75 → discounted 0.41)
+
+=== Noppari et al.\ 2026 — Aberrant D2 and μ-Opioid Receptor Availability in Autism
+
+    *Full Citation:*: Noppari T, Tuisku J, Lukkarinen L, et al. Aberrant type 2 dopamine and mu-opioid receptor availability in autism spectrum disorder. _European Journal of Nuclear Medicine and Molecular Imaging_. 2026;53(3):2069–2082. @Noppari2026D2AutismPET
+    *DOI:*: #link("https://doi.org/10.1007/s00259-025-07620-5")[10.1007/s00259-025-07620-5]
+    *PMID:*: 41108393
+    *PMCID:*: PMC12860854
+    *Article Type:*: Controlled imaging study ([11C]raclopride D2R + [11C]carfentanil MOR PET)
+    *Key Findings:*:
+        - 16 high-functioning adult males with ASD vs 24 age/sex-matched controls
+        - Whole-brain voxelwise D2R: no group difference
+        - ROI analysis: lower mean striatal D2R availability, driven by reduced D2R in nucleus accumbens and globus pallidus
+        - MOR: cuneal/precuneal up-regulation voxelwise; hippocampal down-regulation post hoc; no overall ROI difference
+        - D2R–MOR regional correlations weaker in ASD in amygdala and nucleus accumbens
+        - Authors' interpretation: disrupted modulation of social motivation and reward
+    *Conclusion:*: The postsynaptic arm of the dopaminergic-substrate hypothesis is testable and positive in a neighbouring neurodivergent population, in the same accumbens territory where @Itagaki2024DATDrugNaiveADHD found presynaptic DAT reduction.
+    *Limitations:*: n=16; males only, high-functioning only — not a female finding, a direct weakness for a midlife-women cycle; no hormonal stratification; raclopride sensitivity to endogenous dopamine means "lower availability" may reflect reduced release, not receptor density.
+    *ME/CFS Relevance:*: Two independent imaging modalities converging on nucleus accumbens in neurodivergent populations — the substrate the book's reward/arousal-fatigue account assumes.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (dual-tracer PET, small male-only sample)
+        - *Sample:* n=16 vs 24
+        - *Replication:* Not replicated
+        - *Score:* 0.45 (raw; population 0.75 → discounted 0.34)
+
+=== Hendrix et al.\ 2025 — Adrenergic Dysfunction in ME/CFS and Fibromyalgia
+
+    *Full Citation:*: Hendrix J, Fanning L, Wyns A, et al. Adrenergic dysfunction in patients with myalgic encephalomyelitis/chronic fatigue syndrome and fibromyalgia: A systematic review and meta-analysis. _European Journal of Clinical Investigation_. 2025;55(1):e14318. @Hendrix2025AdrenergicMECFS
+    *DOI:*: #link("https://doi.org/10.1111/eci.14318")[10.1111/eci.14318]
+    *PMID:*: 39319943
+    *Article Type:*: Systematic review and meta-analysis of 37 studies
+    *Key Findings:*:
+        - 543 ME/CFS and 651 fibromyalgia patients vs 747 and 447 healthy controls
+        - ME/CFS at rest: elevated adrenaline SMD 0.49 (95% CI 0.31–0.67, p \< 0.01) and elevated β1-adrenergic receptor expression SMD 0.79 (95% CI 0.06–1.52, p=0.03)
+        - ME/CFS showed larger exercise-induced increases in α2A adrenergic receptor SMD 0.57 (0.18–0.97), β2 AR SMD 0.41 (0.02–0.81), and COMT SMD 0.42 (95% CI 0.03–0.81), plus a greater noradrenaline response to orthostatic challenge
+        - Fibromyalgia: no baseline differences and a diminished adrenaline response to exercise, SMD −0.79 (−1.27 to −0.30)
+    *Conclusion:*: The dominant catecholamine profile in ME/CFS is adrenergic, not dopaminergic, and ME/CFS and fibromyalgia are adrenergically opposite in their exercise response. The exercise-induced COMT result supplies the catecholamine-clearance step that estradiol modulates.
+    *Limitations:*: Heterogeneous assay types (plasma, saliva, receptor expression); small per-comparison study sets; ME/CFS–FM comorbidity not fully separable; non-standardized exercise protocols. Shares authorship and VUB samples with @Polli2022COMTCFSFM — not independent.
+    *ME/CFS Relevance:*: The highest-weighted entry in this stream (population weight 1.00). It is where the menopause–catecholamine chain lands in ME/CFS, and it is the reason the dopaminergic hypothesis must be stated as adrenergic-adjacent.
+    *Certainty Assessment:*:
+        - *Quality:* High (meta-analysis, ME/CFS population directly)
+        - *Sample:* 543 ME/CFS + 651 FM
+        - *Replication:* Findings converge with the book's existing dysautonomia/adrenergic content
+        - *Score:* 0.75 (raw; population 1.00 → discounted 0.75)
+
+=== Polli et al.\ 2022 — COMT Genetic and Epigenetic Regulation in CFS and Fibromyalgia
+
+    *Full Citation:*: Polli A, Hendrix J, Ickmans K, et al. Genetic and epigenetic regulation of Catechol-O-methyltransferase in relation to inflammation in chronic fatigue syndrome and Fibromyalgia. _Journal of Translational Medicine_. 2022;20(1):487. @Polli2022COMTCFSFM
+    *DOI:*: #link("https://doi.org/10.1186/s12967-022-03662-7")[10.1186/s12967-022-03662-7]
+    *PMID:*: 36284330
+    *PMCID:*: PMC9598022
+    *Article Type:*: Non-randomized molecular study (COMT methylation and expression)
+    *Key Findings:*:
+        - COMT gene methylation and expression regulation reported in chronic fatigue syndrome and fibromyalgia samples, related to inflammatory measures
+        - Establishes that the catecholamine-clearance enzyme estradiol is known to regulate is measurably altered in the fatigue syndromes themselves
+        - Supplies the ME/CFS-side half of the chain estradiol → COMT → catecholamine availability, which the ADHD–menopause literature asserts in the opposite direction
+    *Conclusion:*: With @Hendrix2025AdrenergicMECFS (exercise-induced COMT SMD 0.42), the estradiol → COMT → catecholamine → adrenergic-dysregulation chain is documented at both ends and unmeasured only in its middle.
+    *Limitations:*: Limited sample size; methylation measured in peripheral blood, not brain; causation direction between inflammation and COMT methylation not established; shares authorship and cohort with @Hendrix2025AdrenergicMECFS — count as one body of work, not two replications.
+    *ME/CFS Relevance:*: Closes the indirect biochemical link the cycle requires, and identifies the specific unmeasured middle step as a research target.
+    *Certainty Assessment:*:
+        - *Quality:* Medium (molecular, observational)
+        - *Sample:* CFS and FM patient samples
+        - *Replication:* Not independently replicated
+        - *Score:* 0.55 (raw; population 0.85 → discounted 0.47)
+
+=== Booth 2024 — Notes on Wynchank, Perimenopausal ADHD (Geneva Colloquium)
+
+    *Full Citation:*: Booth S. Notes on Wynchank D: ADHD and perimenopause. _8th Francophone ADHD Colloquium_, Geneva, 26–27 September 2024. Conference notes (grey literature). No bib entry — not primary evidence.
+    *DOI:*: n/a (conference)
+    *Article Type:*: Conference notes, second-hand, self-declared incomplete
+    *Key Findings:*:
+        - Hormonal fluctuations, oestrogen in particular, act on dopamine and must be counted in ADHD diagnosis AND treatment; oestradiol is described as the most potent oestrogen
+        - Three oestrogen-decline "critical" windows named: premenstrual, post-partum, perimenopausal
+        - Perimenopausal women with ADHD reported to have ~3× more anxiety, depression, vasomotor symptoms and sexual dysfunction
+        - Symptoms described as emerging from the mid-40s; the peak of new ADHD diagnoses coincides with perimenopause/menopause
+        - ADHD reported as a post-partum depression risk factor (57% vs 13–19%)
+        - Rapid luteal-phase SSRI response; option to raise the psychostimulant dose during the symptomatic cycle phase; HRT presented as a replacement strategy
+        - PCOS and endometriosis reported as elevated in ADHD; Mirena reported to worsen depressive ADHD symptoms, mechanism unclear; no breastfeeding/ADHD studies reported to exist
+    *Conclusion:*: Establishes that the clinical community treats the perimenopausal ADHD question as live. No evidentiary weight for the quantitative items.
+    *Limitations:*: Notes are explicitly incomplete (the note-taker arrived mid-session, notes taken on a phone); second-hand; not peer-reviewed. Non-independence: the perimenopausal symptom excess is the same presenter's peer-reviewed cohort @JakobsdottirSmari2025PerimenopADHD, and the post-partum depression figure has no citable source in the notes. Cite as clinical-experience report only.
+    *ME/CFS Relevance:*: Source for the qualitative clinical framing (cycle-phase-dependent dosing, HRT as replacement) that the book's clinical sections need, at the correct evidence label.
+    *Certainty Assessment:*:
+        - *Quality:* None for evidentiary purposes (conference notes)
+        - *Sample:* n/a
+        - *Replication:* Not applicable
+        - *Score:* 0.00 (not scored; grey literature, qualitative use only)

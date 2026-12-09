@@ -1,0 +1,261 @@
+# Integration Guide: adhd-menopause-dopamine-midlife (Phase 1 output)
+
+Date: 2026-12-09. Prepared by: literature-integrator (Phase 1).
+Plan: `ops/plans/adhd-menopause-dopamine-midlife-integration-plan.md`
+Search log: `ops/research/search-log-adhd-menopause-dopamine-midlife-2026-12-09.md`
+Per-paper scoring: `ops/research/literature-summary-adhd-menopause-dopamine-midlife-2026-12-09.md`
+
+**This agent did not edit any chapter file.** All 20 bib entries and 21 appendix-H
+entries are already on disk. The main session writes the chapter content below.
+
+## Bib keys produced (awk-extracted from the bib files — paste-ready)
+
+```
+JakobsdottirSmari2025PerimenopADHD     Chapman2025ADHDMenopauseNull
+Osianlis2025ADHDSexHormones            Camara2022SexHormonesADHD
+Gleason2024KEEPSContinuation           Andy2024MHTCognitionMeta
+Mosconi2017PerimenopauseBioenergetic   Sasaki2022LateManifestationADHD
+Haavisto2026LateDiagnosedADHD          Itagaki2024DATDrugNaiveADHD
+Oya2026MethylphenidateDATNET           Noppari2026D2AutismPET
+Ali2024OophorectomyPD                  Wynchank2026ADHDPerimenopauseMx
+BofillRodriguez2025CochraneHT          Metcalf2024LisdexamfetamineRSO
+Zhang2022ADHDMedCV                     Gu2024MHTCV
+Hendrix2025AdrenergicMECFS             Polli2022COMTCFSFM
+```
+
+Routing: `endocrine-reproductive.bib` 7 · `neurology-comorbidities.bib` 5 ·
+`treatments.bib` 5 · `epidemiology.bib` 1 · `autonomic-cardiovascular.bib` 1 ·
+`genetics-epigenetics.bib` 1. Every entry carries `certainty`,
+`tier`, `research_stream = {adhd-menopause-dopamine-midlife}` and a long `note`
+with the effect sizes.
+
+Existing keys to reuse, **do not re-add**: `Aregawi2026Noradrenergic`,
+`Liu2026VMAT2longcovid`, `Kay2025stimulantarousalreward`, `Volkow2011adhddopamine`,
+`Farhat2025CVsafety`, `Hennissen2017CVmeta`, `Blitshteyn2026POTSmenopause`,
+`Gkouvi2026fibromyalgiaMenopause`, `Zaitsu2007estradiolMastCell`,
+`Petersen2021D2estradiol`, `Sellers2015estrogenSynaptic`, `Mosconi2013GlucoseAD`,
+`Swerdlow2014MitoCascadeAD`, `boneva2015menopause`, `Sibley2018lateonsetADHD`,
+`Asherson2019lateonsetADHD`, `Moffitt2015adhdadult`, `Breda2020adhdrecall`.
+
+## Non-duplication (binding)
+
+The ADHD→dementia association is prior-cycle content at
+`@sec:adhd-late-life-dementia` (`@hyp:adhd-dementia-risk`,
+`@lim:adhd-dementia-confounding`). Cross-reference; do not restate.
+`@Sasaki2022LateManifestationADHD` is the **opposite-direction** mimicry finding
+and belongs in differential diagnosis, not in that section.
+
+## Pairing rules (mandatory — prevents overclaim)
+
+| Always together | Why |
+|-----------------|-----|
+| `@JakobsdottirSmari2025PerimenopADHD` + `@Chapman2025ADHDMenopauseNull` | Positive cohort PR 1.80 (1.64–1.98) vs FDR-corrected null in an independent sample. Citing one without the other is an overclaim |
+| `@Osianlis2025ADHDSexHormones` + `@Camara2022SexHormonesADHD` | "Suggestive" 11-study review vs "contradicting information" 4-study review; both state menopause is unstudied |
+| `@Metcalf2024LisdexamfetamineRSO` + `@Zhang2022ADHDMedCV` + `@Wynchank2026ADHDPerimenopauseMx` | Positive stimulant RCT (n=69, no ADHD requirement) + null/uninformative CV safety + "no RCTs exist" consensus, with the authors' commercial COI |
+| `@Gleason2024KEEPSContinuation` + `@Andy2024MHTCognitionMeta` + `@BofillRodriguez2025CochraneHT` | Cognitive null + timing-dependent effects incl. an MMSE decline signal + guideline-tier stroke/VTE/breast-cancer risk. No hormone recommendation may be written without all three |
+| `@Itagaki2024DATDrugNaiveADHD` + `@Noppari2026D2AutismPET` + `@Aregawi2026Noradrenergic` | Two positive dopaminergic imaging findings (n=20, n=16 males) balanced by the direct ME/CFS CSF null on the dopaminergic pathway |
+| `@Hendrix2025AdrenergicMECFS` + `@Polli2022COMTCFSFM` | Chain closure, with the shared-authorship/VUB-sample non-independence stated |
+
+## Placement 1 — ch21 female reproductive axis (primary home)
+
+**File:** `src/main/typst/mecfs/part2-pathophysiology/ch21-female-reproductive-axis/sec-03-perimenopause-and-menopause/`
+new `subsec-03-perimenopausal-dopaminergic-exacerbation/` + `#include` in the
+section aggregator (per the plan's Phase 3 target map).
+**Environment types:** `hypothesis` (F1, capped), `limitation` (F3 nulls),
+`speculation` (F4 energetic bridge), `prediction`.
+**Rationale:** the plan names this the primary home, beside
+`@hyp:fra-estrogen-mastcell-axis`, and the three standing limitations
+`@lim:fra-reverse-causation` (0.50), `@lim:fra-null-incidental` (0.45),
+`@lim:fra-model-overreach` must not be outrun.
+
+```typst
+#hypothesis(title: [Perimenopausal estradiol withdrawal unmasks an attention/energy phenotype in midlife women])
+[
+Estradiol modulates dopaminergic signalling (tyrosine hydroxylase, D2 receptor
+density, MAO, COMT) and mitochondrial bioenergetics. Population evidence: women
+with ADHD report a total Menopause Rating Scale symptom score of 18.0 vs 13.0,
+with the gap widest at ages 35–39, and severe perimenopausal symptoms in 54.2%
+vs 30.1% (PR 1.80, 95% CI 1.64–1.98) @JakobsdottirSmari2025PerimenopADHD.
+
+*Competing reading:* in an independent sample of 656 women aged 45–60, ADHD
+diagnosis had no main effect and no diagnosis-by-menopause-stage interaction on
+menopausal complaints after FDR correction; the authors attribute the
+divergence to symptom attribution @Chapman2025ADHDMenopauseNull. The systematic
+reviews agree that menopause is not yet studied @Osianlis2025ADHDSexHormones and
+that the available studies "present contradicting information"
+@Camara2022SexHormonesADHD. No randomized trial of estrogen for ADHD symptoms
+exists @Wynchank2026ADHDPerimenopauseMx.
+
+*Falsifiable prediction:* in a cohort of women with ME/CFS, symptom onset should
+cluster in the perimenopausal window, and perimenopausal patients should show
+lower platelet cytochrome-oxidase activity than premenopausal patients.
+
+*Consequence:* if the window is real, midlife-onset ME/CFS in women has a named
+endocrine transition to measure — not an incidental life-stage coincidence.
+(Certainty: 0.45 — capped by the null above; do not exceed 0.50 while
+`@lim:fra-null-incidental` stands.)
+]
+```
+
+```typst
+#speculation(title: [The perimenopause is a neuroenergetic transition, not only a dopaminergic one])
+[
+In 43 clinically and cognitively normal women aged 40–60, both perimenopausal and
+postmenopausal groups showed reduced cerebral glucose metabolism in
+Alzheimer-vulnerable regions, correlated with reduced platelet mitochondrial
+cytochrome-oxidase activity (p \< 0.001), with a biomarker gradient post \> peri
+\> pre (p \< 0.001) after matching for APOE4 @Mosconi2017PerimenopauseBioenergetic.
+This is the same peripheral mitochondrial readout this book uses in ME/CFS.
+
+*Consequence:* the midlife cognitive-energy drop in women has a measurable
+bioenergetic signature that does not require a dopaminergic hypothesis — which is
+why the axis can be stated for ME/CFS without settling the ADHD debate.
+(Certainty: 0.53; single study, n=43, cross-sectional between stages.)
+]
+```
+
+## Placement 2 — ch25 dopamine convergence node
+
+**File:** `.../ch25-mechanistic-cascade-tracing/sec-09-cross-hypothesis-convergence-patterns/subsec-01-the-dopamine-convergence-node/`
+**Environment:** append to the existing node list (contributing hypothesis +
+probe). Node cert 0.35 is **structural, not empirical** — inherit that discipline.
+**Content:** perimenopausal estradiol withdrawal as an upstream dopaminergic
+driver, with the **adrenergic-dominance constraint**:
+
+```typst
+// append into the existing node list, matching its table/probe format
+Contributing driver — estradiol withdrawal (midlife women):
+  upstream: menopause-stage estradiol decline → COMT and catecholamine clearance
+  evidence: @Hendrix2025AdrenergicMECFS (ME/CFS at rest: adrenaline SMD 0.49
+    [0.31–0.67], β1-AR SMD 0.79 [0.06–1.52]; exercise-induced COMT SMD 0.42
+    [0.03–0.81]); @Polli2022COMTCFSFM (COMT methylation/expression in CFS and FM)
+  constraint: the ME/CFS catecholamine profile is ADRENERGIC, not dopaminergic,
+    and the one direct CSF test of the dopaminergic pathway in ME/CFS is negative
+    @Aregawi2026Noradrenergic
+  confound: stimulant treatment lowers measured DAT and NET @Oya2026MethylphenidateDATNET,
+    so medicated cohorts cannot be pooled with drug-naive ones
+  probe: cycle-phase (or menopause-stage) stratification of platelet COMT and
+    plasma adrenaline in the existing ME/CFS cohorts
+```
+
+## Placement 3 — ch14d cross-disease (after `@lim:adhd-dementia-confounding`)
+
+**File:** `.../ch17-speculative-hypotheses/ch14d-cross-disease.typ`, inside
+`@sec:adhd-late-life-dementia`.
+**Environment types:** `limitation` + `clinical-finding`. **Do not restate**
+`@hyp:adhd-dementia-risk` / `@lim:adhd-dementia-confounding`.
+
+```typst
+#limitation(title: [Midlife "late-onset" ADHD is a contested category — mimicry runs both ways])
+[
+This section treats ADHD as an upstream exposure. Two findings run the opposite
+direction. In a Japanese dementia clinic, 7 of 446 consecutive patients (1.6%)
+first suspected of Alzheimer's disease were ultimately diagnosed with ADHD —
+predominantly inattentive, younger than the clinic population, with a stressful
+life event before manifestation; the authors propose "late-manifestation" ADHD in
+the dementia differential @Sasaki2022LateManifestationADHD. In a Finnish register
+follow-up of 508 adolescent inpatients, the late-diagnosed ADHD group (n=55,
+female-predominant) reported FEWER adolescent ADHD symptoms than the no-ADHD
+group and carried more comorbidity; female sex with anxiety raised the odds of a
+late diagnosis @Haavisto2026LateDiagnosedADHD.
+
+*Consequence:* a new ADHD label after 50 cannot be read as a lifelong exposure
+without childhood evidence, so the ADHD→dementia association and the
+mimicry pathway must be reported as two separate, competing readings.
+(Certainty: 0.38 and 0.45; n=7 and n=55; not replicated.)
+]
+```
+
+## Placement 4 — ch10 endocrine sex-hormone mechanisms (bridge only)
+
+**File:** `.../ch10-endocrine/sec-03-sex-hormones-and-gender-differences/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ`
+One bridging paragraph + `@sec:` cross-reference to the ch21 subsection. Cite the
+indirect-link chain, with the **documented gaps stated**:
+
+- estradiol → tyrosine hydroxylase/dopamine synthesis: 182 PubMed records on the
+  mechanism side; `tyrosine hydroxylase AND (ME/CFS OR CFS)` → **5**, none adequate
+- estradiol → COMT: 67 records; ME/CFS side closed by `@Hendrix2025AdrenergicMECFS`
+  + `@Polli2022COMTCFSFM` (18 records)
+- estradiol → brain glucose / mitochondrial complex I: 401 and 49 records,
+  containing `@Mosconi2017PerimenopauseBioenergetic`;
+  `(estradiol OR estrogen) AND platelet mitochondrial AND chronic fatigue` → **0 records**
+- `dopamine AND (ME/CFS OR CFS) AND (CSF OR PET)` → **2 records**, one of them the
+  negative `@Aregawi2026Noradrenergic`
+
+Write these as search results, not as biological facts.
+
+## Placement 5 — ch23 comorbidity management (treatment content → safety gate)
+
+**File:** `.../part3-treatment/ch23-symptom-management/sec-01-comorbidity-management/adhd-screening-and-nonstimulant/`
+**Environment:** `clinical-finding` + `warning-env` (or `practical-warning`).
+**Phase 3b full safety gate applies.** Required content:
+
+1. Assessment: ask about hormone status and cycle/reproductive stage in the ADHD
+   interview for women over 40; symptoms may be cycle-phase dependent
+   `@Wynchank2026ADHDPerimenopauseMx` (conference-note provenance for the
+   cycle-phase dosing idea: Geneva 2024 colloquium notes — label as such).
+2. Evidence gap to quote, not paraphrase: **no RCTs specific to (peri)menopausal
+   women** `@Wynchank2026ADHDPerimenopauseMx`; menopause "not yet studied"
+   `@Osianlis2025ADHDSexHormones`; `estrogen therapy AND ADHD AND (trial)` → 2
+   records, no RCT.
+3. Positive signal, with its limits: randomized crossover lisdexamfetamine after
+   risk-reducing salpingo-oophorectomy, n=69, improved total Brown ADD score and
+   attention/working memory, **more side effects on active drug**; no ADHD
+   diagnosis required; surgical menopause; BRCA-risk population
+   `@Metcalf2024LisdexamfetamineRSO`.
+4. Harm block (must sit with any recommendation):
+   - HRT: stroke RR 1.39 (1.09–2.09), VTE RR 2.03 (1.55–6.64), breast cancer
+     RR 1.27 (1.03–1.56), gallbladder RR 1.64; oestrogen-only stroke RR 1.33
+     (1.06–1.67), VTE RR 1.32 (1.00–1.74); mean trial age >60, only ~30% aged
+     50–59 `@BofillRodriguez2025CochraneHT` — **check the 2026 pub7 update before
+     final citation**.
+   - Cognition: MHT has no overall cognitive effect; estrogen–progestogen in
+     spontaneous menopause was associated with MMSE **decline** SMD −1.853
+     (−2.974 to −0.733) `@Andy2024MHTCognitionMeta`; ~10-year KEEPS follow-up
+     shows neither benefit nor harm `@Gleason2024KEEPSContinuation`.
+   - Stimulants: no significant CV association overall in 3,931,532 participants;
+     female subgroup RR 1.88 (0.43–8.24) uninformative; cardiac
+     arrest/arrhythmia 1.60 (0.94–2.72) not significant `@Zhang2022ADHDMedCV`.
+   - HRT cardiovascular balance and initiation timing `@Gu2024MHTCV`.
+5. Severity applicability + interactions: state that the trials exclude severe
+   ME/CFS, that pregnancy/lactation are out of scope, and that stimulant
+   cardiovascular monitoring interacts with the common ME/CFS co-prescription
+   list (sympathomimetics, thyroid, stimulants for orthostatic intolerance).
+
+## Placement 6 — epidemiology + registry
+
+- `part4-research/ch39-epidemiology-outcomes/`: sex-stratified midlife cognitive
+  outcome epidemiology — `@Ali2024OophorectomyPD` (PD RR 1.38, 0.76–2.49,
+  I²=89% null; parkinsonism RR 1.80, 1.29–2.52; HRT RR 1.07, 0.92–1.26) as the
+  ceiling on the estrogen-withdrawal→neurodegeneration claim.
+- `part4-research/hypothesis-registry.typ`: new dated block
+  `= Entries added 2026-12-09: adhd-menopause-dopamine-midlife`, one row per new
+  environment, certainties as proposed above.
+- `ops/plans/hypotheses-trees/hypotheses-trees.md` + subtree; `ops/queued-topics.md`
+  (shared-file ownership per the plan).
+
+## Research gaps to write as `open-question`
+
+1. No direct dopaminergic measurement in ME/CFS: the query
+   `dopamine AND (ME/CFS OR CFS) AND (cerebrospinal OR PET)` returns **2** records,
+   and the one direct test is negative `@Aregawi2026Noradrenergic`.
+2. `(estradiol OR estrogen) AND platelet mitochondrial AND chronic fatigue`
+   returns **0** records: the book's platelet-mitochondrial content has never been
+   stratified by reproductive stage.
+3. No RCT of estrogen or HRT for ADHD symptoms (2 records, no trial).
+4. Stimulant cardiovascular safety in women is uninformative, not negative
+   (RR 1.88, 0.43–8.24) `@Zhang2022ADHDMedCV`.
+5. The perimenopausal-ADHD cohort finding is Icelandic and self-reported; the
+   null is British; no low- or middle-income-country data was found.
+
+## Verified file state at handoff
+
+| Item | Count |
+|------|-------|
+| Literature folders (PDF + `abstract.txt`) | 20, sidecars 20/20, PDFs 19/20 |
+| Full-text PDF unavailable | Ali2024OophorectomyPD (Elsevier bot challenge, no OA copy); Camara2022SexHormonesADHD and Haavisto2026LateDiagnosedADHD = landing-page PDFs, abstract-level |
+| Bib entries appended | 20 across 6 existing files; no new `.bib`; keys awk-verified, surname-capitalized |
+| Appendix-H entries appended | 21 in `<sec:bib-adhd-menopause-dopamine-midlife>` (20 papers + Booth 2024 notes) |
+| Typst full-document compile | PASS (typst 0.14.2, exit 0) after escaping `p \< 0.001` / `p \< 0.01` |
+| Scrape registry | section appended, incl. paywall failures and the wrong-paper PII record |
+| git | untouched — all work uncommitted |

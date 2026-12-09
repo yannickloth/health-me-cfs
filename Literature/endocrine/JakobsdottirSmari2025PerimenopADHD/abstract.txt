@@ -1,0 +1,72 @@
+Title: Perimenopausal symptoms in women with and without ADHD: A population-based cohort study.
+Authors: Jakobsdóttir Smári U; Valdimarsdottir UA; Wynchank D; de Jong M; Aspelund T; Hauksdottir A; Thordardottir EB; Tomasson G; Jakobsdottir J; Lu D; Nevriana A; Larsson H; Kooij S; Zoega H
+Journal: Eur Psychiatry 2025 Sep 4; 68(1):e133
+DOI: 10.1192/j.eurpsy.2025.10101
+PMID: 40903825
+PMCID: PMC12538516
+URL: https://pubmed.ncbi.nlm.nih.gov/40903825/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+1. Eur Psychiatry. 2025 Sep 4;68(1):e133. doi: 10.1192/j.eurpsy.2025.10101.
+
+Perimenopausal symptoms in women with and without ADHD: A population-based 
+cohort study.
+
+Jakobsdóttir Smári U(1), Valdimarsdottir UA(1)(2)(3), Wynchank D(4), de Jong 
+M(4), Aspelund T(1), Hauksdottir A(1), Thordardottir EB(1), Tomasson G(1), 
+Jakobsdottir J(1), Lu D(2), Nevriana A(2), Larsson H(5)(6), Kooij S(4)(7), Zoega 
+H(1).
+
+Author information:
+(1)Centre of Public Health Sciences, Faculty of Medicine, University of Iceland, 
+Reykjavik, Iceland.
+(2)Unit of Integrative Epidemiology, Institute of Environmental Medicine, 
+Karolinska Institutet, Stockholm, Sweden.
+(3)Department of Epidemiology, Harvard T.H. Chan School of Public Health, 
+Boston, MA, USA.
+(4)PsyQ, Expertise Centre Adult ADHD, The Hague, The Netherlands.
+(5)Department of Medical Epidemiology and Biostatistics, Karolinska Institutet, 
+Stockholm, Sweden.
+(6)School of Medical Sciences, Örebro University, Örebro, Sweden.
+(7)Amsterdam University Medical Center, Department of Psychiatry, Amsterdam, The 
+Netherlands.
+
+BACKGROUND: Knowledge of the impact of perimenopause on women with 
+attention-deficit/hyperactivity disorder (ADHD) is lacking. We compared levels 
+of perimenopausal symptoms and prevalence of severe perimenopausal symptoms 
+among women with and without ADHD across age groups.
+METHODS: In this cohort study, we used data from the population-based 
+Stress-and-Gene-Analysis cohort study. ADHD diagnosis was self-reported at 
+baseline and 5-year follow-up. At follow-up, we assessed ADHD symptoms using the 
+Adult ADHD Self-Report Scale, perimenopausal symptoms (psychological, somatic, 
+and urogenital) using Menopause Rating Scale (MRS), and general physical 
+symptoms using Patient Health Questionnaire. We described mean scores and mean 
+difference on MRS among women with and without ADHD with linear regression 
+models and contrasted the prevalence of severe perimenopausal symptoms among 
+women with and without ADHD, calculating prevalence ratios (PRs) with 95% 
+confidence intervals (CIs) using modified Poisson regression models.
+RESULTS: Women with ADHD (n = 535) had higher total perimenopausal symptom 
+scores (18.0 vs. 13.0, p < 0.01) than women without ADHD (n = 4,857). The 
+difference was most pronounced among women aged 35-39 years (19.0 vs. 12.5, 
+p < 0.01). The prevalence of severe perimenopausal symptoms was significantly 
+higher among women with ADHD compared to those without, both overall (54.2% vs. 
+30.1%, PR = 1.80, 95% CI = 1.64-1.98) and on all subdimensions (psychological: 
+58.6% vs. 36.0%, PR = 1.63, 95% CI = 1.51-1.76; somatic: 30.4% vs. 13.9%, 
+PR = 2.20, 95% CI = 1.88-2.57; uro-genital: 43.2% vs. 27.5%, PR = 1.57, 95% CI = 
+1.40-1.77).
+CONCLUSION: Women with ADHD have higher prevalence of severe perimenopausal 
+symptoms. These symptoms present at an earlier age than among women without 
+ADHD, indicating an earlier onset age of perimenopause in ADHD.
+
+DOI: 10.1192/j.eurpsy.2025.10101
+PMCID: PMC12538516
+PMID: 40903825 [Indexed for MEDLINE]
+
+Conflict of interest statement: Henrik Larsson reports receiving grants from 
+Shire Pharmaceuticals; personal fees from and serving as a speaker for Medice, 
+Shire/Takeda Pharmaceuticals, and Evolan Pharma AB; all outside the submitted 
+work. Henrik Larsson is editor-in-chief of JCPP Advances. Other authors declare 
+no conflicts of interest.

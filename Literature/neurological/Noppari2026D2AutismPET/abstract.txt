@@ -1,0 +1,91 @@
+Title: Aberrant type 2 dopamine and mu-opioid receptor availability in autism spectrum disorder.
+Authors: Noppari T; Tuisku J; Lukkarinen L; Tani P; Lindberg N; Saure E; Lauerma H; Tiihonen J; Hirvonen J; Helin S; Rajander J; Salmi J; Nummenmaa L
+Journal: Eur J Nucl Med Mol Imaging 2026 Feb; 53(3):2069-2082
+DOI: 10.1007/s00259-025-07620-5
+PMID: 41108393
+PMCID: PMC12860854
+URL: https://pubmed.ncbi.nlm.nih.gov/41108393/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+17. Eur J Nucl Med Mol Imaging. 2026 Feb;53(3):2069-2082. doi: 
+10.1007/s00259-025-07620-5. Epub 2025 Oct 18.
+
+Aberrant type 2 dopamine and mu-opioid receptor availability in autism spectrum 
+disorder.
+
+Noppari T(1)(2)(3), Tuisku J(4)(5), Lukkarinen L(4)(5), Tani P(6), Lindberg 
+N(7), Saure E(8), Lauerma H(9), Tiihonen J(10)(11)(12), Hirvonen J(13), Helin 
+S(14), Rajander J(15), Salmi J(16), Nummenmaa L(4)(5)(17).
+
+Author information:
+(1)Turku PET Centre, University of Turku, Turku, Finland. tuomo.noppari@hus.fi.
+(2)Turku University Hospital, Turku, Finland. tuomo.noppari@hus.fi.
+(3)Department of Psychiatry, Helsinki University Hospital, Helsinki, Finland. 
+tuomo.noppari@hus.fi.
+(4)Turku PET Centre, University of Turku, Turku, Finland.
+(5)Turku University Hospital, Turku, Finland.
+(6)Department of Psychiatry, Helsinki University Hospital, Helsinki, Finland.
+(7)Department of Forensic Psychiatry, Helsinki University Hospital, Helsinki, 
+Finland.
+(8)Clinicum, Department of Public Health, University of Helsinki, Helsinki, 
+Finland.
+(9)Psychiatric Hospital for Prisoners, Health Care Services for Prisoners, 
+Turku, Finland.
+(10)Department of Clinical Neuroscience, Karolinska Institute and Center for 
+Psychiatry Research, Stockholm, Sweden.
+(11)Department of Forensic Psychiatry, University of Eastern Finland, 
+Niuvanniemi Hospital, Kuopio, Finland.
+(12)Neuroscience Center, University of Helsinki, Helsinki, Finland.
+(13)Department of Radiology, Turku University Hospital, Turku, Finland.
+(14)Radiopharmaceutical Chemistry Laboratory, Turku PET Centre, University of 
+Turku, Turku, Finland.
+(15)Acceletor Laboratory, Turku PET Centre, Åbo Akademi University, Turku, 
+Finland.
+(16)Unit of Psychology, Faculty of Education and Psychology, University of Oulu, 
+Oulu, Finland.
+(17)Department of Psychology, University of Turku, Turku, Finland.
+
+PURPOSE: Opioid and dopamine receptor systems are implicated in the 
+pathoetiology of autism, but in vivo human brain imaging evidence for their role 
+remains elusive.
+METHODS: Here, we investigated regional type 2 dopamine and mu-opioid receptor 
+(D2R and MOR, respectively) availabilities and regional interactions between the 
+two neuromodulatory systems associated with autism spectrum disorder (ASD). In 
+vivo positron emission tomography (PET) with radioligands [11 C]raclopride (D2R) 
+and [11 C]carfentanil (MOR) was carried out in 16 adult males with high 
+functioning ASD and 24 age and sex matched controls. A whole brain voxel-wise 
+analysis was tested with Student´s t-test and regional group differences in D2R 
+and MOR receptor availabilities as total and separate were tested with linear 
+mixed models also examining the associations between regional receptor 
+availabilities with correlations.
+RESULTS: There were no group differences in whole-brain voxel-wise analysis of 
+D2R, but ROI analysis revealed a lower overall mean availability in striatum of 
+the ASD compared to controls. Post hoc regional analysis revealed reduced D2R 
+availability in nucleus accumbens and globus pallidus of the ASD group. The 
+whole-brain voxel-wise analysis of MOR revealed cuneal/precuneal up-regulation 
+in the ASD group, but there was no overall group difference in the ROI analysis 
+for MOR. MOR down-regulation was observed in the hippocampi of the ASD group in 
+a post hoc analysis. Regional correlations between D2R and MOR availabilities 
+were weaker in the ASD group versus control group in the amygdala and nucleus 
+accumbens.
+CONCLUSIONS: These alterations may translate to disrupted modulation of social 
+motivation and reward in ASD.
+
+© 2025. The Author(s).
+
+DOI: 10.1007/s00259-025-07620-5
+PMCID: PMC12860854
+PMID: 41108393 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declarations. Ethics approval: This study was 
+performed in line with the principles of the Declaration of Helsinki. Approval 
+was granted by the ethics board of the Hospital District of Southwest Finland 
+(15.12.2021/ETMK Dnro: 60/1801/2017 § 181, § 588) and the study also obtained a 
+research permit from the Hospital District of Helsinki and Uusimaa 
+(15.2.2021/HUS/161/2019 § 22, HUS/153/2021 § 1). Consent to participate: All 
+participants gave informed, written consent and were compensated for their 
+participation. Competing interests: The authors declare no competing financial 
+interests.

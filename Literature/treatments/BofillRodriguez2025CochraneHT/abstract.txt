@@ -1,0 +1,131 @@
+Title: Long-term hormone therapy for perimenopausal and postmenopausal women.
+Authors: Bofill Rodriguez M; Yong LN; Mirkov S; Bekos C; Lethaby A; Farquhar C
+Journal: Cochrane Database Syst Rev 2025 Nov 27; 11(11):CD004143
+DOI: 10.1002/14651858.CD004143.pub6
+PMID: 41307293
+PMCID: PMC12658958
+URL: https://pubmed.ncbi.nlm.nih.gov/41307293/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+8. Cochrane Database Syst Rev. 2025 Nov 27;11(11):CD004143. doi: 
+10.1002/14651858.CD004143.pub6.
+
+Long-term hormone therapy for perimenopausal and postmenopausal women.
+
+Bofill Rodriguez M(1), Yong LN(2), Mirkov S(3)(4), Bekos C(5), Lethaby A(1), 
+Farquhar C(1).
+
+Author information:
+(1)Department of Obstetrics, Gynaecology and Reproductive Sciences, University 
+of Auckland, Auckland, New Zealand.
+(2)Auckland, New Zealand.
+(3)Pharmacy Department, Cairns and Hinterland Hospital and Health Service, 
+Cairns, Queensland 4870, Australia.
+(4)School of Pharmacy and Pharmaceutical Sciences, The University of Queensland, 
+Woolloongabba, Queensland 4102, Australia.
+(5)Vienna, Austria.
+
+Update in
+    Cochrane Database Syst Rev. 2026 Sep 4;9:CD004143. doi: 
+10.1002/14651858.CD004143.pub7.
+
+Update of
+    Cochrane Database Syst Rev. 2017 Jan 17;1:CD004143. doi: 
+10.1002/14651858.CD004143.pub5.
+
+BACKGROUND: Hormone therapy is widely provided to control menopausal symptoms 
+and has been used for the management and prevention of cardiovascular disease, 
+osteoporosis and dementia in older women. This is an updated version of a 
+Cochrane review first published in 2005.
+OBJECTIVES: To assess the long-term effects of prolonged use (at least one year) 
+of hormone therapy on mortality, cardiovascular outcomes, cancer, gallbladder 
+disease, fractures and cognition in perimenopausal and postmenopausal women.
+SEARCH METHODS: We used the Cochrane Gynaecology and Fertility Group Specialised 
+Register, CENTRAL, MEDLINE, three other databases and two trial registers, 
+together with reference checking, citation searching and contact with study 
+authors to identify the studies included in the review. The latest search date 
+was 26 September 2024.
+SELECTION CRITERIA: We included randomised, double-blind trials in which peri- 
+or postmenopausal women took hormone therapy or placebo for at least one year. 
+We included various oestrogen formulations, with or without progestogens. We 
+focused on studies assessing hormone therapy's effects on long-term clinical 
+outcomes, including death, coronary events and cancer. Hormone therapy's 
+efficacy in managing menopausal symptoms was beyond the scope of this review, 
+and is assessed in other Cochrane reviews.
+DATA COLLECTION AND ANALYSIS: Two review authors independently selected studies, 
+assessed risk of bias and extracted data. We calculated risk ratios (RRs) for 
+dichotomous data and mean differences (MDs) for continuous data, along with 95% 
+confidence intervals (CIs). We assessed the certainty of the evidence using 
+GRADE.
+MAIN RESULTS: We included 24 studies - with two newly added in this update - 
+involving 45,660 participants. We derived nearly 70% of the data from two 
+well-conducted studies: the Heart and Estrogen/progestin Replacement Study (HERS 
+1998) and the large, multi-component Women's Health Initiative research 
+programme, which included two hormone therapy arms (WHI 1998). Across all the 
+studies, most participants were postmenopausal American women with one or more 
+comorbidities. The mean participant age in most studies was over 60 years. Only 
+one included study focused on perimenopausal women. We present full results for 
+all included studies with available data in the main review. The results 
+presented below are drawn from WHI 1998, in which the combined hormone therapy 
+arm and the oestrogen-only arm were run concurrently, with women assigned to the 
+appropriate trial based on their uterus status. One study with 16,608 
+postmenopausal women with an intact uterus compared combined continuous hormone 
+therapy (conjugated equine oestrogen and medroxyprogesterone acetate) to 
+placebo, and measured outcomes at an average of 5.6 years of follow-up. Based on 
+this study, combined continuous hormone therapy probably makes little to no 
+difference to the risk of a coronary event (RR 1.17, 95% CI 0.95 to 1.44; 
+moderate-certainty evidence). It may increase the risk of stroke (RR 1.39, 95% 
+CI 1.09 to 2.09; low-certainty evidence) and venous thromboembolism (RR 2.03, 
+95% CI 1.55 to 6.64; low-certainty evidence). Compared to placebo, combined 
+continuous hormone therapy probably increases the risk of breast cancer (RR 
+1.27, 95% CI 1.03 to 1.56; moderate-certainty evidence) and probably makes 
+little to no difference to the risk of lung cancer (RR 1.06, 95% CI 0.77 to 
+1.46; moderate-certainty evidence). It may increase gallbladder disease 
+requiring surgery (RR 1.64, 95% CI 1.30 to 2.06; 14,203 participants; 
+low-certainty evidence), and probably reduces the risk of all clinical fractures 
+(RR 0.78, 95% CI 0.71 to 0.86; moderate-certainty evidence). One study including 
+10,739 postmenopausal women who had undergone a hysterectomy compared 
+oestrogen-only (conjugated equine oestrogen) hormone therapy to placebo, and 
+measured outcomes at an average of seven years' follow-up. Based on this study, 
+oestrogen-only hormone therapy probably makes little to no difference to the 
+risk of coronary events (RR 0.94, 95% CI 0.78 to 1.13), venous thromboembolism 
+(RR 1.32, 95% CI 1.00 to 1.74) and breast cancer (RR 0.79, 95% CI 0.61 to 1.01), 
+all with moderate-certainty evidence. It may make little to no difference to the 
+risk of lung cancer (RR 1.04, 95% CI 0.73 to 1.48; low-certainty evidence). 
+Oestrogen-only hormone therapy probably increases the risk of stroke (RR 1.33, 
+95% CI 1.06 to 1.67) and gallbladder disease requiring surgery (RR 1.78, 95% CI 
+1.42 to 2.24), and probably reduces the risk of all clinical fractures (RR 0.73, 
+95% CI 0.65 to 0.80), all with moderate-certainty evidence. We judged most 
+included studies to have a low risk of bias for most domains. The overall 
+certainty of evidence for the main comparisons was moderate. The main limitation 
+was that only about 30% of women were 50 to 59 years old at baseline, the age 
+group most likely to consider hormone therapy for vasomotor symptoms.
+AUTHORS' CONCLUSIONS: Long-term follow-up of women using hormone therapy 
+suggests that the risk profiles vary between combined hormone therapy and 
+oestrogen-only therapy. Oestrogen-only hormone therapy probably makes little to 
+no difference to coronary events, and probably increases the risk of stroke and 
+gallbladder disease. It probably makes little to no difference in the risk of 
+breast cancer, and probably reduces the risk of all fractures. Combined hormone 
+therapy may increase the risk of thromboembolism and probably increases the risk 
+of breast cancer. These results should be interpreted with caution as they are 
+based on one study using oral hormone therapy, which may not represent the risks 
+of the hormone therapy currently used in clinical practice.
+
+Copyright © 2025 The Cochrane Collaboration. Published by John Wiley & Sons, 
+Ltd.
+
+DOI: 10.1002/14651858.CD004143.pub6
+PMCID: PMC12658958
+PMID: 41307293 [Indexed for MEDLINE]
+
+Conflict of interest statement: Cindy Farquhar is an editor of the Cochrane 
+Gynaecology and Fertility Group and declares that she has taken no part in the 
+editorial process for this update. Sanja Mirkov has declared two fiduciary 
+officer roles (unpaid voluntary work) with the Society of Hospital Pharmacists 
+of Australia. She receives royalties for her contribution to a pharmacology 
+textbook: McKenna's Pharmacology for Nursing and Other Health Professionals 3rd 
+edition, 2021. She has received payments for editorial work and seminars. MB, 
+CB, LNY and AL have no interests to declare.

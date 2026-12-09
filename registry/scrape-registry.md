@@ -1720,3 +1720,106 @@ Prevents re-processing of already-integrated content.
 | etoricoxib SmPC / data-sheet text (EMA Arcoxia referral-homogeneity wording; NZ MedSafe; Teva UK SmPC) | ema/medsafe | 2026-11-28 | 2026-11-28 | Etoricoxib contraindication (BP persistently >140/90 mmHg uncontrolled; control before starting) and BP monitoring wording ("within two weeks after initiation … periodically thereafter") — verified at sec-12:502 |
 | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611501/ | pmc | 2026-11-28 | 2026-11-28 | Raijmakers 2022 (PMID 34815320) arm sizes re-verified: CFS n=9, QFS n=10, healthy subjects n=9 — basis for the 9-v-9 corrections |
 | Strom NEJM 2003; Aers CMAJ 2021 (sulfonamide cross-reactivity literature) | cited-secondhand | 2026-11-28 | — | Positions confirmed by the clinician auditor and recorded at sec-12:502 as the book's reading of literature not in the bibliography; the papers themselves were NOT fetched and are NOT cited in the book |
+
+## ADHD × Menopause × Midlife Dopamine (adhd-menopause-dopamine-midlife) — Literature Search (2026-12-09)
+
+Log: `ops/research/search-log-adhd-menopause-dopamine-midlife-2026-12-09.md`.
+Summary + scoring: `ops/research/literature-summary-adhd-menopause-dopamine-midlife-2026-12-09.md`.
+Bib: `bib/endocrine-reproductive.bib` (7), `bib/neurology-comorbidities.bib` (5),
+`bib/treatments.bib` (5), `bib/epidemiology.bib` (1), `bib/autonomic-cardiovascular.bib` (1),
+`bib/genetics-epigenetics.bib` (1). Appendix: appendix-h `<sec:bib-adhd-menopause-dopamine-midlife>`.
+Chapter integration: **pending** (main session acts on the summary's ranked list).
+
+### Registry check (pre-scrape)
+
+`registry/scrape-registry.md` searched for `geneva`, `climbtothestars`, `tdah`,
+`perimenopause`, `menopause` — **no prior entry** for the Geneva colloquium pages
+or Booth's notes. The `menopause` hits are unrelated (existing
+`boneva2015menopause`, `Blitshteyn2026POTSmenopause`, `Gkouvi2026fibromyalgiaMenopause`
+records). Nothing in this cycle duplicated an already-integrated URL.
+
+### PubMed / register queries (E-utilities)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=... (60 queries, 4 rounds; strings recorded in the search log) | pubmed/eutils | 2026-12-09 | 2026-12-09 | hit counts per query in search log Queries table; ~1,700 records screened |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=<20 PMIDs>&retmode=json | pubmed/eutils | 2026-12-09 | 2026-12-09 | verified authors/year/journal/vol/issue/pages/DOI/PMCID for all 20 entries. Caught the PMID 38263123 author error: first author is **Gu Y**, not Zhang → key renamed `Gu2024MHTCV` |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=<20 PMIDs>&rettype=abstract&retmode=text | pubmed/eutils | 2026-12-09 | 2026-12-09 | abstract sidecars `Literature/<cat>/<KEY>/abstract.txt` (20/20) |
+| https://pubmed.ncbi.nlm.nih.gov/40903825/ | pubmed | 2026-12-09 | 2026-12-09 | JakobsdottirSmari2025PerimenopADHD |
+| https://pubmed.ncbi.nlm.nih.gov/40738484/ | pubmed | 2026-12-09 | 2026-12-09 | Chapman2025ADHDMenopauseNull (null) |
+| https://pubmed.ncbi.nlm.nih.gov/40251875/ | pubmed | 2026-12-09 | 2026-12-09 | Osianlis2025ADHDSexHormones |
+| https://pubmed.ncbi.nlm.nih.gov/34487213/ | pubmed | 2026-12-09 | 2026-12-09 | Camara2022SexHormonesADHD (contradicting) |
+| https://pubmed.ncbi.nlm.nih.gov/39570992/ | pubmed | 2026-12-09 | 2026-12-09 | Gleason2024KEEPSContinuation (null) |
+| https://pubmed.ncbi.nlm.nih.gov/38501109/ | pubmed | 2026-12-09 | 2026-12-09 | Andy2024MHTCognitionMeta |
+| https://pubmed.ncbi.nlm.nih.gov/29016679/ | pubmed | 2026-12-09 | 2026-12-09 | Mosconi2017PerimenopauseBioenergetic (F4 anchor) |
+| https://pubmed.ncbi.nlm.nih.gov/39146756/ | pubmed | 2026-12-09 | 2026-12-09 | Metcalf2024LisdexamfetamineRSO (NCT03187353) |
+| https://pubmed.ncbi.nlm.nih.gov/42018215/ | pubmed | 2026-12-09 | 2026-12-09 | Wynchank2026ADHDPerimenopauseMx (COI: ADHD Powerbank) |
+| https://pubmed.ncbi.nlm.nih.gov/41307293/ | pubmed | 2026-12-09 | 2026-12-09 | BofillRodriguez2025CochraneHT (harm anchor; pub7 update 2026-09 exists — check before final citation) |
+| https://pubmed.ncbi.nlm.nih.gov/36416824/ | pubmed | 2026-12-09 | 2026-12-09 | Zhang2022ADHDMedCV (harm) |
+| https://pubmed.ncbi.nlm.nih.gov/38263123/ | pubmed | 2026-12-09 | 2026-12-09 | Gu2024MHTCV (harm) |
+| https://pubmed.ncbi.nlm.nih.gov/35610630/ | pubmed | 2026-12-09 | 2026-12-09 | Sasaki2022LateManifestationADHD (F2 anchor) |
+| https://pubmed.ncbi.nlm.nih.gov/42437387/ | pubmed | 2026-12-09 | 2026-12-09 | Haavisto2026LateDiagnosedADHD (F2 anchor) |
+| https://pubmed.ncbi.nlm.nih.gov/38364624/ | pubmed | 2026-12-09 | 2026-12-09 | Ali2024OophorectomyPD (null ceiling) |
+| https://pubmed.ncbi.nlm.nih.gov/38868484/ | pubmed | 2026-12-09 | 2026-12-09 | Itagaki2024DATDrugNaiveADHD (COI: Janssen employee) |
+| https://pubmed.ncbi.nlm.nih.gov/41128391/ | pubmed | 2026-12-09 | 2026-12-09 | Oya2026MethylphenidateDATNET (medication confound) |
+| https://pubmed.ncbi.nlm.nih.gov/41108393/ | pubmed | 2026-12-09 | 2026-12-09 | Noppari2026D2AutismPET |
+| https://pubmed.ncbi.nlm.nih.gov/39319943/ | pubmed | 2026-12-09 | 2026-12-09 | Hendrix2025AdrenergicMECFS (weight 1.00) |
+| https://pubmed.ncbi.nlm.nih.gov/36284330/ | pubmed | 2026-12-09 | 2026-12-09 | Polli2022COMTCFSFM (link closure) |
+| https://pubmed.ncbi.nlm.nih.gov/41591817/ | pubmed | 2026-12-09 | — | Herborg2026 DAT-deficiency ADHD mouse model (JCI) — screened, NOT included (not human in-vivo) |
+| https://pubmed.ncbi.nlm.nih.gov/41126935/ | pubmed | 2026-12-09 | — | Callahan2025 age-stratified cognition in ADHD — screened, NOT included (no midlife/hormonal strata) |
+| https://pubmed.ncbi.nlm.nih.gov/41753164/ | pubmed | 2026-12-09 | — | POTS × menopause × HRT clinical review (J Clin Med 2026) — NOT included; content already carried by `Blitshteyn2026POTSmenopause` |
+
+### Europe PMC (open-access availability check)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38364624&resultType=core&format=json | europe-pmc | 2026-12-09 | 2026-12-09 | Ali2024OophorectomyPD OA status: `isOpenAccess=N`, `pmcid=null`, `inEPMC=N`, `inPMC=N`, only `availability=Subscription required` → **PDF unavailable, abstract-only** (final confirmation after publisher + PMC + browser routes failed) |
+
+### Full-text retrieval (PMC via BrowserOS neo; bot-challenge pages only)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12538516/ | pmc-html | 2026-12-09 | 2026-12-09 | JakobsdottirSmari2025 full text → `Literature/endocrine/JakobsdottirSmari2025PerimenopADHD/` (28 p) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12569137/ | pmc-html | 2026-12-09 | 2026-12-09 | Chapman2025 full text (39 p) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12145478/ | pmc-html | 2026-12-09 | 2026-12-09 | Osianlis2025 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC13149623/ | pmc-html | 2026-12-09 | 2026-12-09 | Wynchank2026 full text (32 p) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12658958/ | pmc-html | 2026-12-09 | 2026-12-09 | BofillRodriguez2025 Cochrane full text (7.2 MB) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC11702344/ | pmc-html | 2026-12-09 | 2026-12-09 | Metcalf2024 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC9685490/ | pmc-html | 2026-12-09 | 2026-12-09 | Zhang2022ADHDMedCV full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC11114433/ | pmc-html | 2026-12-09 | 2026-12-09 | Itagaki2024 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12757760/ | pmc-html | 2026-12-09 | 2026-12-09 | Oya2026 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12860854/ | pmc-html | 2026-12-09 | 2026-12-09 | Noppari2026 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC9128193/ | pmc-html | 2026-12-09 | 2026-12-09 | Sasaki2022 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC9598022/ | pmc-html | 2026-12-09 | 2026-12-09 | Polli2022 full text |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC10804786/ | pmc-html | 2026-12-09 | 2026-12-09 | Gu2024MHTCV full text |
+| https://journals.sagepub.com/doi/epdf/10.1177/10870547251355006 | sage | 2026-12-09 | 2026-12-09 | Chapman2025 (Sage epdf route; PMC copy used as the filed PDF) |
+| https://onlinelibrary.wiley.com/doi/10.1111/eci.14318 | wiley | 2026-12-09 | 2026-12-09 | Hendrix2025 accepted-manuscript PDF → `Literature/biomarkers/Hendrix2025AdrenergicMECFS/` |
+| https://doi.org/10.1371/journal.pmed.1004435 | plos | 2026-12-09 | 2026-12-09 | Gleason2024 full text (open access, direct fetch) |
+| https://doi.org/10.3389/fendo.2024.1350318 | frontiers | 2026-12-09 | 2026-12-09 | Andy2024 full text (open access, direct fetch) |
+| https://doi.org/10.1371/journal.pone.0185926 | plos | 2026-12-09 | 2026-12-09 | Mosconi2017 full text (open access, direct fetch) |
+
+### Publisher pages — paywall / bot challenge (recorded as failures)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://link.springer.com/article/10.1007/s00737-021-01181-w | springer | 2026-12-09 | 2026-12-09 | Camara2022 — landing page only (title + metadata, no full text). **PDF unavailable — Springer paywall**; abstract-level entry |
+| https://www.tandfonline.com/doi/10.1080/08039488.2026.2700405 | tandfonline | 2026-12-09 | 2026-12-09 | Haavisto2026 — landing page only. **PDF unavailable — Taylor & Francis paywall**; abstract-level entry |
+| https://doi.org/10.1016/j.parkreldis.2024.106025 | sciencedirect | 2026-12-09 | 2026-12-09 | Ali2024 — Cloudflare challenge ("Heath Advance") page returned, no article. **PDF unavailable — Elsevier bot challenge** |
+| https://www.sciencedirect.com/science/article/abs/pii/S1353802024000889 | sciencedirect | 2026-12-09 | — | **Wrong-paper hit** (a progressive-supranuclear-palsy neuropathology paper). Recorded so this PII is not mistaken for Ali2024 |
+| https://link.springer.com/content/pdf/10.1186/s12888-022-03978-0.pdf | springer | 2026-12-09 | 2026-12-09 | Sasaki2022 Springer PDF route (PMC copy used as the filed PDF) |
+| https://www.cambridge.org/core/journals/european-psychiatry/article/perimenopausal-symptoms-in-women-with-and-without-adhd-a-populationbased-cohort-study/10.1192/j.eurpsy.2025.10101 | cambridge | 2026-12-09 | 2026-12-09 | JakobsdottirSmari2025 publisher page (PMC copy used) |
+
+### Grey literature — conference notes (not primary evidence)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://unige.ch/asso-etud/adepsy/evenements/8e-colloque-international-en-langue-francaise-sur-le-tdah | unige (conference) | 2026-12-09 | 2026-12-09 | 8e Colloque International en Langue Française sur le TDAH, Geneva 26–27 Sep 2024 — programme; confirms Wynchank as speaker on female-specific ADHD |
+| https://climbtothestars.org/archives/2024-09-26/colloque-francophone-tdah-2024-geneve/ | climbtothestars (Booth) | 2026-12-09 | 2026-12-09 | Colloquium index page, incl. session title "TDAH au féminin: troubles liés aux périodes prémenstruelles et périménopausales (Dora Wynchank)" |
+| https://climbtothestars.org/archives/2024-09-27/tdah-au-feminin-troubles-lies-aux-periodes-premenstruelles-et-perimenopausales-dora-wynchank | climbtothestars (Booth) | 2026-12-09 | 2026-12-09 | **Main notes page** — oestrogen→dopamine in diagnosis and treatment; oestradiol as most potent oestrogen; three critical oestrogen-decline windows (premenstrual, post-partum, perimenopausal); ~3× anxiety/depression/vasomotor/sexual dysfunction; symptoms from mid-40s; post-partum depression 57% vs 13–19%; diagnosis peak at perimenopause; luteal-phase SSRI; raise stimulant dose in the symptomatic phase; HRT as replacement; PCOS/endometriosis elevated; Mirena worsens depressive ADHD symptoms; no breastfeeding/ADHD studies |
+| https://climbtothestars.org/archives/2024-09-26/tdah-au-feminin-dora-wynchank | climbtothestars (Booth) | 2026-12-09 | 2026-12-09 | Short companion entry; states explicitly the notes are "lacunaires" (incomplete, possible errors) and records Wynchank's declared conflicts (DIVA Foundation) |
+| https://tdah2024.org | conference | 2026-12-09 | — | Symposium TDAH site named in the notes; not used as evidence |
+
+**Evidence label for all grey-literature rows:** conference notes, second-hand,
+self-declared incomplete. Used only for qualitative clinical framing. The
+quantitative items are **not independent** of `@JakobsdottirSmari2025PerimenopADHD`
+(same presenter). Appendix-h entry `Booth 2024` carries this label; no bib entry.

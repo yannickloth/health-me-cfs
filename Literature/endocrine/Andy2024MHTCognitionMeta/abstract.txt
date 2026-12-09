@@ -1,0 +1,69 @@
+Title: Systematic review and meta-analysis of the effects of menopause hormone therapy on cognition.
+Authors: Andy C; Nerattini M; Jett S; Carlton C; Zarate C; Boneu C; Fauci F; Ajila T; Battista M; Pahlajani S; Christos P; Fink ME; Williams S; Brinton RD; Mosconi L
+Journal: Front Endocrinol (Lausanne) 2024; 15():1350318
+DOI: 10.3389/fendo.2024.1350318
+PMID: 38501109
+PMCID: PMC10944893
+URL: https://pubmed.ncbi.nlm.nih.gov/38501109/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+7. Front Endocrinol (Lausanne). 2024 Mar 4;15:1350318. doi: 
+10.3389/fendo.2024.1350318. eCollection 2024.
+
+Systematic review and meta-analysis of the effects of menopause hormone therapy 
+on cognition.
+
+Andy C(1), Nerattini M(2), Jett S(2), Carlton C(2), Zarate C(2), Boneu C(2), 
+Fauci F(2), Ajila T(2), Battista M(2), Pahlajani S(2)(3), Christos P(1), Fink 
+ME(2), Williams S(2), Brinton RD(4), Mosconi L(2)(3).
+
+Author information:
+(1)Department of Population Health Sciences, Weill Cornell Medicine, New York, 
+NY, United States.
+(2)Department of Neurology, Weill Cornell Medicine, New York, NY, United States.
+(3)Department of Radiology, Weill Cornell Medicine, New York, NY, United States.
+(4)Department of Neurology and Pharmacology, University of Arizona, Tucson, AZ, 
+United States.
+
+INTRODUCTION: Despite evidence from preclinical studies suggesting estrogen's 
+neuroprotective effects, the use of menopausal hormone therapy (MHT) to support 
+cognitive function remains controversial.
+METHODS: We used random-effect meta-analysis and multi-level meta-regression to 
+derive pooled standardized mean difference (SMD) and 95% confidence intervals 
+(C.I.) from 34 randomized controlled trials, including 14,914 treated and 12,679 
+placebo participants.
+RESULTS: Associations between MHT and cognitive function in some domains and 
+tests of interest varied by formulation and treatment timing. While MHT had no 
+overall effects on cognitive domain scores, treatment for surgical menopause, 
+mostly estrogen-only therapy, improved global cognition (SMD=1.575, 95% CI 
+0.228, 2.921; P=0.043) compared to placebo. When initiated specifically in 
+midlife or close to menopause onset, estrogen therapy was associated with 
+improved verbal memory (SMD=0.394, 95% CI 0.014, 0.774; P=0.046), while 
+late-life initiation had no effects. Overall, estrogen-progestogen therapy for 
+spontaneous menopause was associated with a decline in Mini Mental State Exam 
+(MMSE) scores as compared to placebo, with most studies administering treatment 
+in a late-life population (SMD=-1.853, 95% CI -2.974, -0.733; P = 0.030). In 
+analysis of timing of initiation, estrogen-progestogen therapy had no 
+significant effects in midlife but was associated with improved verbal memory in 
+late-life (P = 0.049). Duration of treatment >1 year was associated with 
+worsening in visual memory as compared to shorter duration. Analysis of 
+individual cognitive tests yielded more variable results of positive and 
+negative effects associated with MHT.
+DISCUSSION: These findings suggest time-dependent effects of MHT on certain 
+aspects of cognition, with variations based on formulation and timing of 
+initiation, underscoring the need for further research with larger samples and 
+more homogeneous study designs.
+
+Copyright © 2024 Andy, Nerattini, Jett, Carlton, Zarate, Boneu, Fauci, Ajila, 
+Battista, Pahlajani, Christos, Fink, Williams, Brinton and Mosconi.
+
+DOI: 10.3389/fendo.2024.1350318
+PMCID: PMC10944893
+PMID: 38501109 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare that the research was 
+conducted in the absence of any commercial or financial relationships that could 
+be construed as a potential conflict of interest.

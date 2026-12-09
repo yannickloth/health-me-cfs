@@ -1,0 +1,68 @@
+Title: Association of bilateral oophorectomy with incidence of Parkinson's disease: A systematic review and meta-analysis.
+Authors: Ali A; Tabassum SA; Rehman Z; Ramani M; Ali K; Siddiqui AM; Shahid U; Sakrani U; Samhan H; Sabahat S; Marsia S
+Journal: Parkinsonism Relat Disord 2024 Apr; 121():106025
+DOI: 10.1016/j.parkreldis.2024.106025
+PMID: 38364624
+PMCID: n/a
+URL: https://pubmed.ncbi.nlm.nih.gov/38364624/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+14. Parkinsonism Relat Disord. 2024 Apr;121:106025. doi: 
+10.1016/j.parkreldis.2024.106025. Epub 2024 Feb 9.
+
+Association of bilateral oophorectomy with incidence of Parkinson's disease: A 
+systematic review and meta-analysis.
+
+Ali A(1), Tabassum SA(2), Rehman Z(3), Ramani M(4), Ali K(5), Siddiqui AM(3), 
+Shahid U(5), Sakrani U(6), Samhan H(6), Sabahat S(6), Marsia S(7).
+
+Author information:
+(1)Department of Medicine, Dow University of Health Sciences, Karachi, Pakistan. 
+Electronic address: abraishali567@gmail.com.
+(2)Department of Medicine, Liaquat National Medical College, Karachi, Pakistan.
+(3)Department of Medicine, Jinnah Sindh Medical University, Karachi, Pakistan.
+(4)Department of Medicine, Karachi Medical and Dental College, Karachi, 
+Pakistan.
+(5)Department of Medicine, Ziauddin University, Karachi, Pakistan.
+(6)Department of Medicine, Dow University of Health Sciences, Karachi, Pakistan.
+(7)Department of Neurology, Spectrum Health/Michigan State University, Grand 
+Rapids, USA.
+
+INTRODUCTION: Current evidence in the literature is inconclusive due to 
+conflicting results with regards to an association between B/L (B/L) 
+oophorectomy and Parkinson's disease (PD). We included large, powered studies to 
+assess the association of PD in women who have undergone B/L oophorectomy.
+METHODS: We conducted a comprehensive search across three databases from 
+inception to October 2022 for observational studies including pre-menopausal or 
+post-menopausal women undergoing B/L oophorectomy. Primary outcome of interest 
+was incidence of PD or parkinsonism. The results for these associations were 
+presented as Risk Ratios (RR) with 95% confidence intervals (CI), which were 
+pooled using a generic invariance weighted random effects model using Review 
+Manager (RevMan).
+RESULTS: Data was included from a total of 4 studies. No significant association 
+was found between B/L oophorectomy and PD (RR: 1.38; 95% CI: 0.76 to 2.49; I2:89 
+%) in contrast significant association was found with parkinsonism (RR: 1.80; 
+95% CI: 1.29 to 2.52). Age at surgery didn't significantly affect Parkinsonism 
+incidence (RR: 0.88; 95% CI: 0.59 to 1.3). No significant association was found 
+between ovarian indication and Parkinsonism (RR: 1.08; 95% CI: 0.69 to 1.68). 
+B/L oophorectomy with hysterectomy was associated with higher Parkinson's risk 
+compared to without hysterectomy (RR: 1.4; 95% CI: 1.13 to 1.74). Lastly, there 
+was no significant association between Post Menopausal Hormonal (PMH) use and 
+Parkinson's disease (RR: 1.07; 95% CI: 0.92 to 1.26).
+CONCLUSION: Our findings suggest that B/L oophorectomy is significantly 
+associated with the incidence of Parkinsonism. Further research is needed to 
+understand the potential relationship between oophorectomy and Parkinson's 
+disease.
+
+Copyright © 2024 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.parkreldis.2024.106025
+PMID: 38364624 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest The authors 
+declare that they have no known competing financial interests or personal 
+relationships that could have appeared to influence the work reported in this 
+paper.

@@ -1,0 +1,55 @@
+Title: Examining the Link Between ADHD Symptoms and Menopausal Experiences.
+Authors: Chapman L; Gupta K; Hunter MS; Dommett EJ
+Journal: J Atten Disord 2025 Dec; 29(14):1263-1277
+DOI: 10.1177/10870547251355006
+PMID: 40738484
+PMCID: PMC12569137
+URL: https://pubmed.ncbi.nlm.nih.gov/40738484/
+Retrieved: 2026-12-09
+Research stream: adhd-menopause-dopamine-midlife
+
+--- ABSTRACT (PubMed E-utilities efetch, rettype=abstract) ---
+
+2. J Atten Disord. 2025 Dec;29(14):1263-1277. doi: 10.1177/10870547251355006.
+Epub  2025 Jul 30.
+
+Examining the Link Between ADHD Symptoms and Menopausal Experiences.
+
+Chapman L(1), Gupta K(1), Hunter MS(1), Dommett EJ(1).
+
+Author information:
+(1)King's College London, UK.
+
+OBJECTIVES: Interest in the role of female hormones in ADHD has grown in recent 
+years and, with an increasing number of women diagnosed with ADHD later in life, 
+it is important hormonal changes across the lifespan are considered. This 
+exploratory study examines the relationships between ADHD status (diagnosis and 
+medication use) and symptoms, and menopause stage (pre/peri/post) and symptoms.
+METHODS: Employing a cross-sectional approach, we recruited a sample of 656 
+women aged 45 to 60 years, of which 245 had an existing diagnosis of ADHD. Women 
+completed several questionnaires assessing their ADHD symptoms (Adult 
+Self-Report Scale, ASRS) and menopausal experiences (Women's Health 
+Questionnaire, WHQ; Menopause-Specific Quality of Life Questionnaire, MENQoL; 
+Hot Flush Rating Scale, HFRS; Hot Flush Related Daily Interference Scale, 
+HFDIS).
+RESULTS: ANCOVA revealed no significant effects of an ADHD diagnosis or 
+interaction effects between diagnosis and menopause stage after applying an FDR 
+correction. Similarly, when medication was considered (i.e., non-ADHD, ADHD with 
+medication, and ADHD without medication) there were no main effects of group or 
+interaction effects with menopause stage.
+CONCLUSIONS: These results indicate women with ADHD do not experience greater 
+menopausal complaints than women without at any menopausal stage. However, there 
+were significant correlations between ADHD symptoms and menopausal complaints 
+across all participants but at a group level, these were less prominent in those 
+with ADHD, which could indicate different attribution of symptoms in women with 
+ADHD. Future research should further explore menopause in women with ADHD 
+considering longitudinal designs and qualitative studies to examine potential 
+overlap of symptoms and symptom attribution.
+
+DOI: 10.1177/10870547251355006
+PMCID: PMC12569137
+PMID: 40738484 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of Conflicting InterestsThe 
+author(s) declared no potential conflicts of interest with respect to the 
+research, authorship, and/or publication of this article.
