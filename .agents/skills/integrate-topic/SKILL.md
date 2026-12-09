@@ -698,7 +698,7 @@ Read all Phase 1 outputs. Produce a synthesis assessment:
 
 Read Phase 2 synthesis. Use the evidence summary and contradiction framing to guide integration — do not impose a predetermined narrative; let the evidence structure determine emphasis. Before writing any content, verify each item on the Standing Epistemic Checklist (#1–#7) against the available evidence. Per finding, determine integration target:
 
-**Fragment rule (feeds Phase 5a Stage 2):** While writing, every QUANTITATIVE claim (number, percentage, dose, N, effect size, p-value) taken from a cited source must have its supporting fragment stored the same session: append to `ops/research/fragments-<topic-slug>-<date>.md` one line per claim — `@CiteKey | figure(s) | "literal quoted fragment ≥15 chars" | page/section`. Translations and summaries are copies, never truth — quote from the original text. Phase 5a greps these fragments against the source and refutes mismatched claims; a figure without a fragment is an unverified figure (blocking for new content this cycle).
+**Fragment rule (feeds Phase 5a Stage 2):** While writing (Phase 3) **and while adapting (Phases 6–7 — an adaptation that introduces or alters a quantitative claim stores its fragment the same session, or the adaptation is not done)**, every QUANTITATIVE claim (number, percentage, dose, N, effect size, p-value) taken from a cited source must have its supporting fragment stored the same session: append to `ops/research/fragments-<topic-slug>-<date>.md` one line per claim — `@CiteKey | figure(s) | "literal quoted fragment ≥15 chars" | page/section`. Translations and summaries are copies, never truth — quote from the original text. Phase 5a greps these fragments against the source and refutes mismatched claims; a figure without a fragment is an unverified figure (blocking for new content this cycle). **Phase 9 re-runs the drift check on the full ledger** — adaptations wrote fragments after 5a ran, so 5a's verification does not cover them; the Phase 9 re-run closes that gap (see the metrics section).
 
 **Chapter mapping:**
 - Pathophysiology mechanisms → Part 2 (ch06–ch16) | ch30 cascade sections (hypothesis tracing — see ch30 category router below)
@@ -1829,6 +1829,8 @@ nix build > tmp/build-8.log 2>&1 || grep -E "error" tmp/build-8.log | head -40
 ### Metrics to Compute
 
 **Deterministic honesty lint (run first):** `java ops/scripts/honesty_lint.java <changed .typ files>` (warn mode). Adjudicate every finding inline: fix the claim, add a citation or hedge, or justify it (methodological statement, not an evidential one). Record counts in the report.
+
+**Deterministic fragment drift re-run (immediately after):** `java ops/scripts/fragment_drift.java ops/research/fragments-<topic-slug>-<date>.md --strict` — Phase 6/7 adaptations stored fragments *after* Phase 5a's verification ran, so this re-run is the only mechanical check covering late-introduced numbers. STRICT mode: any drift blocks Phase 9 completion — fix the claim or the fragment first. Record counts in the report.
 
 | Metric | Source | Signal |
 |--------|--------|--------|
