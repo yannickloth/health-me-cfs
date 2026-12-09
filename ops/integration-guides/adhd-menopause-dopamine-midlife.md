@@ -20,7 +20,7 @@ Oya2026MethylphenidateDATNET           Noppari2026D2AutismPET
 Ali2024OophorectomyPD                  Wynchank2026ADHDPerimenopauseMx
 BofillRodriguez2025CochraneHT          Metcalf2024LisdexamfetamineRSO
 Zhang2022ADHDMedCV                     Gu2024MHTCV
-Hendrix2025AdrenergicMECFS             Polli2022COMTCFSFM
+Hendrix2025AdrenergicDysfunction             Polli2022COMTCFSFM
 ```
 
 Routing: `endocrine-reproductive.bib` 7 · `neurology-comorbidities.bib` 5 ·
@@ -54,22 +54,28 @@ and belongs in differential diagnosis, not in that section.
 | `@Metcalf2024LisdexamfetamineRSO` + `@Zhang2022ADHDMedCV` + `@Wynchank2026ADHDPerimenopauseMx` | Positive stimulant RCT (n=69, no ADHD requirement) + null/uninformative CV safety + "no RCTs exist" consensus, with the authors' commercial COI |
 | `@Gleason2024KEEPSContinuation` + `@Andy2024MHTCognitionMeta` + `@BofillRodriguez2025CochraneHT` | Cognitive null + timing-dependent effects incl. an MMSE decline signal + guideline-tier stroke/VTE/breast-cancer risk. No hormone recommendation may be written without all three |
 | `@Itagaki2024DATDrugNaiveADHD` + `@Noppari2026D2AutismPET` + `@Aregawi2026Noradrenergic` | Two positive dopaminergic imaging findings (n=20, n=16 males) balanced by the direct ME/CFS CSF null on the dopaminergic pathway |
-| `@Hendrix2025AdrenergicMECFS` + `@Polli2022COMTCFSFM` | Chain closure, with the shared-authorship/VUB-sample non-independence stated |
+| `@Hendrix2025AdrenergicDysfunction` + `@Polli2022COMTCFSFM` | **Candidate bridge, not chain closure** (G0 2026-12-09: "chain closure" withdrawn — the Active Caps ban "chain closed"): the ME/CFS end is documented, the estradiol → COMT end has **0 included papers** (QA5 58/30/0, QL8 67/20/0) and **no stated sign**; COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the arms. Shared-authorship/VUB-sample non-independence stated: one body, not two replications |
 
 ## Placement 1 — ch21 female reproductive axis (primary home)
 
 **File:** `src/main/typst/mecfs/part2-pathophysiology/ch21-female-reproductive-axis/sec-03-perimenopause-and-menopause/`
 new `subsec-03-perimenopausal-dopaminergic-exacerbation/` + `#include` in the
 section aggregator (per the plan's Phase 3 target map).
-**Environment types:** `hypothesis` (F1, capped), `limitation` (F3 nulls),
-`speculation` (F4 energetic bridge), `prediction`.
+**Environment types (G0 2026-12-09 — `## Active Caps` in the plan govern; the Phase-1 list below is superseded):**
+`speculation` / `open-question` (F1 mechanism, capped), `limitation` (F3 nulls, evidence boundaries),
+`speculation` (F4 between-stage observation), `warning-env` / `practical-warning` (MHT and stimulant
+harm magnitudes), `clinical-finding` (**measured sources ≥0.60 only**; `Hendrix2025AdrenergicDysfunction`
+at its corpus value 0.65, labelled a rival positive finding; the checklist-#6 clinical-consensus route is the
+one floor exemption and must state its evidence type in the container).
+**`#hypothesis`, `#fhypothesis`, `#achievement` and `#prediction` are FORBIDDEN for the contested mechanism** —
+so the sample blocks below, written before G0, are shown in their permitted form.
 **Rationale:** the plan names this the primary home, beside
 `@hyp:fra-estrogen-mastcell-axis`, and the three standing limitations
 `@lim:fra-reverse-causation` (0.50), `@lim:fra-null-incidental` (0.45),
 `@lim:fra-model-overreach` must not be outrun.
 
 ```typst
-#hypothesis(title: [Perimenopausal estradiol withdrawal unmasks an attention/energy phenotype in midlife women])
+#speculation(title: [Perimenopausal estradiol withdrawal unmasks an attention/energy phenotype in midlife women])
 [
 Estradiol modulates dopaminergic signalling (tyrosine hydroxylase, D2 receptor
 density, MAO, COMT) and mitochondrial bioenergetics. Population evidence: women
@@ -93,7 +99,8 @@ lower platelet cytochrome-oxidase activity than premenopausal patients.
 *Consequence:* if the window is real, midlife-onset ME/CFS in women has a named
 endocrine transition to measure — not an incidental life-stage coincidence.
 (Certainty: 0.45 — capped by the null above; do not exceed 0.50 while
-`@lim:fra-null-incidental` stands.)
+`@lim:fra-null-incidental` stands. Container is `#speculation`, not `#hypothesis`: the cycle's
+Active Caps forbid the hypothesis class for this mechanism, and the row must name its falsifier.)
 ]
 ```
 
@@ -110,7 +117,9 @@ This is the same peripheral mitochondrial readout this book uses in ME/CFS.
 *Consequence:* the midlife cognitive-energy drop in women has a measurable
 bioenergetic signature that does not require a dopaminergic hypothesis — which is
 why the axis can be stated for ME/CFS without settling the ADHD debate.
-(Certainty: 0.53; single study, n=43, cross-sectional between stages.)
+(Certainty: **0.42** — raw 0.70 × population weight 0.60, the narrow single-site small-n imaging band,
+corrected at G0 2026-12-09 from 0.53; single study, n=43, cross-sectional **between stages**, no estradiol
+dose–response measured, no replication of the stage gradient in this cycle's search base.)
 ]
 ```
 
@@ -126,7 +135,7 @@ driver, with the **adrenergic-dominance constraint**:
 // append into the existing node list, matching its table/probe format
 Contributing driver — estradiol withdrawal (midlife women):
   upstream: menopause-stage estradiol decline → COMT and catecholamine clearance
-  evidence: @Hendrix2025AdrenergicMECFS (ME/CFS at rest: adrenaline SMD 0.49
+  evidence: @Hendrix2025AdrenergicDysfunction (ME/CFS at rest: adrenaline SMD 0.49
     [0.31–0.67], β1-AR SMD 0.79 [0.06–1.52]; exercise-induced COMT SMD 0.42
     [0.03–0.81]); @Polli2022COMTCFSFM (COMT methylation/expression in CFS and FM)
   constraint: the ME/CFS catecholamine profile is ADRENERGIC, not dopaminergic,
@@ -174,7 +183,7 @@ indirect-link chain, with the **documented gaps stated**:
 
 - estradiol → tyrosine hydroxylase/dopamine synthesis: 182 PubMed records on the
   mechanism side; `tyrosine hydroxylase AND (ME/CFS OR CFS)` → **5**, none adequate
-- estradiol → COMT: 67 records; ME/CFS side closed by `@Hendrix2025AdrenergicMECFS`
+- estradiol → COMT: 67 records; ME/CFS side closed by `@Hendrix2025AdrenergicDysfunction`
   + `@Polli2022COMTCFSFM` (18 records)
 - estradiol → brain glucose / mitochondrial complex I: 401 and 49 records,
   containing `@Mosconi2017PerimenopauseBioenergetic`;

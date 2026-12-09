@@ -1763,8 +1763,8 @@ records). Nothing in this cycle duplicated an already-integrated URL.
 | https://pubmed.ncbi.nlm.nih.gov/38868484/ | pubmed | 2026-12-09 | 2026-12-09 | Itagaki2024DATDrugNaiveADHD (COI: Janssen employee) |
 | https://pubmed.ncbi.nlm.nih.gov/41128391/ | pubmed | 2026-12-09 | 2026-12-09 | Oya2026MethylphenidateDATNET (medication confound) |
 | https://pubmed.ncbi.nlm.nih.gov/41108393/ | pubmed | 2026-12-09 | 2026-12-09 | Noppari2026D2AutismPET |
-| https://pubmed.ncbi.nlm.nih.gov/39319943/ | pubmed | 2026-12-09 | 2026-12-09 | Hendrix2025AdrenergicMECFS (weight 1.00) |
-| https://pubmed.ncbi.nlm.nih.gov/36284330/ | pubmed | 2026-12-09 | 2026-12-09 | Polli2022COMTCFSFM (link closure) |
+| https://pubmed.ncbi.nlm.nih.gov/39319943/ | pubmed | 2026-12-09 | 2026-12-09 | Hendrix2025AdrenergicDysfunction (population weight 1.00; **G0 2026-12-09: filed under a duplicate key `…AdrenergicMECFS`, merged into the pre-existing key — same DOI 10.1111/eci.14318, PMID 39319943**) |
+| https://pubmed.ncbi.nlm.nih.gov/36284330/ | pubmed | 2026-12-09 | 2026-12-09 | Polli2022COMTCFSFM (candidate bridge — one end; "link closure" withdrawn at G0 2026-12-09) |
 | https://pubmed.ncbi.nlm.nih.gov/41591817/ | pubmed | 2026-12-09 | — | Herborg2026 DAT-deficiency ADHD mouse model (JCI) — screened, NOT included (not human in-vivo) |
 | https://pubmed.ncbi.nlm.nih.gov/41126935/ | pubmed | 2026-12-09 | — | Callahan2025 age-stratified cognition in ADHD — screened, NOT included (no midlife/hormonal strata) |
 | https://pubmed.ncbi.nlm.nih.gov/41753164/ | pubmed | 2026-12-09 | — | POTS × menopause × HRT clinical review (J Clin Med 2026) — NOT included; content already carried by `Blitshteyn2026POTSmenopause` |
@@ -1793,7 +1793,7 @@ records). Nothing in this cycle duplicated an already-integrated URL.
 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9598022/ | pmc-html | 2026-12-09 | 2026-12-09 | Polli2022 full text |
 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10804786/ | pmc-html | 2026-12-09 | 2026-12-09 | Gu2024MHTCV full text |
 | https://journals.sagepub.com/doi/epdf/10.1177/10870547251355006 | sage | 2026-12-09 | 2026-12-09 | Chapman2025 (Sage epdf route; PMC copy used as the filed PDF) |
-| https://onlinelibrary.wiley.com/doi/10.1111/eci.14318 | wiley | 2026-12-09 | 2026-12-09 | Hendrix2025 accepted-manuscript PDF → `Literature/biomarkers/Hendrix2025AdrenergicMECFS/` |
+| https://onlinelibrary.wiley.com/doi/10.1111/eci.14318 | wiley | 2026-12-09 | 2026-12-09 | Hendrix2025 accepted-manuscript PDF → `Literature/autonomic/Hendrix2025AdrenergicDysfunction/` (**G0 2026-12-09: path moved from `Literature/biomarkers/Hendrix2025AdrenergicMECFS/`, which no longer exists — duplicate-key merge**) |
 | https://doi.org/10.1371/journal.pmed.1004435 | plos | 2026-12-09 | 2026-12-09 | Gleason2024 full text (open access, direct fetch) |
 | https://doi.org/10.3389/fendo.2024.1350318 | frontiers | 2026-12-09 | 2026-12-09 | Andy2024 full text (open access, direct fetch) |
 | https://doi.org/10.1371/journal.pone.0185926 | plos | 2026-12-09 | 2026-12-09 | Mosconi2017 full text (open access, direct fetch) |

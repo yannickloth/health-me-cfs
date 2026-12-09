@@ -72,7 +72,7 @@ supported. Each query below is tagged to the framing(s) it serves.
 | **F1** hormonal unmasking | `JakobsdottirSmari2025PerimenopADHD`, `Wynchank2026ADHDPerimenopauseMx`, `Osianlis2025ADHDSexHormones` (menstrual cycle/puberty only), `Metcalf2024LisdexamfetamineRSO`, `Mosconi2017PerimenopauseBioenergetic` (adjacent) | `Chapman2025ADHDMenopauseNull`, `Camara2022SexHormonesADHD`, `Ali2024OophorectomyPD`, `Gleason2024KEEPSContinuation` | **Balanced, leaning weak.** 5 support / 4 direct refutation. No RCT of the hormonal ADHD claim. |
 | **F2** mimicry / ascertainment | `Sasaki2022LateManifestationADHD`, `Haavisto2026LateDiagnosedADHD` | none in this set | **2 supporting, 0 refuting.** Small n (7 and 55 cases). |
 | **F3** null / contradicting | `Chapman2025ADHDMenopauseNull`, `Camara2022SexHormonesADHD`, `Gleason2024KEEPSContinuation`, `Ali2024OophorectomyPD`, `Andy2024MHTCognitionMeta` (null overall), `Zhang2022ADHDMedCV` (null overall), `Osianlis2025ADHDSexHormones` (explicit gap) | `JakobsdottirSmari2025PerimenopADHD` | **Strongest framing: 7 of 20 papers.** |
-| **F4** energetic | `Mosconi2017PerimenopauseBioenergetic`, `Hendrix2025AdrenergicMECFS` (adrenergic not dopaminergic), `Polli2022COMTCFSFM` | `Itagaki2024DATDrugNaiveADHD`, `Oya2026MethylphenidateDATNET`, `Noppari2026D2AutismPET` (dopaminergic specificity) | **2 energetic / 3 dopaminergic.** The dopamine arm is direct but small-n; the energetic arm is single-study. |
+| **F4** energetic | `Mosconi2017PerimenopauseBioenergetic`, `Hendrix2025AdrenergicDysfunction` (adrenergic not dopaminergic), `Polli2022COMTCFSFM` | `Itagaki2024DATDrugNaiveADHD`, `Oya2026MethylphenidateDATNET`, `Noppari2026D2AutismPET` (dopaminergic specificity) | **2 energetic / 3 dopaminergic.** The dopamine arm is direct but small-n; the energetic arm is single-study. |
 
 **F1 null test (must be reported with equal visibility):**
 `Aregawi2026Noradrenergic` (PMID 42205163, already in bib) is a direct null test
@@ -175,9 +175,11 @@ ME/CFS side. Hit counts are PubMed results.
    → **50**, mixed direction, no synthesis paper included.
 4. **Estradiol → COMT / catecholamine clearance.** `estradiol AND COMT` →
    **67**. ME/CFS side: `COMT AND CFS` → **18**, of which
-   `@Hendrix2025AdrenergicMECFS` (exercise-induced COMT SMD 0.42, 95% CI
+   `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42, 95% CI
    0.03–0.81) and `@Polli2022COMTCFSFM` (COMT methylation/expression in CFS and
    FM) complete the chain. ⇒ **Chain closed with included papers.**
+
+> **G0 correction (2026-12-09, decision gate): this line, as written, overstates the record and must not reach document text.** The estradiol → COMT end has **zero included papers** in this cycle (QA5 58/30/0, QL8 67/20/0), links COMT → catecholamine availability and availability → adrenergic phenotype are **unmeasured**, and **no retrieved source states the sign** of any link. The chain is a candidate bridge with named gaps. Recorded at G0 because the Phase 1 record is what later cycles and the Phase 6 sweep read. Also corrected here: the framing table's F1 "5 support" count is a **query-count** observation, not a corpus-level claim, and the F1-supporting set collapses to one body under the cycle's non-independence rule (shared authors/sample: Wynchank, Kooij, Larsson).
 5. **Estradiol → brain glucose metabolism / mitochondrial oxidative
    phosphorylation.** `estradiol AND brain glucose` → **401**; `estrogen AND
    mitochondrial complex I / cytochrome c oxidase AND (brain OR platelet)` →
@@ -244,7 +246,7 @@ ME/CFS side. Hit counts are PubMed results.
   `Andy2024MHTCognitionMeta`, so the Andy meta-analysis and Mosconi 2017 are
   **author-overlapping** and must not be counted as two independent
   replications.
-- `Hendrix2025AdrenergicMECFS` and `Polli2022COMTCFSFM` share authorship
+- `Hendrix2025AdrenergicDysfunction` and `Polli2022COMTCFSFM` share authorship
   (Polli, Hendrix, Ickmans, Nijs, Godderis) and VUB cohort samples:
   **non-independent**, count as one body of work.
 - All of Us is not used by any included paper; no All-of-Us overlap applies.
@@ -335,7 +337,7 @@ link chain, Metcalf serves both F1 and the harm class).
 | Metcalf2024LisdexamfetamineRSO | yes | pass | PMC11702344 via BrowserOS neo |
 | Zhang2022ADHDMedCV | yes | pass | PMC9685490 via BrowserOS neo |
 | Gu2024MHTCV | yes | pass | PMC10804786 via BrowserOS neo |
-| Hendrix2025AdrenergicMECFS | yes | pass | Wiley accepted-manuscript PDF via BrowserOS neo |
+| Hendrix2025AdrenergicDysfunction | yes | pass | Wiley accepted-manuscript PDF via BrowserOS neo |
 | Polli2022COMTCFSFM | yes | pass | PMC9598022 via BrowserOS neo |
 
 Title check method: `pdftotext <file> - | tr '\n' ' ' | tr -s ' ' | grep -ic

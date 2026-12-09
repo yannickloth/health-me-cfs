@@ -26,8 +26,8 @@ Tier certainty cap = the maximum raw certainty the design can support.
 | Osianlis2025ADHDSexHormones | A | F1 map / F3 gap | systematic review (11 studies) | 11 studies | systematic-review | 0.70 | 0.65 | 0.75 | **0.49** |
 | Camara2022SexHormonesADHD | A | F3 contradicting | systematic review (4 studies) | 4 studies | systematic-review | 0.70 | 0.55 | 0.75 | **0.41** |
 | Gleason2024KEEPSContinuation | C | F3 null | RCT + observational continuation | 275 | randomized-controlled-trial | 0.85 | 0.80 | 0.75 | **0.60** |
-| Andy2024MHTCognitionMeta | C | F3 null overall | meta-analysis of 34 RCTs | 27,593 | meta-analysis | 0.85 | 0.80 | 0.75 | **0.60** |
-| Mosconi2017PerimenopauseBioenergetic | C | F4 | prospective imaging cohort | 43 | prospective-imaging-cohort | 0.75 | 0.70 | 0.75 | **0.53** |
+| Andy2024MHTCognitionMeta | C | F3 null overall | meta-analysis of 34 RCTs | 14,914 treated + 12,679 placebo | meta-analysis | 0.85 | 0.80 | 0.75 | **0.60** |
+| Mosconi2017PerimenopauseBioenergetic | C | F4 | prospective imaging cohort | 43 | prospective-imaging-cohort | 0.75 | 0.70 | **0.60** | **0.42** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
 | Metcalf2024LisdexamfetamineRSO | A/treatment | F1 support + harm | randomized crossover RCT | 69 | randomized-controlled-trial | 0.85 | 0.70 | 0.75 | **0.53** |
 | Wynchank2026ADHDPerimenopauseMx | A/treatment | F1 clinical | narrative review | n/a | narrative-review | 0.60 | 0.50 | 0.75 | **0.38** |
 | BofillRodriguez2025CochraneHT | treatment/harm | F3 constraint | Cochrane review of 24 RCTs | 45,660 | guideline-cochrane-review | 0.90 | 0.85 | 0.75 | **0.64** |
@@ -36,13 +36,13 @@ Tier certainty cap = the maximum raw certainty the design can support.
 | Sasaki2022LateManifestationADHD | B | F2 | observational clinic series | 446 (7 ADHD) | observational-clinic-series | 0.55 | 0.50 | 0.75 | **0.38** |
 | Haavisto2026LateDiagnosedADHD | B | F2 | register retrospective cohort | 508 | retrospective-cohort | 0.70 | 0.60 | 0.75 | **0.45** |
 | Ali2024OophorectomyPD | C | F3 ceiling on F1 | meta-analysis of 4 studies | 4 studies | meta-analysis | 0.85 | 0.60 | 0.75 | **0.45** |
-| Itagaki2024DATDrugNaiveADHD | D | dopaminergic support | controlled imaging (SPECT) | 20 vs 20 | non-randomized-controlled-imaging | 0.60 | 0.45 | 0.75 | **0.34** |
-| Oya2026MethylphenidateDATNET | D | confound control | longitudinal dual-tracer PET | 21 (12 repeat) | prospective-imaging-cohort | 0.75 | 0.55 | 0.75 | **0.41** |
-| Noppari2026D2AutismPET | D | dopaminergic support (autism) | controlled imaging (PET) | 16 vs 24 | non-randomized-controlled-imaging | 0.60 | 0.45 | 0.75 | **0.34** |
-| Hendrix2025AdrenergicMECFS | D | F4 / adrenergic | meta-analysis of 37 studies | 543 ME/CFS + 651 FM | meta-analysis | 0.85 | 0.75 | 1.00 | **0.75** |
-| Polli2022COMTCFSFM | D link | F4 chain closure | non-randomized molecular | CFS+FM samples | non-randomized | 0.65 | 0.55 | 0.85 | **0.47** |
+| Itagaki2024DATDrugNaiveADHD | D | dopaminergic support | controlled imaging (SPECT) | 20 vs 20 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
+| Oya2026MethylphenidateDATNET | D | confound control | longitudinal dual-tracer PET | 21 (12 repeat) | prospective-imaging-cohort | 0.75 | 0.55 | **0.60** | **0.33** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
+| Noppari2026D2AutismPET | D | dopaminergic support (autism) | controlled imaging (PET) | 16 vs 24 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
+| Hendrix2025AdrenergicDysfunction | D | F4 / adrenergic (rival positive finding) | meta-analysis of 37 studies | 543 ME/CFS + 651 FM | meta-analysis | 0.85 | 0.75 | 1.00 | **0.65** | **[G0 2026-12-09: corpus annotation 0.65 governs — the cycle's 0.75 was a +0.10 bump request that fails the n≥50 pre-registered-replication test; the paper was also filed under a duplicate key and merged]**
+| Polli2022COMTCFSFM | D link | F4 candidate bridge (one end documented; G0 withdrew "chain closure") | non-randomized molecular | CFS+FM samples | non-randomized | 0.65 | 0.55 | 0.85 | **0.47** |
 
-Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
+Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.65, corpus value governs** — G0 2026-12-09, see the table row),
 `BofillRodriguez2025CochraneHT` (0.64), `Gleason2024KEEPSContinuation` /
 `Andy2024MHTCognitionMeta` / `Zhang2022ADHDMedCV` (0.60).
 
@@ -221,7 +221,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
   perimenopausal n=14, postmenopausal n=14), FDG-PET CMRglc + platelet
   mitochondrial cytochrome-oxidase (COX); *PLoS One* 2017;12(10):e0185926
 - **Tier + cap:** prospective-imaging-cohort, cap 0.75 · **Raw 0.70** ·
-  **Weight 0.75** · **Discounted 0.53**
+  **Weight 0.60** · **Discounted 0.42** [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
 - **Key findings:**
   1. **Both perimenopausal and postmenopausal** women showed **reduced cerebral
      glucose metabolism (CMRglc) in AD-vulnerable regions**, versus
@@ -234,7 +234,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
   4. Biomarkers correlated with **immediate and delayed memory
      (0.26 ≤ r ≤ 0.32, p ≤ 0.05)**.
   5. Reading for this cycle: the perimenopause is a **human neuroenergetic
-     transition state** — brain glucose hypometabolism plus peripheral
+     between-stage gradient** — brain glucose hypometabolism plus peripheral
      mitochondrial enzyme decline. This is the bridge to the book's
      energy-deficit framing, and it is **not** a dopaminergic finding.
 - **Limitations:** n=43; platelet COX is a peripheral proxy for brain
@@ -505,7 +505,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
   drug-naive adults with ADHD** (mean 25.0 ± 3.4 y) vs **20 age/sex-matched
   controls**; *Psychiatry Clin Neurosci Rep* 2024;3(1):e177
 - **Tier + cap:** non-randomized-controlled-imaging, cap 0.60 · **Raw 0.45** ·
-  **Weight 0.75** · **Discounted 0.34**
+  **Weight 0.60** · **Discounted 0.27** [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
 - **Key findings:**
   1. **Significantly reduced dopamine transporter (DAT) availability in the
      bilateral nucleus accumbens** in drug-naive adult ADHD.
@@ -532,7 +532,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
   **12 restudied** after treatment stabilization; *Psychiatry Clin Neurosci*
   2026;80(1):48–54
 - **Tier + cap:** prospective-imaging-cohort, cap 0.75 · **Raw 0.55** ·
-  **Weight 0.75** · **Discounted 0.41**
+  **Weight 0.60** · **Discounted 0.33** [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
 - **Key findings:**
   1. Methylphenidate **significantly decreased DAT binding in caudate and
      putamen** and **decreased NET binding in thalamus and pons**, while attention
@@ -567,7 +567,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
   males with ASD** vs **24 matched controls**; *Eur J Nucl Med Mol Imaging*
   2026;53(3):2069–2082
 - **Tier + cap:** non-randomized-controlled-imaging, cap 0.60 · **Raw 0.45** ·
-  **Weight 0.75** · **Discounted 0.34**
+  **Weight 0.60** · **Discounted 0.27** [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's "narrow single-site small-n imaging" band (population relevance, not the tier cap)]
 - **Key findings:**
   1. Whole-brain voxelwise D2R: **no group difference**.
   2. ROI analysis: **lower mean striatal D2R availability**, driven by **reduced
@@ -591,7 +591,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
   consistent with the reward-circuit model the book already carries.
 - **PDF:** full text filed (PMC12860854), title check pass.
 
-### 19. Hendrix2025AdrenergicMECFS
+### 19. Hendrix2025AdrenergicDysfunction
 
 - **Sub-topic:** D (ME/CFS side) · **Framing:** F4 / adrenergic-dominant reading
 - **Design + n + journal:** systematic review + meta-analysis of **37 studies** —
@@ -643,15 +643,16 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
      catecholamine availability** in the direction of hormone-driven
      catecholamine change. This paper supplies the **ME/CFS-side half** of the
      same chain, in the opposite direction of inference: catecholamine handling is
-     altered in ME/CFS/FM, and it is the same enzyme estradiol modulates.
-  4. With `@Hendrix2025AdrenergicMECFS` (exercise-induced COMT SMD 0.42) the
+     altered in ME/CFS/FM, and it is named as the enzyme estradiol is said to modulate in the general endocrine literature — **a link with no included paper in this cycle** (QA5 58/30/0, QL8 67/20/0) and no stated sign `[S-R3-15]`.
+  4. With `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42) the
      chain **estradiol decline → COMT change → catecholamine availability →
-     adrenergic dysregulation** is documented at both ends and unmeasured only in
-     its middle.
+     adrenergic dysregulation** has its **ME/CFS end documented** and its **estradiol end unmeasured** —
+     "documented at both ends" is withdrawn (G0 2026-12-09): the estradiol end has **0 included papers**
+     (QA5 58/30/0, QL8 67/20/0) and **no stated sign** `[S-R3-15]`.
 - **Limitations:** sample size limited; methylation measured in peripheral
   blood, not brain; direction of causation between inflammation and COMT
   methylation not established; **shares authorship and cohort with
-  `@Hendrix2025AdrenergicMECFS`** (Polli, Hendrix, Ickmans, Nijs, Godderis) —
+  `@Hendrix2025AdrenergicDysfunction`** (Polli, Hendrix, Ickmans, Nijs, Godderis) —
   count as one body of work, not two replications.
 - **Replication:** not independently replicated.
 - **PDF:** full text filed (PMC9598022), title check pass.
@@ -691,10 +692,12 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicMECFS` (0.75),
 Ranked by discounted certainty, with the environment type the main session should
 use. This agent does **not** edit chapter files.
 
-1. **`@Hendrix2025AdrenergicMECFS` (0.75)** → *achievement* in the
-   adrenergic/autonomic chapter and the ME/CFS-vs-FM comparison: the dominant
-   midlife-relevant catecholamine signal in ME/CFS is **adrenergic**, with COMT as
-   the estradiol-modulated hinge. Include the **SMD 0.42 (0.03–0.81) exercise-induced
+1. **`@Hendrix2025AdrenergicDysfunction` (0.65 — corpus value governs, G0-corrected)** → ***clinical-finding***
+   (the `achievement` class is FORBIDDEN by the cycle's Active Caps) in the
+   adrenergic/autonomic chapter and the ME/CFS-vs-FM comparison, labelled a **rival positive finding, not a
+   constraint** on the cycle's mechanism: in this cycle's search base the arm with a substantial measured
+   literature is **adrenergic at the periphery**, with COMT as a **candidate** hinge whose estradiol end has
+   0 included papers and no stated sign. Include the **SMD 0.42 (0.03–0.81) exercise-induced
    COMT** figure and the **opposite** fibromyalgia adrenaline response.
 2. **`@BofillRodriguez2025CochraneHT` (0.64)** → *warning* environment wherever
    the cycle proposes estradiol/MHT as a cognitive strategy: **stroke RR 1.39
@@ -702,7 +705,7 @@ use. This agent does **not** edit chapter files.
    (1.03–1.56)**, with the "mean age >60, only ~30% aged 50–59" caveat. Check the
    2026 **pub7** update before final citation.
 3. **`@Gleason2024KEEPSContinuation` (0.60)** + **`@Andy2024MHTCognitionMeta`
-   (0.60)** → paired *achievement*/*limitation*: **no long-term cognitive benefit
+   (0.60)** → paired ***clinical-finding*** (measured, ≥0.60)/*limitation* (the `achievement` class is forbidden by the caps): **no long-term cognitive benefit
    or harm** from estradiol started in early menopause; timing- and
    formulation-dependent effects only, with **MMSE decline SMD −1.853
    (−2.974 to −0.733)** for estrogen–progestogen in spontaneous menopause. This is
@@ -711,8 +714,8 @@ use. This agent does **not** edit chapter files.
    treatment discussion: **no significant CV association overall**, female
    subgroup **1.88 (0.43–8.24)** **uninformative**, cardiac arrest/arrhythmia
    **1.60 (0.94–2.72)** not significant; the female-specific question is open.
-5. **`@Mosconi2017PerimenopauseBioenergetic` (0.53)** → *hypothesis* in the
-   midlife/energy chapters: perimenopause as a **neuroenergetic transition state**
+5. **`@Mosconi2017PerimenopauseBioenergetic` (0.42, G0-corrected)** → container set by the cycle cap: **`#speculation`**, not *hypothesis*, in the
+   midlife/energy chapters: perimenopause as a **between-stage gradient** (the transition itself inferred, not measured; no estradiol dose–response reported)
    (FDG-PET CMRglc reduction + platelet COX reduction, gradient
    post > peri > pre, p<0.001). This is the F4 bridge to the book's
    energy-deficit core. Give it the falsifiable prediction: **ME/CFS onset in
@@ -733,7 +736,7 @@ use. This agent does **not** edit chapter files.
    4 → 11 studies, "contradicting information", and **menopause explicitly not
    yet studied**. This is the honest ceiling on F1.
 9. **`@Polli2022COMTCFSFM` (0.47)** → chain-closure citation with
-   `@Hendrix2025AdrenergicMECFS`; state the **shared-authorship non-independence**.
+   `@Hendrix2025AdrenergicDysfunction`; state the **shared-authorship non-independence**.
 10. **`@Haavisto2026LateDiagnosedADHD` (0.45)** +
     **`@Sasaki2022LateManifestationADHD` (0.38)** → *warning* / *clinical-finding*
     in the differential-diagnosis content: late-diagnosed women had **fewer**
@@ -744,12 +747,12 @@ use. This agent does **not** edit chapter files.
     estrogen→neurodegeneration version of the claim: PD **RR 1.38 (0.76–2.49,
     I²=89%)** null, parkinsonism **RR 1.80 (1.29–2.52)**, HRT not protective
     **RR 1.07 (0.92–1.26)**.
-12. **`@Oya2026MethylphenidateDATNET` (0.41)** → methodological *limitation*
+12. **`@Oya2026MethylphenidateDATNET` (0.33, G0-corrected)** → methodological *limitation*
     wherever the book cites dopaminergic findings in medicated ADHD: stimulant
     treatment **lowers measured DAT and NET**, so medicated cohorts cannot be
     pooled with drug-naive ones.
-13. **`@Itagaki2024DATDrugNaiveADHD` (0.34)** + **`@Noppari2026D2AutismPET`
-    (0.34)** → *hypothesis* for the accumbens convergence (presynaptic DAT
+13. **`@Itagaki2024DATDrugNaiveADHD` (0.27, G0-corrected)** + **`@Noppari2026D2AutismPET`
+    (0.27, G0-corrected)** — below the 0.30 Phase 5d cascade gate, and *hypothesis* is barred for this mechanism by the cycle cap → *hypothesis* for the accumbens convergence (presynaptic DAT
     reduction in drug-naive ADHD; postsynaptic D2R reduction in autism, same
     territory), with **n=20 / n=16, males-only** limitations stated, and with
     `@Aregawi2026Noradrenergic` cited in the same environment as the **direct
