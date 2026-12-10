@@ -115,6 +115,35 @@ public class FragmentDrift {
                 .replaceAll("\\s+", " ").strip();
     }
 
+    /** A decimal printed with a leading zero: `-0.49`, `0.49`. */
+    static final Pattern LEADING_ZERO = Pattern.compile("^(-?)0\\.(\\d+)$");
+
+    /**
+     * Is the figure present in the haystack? Literal containment, plus the leading-zero-free form
+     * journals print: the Hendrix PDF has `SMD = .49 [.31-.67]` where the cycle writes
+     * 0.49 (0.31-0.67), and Gu prints `.02` for 0.02. Accepting `.49` for figure 0.49 is a
+     * typography normalization, not a widening — the digits must match exactly, the dot must not
+     * be the decimal point of a bigger number (`.49` inside `1.49` is rejected), and the sign must
+     * match. G0 round 8 (cynic): 20 ledger rows carried figures the source printed without the
+     * leading zero, and the gate reported the row's own figures as missing — a warning the cycle
+     * cannot fix by editing, because the fragment must stay literal.
+     */
+    static boolean figurePresent(String fig, String haystack) {
+        if (haystack.contains(fig)) return true;
+        Matcher m = LEADING_ZERO.matcher(fig);
+        if (!m.matches()) return false;
+        String bare = m.group(1) + "." + m.group(2);            // "0.49" -> ".49"
+        for (int from = 0;;) {
+            int k = haystack.indexOf(bare, from);
+            if (k < 0) return false;
+            char prev = k == 0 ? ' ' : haystack.charAt(k - 1);
+            int tail = k + bare.length();
+            char next = tail >= haystack.length() ? ' ' : haystack.charAt(tail);
+            if (!Character.isDigit(prev) && !Character.isDigit(next)) return true;
+            from = k + 1;
+        }
+    }
+
     static String unescapeXml(String s) {
         Matcher m = ENTITY_RE.matcher(s);
         StringBuilder out = new StringBuilder();
@@ -380,10 +409,10 @@ public class FragmentDrift {
                 continue;
             }
             for (String fig : r.figs()) {
-                if (!r.fragment().contains(fig)) {
+                if (!figurePresent(fig, r.fragment())) {
                     verdicts.add(r.file() + ":" + r.line() + ": [FIGURE_MISMATCH] " + r.key()
                             + " figure " + fig + " not in quoted fragment");
-                } else if (!nText.contains(fig.replace(",", ".")) && !text.contains(fig)) {
+                } else if (!nText.contains(fig.replace(",", ".")) && !figurePresent(fig, text)) {
                     verdicts.add(r.file() + ":" + r.line() + ": [FIGURE_ABSENT] " + r.key()
                             + " figure " + fig + " not found in source text (soft — tables may extract badly)");
                 }

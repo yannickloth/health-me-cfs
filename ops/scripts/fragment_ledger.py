@@ -41,6 +41,7 @@ Usage
       [--min-frag 25] [--min-prose 15]
 """
 import argparse
+import collections
 import os
 import re
 import subprocess
@@ -201,6 +202,10 @@ def prose_len(s):
     return len(re.findall(r'[A-Za-z]', s))
 
 
+# fragment_drift.java's quoted-fragment regex is `"([^"]{15,})"` — 15 characters minimum.
+GATE_MIN_FRAGMENT = 15
+
+
 def pick_fragment(body, i, min_frag, min_prose):
     """A literal fragment from ONE source line, widened to two lines only when needed.
 
@@ -212,37 +217,79 @@ def pick_fragment(body, i, min_frag, min_prose):
         fragment as well as from the figures field, so a four-line fragment of a results table makes
         the row report a dozen numerals nobody claimed, and the finding list stops being readable.
     """
-    frag = body[i]
-    if len(frag) < min_frag or prose_len(frag) < min_prose:
-        if i + 1 < len(body):
-            frag = (frag + ' ' + body[i + 1]).strip()
+    # Widen over **successive non-blank lines** until the fragment clears every floor at once:
+    # --min-frag, --min-prose, and GATE_MIN_FRAGMENT. The third floor is the drift gate's own
+    # quoted-fragment regex, `"([^"]{15,})"`: a fragment shorter than 15 characters does not
+    # parse as a quote, the gate reads it as an empty fragment, and reports the row's own figure as
+    # missing (round 8: 5 such findings, e.g. a 7-character Gleason table cell "62.238 2"). The
+    # old rule widened exactly ONE line, and a table cell is followed by a blank line, so the
+    # widening did nothing. Contiguity is preserved: the lines are joined in source order, and the
+    # gate normalizes whitespace, so a joined span is still a literal span of the source text.
+    frag = body[i].strip()
+    k = i + 1
+    while k < len(body) and (len(frag) < min_frag or prose_len(frag) < min_prose
+                             or len(frag) < GATE_MIN_FRAGMENT):
+        nxt = body[k].strip()
+        if nxt:
+            frag = (frag + ' ' + nxt).strip()
+        k += 1
     frag = frag.strip()
-    if len(frag) > 220:
-        # Window, don't chop: a fragment truncated at the line's head drops the very numeral the row
-        # claims, and the gate reports the row's own figure as missing.
-        frag = frag[:220].rstrip()
+    # Window, don't chop: a fragment truncated at the line's head drops the very numeral the row
+    # claims, and the gate reports the row's own figure as missing. Round 8 (the widening of
+    # keep_token) made this cap visible: a §8 inventory row is ONE line carrying a dozen claimed
+    # figures, and a 220-character window cannot contain them, so the drift gate reported the
+    # row's own figures as `FIGURE_MISMATCH` (20 such warnings at round 8). A markdown table row is
+    # the natural unit — the row's figures all live in it — so the window spans the row, capped at
+    # 900 so a multi-row table cannot be swallowed.
+    cap = 900 if body[i].lstrip().startswith('|') else 220
+    if len(frag) > cap:
+        frag = frag[:cap].rstrip()
     return frag
 
 
-def keep_token(tok, after):
-    """Is this numeric token a figure that must be verified?
+# keep_token's default is KEEP. Round 8 (F4, HIGH) found the predicate built as a keep-list, which
+# dropped 174 of the 482 numeral sites in the cycle's appendix section: "20 drug-naive adults with
+# ADHD", "16 high-functioning adult males with ASD vs 24 age/sex-matched controls", "*Sample:* n=20
+# vs 20", "43 clinically and cognitively normal women aged 40–60 y", "ages 35–39", "10 → 20 per 1000",
+# "transdermal estradiol 50 µg/d", "aged 45–60 y", every percentage written "48 %", and its own three
+# docstring examples (`n=20`, `37 studies`, `24 RCTs` — all returned False). A numeral the gate will
+# not read is invisible work: the sample size a reader checks first is exactly the shape that list
+# dropped, because a noun two words away, an abbreviated unit, a leading space before "%", and a
+# counting word **before** the token all fell outside it.
+#
+# So the rule is inverted and small: drop only what is not a quantity, by pattern — a year, a date
+# part, a journal volume(issue), a page range, a list marker, and the references `is_internal_ref`
+# already removes. Everything else is examined, and the examined/dropped counts are printed per scope
+# (--count-scope) so a narrowing is visible in the gate's own output. Over-keeping costs an
+# UNCOVERED finding that is printed; under-keeping costs silence.
+DATE = re.compile(r'\b\d{4}-\d{1,2}-\d{1,2}\b')   # a document date is not a figure; stripped at scan
+DROP_VOLUME_TAIL = re.compile(r'^\(\s*\d{1,3}\)\s*:')      # "68(1):e133" → 68 is the volume
+DROP_ISSUE_HEAD = re.compile(r'\(\s*$')                    # head ends at an open paren: "68("
+DROP_ISSUE_TAIL = re.compile(r'^\)\s*:')
+DROP_LIST = re.compile(r'^\s*(?:[-*]|\d{1,3}\.)\s*$')      # the token is a list marker: "- 5. Severity"
+DROP_AFTER_LIST = re.compile(r'^\s*[.)]\s')
+YEARISH = re.compile(r'(1[89]\d{2}|20\d{2})')
 
-    Verify: decimals and comma-grouped integers (every effect size, sample size and CI bound,
-    including every SMD/RR below 1.05 — a rule that skipped sub-1.05 values would skip most of an
-    evidence base made of standardized mean differences), percentages, integers of 3+ digits, and
-    small integers in a counting context (`n=20`, `37 studies`, `24 RCTs`).
-    Skip: years, and bare 1-2 digit integers with no counting context (row numbers, section numbers).
+
+def keep_token(tok, after='', before=''):
+    """Is this numeric token a figure the gate must read?
+
+    KEEP by default; see the note above for why. Drops: a year (1900–2099), a date part inside
+    `YYYY-MM-DD`, a journal volume followed by `(issue)`, a list marker, and internal references
+    (handled by `is_internal_ref`). Decimals, comma-grouped integers, percentages, counts and doses
+    are all kept, including every SMD/RR below 1.05 — a rule that skipped sub-1.05 values would skip
+    most of an evidence base made of standardized mean differences.
     """
-    if YEAR.fullmatch(tok):
+    if YEARISH.fullmatch(tok):
         return False
-    if '.' in tok or ',' in tok:
-        return True
-    if after.startswith('%'):
-        return True
-    if len(tok) >= 3:
-        return True
-    return bool(re.match(r'\b(studies?|patients?|participants?|women|men|adults?|cases?|'
-                         r'RCTs?|trials?|queries|authors?|controls?|weeks?|years?|months?)\b', after))
+    tail, head = after.lstrip(), before.rstrip()
+    if DROP_VOLUME_TAIL.match(after):
+        return False                       # journal volume: "2025;68(1):e133"
+    if DROP_ISSUE_HEAD.search(head) and DROP_ISSUE_TAIL.match(after):
+        return False                       # the issue number inside "68(1):e133"
+    if DROP_AFTER_LIST.match(tail) and DROP_LIST.search(before):
+        return False                       # "- 5. Severity applicability"
+    return True
 
 
 SCORE_MARKERS = re.compile(
@@ -319,6 +366,21 @@ def main():
     ap.add_argument('--appendix', nargs=2, metavar=('SECTION_LABEL', 'FILE'))
     ap.add_argument('--derived', help='file of lines: KEY | figure | arithmetic expression')
     ap.add_argument('--out')
+    ap.add_argument('--check-committed', metavar='LEDGER', default=None,
+                    help='Fail (exit 1) unless the committed ledger file has EXACTLY the content these '
+                         'inputs produce. Round 8 (F2, HIGH): the drift gate `fragment_drift.java --strict '
+                         '<ledger>` reads the ledger file on disk. When the committed ledger is a stale '
+                         'build, the gate reads text the cycle no longer contains and prints 0 findings — '
+                         'measured at 87be2d0c: the committed ledger was 15 commits behind (row-content '
+                         'hash 69bf914885c85f7b, 220 tokens, 428 findings) while the same inputs built '
+                         '2866905899091a0f, 225 tokens, 440 findings, and the drift gate passed on both. '
+                         'A gate over a stale artifact is a gate over the past. This option makes '
+                         'staleness a finding. The header line naming --out is excluded from the '
+                         'comparison (it names the output path, not content).')
+    ap.add_argument('--count-scope', action='store_true',
+                    help='print, per scanned scope, how many numeral sites were examined and how many '
+                         'keep_token dropped. Round 8 (F4): the drop count was invisible, which is how a '
+                         'predicate that dropped its own docstring examples passed for 7 rounds.')
     ap.add_argument('--bib-dir', default='src/main/typst/mecfs/bib')
     ap.add_argument('--literature', default='Literature')
     ap.add_argument('--min-frag', type=int, default=25)
@@ -383,6 +445,9 @@ def main():
             harvest.append((path + ' [' + label + ']', t[i:] if i >= 0 else ''))
 
     pairs, score_rows, total_tokens = {}, {}, set()
+    # Round 8 (F4): keep_token's drop count is printed, not hidden. A predicate that silently narrows
+    # the gate's input is invisible for as long as its output stays 0 findings.
+    num_sites, num_dropped = collections.Counter(), collections.Counter()
     arith_rows = []      # raw x weight = score, recomputed here
     generic_scores, record_rows = set(), set()
     MULT = re.compile(r'(\d\.\d{2,4})\s*[\u00d7x]\s*(?:weight\s*)?(\d\.\d{2,4})'
@@ -393,7 +458,7 @@ def main():
         headers = []          # column headers of the markdown table currently being scanned
         headers, prev = [], None
         for ln in lines:
-            clean = XREF.sub(' ', ln)
+            clean = DATE.sub(' ', XREF.sub(' ', ln))
             if prev is not None and re.match(r'^\s*\|[\s:|-]+\|\s*$', prev):
                 headers = [c.strip() for c in prev.split('|')]      # placeholder, replaced below
                 headers = []
@@ -431,7 +496,9 @@ def main():
                                    'bib-agrees' if bib_ok else ('bib-disagrees' if bibv else 'no-bib-value')))
             for m in NUM.finditer(clean):
                 tok = m.group(0)
-                if not keep_token(tok, clean[m.end():m.end() + 12]):
+                num_sites[path] += 1
+                if not keep_token(tok, clean[m.end():m.end() + 12], clean[max(0, m.start() - 14):m.start()]):
+                    num_dropped[path] += 1
                     continue
                 if is_internal_ref(clean, m.start()):
                     continue  # a pointer into a pipeline artifact, not a measured quantity
@@ -629,6 +696,10 @@ def main():
            'Built by `ops/scripts/fragment_ledger.py`; gated by:', '',
            f'    java ops/scripts/fragment_drift.java --strict {a.out or "<out>"}', '',
            f'- distinct numeric tokens in the scanned scope: **{len(total_tokens)}**',
+           f'- numeral sites read: **{sum(num_sites.values())}** = examined '
+           f'**{sum(num_sites.values()) - sum(num_dropped.values())}** + dropped by keep_token '
+           f'**{sum(num_dropped.values())}** (per-scope counts print with --count-scope; a drop count '
+           f'with no examined count is how a gate narrows itself unnoticed)',
            f'- ledger rows (verified claims; one figure may sit in several rows): **{len(rows)}**',
            f'- distinct figures covered by a verified row: **{len(covered_figs)}**',
            f'- distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **{len(pipeline_vals)}**',
@@ -644,6 +715,30 @@ def main():
     # INCONGRUENCE findings that have nothing to do with a claim.
     numbered = [r + f'; ledger-row-{i}' for i, r in enumerate(rows, 1) if not r.startswith('#')]
     text = '\n'.join(hdr) + '\n' + '\n'.join(numbered) + '\n'
+    if a.count_scope:
+        for path in sorted(num_sites):
+            print(f'  SCOPE {path}: numeral sites {num_sites[path]}, examined '
+                  f'{num_sites[path] - num_dropped[path]}, dropped by keep_token {num_dropped[path]}')
+    if a.check_committed:
+        if not os.path.isfile(a.check_committed):
+            print(f'ledger_state: [MISSING_FILE] {a.check_committed}', file=sys.stderr)
+            return 1
+        committed = open(a.check_committed, encoding='utf-8', errors='replace').read()
+
+        def _norm(s):
+            # The header line naming --out is the run's output path, not content.
+            return '\n'.join(l for l in s.split('\n') if 'fragment_drift.java' not in l)
+
+        c_h = hashlib.sha256(_norm(committed).encode('utf-8')).hexdigest()[:16]
+        r_h = hashlib.sha256(_norm(text).encode('utf-8')).hexdigest()[:16]
+        print(f'ledger_state: committed {a.check_committed} sha256 {c_h}; rebuilt-from-current-inputs '
+              f'sha256 {r_h}')
+        if c_h != r_h:
+            print('ledger_state: [STALE] the committed ledger is not what these inputs produce. The drift '
+                  'gate reads the committed file, so it verified a build of the document as it was '
+                  'several commits ago. Regenerate the ledger, then run the drift gate.', file=sys.stderr)
+            return 1
+        print('ledger_state: committed ledger matches current inputs')
     if a.out:
         open(a.out, 'w', encoding='utf-8').write(text)
     print(text[:1200] if not a.out else f'wrote {a.out}')
