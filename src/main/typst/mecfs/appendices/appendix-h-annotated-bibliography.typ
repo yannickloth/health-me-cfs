@@ -46319,7 +46319,7 @@ Search log and per-paper scoring:
         - Oestrogen-only (n=10,739 post-hysterectomy, mean 7 y): coronary event RR 0.94 (0.78–1.13); VTE RR 1.32 (1.00–1.74); breast cancer RR 0.79 (0.61–1.01); stroke RR 1.33 (1.06–1.67, moderate); gallbladder RR 1.78; fractures RR 0.73
         - Reviewers warn the estimates rest largely on oral formulations that may not represent current practice
     *Conclusion:*: Long-term hormone therapy carries quantified stroke, thromboembolic, breast-cancer and gallbladder risks with modest fracture benefit. Guideline-tier constraint on any estradiol-as-cognitive-intervention proposal.
-    *Limitations:*: Trial populations are older than the midlife window; transdermal/micronized regimens under-represented; a Cochrane pub7 update appeared in September 2026 and must be checked before final citation of these magnitudes.
+    *Limitations:*: Trial populations are older than the midlife window; transdermal/micronized regimens under-represented. A Cochrane pub7 update (published 2026-09-04, PMID 42695385, recorded as an update of this pub6) was checked on 2026-12-10: its abstract carries the same study count, the same search date, and the same magnitudes. This entry cites the pub6 full text, which is the filed source and the source of the text and findings-table intervals above, because pub7's body is behind the publisher paywall and is not filed.
     *ME/CFS Relevance:*: The harm side of any hormone-based recommendation to midlife women, who carry their own autonomic and thrombotic-risk questions.
     *Certainty Assessment:*:
         - *Quality:* High (Cochrane, GRADE-rated)
