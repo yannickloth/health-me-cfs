@@ -53,10 +53,12 @@ This appendix provides a comprehensive annotated bibliography of scientific lite
         - *Quality:* High (Brain Communications; novel composite index methodology)
         - *Sample:* Medium (n=122 total, n=16 PI-ME/CFS subgroup)
         - *Replication:* Partial (same NIH center as Walitt 2024, extended methodology)
-        - *Score:* 0.80 — legacy annotation from the `central-noradrenergic-deficiency` stream. Under the
-          G0 2026-12-09 ceiling rule this is a *ceiling, not a container value*: containers cite *0.60*,
-          the design-limited score (single site; Table 1 N = 16 PI-ME/CFS and per-panel n = 15, both in the
-          filed PDF; cross-sectional CSF; no independent replication)
+        - *Score:* the *legacy annotation* for this paper is printed *two* ways in this repository, and
+          the cycle states both: `0.80` in the stream summaries (`central-noradrenergic-deficiency`,
+          `dopamine-nigrostriatal-long-covid`), `0.90` in the bib `certainty` field. The ceiling rule acts
+          on the bib value, so containers cite *min(0.90, 0.60) = 0.60* — the design-limited score (single
+          site; Table 1 N = 16 PI-ME/CFS and per-panel n = 15, both in the filed PDF; cross-sectional CSF;
+          no independent replication). The 0.80 in the stream summaries is not the ceiling this cycle uses
 
 // =============================================================================
 
