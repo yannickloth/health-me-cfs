@@ -48,7 +48,7 @@
 
 The label follows the content, not the preferred outcome. `Hendrix2025AdrenergicDysfunction` is a **parallel positive finding** (class renamed at round 3), not a constraint.
 
-- **Class → container mapping (`[S-R6-9][S-R6-10]`, round 6): this is the mapping G1 checks mechanically (plan:120), so it lives in the plan, not in a report.** Round 5 recorded a mapping in its disposition table only, and that recorded mapping (`clinical consensus → #open-question`) contradicts §8 row 15, which is `#limitation`.
+- **Class → container mapping (`[S-R6-9][S-R6-10]`, round 6): this is the mapping G1 checks mechanically (plan:120), so it lives in the plan, not in a report, and in the **fence at the end of this file** that `ops/scripts/class_container_audit.py` consumes verbatim.** Round 5 recorded a mapping in its disposition table only, and that recorded mapping (`clinical consensus → #open-question`) contradicts §8 row 15, which is `#limitation`.
   `observation` → `#speculation` (inference beyond the measurement) or `#limitation` (limits); never `#clinical-finding` for a healthy-volunteer observation · `observation (contested association + direct null)` → `#open-question` · `observation (ascertainment)` → `#limitation` + `#open-question` · `observation (randomised treatment prediction)` → `#speculation` (0.53 < 0.60, so not a `#clinical-finding`) · `mechanism`, `mechanism (measurement request)`, `mechanism (capped)` → `#open-question` (`#speculation` with a falsifier also admissible for row 11) · `constraint` (harm, inefficacy, ascertainment, methodological, evidence boundary, evidence base) → `#limitation` / `#warning-env` / `#practical-warning` · `parallel positive finding` → `#clinical-finding` at ≥0.60, labelled parallel · `research question` → `#open-question` · `clinical consensus` → `#limitation` (the checklist-#6 exemption is withdrawn, so row 15 is a `#limitation`, **not** an `#open-question`), and Phase 3 may not re-label a row to obtain a container it prefers (plan:201).
 
 - Environments allowed: **speculation / open-question / limitation / warning-env / practical-warning**, plus **clinical-finding restricted to measured sources ≥0.60** (`[C-CP-1]`). **The floor is absolute — the round-2 checklist-#6 exemption is WITHDRAWN `[S-R3-2]`:** skill:748 is conjunctive (preclinical rationale **and** clinical experience) and the preclinical limb is unretrievable (QA5 58/30/0, QL8 67/20/0), so no source in this cycle clears `#clinical-finding`. Synthesis §8 row 15 moves to `#limitation`, checklist item #6 is marked **partial**, and `#limitation` is its landing spot. Deviation from the PARTIAL row (which prescribes speculation/open-question only) is recorded with its rationale: constraint containers assert boundaries and harms, not mechanisms. **Floor exemption: WITHDRAWN at round 3 (`[S-R3-13]`).** skill:748 routes checklist-#6 evidence to `#clinical-finding` when **preclinical rationale + accumulated off-label clinical experience** are both present — conjunctive. This cycle has clinician consensus only, and its preclinical limb is unretrievable (QA5 58/30/0, QL8 67/20/0), so the route does not fire and the ≥0.60 floor is **absolute for `#clinical-finding`**. The exemption's stated need ("no landing spot") was a false dichotomy: `#limitation` is the landing spot, used by §8 row 13 for the same consensus class. The floor's purpose — closing the assertion-strengthening door at the cycle's weakest evidence (0.38) — is restored.
@@ -218,3 +218,16 @@ Environment names legal (verified against `shared/environments.typ` exports): `h
   Markdown bold written into Typst; the repo audit now fails on a new one.
 - Scratch pointer `wip/adhd-menopause-dopamine-midlife-pre3` is set at the G0-committed state (7f6f013c) before Phase 3 authoring. `pre5`, `pre6`, `pre10a` are due at their own phase boundaries; all four are deleted at Phase 13.
 - Out of scope, pre-existing: `src/main/typst/mecfs/bib/treatments.bib` has a −1 brace imbalance in HEAD (6077 open, 6078 close). `bib_parse_check.py` now reports it as a **brace-balance warning**, and it is a repo-level condition, not a cycle finding. Before round 4 the plan claimed the script reported it while the script reported 0 errors — a claim about a gate that the gate does not satisfy is itself a finding `[C-R4-13]`.
+
+### Class -> container mapping fence (machine-consumed)
+
+Consumed verbatim by `ops/scripts/class_container_audit.py` (one mapping per line; the class label is the text before any `(`; the row's container column is read up to its first `(`, so a row that writes "so not `#clinical-finding`" is not using it; `#clinical-finding` additionally requires the plan:51 floor of 0.60). Added at G0 round 6, 2026-12-10.
+
+```
+observation | #speculation, #limitation, #open-question
+mechanism | #speculation, #open-question
+constraint | #limitation, #warning-env, #practical-warning
+parallel positive finding | #clinical-finding
+research question | #open-question
+clinical consensus | #limitation
+```
