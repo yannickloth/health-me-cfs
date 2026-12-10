@@ -63,6 +63,7 @@ void main() throws IOException {
     }
 
     checkPlaceholders(allTypFiles);
+    findings.addAll(checkMarkdownRemnants(allTypFiles));
 
     if (!findings.isEmpty()) {
         findings.forEach(System.err::println);
@@ -268,6 +269,31 @@ void checkPlaceholders(List<Path> allTypFiles) throws IOException {
         (todoCount > baselineTodo ? " (WARNING: increased from baseline " + baselineTodo + ")" : " (baseline " + baselineTodo + ")") +
         ", " + placeholderDoiCount + " placeholder DOI" +
         (placeholderDoiCount > baselineDoi ? " (WARNING: increased from baseline " + baselineDoi + ")" : " (baseline " + baselineDoi + ")"));
+}
+
+List<String> checkMarkdownRemnants(List<Path> allTypFiles) throws IOException {
+    var carriers = new ArrayList<String>();
+    var out = new ArrayList<String>();
+    int total = 0;
+    for (var f : allTypFiles) {
+        int n = countOccurrences(readString(f), "**");
+        if (n > 0) {
+            total += n;
+            carriers.add(f + " x" + n);
+        }
+    }
+    // Markdown `**` in a .typ file compiles to Typst's warning "no text within stars": the marker is
+    // dropped and the emphasis the author intended is lost. Typst's own warning is not a gate — a build
+    // with 8 such warnings exits 0 and the text ships unemphasised. The baseline records the
+    // pre-existing occurrences in files this cycle does not own, so any NEW occurrence is a hard finding.
+    int baseline = 3;
+    System.out.println("INFO — " + total + " Markdown `**` occurrence(s) in Typst source (baseline "
+        + baseline + ")" + (carriers.isEmpty() ? "" : " in " + carriers));
+    if (total > baseline) {
+        out.add("MARKDOWN_BOLD: " + total + " `**` occurrence(s) in Typst source, baseline " + baseline
+            + " — Typst bold is `*x*`; carriers: " + carriers);
+    }
+    return out;
 }
 
 int countOccurrences(String text, String pattern) {
