@@ -60,7 +60,7 @@ def changed(base):
 # A record (plan, guide, search log, summary) withdraws a phrase by naming it, so those lines are
 # skipped. This is not a loophole: the scope rule keeps only document text (.typ) and the Phase 3
 # synthesis, and neither gets the skip, so a banned phrase in text that reaches the paper is a hit.
-SKIP_MARKERS = ('withdraw', 'banned', 'ban list', 'do not use', 'must not reach', 'must not be copied',
+SKIP_MARKERS = ('withdraw', 'withdrew', 'banned', 'ban list', 'do not use', 'must not reach', 'must not be copied',
                 'provenance', 'forbidden', 'quarantin', 'retired as a term', 'no literal', 'not a term')
 
 

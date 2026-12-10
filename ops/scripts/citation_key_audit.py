@@ -10,9 +10,15 @@ Creation card (ops/AGENTS.md rule 7)
     entry as a *warning*, so a passing `nix build` does not gate identity at all, and a key
     existence check cannot see any of the three.
   Verify:
+    # document text (hard scope): name the .typ files the cycle wrote
+    python3 ops/scripts/citation_key_audit.py --stream adhd-menopause-dopamine-midlife --scope doc \
+        --scan src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ --strict
+    # records (info scope), and the merge record
     python3 ops/scripts/citation_key_audit.py --stream adhd-menopause-dopamine-midlife \
         --scope meta --merged Hendrix2025AdrenergicMECFS=Hendrix2025AdrenergicDysfunction \
-        --scan ops/plans/<slug>-integration-plan.md
+        --scan ops/plans/<slug>-integration-plan.md ops/research/<slug>-literature-summary*.md
+    # whole-cycle diff scope, from the commit before Phase 1
+    python3 ops/scripts/citation_key_audit.py --stream <slug> --base <pre-cycle-ref> --strict
     Expected on this cycle's records: the shorthand list is printed, `Zhang2022` is shown
     AMBIGUOUS (prefixes Zhang2022ADHDMedCV and Zhang2022RuxolitinibHLH), the merged key is shown
     MERGED, and exit is 0 in meta scope. Negative control: pass a .typ file that cites
@@ -89,16 +95,54 @@ def read_text(p):
     return open(p, encoding='utf-8', errors='replace').read()
 
 
+def added_lines(base, path):
+    """(line_number, text) for the lines this cycle added to `path`.
+
+    A cycle gate must be able to name the text it polices. Run over a whole 47,000-line appendix, the key
+    audit returns 177 findings from other cycles' prose and pre-existing identifiers (`PLX5622`, `PT2385`,
+    `NFBC1986`), which is noise that hides the cycle's own key. Run over the added lines, it checks exactly
+    the text this cycle wrote.
+    """
+    out = subprocess.run(['git', 'diff', '--unified=0', base, '--', path],
+                         capture_output=True, text=True, errors='replace').stdout
+    res, ln = [], 0
+    for l in out.split('\n'):
+        if l.startswith('@@'):
+            m = re.search(r'\+\d+(?:,(\d+))?', l)
+            ln = int(m.group(0)[1:].split(',')[0]) if m else 0
+            continue
+        if l.startswith('+') and not l.startswith('+++'):
+            res.append((ln, l[1:]))
+            ln += 1
+        elif not l.startswith('-'):
+            ln += 1
+    return res
+
+
+def scope_of(path, scope):
+    """Document text is held to full case-exact keys; records may name the shorthand they ban."""
+    if scope != 'auto':
+        return scope
+    return 'doc' if path.startswith('src/main/typst/') and path.endswith('.typ') else 'meta'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--stream', required=True)
     ap.add_argument('--scan', nargs='*', default=[])
     ap.add_argument('--bib-dir', default='src/main/typst/mecfs/bib')
     ap.add_argument('--base', default='HEAD')
-    ap.add_argument('--scope', choices=['doc', 'meta'], default='doc',
-                    help='doc: document text — a shorthand is a hard finding. meta: plan/research '
+    ap.add_argument('--added-only', action='store_true',
+                    help='scan only the lines added since --base: the text this cycle wrote')
+    ap.add_argument('--scope', choices=['doc', 'meta', 'auto'], default='doc',
+                    help='auto: per file — .typ under src/main/typst/ is doc, everything else is meta. '
+                         'doc: document text — a shorthand is a hard finding. meta: plan/research '
                          'records, which legitimately name the shorthand they ban; AMBIGUOUS and '
                          'UNRESOLVED become INFO there, DOI/PMID collisions stay hard.')
+    ap.add_argument('--allow-token', nargs='*', default=[], metavar='TOKEN=REASON',
+                    help='a token that is not a bib key by design and is named on purpose: a key this cycle '
+                         'retired, renamed away, or a paper screened out and never filed. Each needs a reason, '
+                         'printed in the output, so the exemption is auditable. Document text gets no exemption.')
     ap.add_argument('--merged', nargs='*', default=[], metavar='OLD=INTO',
                     help='keys merged away this cycle; named in a merge record only, never in document text')
     ap.add_argument('--strict', action='store_true')
@@ -107,11 +151,21 @@ def main():
     entries = load_bib(a.bib_dir)
     keys = sorted(entries)
     stream_keys = {k for k in keys if a.stream in entries[k]['stream']}
+    allow_tok = {}
+    for spec in a.allow_token:
+        tok, _, why = spec.partition('=')
+        allow_tok[tok.strip()] = (why.strip() or '(no reason given)')
     merged = {}
     for spec in a.merged:
         tok, _, into = spec.partition('=')
         merged[tok.strip()] = (into.strip() or '(no target given)')
     targets = a.scan or changed_files(a.base)
+    if not targets:
+        # A gate over an empty file set reports 0 findings and reads as a pass; on a clean tree
+        # `git diff --name-only HEAD` is empty, so the documented invocation checked nothing.
+        print('citation_key_audit: no files to scan (--scan <files> or --base <pre-cycle-ref> is required)')
+        print('citation_key_audit: 1 hard finding(s)')
+        return 1 if a.strict else 0
     findings = []
 
     per_file = {}
@@ -119,17 +173,22 @@ def main():
     for p in targets:
         if not os.path.isfile(p) or not p.endswith(TEXT_EXT):
             continue
-        for ln, line in enumerate(read_text(p).split('\n'), 1):
+        scope = scope_of(p, a.scope)
+        lines = added_lines(a.base, p) if a.added_only else list(enumerate(read_text(p).split('\n'), 1))
+        for ln, line in lines:
             for tok in set(TOKEN.findall(line)):
                 if tok in entries:
                     continue
+                if tok in allow_tok and scope != 'doc':
+                    findings.append(('ALLOWED', f'{p}:{ln} `{tok}` is not a bib key: {allow_tok[tok]}'))
+                    continue
                 cands = sorted(k for k in keys if k.startswith(tok))
                 if len(cands) > 1:
-                    kind = 'AMBIGUOUS' if a.scope == 'doc' else 'INFO'
+                    kind = 'AMBIGUOUS' if scope == 'doc' else 'INFO'
                     findings.append((kind, f'{p}:{ln} `{tok}` -> {", ".join(cands[:4])}'))
                 elif len(cands) == 1:
                     shorthand[tok] = shorthand.get(tok, 0) + 1
-                    kind = 'SHORTHAND' if a.scope == 'doc' else 'INFO'
+                    kind = 'SHORTHAND' if scope == 'doc' else 'INFO'
                     findings.append((kind, f'{p}:{ln} `{tok}` abbreviates `{cands[0]}`'))
                 elif tok in merged:
                     findings.append(('MERGED', f'{p}:{ln} `{tok}` was merged into `{merged[tok]}` — '
@@ -151,13 +210,17 @@ def main():
     for p in targets:
         if not os.path.isfile(p) or not p.endswith(TEXT_EXT):
             continue
-        txt = read_text(p)
+        txt = '\n'.join(l for _, l in added_lines(a.base, p)) if a.added_only else read_text(p)
         referenced |= {k for k in keys if k in txt}
     unused = sorted(stream_keys - referenced)
 
-    soft_ok = {'UNUSED', 'INFO'} | ({'MERGED'} if a.scope == 'meta' else set())
+    # MERGED is a record's business: the merge record must be able to name the key it retired
+    soft_ok = {'UNUSED', 'INFO', 'MERGED', 'ALLOWED'}
     hard = [f for f in findings if f[0] not in soft_ok]
-    print(f'scanned {len(targets)} file(s); {len(stream_keys)} keys in stream `{a.stream}`; scope={a.scope}')
+    print(f'citation_key_audit: scanned {len(targets)} file(s)'
+          + ('' if not a.added_only else ' (added lines only)')
+          + f'; {len(stream_keys)} keys in stream `{a.stream}`; scope={a.scope}; '
+          f'tokens allowed with a reason: {len(allow_tok)}')
     print(f'shorthand tokens counted: {sum(shorthand.values())} occurrences over {len(shorthand)} token form(s): '
           + (', '.join(f'`{k}` x{v}' for k, v in sorted(shorthand.items())) if shorthand else 'none'))
     for kind, where in sorted(findings):

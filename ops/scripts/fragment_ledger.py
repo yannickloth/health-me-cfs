@@ -129,6 +129,18 @@ def lines_of(key, pdf, sidecar, cache):
     return out
 
 
+def canonical_rendering(tok, line):
+    """The rendering of `tok` to print, chosen from ONE line under a total order.
+
+    Equal-length renderings ("12 679" and "12,679") trade places if the choice iterates a set without a
+    total order, and the ledger then prints a different rendering on each run: a reviewer diffing two runs
+    of the same input sees changed lines and stops trusting the artifact. Order by (-length, string), and
+    pick only after the quoted fragment is fixed.
+    """
+    hits = [v for v in variants(tok) if contains_fig(line, v)]
+    return sorted(hits, key=lambda x: (-len(x), x))[0] if hits else tok
+
+
 def contains_fig(line, tok):
     """Boundary-clean numeral match — the same rule the PDF gate applies.
 
@@ -164,14 +176,19 @@ def variants(tok):
     if '.' in base and base.startswith('0.'):
         out.add(base[1:])            # 0.49 -> .49 / 0.49
     grouped_sp, grouped_com = '', ''
-    for i, ch in enumerate(reversed(base)):
-        grouped_sp = ch + grouped_sp
-        grouped_com = ch + grouped_com
-        if (i + 1) % 3 == 0 and i + 1 < len(base):
-            grouped_sp = ' ' + grouped_sp
-            grouped_com = ',' + grouped_com
-    out.add(grouped_sp)
-    out.add(grouped_com)
+    # Thousands grouping applies to integers of more than three digits, never to a decimal. Grouping a
+    # decimal's digits produced the nonsense renderings "1,.13" and "0 .76" for 1.13 and 0.76, which the
+    # ledger printed as source renderings; because those candidates tie in length, the printed rendering
+    # also changed between runs, which makes the gate non-reproducible.
+    if '.' not in base and len(base) > 3:
+        for i, ch in enumerate(reversed(base)):
+            grouped_sp = ch + grouped_sp
+            grouped_com = ch + grouped_com
+            if (i + 1) % 3 == 0 and i + 1 < len(base):
+                grouped_sp = ' ' + grouped_sp
+                grouped_com = ',' + grouped_com
+        out.add(grouped_sp)
+        out.add(grouped_com)
     return {v for v in out if v}
 
 
@@ -307,6 +324,10 @@ def main():
                     help='figures that count the cycle itself (queries, screened papers, keys), each with the '
                          'artifact that reports it; a record number with no entry is an uncovered figure. '
                          'Repeatable, and each occurrence may carry several pairs separated by semicolons.')
+    ap.add_argument('--fail-on-uncovered', action='store_true',
+                    help='exit non-zero when a figure has no verification class. Use on document-text scopes '
+                         '(the new .typ files), not on scratch Markdown, where narrative sentences legitimately '
+                         'carry figures whose key sits in another clause.')
     ap.add_argument('--scheme-constants',
                     default='0.05,0.10,0.15,0.25,0.30,0.40,0.45,0.50,0.60,0.70,0.80,0.85,1.00',
                     help='skill-defined band constants (gates, caps, floors). These are not paper figures and '
@@ -503,21 +524,25 @@ def main():
                 shown = next((v for v in sorted(vs, key=len, reverse=True) if contains_fig(body[hit], v)), fig)
                 by_line.setdefault(hit, []).append((fig, shown))
         for i in sorted(by_line):
-            cells, notes = [], []
             line = body[i].strip()
-            for fig, shown in sorted(by_line[i]):
-                cells.append(shown)
-                if shown != fig:
-                    notes.append(f'text renders {fig} as {shown}')
-            tail = ('; ' + '; '.join(notes)) if notes else ''
+            figs = [fig for fig, _ in sorted(by_line[i])]
             frag = pick_fragment(body, i, a.min_frag, a.min_prose)
-            # Every figure the row claims must appear inside the quoted fragment. When a long source
-            # line puts a claimed numeral past the fragment window, quote the window that contains it.
-            if any(not contains_fig(frag, c) for c in cells):
-                pos = max(line.find(c) for c in cells if c in line)
-                if pos >= 0:
-                    lo = max(0, pos - 150)
+            # Every figure the row claims must sit inside the quoted fragment. When a long source line puts
+            # a claimed numeral past the window, quote the window that contains it.
+            if any(not contains_fig(frag, f) for f in figs):
+                inside = [line.find(f) for f in figs if f in line]
+                if inside:
+                    lo = max(0, max(inside) - 150)
                     frag = line[lo:lo + 220].strip()
+            # The rendering, and the note about it, are named from the fragment under a total order. Naming
+            # them before the fragment exists made both the cell and the note vary between runs.
+            cells, notes = [], []
+            for f in figs:
+                shown = canonical_rendering(f, frag)
+                cells.append(shown)
+                if shown != f:
+                    notes.append(f'text renders {f} as {shown}')
+            tail = ('; ' + '; '.join(notes)) if notes else ''
             rows.append(f'@{key} | {", ".join(sorted(cells))} | "{frag}" | verifiable-source={src}; pdf-text-line-{i + 1}{tail}')
         for fig in loose:
             owner, olines, ohit = None, None, None
@@ -539,24 +564,22 @@ def main():
                     continue
                 value = eval(expr, {'__builtins__': {}}, {})
                 comps_raw = sorted(set(re.findall(r'\d[\d,]*', expr)))
-                # name the addends as the source prints them, so the row's figures appear literally
-                comps = []
-                for c in comps_raw:
-                    vs = [v for v in variants(c) if any(v in l for l in body)]
-                    comps.append(max(vs, key=len) if vs else c)
-                # every addend must be present in the cited source, in the source's own rendering
-                hit = next((i for i, l in enumerate(body) if all(contains_fig(l, c) for c in comps)), None)
+                # Selecting the addend's rendering before the line is chosen makes the line choice depend
+                # on the rendering, and equal-length renderings then trade places between runs. Match the
+                # plain addend, fix the line, then name the rendering from that line.
+                hit = next((i for i, l in enumerate(body) if all(contains_fig(l, c) for c in comps_raw)), None)
                 if hit is None:  # addends on adjacent lines (PDF line wrapping)
                     for i in range(len(body) - 1):
                         joined = ' '.join(body[i:i + 3])
-                        if all(contains_fig(joined, c) for c in comps):
+                        if all(contains_fig(joined, c) for c in comps_raw):
                             hit = i
                             break
                 if hit is None:
                     pass  # finding only: see the uncovered list (a row would be checked as a claim)
-                    uncovered.append((key, fig, f'derived: addends {", ".join(comps)} not found in the cited source'))
+                    uncovered.append((key, fig, f'derived: addends {", ".join(comps_raw)} not found in the cited source'))
                     continue
                 frag = pick_fragment(body, hit, a.min_frag, a.min_prose)
+                comps = [canonical_rendering(c, frag) for c in comps_raw]
                 ok = abs(value - float(fig.replace(',', ''))) < 1e-9
                 # the figures field lists only what the fragment contains (the addends); the computed
                 # total is named in the annotation, because no source line prints it
@@ -576,12 +599,34 @@ def main():
                 pass  # finding only: see the uncovered list (a row would be checked as a claim)
                 uncovered.append((key, fig, 'no literal support'))
 
+    # Rows and their content hash, computed before the header so the header can print the hash.
+    numbered = [r + f'; ledger-row-{i}' for i, r in enumerate(rows, 1) if not r.startswith('#')]
+    import hashlib
+    body_hash = hashlib.sha256('\n'.join(numbered).encode('utf-8')).hexdigest()[:16]
+
+    # Verification-class populations, printed so a reader can see what the gate does NOT check.
+    covered_figs = set()
+    for r in rows:
+        if r.startswith('@'):
+            parts = r.split('|')
+            if len(parts) > 1:
+                covered_figs.update(re.findall(r'\d[\d,]*', parts[1]))
+    pipeline_vals = (set(generic_scores) | {v for vals in score_rows.values() for v in vals}
+                     | {res_v for _, _, _, res_v, _, _, _ in arith_rows} | {tok for tok, _ in record_rows})
+    uncovered_figs = {f for _, f, _ in uncovered}
+    findings = sum(1 for _, _, _, _, _, okmul, bibstate in arith_rows if not okmul or bibstate == 'bib-disagrees')
     hdr = [f'# Fragment ledger — {a.stream}', '',
            'Built by `ops/scripts/fragment_ledger.py`; gated by:', '',
            f'    java ops/scripts/fragment_drift.java --strict {a.out or "<out>"}', '',
-           f'- figures seen in the scanned scope: **{len(total_tokens)}**',
-           f'- rows emitted: **{len(rows)}**',
-           f'- figures with no row (unsourced / refused derivation): **{len(uncovered)}**', '']
+           f'- distinct numeric tokens in the scanned scope: **{len(total_tokens)}**',
+           f'- ledger rows (verified claims; one figure may sit in several rows): **{len(rows)}**',
+           f'- distinct figures covered by a verified row: **{len(covered_figs)}**',
+           f'- distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **{len(pipeline_vals)}**',
+           f'- distinct figures with no verification class: **{len(uncovered_figs)}** ({len(uncovered)} findings, one per site)',
+           f'- score arithmetic recomputed: **{len(arith_rows)}** statement(s), findings: **{findings}**',
+           f'- findings total (uncovered sites + refused arithmetic): **{len(uncovered) + findings}**',
+           f'- row content sha256 (first 16 hex): **{body_hash}** — two runs over the same input must print the same hash',
+           f'- note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap', '']
     hdr += [f'  - `{k}` {f} — {why}' for k, f, why in uncovered]
     hdr += ['', '## Ledger', '']
     # Every row carries a unique ledger-row id in its page field. fragment_drift.java compares the
@@ -592,9 +637,17 @@ def main():
     if a.out:
         open(a.out, 'w', encoding='utf-8').write(text)
     print(text[:1200] if not a.out else f'wrote {a.out}')
-    print(f'coverage: {len(total_tokens)} figures, {len(rows)} rows, {len(uncovered)} uncovered')
+    print(f'coverage: {len(covered_figs)} covered, {len(pipeline_vals)} pipeline-value, '
+          f'{len(uncovered_figs)} uncovered of {len(total_tokens)} distinct tokens; {len(rows)} rows')
     for k, f, why in uncovered:
         print(f'  UNCOVERED {k} {f} — {why}')
+    for key, raw_v, wt_v, res_v, prod, okmul, bibstate in arith_rows:
+        if not okmul or bibstate == 'bib-disagrees':
+            print(f'  SCORE_FINDING @{key} {raw_v} x {wt_v} = {prod}, states {res_v}, bib check {bibstate}')
+    print(f'findings: {len(uncovered) + findings}')
+    if a.fail_on_uncovered and (uncovered or findings):
+        print('fragment_ledger: FAIL — uncovered figures in a strict scope (--fail-on-uncovered)')
+        return 1
     return 0
 
 

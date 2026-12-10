@@ -1,6 +1,22 @@
 #!/usr/bin/env python3
 """cert_drift.py — certainty-consistency gate for the integrate-topic pipeline.
 
+Creation card (ops/AGENTS.md rule 7)
+  Replaces: the hand comparison G0 rounds 1–3 did. The round-4 audit measured it: of 13
+            certainty-bearing rows in the cycle's three scanned documents, 1 named a bib key, so 12
+            rows were unchecked, the gate printed "0 findings", and it read as a pass.
+  Verify:   python3 ops/scripts/cert_drift.py --stream adhd-menopause-dopamine-midlife \
+              --doc tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md \
+              --doc ops/plans/adhd-menopause-dopamine-midlife-integration-plan.md \
+              --doc ops/research/literature-summary-adhd-menopause-dopamine-midlife-2026-12-09.md \
+              --plan ops/plans/adhd-menopause-dopamine-midlife-integration-plan.md \
+              --require-empty-bump-log --strict
+            Expect: a denominator block ("rows with a certainty", "checkable against a bib value",
+            "with no key named"), and 0 findings on a clean cycle. "rows with a certainty: 0" means
+            the gate checked nothing — treat a vacuous pass as a finding, not as a pass.
+  Semantics: warn by default (exit 0, findings printed). --strict exits 1 on any finding.
+             --require-empty-bump-log adds the Phase 6 check: the plan's bump log must be empty.
+
 Rules enforced
   1. CONTAINER_OVER_SOURCE  a container/inventory row states a certainty higher than the
       bib certainty of a key it cites. A container may not out-score its source.
@@ -58,6 +74,17 @@ def tables(text):
     return rows
 
 
+def is_finding_container(container):
+    """True when the row's assigned container is a finding box.
+
+    A substring test on the whole cell is wrong: a row assigned `#limitation` whose stated reason reads
+    "below the `#clinical-finding` floor" mentions the word and was reported as a certainty mismatch on a
+    container that is not a finding box. Read the assigned environment token(s), not the prose.
+    """
+    head = re.split(r'\(|—|-{2}', container, maxsplit=1)[0]
+    return bool(re.search(r'#(clinical-)?finding\b', head))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--stream', required=True)
@@ -70,6 +97,7 @@ def main():
 
     bib = load_bib(a.bib_dir)
     findings = []
+    examined = checkable = no_key = 0
 
     for p in a.doc:
         if not os.path.isfile(p):
@@ -87,6 +115,17 @@ def main():
                 continue
             stated = float(m.group(1))
             container = cells[cont_i] if cont_i is not None and cont_i < len(cells) else ''
+            examined += 1
+            if not keys:
+                # A certainty row with no key cannot be checked. Counting it as a pass is how the gate
+                # reached "0 findings" while checking 1 row in 13.
+                no_key += 1
+                if container:
+                    findings.append(('CONTAINER_NO_KEY',
+                                     f'{p}:{ln} row states {stated:.2f} in container "{container[:24]}" '
+                                     f'and names no bib key, so no source bounds it'))
+                continue
+            checkable += 1
             for k in keys:
                 bibc = bib[k][0]
                 if bibc is None:
@@ -94,7 +133,7 @@ def main():
                 if stated > bibc + 1e-9:
                     findings.append(('CONTAINER_OVER_SOURCE',
                                      f'{p}:{ln} row cites {k} at {stated:.2f}; bib carries {bibc:.2f}'))
-                elif 'finding' in container.lower() and abs(stated - bibc) > 1e-9:
+                elif is_finding_container(container) and abs(stated - bibc) > 1e-9:
                     findings.append(('MISMATCH',
                                      f'{p}:{ln} {container} row states {stated:.2f} for {k}; bib carries {bibc:.2f}'))
             if not container and any(NUM.findall(c) for c in cells):
@@ -111,6 +150,8 @@ def main():
 
     for kind, where in sorted(findings):
         print(f'  [{kind}] {where}')
+    print(f'cert_drift: rows with a certainty: {examined}; checkable against a bib value: {checkable}; '
+          f'with no key named: {no_key}')
     print(f'cert_drift: {len(findings)} finding(s)')
     return 1 if (a.strict and findings) else 0
 

@@ -62,7 +62,25 @@ def main():
     if not errs and r.returncode != 0:
         print('  [BIB_PROBE] typst exited nonzero without a located error:')
         print('    ' + out.strip().split('\n')[0][:160])
-    print(f'bib_parse_check: {len(errs)} parse error(s)')
+    # Entry-level parsing does not see a whole-file brace imbalance, and the cycle's plan claimed this
+    # script reported one. A claim about a gate that the gate does not satisfy is itself a finding, so the
+    # check is added rather than the claim removed.
+    brace = []
+    for f in files:
+        # `files` are listed relative to the book root (that is how the probe resolves them), so the
+        # brace scan resolves them the same way; opening them from the CWD misses every file.
+        path = f if os.path.isfile(f) else os.path.join(ROOT, 'bib', os.path.basename(f))
+        if not os.path.isfile(path):
+            continue
+        txt = open(path, encoding='utf-8', errors='replace').read()
+        delta = txt.count('{') - txt.count('}')
+        if delta:
+            brace.append((path, txt.count('{'), txt.count('}'), delta))
+    for f, o, c, d in brace:
+        print(f'  [BRACE_BALANCE] {f}: {o} open, {c} close, delta {d:+d}')
+    print(f'bib_parse_check: {len(errs)} parse error(s), {len(brace)} brace-balance warning(s)')
+    # Brace imbalance is a warning, not a strict failure: a pre-existing whole-file condition in a file
+    # this cycle does not own must not block the cycle's gate. It is printed so it cannot be unseen.
     return 1 if (a.strict and (errs or r.returncode != 0)) else 0
 
 
