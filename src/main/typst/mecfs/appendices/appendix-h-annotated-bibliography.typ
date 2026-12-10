@@ -9052,14 +9052,14 @@ _Note: This bibliography was compiled in January 2025 and updated March 2026. Th
     *Key Findings:*:
         - 37 studies: 543 ME/CFS and 651 fibromyalgia patients vs 747 and 447 healthy controls
         - ME/CFS at rest: elevated adrenaline SMD 0.49 (95% CI 0.31–0.67, p \< 0.01); elevated β1-adrenergic receptor expression SMD 0.79 (95% CI 0.06–1.52, p=0.03)
-        - ME/CFS exercise-induced increases: α2A adrenergic receptor SMD 0.57 (0.18–0.97), β2 AR SMD 0.41 (0.02–0.81), COMT SMD 0.42 (0.03–0.81); greater noradrenaline response to orthostatic challenge
+        - ME/CFS exercise-induced increases: α2A adrenergic receptor SMD 0.57 (0.18–0.97), β2 AR SMD 0.41 (0.02–0.81), COMT SMD 0.42 (0.03–0.81); and a noradrenaline response to orthostatic challenge the source calls increased — printed as "SMD = .11 [−.47 to −.70]; Z = 2.10; p = .04", an interval that excludes its own estimate, so the direction rests on the source's p-value and not on its interval. *This block is outside the cycle section (46109–46541), so no `--section`/`--appendix` scope in this cycle's gates reads it; it is verified by direct read of the filed PDF*
         - Fibromyalgia: no baseline differences, and a diminished adrenaline response to exercise SMD −0.79 (−1.27 to −0.30) — the *opposite polarity* to ME/CFS
     *Conclusion:*: Within this cycle's search base, the adrenergic arm is the only midlife-relevant catecholamine arm with a substantial measured literature in ME/CFS. The dopaminergic arm is *not* unmeasured: it is measured centrally in one study (@Aregawi2026Noradrenergic), whose CSF Dopamine Pathway index (dopamine + DOPAC + HVA) is *normal* in PI-ME/CFS, and no study in the search base images dopaminergic tone in ME/CFS. Measurement heterogeneity limits clinical translation. The COMT result is small, exercise-provoked, direction-unresolved, and cannot separate the adrenergic from the dopaminergic arm, because COMT metabolises dopamine, noradrenaline and adrenaline.
     *Limitations:*: Heterogeneous assay types (plasma, saliva, receptor expression); small per-comparison study sets; ME/CFS–FM comorbidity not fully separable; non-standardized exercise protocols; peripheral assays only, so they do not establish central catecholamine status. Shares authorship and VUB samples with @Polli2022COMTCFSFM — one body of work, not two replications.
     *Certainty Assessment:*:
         - *Quality:* High (systematic review methodology)
         - *Sample:* Large combined sample
-        - *Replication:* Not independently replicated; the book's dysautonomia content is consistent with it, which is not replication
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched; the book's dysautonomia content is consistent with it, which is not replication
         - *Score:* 0.65
 
 === Sulheim et al.\ 2014 — Clonidine in Adolescent CFS: Sympathetic Activity Hypothesis
@@ -46133,7 +46133,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium-high (population cohort, peer-reviewed, self-reported exposure)
         - *Sample:* n=5,392 (535 ADHD)
-        - *Replication:* Not replicated — the direct test in an independent sample (@Chapman2025ADHDMenopauseNull) is null
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched. The direct test in an independent sample (@Chapman2025ADHDMenopauseNull) is null
         - *Score:* 0.70 (raw; population 0.75 → discounted 0.53)
 
 === Chapman et al.\ 2025 — ADHD Symptoms and Menopausal Experiences (Null)
@@ -46155,7 +46155,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium (adequately powered for its own design, FDR-corrected)
         - *Sample:* n=656
-        - *Replication:* First independent test of the cohort claim — negative
+        - *Replication:* In this cycle's search base, the first test of the cohort claim retrieved; replication was not systematically searched. Result negative
         - *Score:* 0.60 (raw; population 0.75 → discounted 0.45)
 
 === Osianlis et al.\ 2025 — ADHD and Sex Hormones in Females (Systematic Review)
@@ -46282,7 +46282,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* High for design (randomized crossover), limited population match
         - *Sample:* n=69
-        - *Replication:* Not replicated; the only randomized test of this question
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched; in the retrieved set no other randomized test of this question was retrieved
         - *Score:* 0.70 (raw; population 0.75 → discounted 0.53)
 
 === Wynchank & Kooij 2026 — Pharmacological Management of ADHD in Menopausal Women
@@ -46303,7 +46303,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Low-medium (narrative review with commercial COI)
         - *Sample:* n/a
-        - *Replication:* Its "no RCTs" claim is corroborated by this cycle's search: `estrogen therapy AND ADHD AND (trial)` → 2 records, no RCT
+        - *Replication:* Its `no RCTs` shorthand — the paper's own words are "no randomised controlled trials specific to (peri)menopausal women" — is corroborated by this cycle's search: `estrogen therapy AND ADHD AND (trial)` → 2 records, no RCT
         - *Score:* 0.50 (raw; population 0.75 → discounted 0.38)
 
 === Bofill Rodriguez et al.\ 2025 — Long-Term Hormone Therapy (Cochrane Review)
@@ -46315,7 +46315,7 @@ Search log and per-paper scoring:
     *Article Type:*: Cochrane systematic review of 24 RCTs (harm anchor, guideline tier)
     *Key Findings:*:
         - 45,660 participants; ~70% of data from HERS and WHI; mean age >60 y in most studies; one included study in perimenopausal women; ~30% aged 50–59
-        - Combined continuous estrogen + medroxyprogesterone (n=16,608, mean 5.6 y): coronary event RR 1.17 (0.95–1.44, moderate); stroke RR 1.39 (1.09–2.09, low); venous thromboembolism RR 2.03 (1.55–2.64 by the text and the findings table, 10 → 20 per 1000; the abstract prints 1.55–6.64 — the discrepancy is in the source, low); breast cancer RR 1.27 (1.03–1.56, moderate); gallbladder disease requiring surgery RR 1.64 (1.30–2.06); all clinical fractures RR 0.78
+        - Combined continuous estrogen + medroxyprogesterone (n=16,608, mean 5.6 y): coronary event RR 1.17 (0.95–1.44, moderate); stroke RR 1.39 (1.09–1.77 by the text and the findings table at mean 5.6 y, low; the abstract prints 1.09–2.09 — the discrepancy is in the source); venous thromboembolism RR 2.03 (1.55–2.64 by the text and the findings table, 10 → 20 per 1000; the abstract prints 1.55–6.64 — the discrepancy is in the source, low); breast cancer RR 1.27 (1.03–1.56, moderate); gallbladder disease requiring surgery RR 1.64 (1.30–2.06); all clinical fractures RR 0.78
         - Oestrogen-only (n=10,739 post-hysterectomy, mean 7 y): coronary event RR 0.94 (0.78–1.13); VTE RR 1.32 (1.00–1.74); breast cancer RR 0.79 (0.61–1.01); stroke RR 1.33 (1.06–1.67, moderate); gallbladder RR 1.78; fractures RR 0.73
         - Reviewers warn the estimates rest largely on oral formulations that may not represent current practice
     *Conclusion:*: Long-term hormone therapy carries quantified stroke, thromboembolic, breast-cancer and gallbladder risks with modest fracture benefit. Guideline-tier constraint on any estradiol-as-cognitive-intervention proposal.
@@ -46387,7 +46387,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Low-medium (clinic series, concept-defining)
         - *Sample:* n=446 (7 ADHD)
-        - *Replication:* Not replicated; the concept rests on 7 cases
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched; the concept rests on 7 cases
         - *Score:* 0.50 (raw; population 0.75 → discounted 0.38)
 
 === Haavisto et al.\ 2026 — Early- vs Late-Diagnosed ADHD (Register Follow-Up)
@@ -46409,7 +46409,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium (national register, long follow-up, small group cells)
         - *Sample:* n=508 (55 late-diagnosed)
-        - *Replication:* Not replicated; no comparable Nordic follow-up design found
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched; no comparable Nordic follow-up design was retrieved
         - *Score:* 0.60 (raw; population 0.75 → discounted 0.45)
 
 === Ali et al.\ 2024 — Bilateral Oophorectomy and Parkinson's Disease (Meta-Analysis)
@@ -46424,13 +46424,13 @@ Search log and per-paper scoring:
         - Oophorectomy WITH hysterectomy: RR 1.40 (95% CI 1.13–1.74)
         - Age at surgery not significant: RR 0.88 (95% CI 0.59–1.3)
         - Post-menopausal hormone use: NO significant association with Parkinson's disease, RR 1.07 (95% CI 0.92–1.26)
-    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This *fails to confirm* estrogen-withdrawal → dopaminergic degeneration. It does not cap the mechanism: the pooled interval spans a 2.5-fold increase, so the finding is compatible with the effect it does not detect: the midlife dopaminergic story must be framed as functional modulation, not neurodegeneration.
+    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This *fails to confirm* estrogen-withdrawal → dopaminergic degeneration. It does not cap the mechanism: the pooled interval spans a 2.5-fold increase, so the finding is compatible with the effect it does not detect. *Which framing to adopt is not decided by this paper*: a test that discriminates nothing cannot rule out one account and select the other. The functional reading is taken up elsewhere in this book for reasons stated there, and it is not this paper's finding.
     *Limitations:*: Only 4 studies; I² = 89%; parkinsonism vs Parkinson's disease distinguished clinically, not by imaging; surgical indication confounds; HRT formulation/duration not stratified. Full-text PDF unavailable (Elsevier bot challenge, no open-access copy) — abstract-only.
-    *ME/CFS Relevance:*: Blocks the strongest available version of the hormonal dopaminergic hypothesis, forcing the book to state the weaker, testable one.
+    *ME/CFS Relevance:*: *Leaves the strongest available version of the hormonal dopaminergic hypothesis unconfirmed* — it does not block it, and a null whose interval spans a 2.5-fold increase cannot. The testable version of the claim is stated where its own evidence is stated.
     *Certainty Assessment:*:
         - *Quality:* Medium (meta-analysis, very high heterogeneity)
         - *Sample:* 4 studies
-        - *Replication:* The PD null is consistent with older cohort work; the parkinsonism signal is unreplicated
+        - *Replication:* The PD null is consistent with older cohort work; in this cycle's search base the parkinsonism signal has no second body, and replication was not systematically searched
         - *Score:* 0.60 (raw; population 0.75 → discounted 0.45)
 
 === Itagaki et al.\ 2024 — Reduced DAT in Drug-Naive Adult ADHD
@@ -46450,7 +46450,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium (drug-naive design is the point; small n)
         - *Sample:* n=20 vs 20
-        - *Replication:* The accumbens result is unreplicated; direction is consistent with @Volkow2011adhddopamine
+        - *Replication:* In this cycle's search base the accumbens result has no second body, and replication was not systematically searched; direction is consistent with @Volkow2011adhddopamine
         - *Score:* 0.45 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.27; weight corrected 2026-12-09)
 
 === Oya et al.\ 2026 — Methylphenidate Lowers DAT and NET (Dual-Tracer PET)
@@ -46472,7 +46472,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium-high (longitudinal within-subject dual-tracer PET is rare)
         - *Sample:* n=21 / 12 repeat
-        - *Replication:* Not replicated; direction consistent with known stimulant-induced transporter regulation
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched; direction consistent with known stimulant-induced transporter regulation
         - *Score:* 0.55 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.33; weight corrected 2026-12-09)
 
 === Noppari et al.\ 2026 — Aberrant D2 and μ-Opioid Receptor Availability in Autism
@@ -46491,11 +46491,11 @@ Search log and per-paper scoring:
         - Authors' interpretation: disrupted modulation of social motivation and reward
     *Conclusion:*: The postsynaptic arm of the dopaminergic-substrate hypothesis is testable and positive in a neighbouring neurodivergent population, in the same accumbens territory where @Itagaki2024DATDrugNaiveADHD found presynaptic DAT reduction.
     *Limitations:*: n=16; males only, high-functioning only — not a female finding, a direct weakness for a midlife-women cycle; no hormonal stratification; raclopride sensitivity to endogenous dopamine means `lower availability` may reflect reduced release, not receptor density.
-    *ME/CFS Relevance:*: Two independent imaging modalities converging on nucleus accumbens in neurodivergent populations — the substrate the book's reward/arousal-fatigue account assumes.
+    *ME/CFS Relevance:*: Two tracers in the *same 16-male sample* (not independent samples) point to nucleus accumbens; @Itagaki2024DATDrugNaiveADHD (n = 20, ADHD, SPECT) is a separate sample. Convergence on the accumbens territory is the testable core of the substrate claim, carried at *0.27 in `#open-question`* — the claim is not asserted here at full strength, and it stands against the ME/CFS dopaminergic null (@Aregawi2026Noradrenergic, normal).
     *Certainty Assessment:*:
         - *Quality:* Medium (dual-tracer PET, small male-only sample)
         - *Sample:* n=16 vs 24
-        - *Replication:* Not replicated — no second body was retrieved in this cycle's search base; a second cohort reporting the same measure in the same population would test it
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched; a second cohort reporting the same measure in the same population would test it
         - *Score:* 0.45 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.27; weight corrected 2026-12-09)
 
 === Polli et al.\ 2022 — COMT Genetic and Epigenetic Regulation in CFS and Fibromyalgia
@@ -46515,7 +46515,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium (molecular, observational)
         - *Sample:* CFS and FM patient samples
-        - *Replication:* Not independently replicated
+        - *Replication:* No second body retrieved in this cycle's search base; replication was not systematically searched
         - *Score:* 0.55 (raw; population 0.85 → discounted 0.47)
 
 === Booth 2024 — Notes on Wynchank, Perimenopausal ADHD (Geneva Colloquium)
