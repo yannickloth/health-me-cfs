@@ -97,14 +97,36 @@ def occurrences(s, needle):
         i = j + 1
 
 
-def names_only(path, text, ban):
-    """True when every occurrence of `ban` in the line sits inside a quoted or backticked span.
+SENT_ENDS = ('.', ';', '|', '\u2014', '\n')
 
-    A rule line that forbids a phrase has to be able to name it. Without this rule, the plan's own cap
-    lines and its fenced ban list were reported as violations of the bans they define (33 of 33 findings
-    on a record scan), so the gate could not run in strict mode at all — and a gate that cannot run leaves
-    the record files, which Phase 3 reads, unguarded. Document text (.typ) never gets this skip: there the
-    phrase is a hit, quoted or not, because a quotation in the paper is a use of the phrase.
+
+def sentence_of(low, i):
+    """The sentence containing offset `i` (a sentence runs between the terminators . ; | em-dash)."""
+    start = 0
+    for term in SENT_ENDS:
+        j = low.rfind(term, 0, i)
+        if j >= start:
+            start = j + 1
+    end = len(low)
+    for term in SENT_ENDS:
+        j = low.find(term, i)
+        if j != -1 and j < end:
+            end = j
+    return low[start:end]
+
+
+def excused(path, text, ban):
+    """Per-occurrence excusal, records only. Document text (.typ) never gets one.
+
+    An occurrence is excused when it is *named* rather than used: it sits inside a quoted/backticked
+    span, or inside the same sentence as a withdrawal marker.
+
+    Round 6 found why the marker test cannot be line-level: these records write a whole phase's findings
+    as one table row, and plan:157 (2,099 characters) carries "withdrawn" once. Under the line-level test
+    that one word silenced the ban check for every phrase in the row — including "KEEPS governs", which is
+    on the ban list and was used there in the affirmative. A marker excuses the naming around it; it does
+    not excuse the row. Round 5's per-ban quoted-span test (`names_only`) is folded in here as the first
+    excusal; the line-level `skip_line` it replaces is gone.
     """
     if path.endswith('.typ'):
         return False
@@ -112,14 +134,30 @@ def names_only(path, text, ban):
     hits = occurrences(low, ban.lower())
     if not hits:
         return True
-    return set(hits) <= spans(low)
-
-
-def skip_line(path, text):
-    """Records may name a phrase to withdraw it; document text may not use it at all."""
-    if path.endswith('.typ'):
+    spans_named = spans(low)
+    for h in hits:
+        if h in spans_named:
+            continue                                    # named: quoted or backticked
+        if any(m in sentence_of(low, h) for m in SKIP_MARKERS):
+            continue                                    # named: same sentence as the withdrawal
         return False
-    return any(m in text.lower() for m in SKIP_MARKERS)
+    return True
+
+
+def scan_lines(path, lines, bans, offset=0):
+    """The bans over one file (or one section of it): fence content and naming-only lines are skipped
+    for records, never for document text. `offset` labels lines by their position in the whole file."""
+    hits, fence = [], False
+    for i, line in enumerate(lines):
+        if line.strip().startswith('```'):
+            fence = not fence   # a fence is the ban list, a cap table, a command — not prose
+            continue
+        if fence:
+            continue
+        for b in bans:
+            if b.lower() in line.lower() and not excused(path, line, b):
+                hits.append((b, f'{path}:{i + offset + 1}'))
+    return hits
 
 
 def added_lines(base):
@@ -146,24 +184,6 @@ def added_lines(base):
         elif not line.startswith('-'):
             ln += 1
     return rows
-
-
-def scan_lines(path, lines, bans, offset=0):
-    """The bans over one file (or one section of it): fence content and naming-only lines are skipped
-    for records, never for document text. `offset` labels lines by their position in the whole file."""
-    hits, fence = [], False
-    for i, line in enumerate(lines):
-        if line.strip().startswith('```'):
-            fence = not fence   # a fence is the ban list, a cap table, a command — not prose
-            continue
-        if fence:
-            continue
-        if skip_line(path, line):
-            continue
-        for b in bans:
-            if b.lower() in line.lower() and not names_only(path, line, b):
-                hits.append((b, f'{path}:{i + offset + 1}'))
-    return hits
 
 
 def main():
@@ -198,10 +218,8 @@ def main():
         print(f'bans ({len(bans)}): ' + ', '.join(f'"{b}"' for b in bans))
         hits = []
         for where, text in targets:
-            if skip_line(where.split(':')[0], text):
-                continue
             for b in bans:
-                if b.lower() in text.lower():
+                if b.lower() in text.lower() and not excused(where.split(':')[0], text, b):
                     hits.append((b, where))
         for b, where in sorted(hits):
             print(f'  [BAN_HIT] "{b}" at {where}')
