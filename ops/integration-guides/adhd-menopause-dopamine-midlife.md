@@ -121,7 +121,7 @@ bioenergetic signature that does not require a dopaminergic hypothesis — which
 why the axis can be stated for ME/CFS without settling the ADHD debate.
 (Certainty: **0.42** — raw 0.70 × population weight 0.60, the narrow single-site small-n imaging band,
 corrected at G0 2026-12-09 from 0.53; single study, n=43, cross-sectional **between stages**, no estradiol
-dose–response measured, no replication of the stage gradient in this cycle's search base.)
+estradiol not measured against the gradient, no replication of the stage gradient in this cycle's search base.)
 ]
 ```
 
@@ -238,7 +238,7 @@ Write these as search results, not as biological facts.
 - `part4-research/ch39-epidemiology-outcomes/`: sex-stratified midlife cognitive
   outcome epidemiology — `@Ali2024OophorectomyPD` (PD RR 1.38, 0.76–2.49,
   I²=89% null; parkinsonism RR 1.80, 1.29–2.52; HRT RR 1.07, 0.92–1.26) as the
-  ceiling on the estrogen-withdrawal→neurodegeneration claim.
+  boundary on the estrogen-withdrawal→neurodegeneration claim — it fails to confirm the claim and does not cap it.
 - `part4-research/hypothesis-registry.typ`: new dated block
   `= Entries added 2026-12-09: adhd-menopause-dopamine-midlife`, one row per new
   environment, certainties as proposed above.

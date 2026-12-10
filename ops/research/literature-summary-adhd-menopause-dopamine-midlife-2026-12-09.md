@@ -170,10 +170,13 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      of the final menstrual period**.
   2. **Every test of hormone allocation on cognitive slopes during the trial and
      across ~10 years of follow-up was statistically non-significant.**
-  3. Conclusion as stated: mid-cycle-timing menopause hormone therapy produces
-     **no long-term cognitive harm and no cognitive benefit or protection against
-     decline**.
-- **Limitations:** ~48% of eligible women returned for follow-up (attrition);
+  3. Conclusion as printed: "In these KEEPS Continuation analyses, there were no long-term
+     cognitive effects of shortterm exposure to mHT started in early menopause versus placebo"
+     (`Gleason2024KEEPSContinuation`). The same paper's findings line: "mHT poses no long-term cognitive
+     harm; conversely, it provides no … protective effects against cognitive decline" — the ellipsis
+     stands for the paper's own words for the null on benefit, which this cycle does not use as a term.
+     The conclusion sentence is the trial's battery in recently postmenopausal women — not an ADHD instrument.
+- **Limitations:** 299 of 622 invited women enrolled (48 %), and paired cognitive data exist for 275 of the original 727 (37.8 %) — attrition, with both denominators named;
   cognitively healthy, largely highly educated participants; cognitive tests are
   not ADHD-sensitive (no attention/vigilance battery); the null is for cognition
   in general, not for attention specifically. Co-author Kantarci reports DSMB
@@ -209,7 +212,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   progestogen type and dose not fully harmonized; author overlap with
   `Mosconi2017PerimenopauseBioenergetic` (Mosconi is a co-author) — **not
   independent** of it.
-- **Replication:** the overall null replicates `Gleason2024KEEPSContinuation`. The
+- **Replication:** the overall null is **concordant with** `Gleason2024KEEPSContinuation`. Independence is not established — whether the meta-analysis contains that trial is an open verification item — so this is not a replication. The
   positive surgical-menopause cell is unreplicated.
 - **PDF:** full text filed (Frontiers, open access), 24 p, title check pass.
 
@@ -241,7 +244,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   bioenergetics; cross-sectional between-stage comparison, not longitudinal within
   women; memory correlations are modest; no ADHD/attention measures; no
   estradiol-level correlation reported in the primary result.
-- **Replication:** the AD bioenergetic phenotype line is replicated in the
+- **Concordance:** the AD bioenergetic phenotype line is reported in the
   literature the book already cites (`Mosconi2013GlucoseAD`,
   `Swerdlow2014MitoCascadeAD`). The perimenopause-specific stage gradient is
   **not independently replicated**.
@@ -462,7 +465,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 
 ### 15. Ali2024OophorectomyPD
 
-- **Sub-topic:** C · **Framing:** F3 — empirical ceiling on the F1/F4 claim
+- **Sub-topic:** C · **Framing:** F3 — fails to confirm the F1/F4 claim; **not a cap** on it
 - **Design + n + journal:** systematic review + meta-analysis of **4
   observational studies** of bilateral oophorectomy; *Parkinsonism Relat Disord*
   2024;121:106025
@@ -480,7 +483,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   5. **No significant association between post-menopausal hormone use and
      Parkinson's disease: RR 1.07 (95% CI 0.92–1.26)** — hormone therapy is not
      protective.
-  6. Reading for this cycle: this **sets the ceiling** on
+  6. Reading for this cycle: this **fails to confirm**, and does not cap,
      estrogen-withdrawal → dopaminergic degeneration. Surgical estrogen ablation
      does not produce a clean Parkinson signal, and HRT does not prevent one.
      The midlife dopaminergic story must be framed as **functional/dosimetric
@@ -613,7 +616,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      **adrenergically opposite** in their exercise response.
   4. Reading for this cycle: the profile that dominates ME/CFS is **adrenergic,
      not dopaminergic**. The **COMT** result supplies the
-     catecholamine-clearance step that **estradiol is known to modulate**, which
+     catecholamine-clearance step whose estradiol regulation is **asserted in the general endocrine literature and not measured in this cycle** (0 included papers, no stated sign), which
      is the mechanistic bridge between the menopause and the ME/CFS catecholamine
      picture.
 - **Limitations:** high heterogeneity across assay types (plasma vs saliva vs
@@ -637,18 +640,18 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 - **Key findings:**
   1. Reports **COMT methylation/expression regulation in CFS and FM samples** and
      its relation to **inflammatory measures**.
-  2. Establishes that the enzyme COMT is altered in the fatigue syndromes. (G0 2026-12-09 withdrew our earlier wording "estradiol is known to regulate" — that link has *no included paper* in this cycle and *no stated sign*.) is
-     **measurably altered in the fatigue syndromes themselves**.
-  3. Candidate bridge, one end documented (the label "Chain closure" is withdrawn at G0 2026-12-09): the ADHD-menopause literature asserts **estradiol → COMT →
-     catecholamine availability** — *no direction is stated* (the bullet's own tail says so), so the phrase
-     catecholamine change. This paper supplies the **ME/CFS-side half** of the
-     same chain, in the opposite direction of inference: catecholamine handling is
-     altered in ME/CFS/FM, and it is named as the enzyme estradiol is said to modulate in the general endocrine literature — **a link with no included paper in this cycle** (QA5 58/30/0, QL8 67/20/0) and no stated sign `[S-R3-15]`.
-  4. With `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42) the
-     chain **estradiol decline → COMT change → catecholamine availability →
-     adrenergic dysregulation** has its **ME/CFS end documented** and its **estradiol end unmeasured** —
-     "documented at both ends" is withdrawn (G0 2026-12-09): the estradiol end has **0 included papers**
-     (QA5 58/30/0, QL8 67/20/0) and **no stated sign** `[S-R3-15]`.
+  2. Establishes that COMT — **measurably altered in fatigue-syndrome samples**. (G0 2026-12-09 withdrew
+     our earlier wording `estradiol is known to regulate`: that limb has *no included paper* in this cycle
+     and *no stated sign*, so the sentence names only what this paper measures.)
+   3. Candidate bridge, one end documented (the term `chain closure` was withdrawn at G0 2026-12-09). This
+     paper supplies the **ME/CFS-side half** — catecholamine handling (COMT methylation/expression) is
+     altered in CFS/FM. **No direction is stated here, and none is supplied by the ADHD–menopause side:**
+     the chain estradiol → COMT → catecholamine availability is asserted there and unmeasured here
+     (QA5 58/30/0, QL8 67/20/0) `[S-R3-15]`.
+   4. With `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42) the **ME/CFS end** of
+      estradiol → COMT → catecholamine availability → adrenergic dysregulation is documented, and the
+      **estradiol end is unmeasured** — `documented at both ends` is withdrawn (G0 2026-12-09): the
+      estradiol end has **0 included papers** (QA5 58/30/0, QL8 67/20/0) and **no stated sign** `[S-R3-15]`.
 - **Limitations:** sample size limited; methylation measured in peripheral
   blood, not brain; direction of causation between inflammation and COMT
   methylation not established; **shares authorship and cohort with
@@ -715,7 +718,7 @@ use. This agent does **not** edit chapter files.
    subgroup **1.88 (0.43–8.24)** **uninformative**, cardiac arrest/arrhythmia
    **1.60 (0.94–2.72)** not significant; the female-specific question is open.
 5. **`@Mosconi2017PerimenopauseBioenergetic` (0.42, G0-corrected)** → container set by the cycle cap: **`#speculation`**, not *hypothesis*, in the
-   midlife/energy chapters: perimenopause as a **between-stage gradient** (the transition itself inferred, not measured; no estradiol dose–response reported)
+   midlife/energy chapters: perimenopause as a **between-stage gradient** (the transition itself inferred, not measured; no estradiol level measured against the gradient, so no dose-related reading is reported)
    (FDG-PET CMRglc reduction + platelet COX reduction, gradient
    post > peri > pre, p<0.001). This is the F4 bridge to the book's
    energy-deficit core. Give it the falsifiable prediction: **ME/CFS onset in
@@ -734,7 +737,7 @@ use. This agent does **not** edit chapter files.
 8. **`@Osianlis2025ADHDSexHormones` (0.49)** + **`@Camara2022SexHormonesADHD`
    (0.41)** → *limitation* / *open-question*: the hormonal ADHD evidence base is
    4 → 11 studies, "contradicting information", and **menopause explicitly not
-   yet studied**. This is the honest ceiling on F1.
+   yet studied**. This is the honest boundary on F1: the evidence does not confirm the claim, and a null with a wide interval cannot cap it.
 9. **`@Polli2022COMTCFSFM` (0.47)** → candidate-bridge citation with
    `@Hendrix2025AdrenergicDysfunction`; state the **shared-authorship non-independence**.
 10. **`@Haavisto2026LateDiagnosedADHD` (0.45)** +

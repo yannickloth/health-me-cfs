@@ -18,7 +18,7 @@ appendix-H entries: 20/21 (20 papers; Booth 2024 conference notes have no biblio
 scrape-registry: appended (section "ADHD × Menopause × Midlife Dopamine
                    (adhd-menopause-dopamine-midlife) — Literature Search (2026-12-09)")
 typst compile:   PASS (typst 0.14.2, full document, exit 0)
-search log:      complete (60 queries + 2 grey-literature items, F1–F4 counts,
+search log:      complete (55 logged queries + 2 grey-literature items, F1–F4 counts,
                    nulls, harm, indirect-link chains, coverage declaration)
 literature summary: complete (20 blocks + scoring table + integration ranking)
 phase: report (all file phases done)
@@ -62,7 +62,7 @@ supported. Each query below is tagged to the framing(s) it serves.
 |----|---------|----------------------|----------------------|
 | **F1** | **Hormonal unmasking / exacerbation** — the perimenopausal estradiol decline lowers dopaminergic tone (synthesis, D2/DAT, COMT, MAO), so midlife women show new or worsening ADHD-type inattention. | Cohort or imaging evidence of excess perimenopausal ADHD symptoms; estradiol→dopamine mechanism links; stimulant response after surgical menopause. | Null association between menopause stage and ADHD symptoms; hormone therapy with no cognitive effect. |
 | **F2** | **Diagnostic mimicry / ascertainment** — midlife "ADHD" in women is mislabelled menopausal brain fog, sleep loss, distress, prodromal decline, or under-diagnosed childhood ADHD surfacing through care contact. | Late-diagnosed cohorts with fewer childhood symptoms; ADHD found in dementia clinics; diagnostic-mimicry series. | Late-diagnosed groups with clear childhood symptom reports; validated diagnostic accuracy in older adults. |
-| **F3** | **Null / no specific hormonal link** — the hormonal ADHD literature is thin, small, and contradicting; measured menopause–ADHD links are null after correction. | Systematic reviews reporting contradicting evidence; adequately powered nulls; zero RCTs. | Large replicated positive effect; RCT evidence of estrogen benefit for ADHD. |
+| **F3** | **Null / no specific hormonal link** — the hormonal ADHD literature is thin, small, and contradicting; measured menopause–ADHD links are null after correction. | Systematic reviews reporting contradicting evidence; adequately powered nulls; no randomised trial of a hormonal intervention for ADHD. | Large replicated positive effect; RCT evidence of estrogen benefit for ADHD. |
 | **F4** | **Energetic / bioenergetic reading** — the midlife female cognitive-energy drop is a neuroenergetic transition (glucose metabolism, mitochondrial oxidative phosphorylation), not primarily a dopaminergic one; it maps onto the ME/CFS energy-deficit frame. | Perimenopausal brain glucose/mitochondrial decline; fatigue-syndrome bioenergetic measures across menopause. | Dopamine-specific findings that are not accompanied by energetic change. |
 
 ### Per-framing evidence counts (included papers)
@@ -177,7 +177,7 @@ ME/CFS side. Hit counts are PubMed results.
    **67**. ME/CFS side: `COMT AND CFS` → **18**, of which
    `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42, interval
    0.03–0.81) and `@Polli2022COMTCFSFM` (COMT methylation/expression in CFS and
-   FM) complete the chain. ⇒ **Chain closed with included papers.**
+   FM) report altered COMT in fatigue-syndrome samples. The ME/CFS half has included papers; **the estradiol half has none** (see the G0 correction below this list).
 
 > **G0 correction (2026-12-09, decision gate): this line, as written, overstates the record and must not reach document text.** The estradiol → COMT end has **zero included papers** in this cycle (QA5 58/30/0, QL8 67/20/0), links COMT → catecholamine availability and availability → adrenergic phenotype are **unmeasured**, and **no retrieved source states the sign** of any link. The chain is a candidate bridge with named gaps. Recorded at G0 because the Phase 1 record is what later cycles and the Phase 6 sweep read. Also corrected here: the framing table's F1 "5 support" count is a **query-count** observation, not a corpus-level claim, and the F1-supporting set collapses to one body under the cycle's non-independence rule (shared authors/sample: Wynchank, Kooij, Larsson).
 5. **Estradiol → brain glucose metabolism / mitochondrial oxidative
@@ -211,9 +211,9 @@ ME/CFS side. Hit counts are PubMed results.
 | No ADHD-diagnosis main effect and no diagnosis × menopause-stage interaction on menopausal complaints, after FDR correction (n=656) | `Chapman2025ADHDMenopauseNull` | Direct null test of F1 |
 | Only 4 studies met inclusion criteria across all reproductive stages; "available studies present contradicting information" | `Camara2022SexHormonesADHD` | Caps how far the hormonal mechanism may be claimed |
 | Menopause explicitly not yet studied in the ADHD–sex-hormone literature (11 studies, puberty/menstrual cycle only) | `Osianlis2025ADHDSexHormones` | Coverage map: the midlife claim has no direct trial base |
-| KEEPS Continuation: estradiol/CEE randomization produced no long-term cognitive benefit AND no harm (~10 y, n=275) | `Gleason2024KEEPSContinuation` | Removes the "estrogen protects midlife cognition" lever |
+| KEEPS Continuation: estradiol/CEE randomization produced no long-term cognitive benefit AND no harm (~10 y, n=275) | `Gleason2024KEEPSContinuation` | Removes the `estrogen protects midlife cognition` lever (the cycle's term, not the paper's words) |
 | MHT meta-analysis: no overall cognitive effect; estrogen–progestogen for spontaneous menopause associated with MMSE **decline** (SMD −1.853) | `Andy2024MHTCognitionMeta` | Timing/formulation-dependent, not a general benefit |
-| Bilateral oophorectomy NOT associated with Parkinson disease (RR 1.38, 0.76–2.49, I²=89%); post-menopausal hormone use not protective (RR 1.07, 0.92–1.26) | `Ali2024OophorectomyPD` | Ceiling on estrogen-withdrawal→dopaminergic-degeneration |
+| Bilateral oophorectomy NOT associated with Parkinson disease (RR 1.38, 0.76–2.49, I²=89%); post-menopausal hormone use not protective (RR 1.07, 0.92–1.26) | `Ali2024OophorectomyPD` | Fails to confirm estrogen-withdrawal→dopaminergic-degeneration |
 | No significant cardiovascular association for ADHD medication overall (3.9M participants); female subgroup RR 1.88 (0.43–8.24) uninformative | `Zhang2022ADHDMedCV` | Safety evidence is null overall, uninformative for women specifically |
 | ME/CFS CSF dopaminergic pathway normal; noradrenergic deficiency only | `Aregawi2026Noradrenergic` (existing key) | Direct null on the dopaminergic hypothesis in ME/CFS |
 | `estrogen therapy AND ADHD AND (trial)` → **2 hits, no RCT** | PubMed | Evidence gap: no estrogen RCT for ADHD symptoms exists |
@@ -226,7 +226,7 @@ ME/CFS side. Hit counts are PubMed results.
 | Oestrogen-only: stroke RR 1.33 (1.06–1.67); VTE RR 1.32 (1.00–1.74); gallbladder RR 1.78; fractures RR 0.73 (protective); breast cancer RR 0.79 (0.61–1.01) | `BofillRodriguez2025CochraneHT` | Same cohort caveats |
 | MHT cardiovascular benefit/risk profile with initiation-timing dependence | `Gu2024MHTCV` | Constrains any estradiol-as-cognitive-intervention proposal |
 | Stimulant/lisdexamfetamine side effects in midlife women post-RRSO; more side effects endorsed on active drug | `Metcalf2024LisdexamfetamineRSO` | RCT-level, short exposure, BRCA-risk population |
-| ADHD medication CV safety: cardiac arrest/tachyarrhythmia RR 1.60 (0.94–2.72) not significant; older adults 1.59 (0.62–4.05) | `Zhang2022ADHDMedCV` | "modest increase cannot be excluded" is the authors' own limit |
+| ADHD medication CV safety: cardiac arrest/tachyarrhythmia RR 1.60 (0.94–2.72) not significant; older adults 1.59 (0.62–4.05) | `Zhang2022ADHDMedCV` | "a modest risk increase could not be ruled out, especially for the risk of cardiac arrest or tachyarrhythmias" is the authors' own limit (verbatim from the filed abstract; an earlier draft paraphrased it as `modest increase cannot be excluded`, in backticks, which is the form for wording the paper does not print) |
 | Stimulant prescribing in perimenopause requires cardiovascular monitoring per expert consensus; NO RCTs in (peri)menopausal women | `Wynchank2026ADHDPerimenopauseMx` | Authors have a commercial COI (ADHD Powerbank founder) |
 
 ## Shared-cohort overlap flags (non-independence)
@@ -272,8 +272,12 @@ Screened and **excluded** (with reasons):
 
 ## Coverage declaration
 
-Search depth: ~60 PubMed queries (4 rounds) + 2 grey-literature pages,
-2015–2026, humans, English. Total hits screened: ~1,700 title/abstract records.
+Search depth: **55 logged PubMed queries** (4 rounds; the query table has 55 rows and the run's
+`esearch` output files carry 55 distinct `Q…` ids — the two counts agree) + 2 grey-literature pages,
+2015–2026, humans, English. **Screened: 1,345 title/abstract records**, the sum of the table's
+Screened column. (G0 round 5: this line said "~60 queries" and "~1,700 screened"; neither is
+derivable from the table, so both are withdrawn. The sum of the Hits column is 5,946,187, dominated
+by one over-broad query returning 5,940,111 records — total hits is not a measure of screen depth.)
 Included: 20 papers + 1 grey-literature item.
 
 **Coverage claim — what is and is not established:**
