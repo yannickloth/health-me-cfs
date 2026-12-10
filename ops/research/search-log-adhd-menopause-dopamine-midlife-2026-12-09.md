@@ -15,8 +15,8 @@ abstract sidecars: 20/20 (Literature/<cat>/<KEY>/abstract.txt)
 bib entries:     20      (6 routed .bib files; awk-verified key list in the run report)
 appendix-H entries: 20/21 (20 papers; Booth 2024 conference notes have no bibliography block — non-peer-reviewed notes are cited in text, not given an annotated-bibliography entry,
                      new section <sec:bib-adhd-menopause-dopamine-midlife>)
-scrape-registry: appended (section "ADHD × Menopause × Midlife Dopamine
-                   (adhd-menopause-dopamine-midlife) — Literature Search (2026-12-09)")
+scrape-registry: appended (section `ADHD × Menopause × Midlife Dopamine
+                   (adhd-menopause-dopamine-midlife) — Literature Search (2026-12-09)` — this record's own heading, in backticks)
 typst compile:   PASS (typst 0.14.2, full document, exit 0)
 search log:      complete (55 logged queries + 2 grey-literature items, F1–F4 counts,
                    nulls, harm, indirect-link chains, coverage declaration)
@@ -179,7 +179,7 @@ ME/CFS side. Hit counts are PubMed results.
    0.03–0.81) and `@Polli2022COMTCFSFM` (COMT methylation/expression in CFS and
    FM) report altered COMT in fatigue-syndrome samples. The ME/CFS half has included papers; **the estradiol half has none** (see the G0 correction below this list).
 
-> **G0 correction (2026-12-09, decision gate): this line, as written, overstates the record and must not reach document text.** The estradiol → COMT end has **zero included papers** in this cycle (QA5 58/30/0, QL8 67/20/0), links COMT → catecholamine availability and availability → adrenergic phenotype are **unmeasured**, and **no retrieved source states the sign** of any link. The chain is a candidate bridge with named gaps. Recorded at G0 because the Phase 1 record is what later cycles and the Phase 6 sweep read. Also corrected here: the framing table's F1 "5 support" count is a **query-count** observation, not a corpus-level claim, and the F1-supporting set collapses to one body under the cycle's non-independence rule (shared authors/sample: Wynchank, Kooij, Larsson).
+> **G0 correction (2026-12-09, decision gate): this line, as written, overstates the record and must not reach document text.** The estradiol → COMT end has **zero included papers** in this cycle (QA5 58/30/0, QL8 67/20/0), links COMT → catecholamine availability and availability → adrenergic phenotype are **unmeasured**, and **no retrieved source states the sign** of any link. The chain is a candidate bridge with named gaps. Recorded at G0 because the Phase 1 record is what later cycles and the Phase 6 sweep read. Also corrected here: the framing table's F1 `5 support` count is a **query-count** observation, not a corpus-level claim, and the F1-supporting set collapses to one body under the cycle's non-independence rule (shared authors/sample: Wynchank, Kooij, Larsson).
 5. **Estradiol → brain glucose metabolism / mitochondrial oxidative
    phosphorylation.** `estradiol AND brain glucose` → **401**; `estrogen AND
    mitochondrial complex I / cytochrome c oxidase AND (brain OR platelet)` →
@@ -191,7 +191,7 @@ ME/CFS side. Hit counts are PubMed results.
    cerebral blood flow` → **24**. Not measured in ME/CFS in this search.
 7. **Estradiol withdrawal → microglia / neuroinflammation.** → **76**. Not
    included; noted as a candidate mechanism for post-partum/perimenopausal
-   "brain fog" overlap.
+   `brain fog` overlap.
 8. **Estradiol → mast-cell priming.** → **76**; the book already carries
    `@Zaitsu2007estradiolMastCell`.
 9. **Menopause/estrogen → POTS/dysautonomia.** → **20**; the book already
@@ -275,10 +275,33 @@ Screened and **excluded** (with reasons):
 Search depth: **55 logged PubMed queries** (4 rounds; the query table has 55 rows and the run's
 `esearch` output files carry 55 distinct `Q…` ids — the two counts agree) + 2 grey-literature pages,
 2015–2026, humans, English. **Screened: 1,345 title/abstract records**, the sum of the table's
-Screened column. (G0 round 5: this line said "~60 queries" and "~1,700 screened"; neither is
+Screened column. (G0 round 5: this line said `~60 queries` and `~1,700 screened`; neither is
 derivable from the table, so both are withdrawn. The sum of the Hits column is 5,946,187, dominated
 by one over-broad query returning 5,940,111 records — total hits is not a measure of screen depth.)
 Included: 20 papers + 1 grey-literature item.
+
+**Search base (definition, added 2026-12-10 at G0 round 7).** The phrase `this cycle's search base` is
+named as a bound **50 times** across this cycle's records (measured at `a0d03de3`: plan 6, synthesis 12,
+summary 15, guide 3, appendix cycle section 12, log 0, registry 0) — **12 of them inside published
+appendix replication fields** — and until now it was defined nowhere. A bound that is never defined bounds
+nothing, so it is defined here, once:
+
+- **In the base:** the 55 logged PubMed queries of this log (NCBI E-utilities `esearch` → `esummary` →
+  `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,345 title/abstract records screened
+  from them. Full text was retrieved by the channels listed under PDF retrieval (curl for open-access,
+  BrowserOS neo for PMC and publisher pages). The two grey-literature pages (Geneva colloquium, Booth's
+  session notes) are in the base as grey items.
+- **Not in the base:** the **Cochrane Library as a search platform** — no Cochrane Library search was run.
+  `@BofillRodriguez2025CochraneHT` entered this cycle through a PubMed query and was fetched from
+  PMC12658958; its own 24 studies, 45,660 participants and its 26 September 2024 search date are **the
+  review's base, not this cycle's**. Also out: EMBASE, PsycINFO, Web of Science, Scopus;
+  ClinicalTrials.gov and the WHO ICTRP; reference-list and citation-list mining; non-English literature;
+  LMIC-indexed journals; and everything in `Not searched (out of scope this cycle)` below.
+- **What the bound licenses:** a statement that no second body, trial, cohort or replication was
+  *retrieved* in this 55-query PubMed set. It does not license `first`, `only`, `no … exists`, `the only
+  randomized test`, or any systematic-coverage claim. `ops/scripts/replication_scope_audit.py` enforces
+  that a coverage universal names a bound, and its `--base-file` option checks that the bound it names is
+  defined on this page.
 
 **Coverage claim — what is and is not established:**
 
@@ -299,7 +322,10 @@ Included: 20 papers + 1 grey-literature item.
 - **Not searched (out of scope this cycle):** testosterone-based ADHD modulation
   in women; thyroid–catecholamine interaction; non-US/non-Scandinavian midlife
   female ADHD cohorts (the available literature is Scandinavian, Japanese,
-  Finnish, UK); all ADHD→dementia association work.
+  Finnish, UK); all ADHD→dementia association work; the Cochrane Library as a
+  search platform; EMBASE, PsycINFO, Web of Science, Scopus; ClinicalTrials.gov and
+  the WHO ICTRP; reference-list and citation-list mining; non-English literature.
+  See `Search base (definition)` above.
 - **Geographic/population bias to declare:** the positive perimenopause–ADHD
   evidence is Icelandic (one cohort, self-reported diagnosis). The null is British
   (one cross-sectional sample, existing diagnoses). No low- or middle-income
@@ -345,7 +371,7 @@ link chain, Metcalf serves both F1 and the harm class).
 | Polli2022COMTCFSFM | yes | pass | PMC9598022 via BrowserOS neo |
 
 Title check method: `pdftotext <file> - | tr '\n' ' ' | tr -s ' ' | grep -ic
-"<paper title>"` → 1+ for every filed PDF. Line-broken titles required the
+`<paper title>` → 1+ for every filed PDF. Line-broken titles required the
 whitespace-normalized form (a naive grep returned 0 for 8 papers and was
 re-run; all 8 then passed).
 

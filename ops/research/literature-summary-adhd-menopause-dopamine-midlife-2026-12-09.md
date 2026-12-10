@@ -99,8 +99,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   5. Authors' conclusion: women with ADHD do **not** report greater menopausal
      complaints at any menopausal stage; they call for longitudinal and
      qualitative designs.
-- **Limitations:** cross-sectional, self-selected sample; "existing ADHD
-  diagnosis" as ascertainment; medication status confounds symptom reporting;
+- **Limitations:** cross-sectional, self-selected sample; the cycle's shorthand `existing ADHD
+  diagnosis` for @Chapman2025ADHDMenopauseNull's own "existing diagnosis of ADHD" as ascertainment; medication status confounds symptom reporting;
   symptom-attribution interpretation is post-hoc; online sample.
 - **Replication:** in this cycle's search base, the first direct test of the cohort claim
   retrieved, in an independent population — negative; replication was not systematically
@@ -145,8 +145,9 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      between Wender Utah scores and sex hormone levels), **a single case report**
      of premenstrual worsening (Quinn 2005), a narrative review, and one
      exploratory pubertal-onset study.
-  3. Review conclusion, as worded: the literature "is limited. Available studies
-     present **contradicting information**."
+  3. @Camara2022SexHormonesADHD, conclusion as worded in the filed abstract: "the literature on the
+     relationship between sex hormones and ADHD is limited. Available studies present contradicting
+     information."
 - **Limitations:** very small evidence base; the review's own ceiling; includes
   case-report-level evidence because that is what exists.
 - **Replication:** is itself a review. It caps how strongly the book may state a
@@ -172,9 +173,12 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      across ~10 years of follow-up was statistically non-significant.**
   3. Conclusion as printed: "In these KEEPS Continuation analyses, there were no long-term
      cognitive effects of shortterm exposure to mHT started in early menopause versus placebo"
-     (`Gleason2024KEEPSContinuation`). The same paper's findings line: "mHT poses no long-term cognitive
-     harm; conversely, it provides no … protective effects against cognitive decline" — the ellipsis
-     stands for the paper's own words for the null on benefit, which this cycle does not use as a term.
+     (`Gleason2024KEEPSContinuation`). The same paper's findings line, quoted in full with no ellipsis:
+     "These findings suggest that mHT poses no long-term cognitive harm; conversely, it provides no
+     cognitive benefit or protective effects against cognitive decline." Verbatim in the filed PDF. The
+     phrase `no cognitive benefit` sits **inside this quotation only**: it is on this cycle's ban list,
+     a quoted span is excused in a record, and document text gets no excusal — do not copy it into
+     Appendix H.
      The conclusion sentence is the trial's battery in recently postmenopausal women — not an ADHD instrument.
 - **Limitations:** 299 of 622 invited women enrolled (48 %), and paired cognitive data exist for 275 of the original 727 (37.8 %) — attrition, with both denominators named;
   cognitively healthy, largely highly educated participants; cognitive tests are
@@ -182,8 +186,9 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   in general, not for attention specifically. Co-author Kantarci reports DSMB
   roles for Pfizer and Takeda and research support from Avid.
 - **Replication:** consistent with the WHI-adjacent CEE literature and with
-  `Andy2024MHTCognitionMeta` (no overall effect). The "estrogen protects midlife
-  cognition" lever is **not available** to the cycle's hypothesis.
+  `Andy2024MHTCognitionMeta` (no overall effect). The cycle's own label `estrogen protects midlife
+  cognition` (backticks: the cycle's phrase, not a paper's) is **not available** as a lever for the
+  cycle's hypothesis.
 - **PDF:** full text filed (PLOS Medicine, open access), 21 p, title check pass.
 
 ### 6. Andy2024MHTCognitionMeta
@@ -423,7 +428,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   2. Shared features of the 7: **younger** than the whole clinic population,
      **predominantly inattention** symptoms, **latent** manifestation, and a
      **stressful life event preceding** the manifestation.
-  3. The authors rename "late-onset ADHD" as **"late-manifestation"** ADHD and
+  3. @Sasaki2022LateManifestationADHD rename their own "late-onset ADHD" (their
+     words, in their PDF) as **"late-manifestation"** ADHD and
      advise that it be considered in the **differential of suspected dementia**.
   4. Reading for this cycle: a **diagnostic-mimicry pathway running opposite** to
      the ADHD→dementia association already integrated at
@@ -487,7 +493,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   3. Oophorectomy **with** hysterectomy carried higher risk than without:
      **RR 1.40 (95% CI 1.13–1.74)**.
   4. **Age at surgery not significant: RR 0.88 (95% CI 0.59–1.3)** — the
-     early-surgery/"abrupt estrogen loss" version of the claim is not supported.
+     early-surgery / `abrupt estrogen loss` version of the claim (the cycle's shorthand,
+     in backticks) is not supported.
   5. **No significant association between post-menopausal hormone use and
      Parkinson's disease: RR 1.07 (95% CI 0.92–1.26)** — hormone therapy is not
      protective.
@@ -683,8 +690,9 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   establish that the clinical community treats the perimenopausal ADHD question as
   live, and to source the qualitative statements the cycle's clinical sections
   need.
-- **Content recorded (full list in the search log):** oestrogen (oestradiol, "the
-  most potent oestrogen") acts on dopamine and must be counted in ADHD diagnosis
+- **Content recorded (full list in the search log):** oestrogen (oestradiol, `the most potent
+  oestrogen` — the Booth conference notes' phrase, in backticks; presenter's words, no filed PDF) acts
+  on dopamine and must be counted in ADHD diagnosis
   **and** treatment; three oestrogen-decline "critical" windows (premenstrual,
   post-partum, perimenopausal); ~3× more anxiety, depression, vasomotor symptoms
   and sexual dysfunction in perimenopausal ADHD women; symptoms from the mid-40s;
@@ -715,7 +723,12 @@ use. This agent does **not** edit chapter files.
 2. **`@BofillRodriguez2025CochraneHT` (0.64)** → *warning* environment wherever
    the cycle proposes estradiol/MHT as a cognitive strategy: **stroke RR 1.39
    (1.09–2.09)**, **VTE RR 2.03 (1.55–6.64)**, **breast cancer RR 1.27
-   (1.03–1.56)**, with the "mean age >60, only ~30% aged 50–59" caveat.
+   (1.03–1.56)**, with the review's own patient-selection caveat, in its words: "Most of the included
+    studies had a mean participant age over 60 years, and only one focused on perimenopausal women. In
+    all but one of the 24 studies that reported mean participant age, the mean age at enrolment was over
+    50 years." (verbatim, `@BofillRodriguez2025CochraneHT`, filed PDF). The cycle's shorthand for this
+    — `mean age >60`, `~30% aged 50–59` — is the cycle's, not the review's: the review prints no 50–59
+    percentage. The appendix prints the same reading as a derived summary line.
    **pub7 checked 2026-12-10 — the magnitudes are unchanged** (block 10; scrape-registry
    entry dated 2026-12-10).
 3. **`@Gleason2024KEEPSContinuation` (0.60)** + **`@Andy2024MHTCognitionMeta`
@@ -747,8 +760,8 @@ use. This agent does **not** edit chapter files.
    ADHD diagnosis requirement, more side effects.
 8. **`@Osianlis2025ADHDSexHormones` (0.49)** + **`@Camara2022SexHormonesADHD`
    (0.41)** → *limitation* / *open-question*: the hormonal ADHD evidence base is
-   4 → 11 studies, "contradicting information", and **menopause explicitly not
-   yet studied**. This is the honest boundary on F1: the evidence does not confirm the claim, and a null with a wide interval cannot cap it.
+   4 → 11 studies, @Camara2022SexHormonesADHD's own conclusion "available studies
+   present contradicting information", and **menopause explicitly not yet studied**. This is the honest boundary on F1: the evidence does not confirm the claim, and a null with a wide interval cannot cap it.
 9. **`@Polli2022COMTCFSFM` (0.47)** → candidate-bridge citation with
    `@Hendrix2025AdrenergicDysfunction`; state the **shared-authorship non-independence**.
 10. **`@Haavisto2026LateDiagnosedADHD` (0.45)** +
