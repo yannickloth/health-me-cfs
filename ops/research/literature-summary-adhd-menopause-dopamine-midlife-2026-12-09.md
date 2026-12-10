@@ -35,7 +35,7 @@ Tier certainty cap = the maximum raw certainty the design can support.
 | Gu2024MHTCV | treatment/harm | F3 constraint | meta-analysis | pooled | meta-analysis | 0.85 | 0.75 | 0.75 | **0.56** |
 | Sasaki2022LateManifestationADHD | B | F2 | observational clinic series | 446 (7 ADHD) | observational-clinic-series | 0.55 | 0.50 | 0.75 | **0.38** |
 | Haavisto2026LateDiagnosedADHD | B | F2 | register retrospective cohort | 508 | retrospective-cohort | 0.70 | 0.60 | 0.75 | **0.45** |
-| Ali2024OophorectomyPD | C | F3 ceiling on F1 | meta-analysis of 4 studies | 4 studies | meta-analysis | 0.85 | 0.60 | 0.75 | **0.45** |
+| Ali2024OophorectomyPD | C | F3 fails to confirm F1 (not a cap) | meta-analysis of 4 studies | 4 studies | meta-analysis | 0.85 | 0.60 | 0.75 | **0.45** |
 | Itagaki2024DATDrugNaiveADHD | D | dopaminergic support | controlled imaging (SPECT) | 20 vs 20 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
 | Oya2026MethylphenidateDATNET | D | confound control | longitudinal dual-tracer PET | 21 (12 repeat) | prospective-imaging-cohort | 0.75 | 0.55 | **0.60** | **0.33** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
 | Noppari2026D2AutismPET | D | dopaminergic support (autism) | controlled imaging (PET) | 16 vs 24 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
@@ -75,9 +75,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   assay; no cognitive testing; no dopaminergic measure — the mechanism is inferred,
   not measured. Co-author Larsson reports grants from Shire and fees from
   Medice/Shire-Takeda/Evolan.
-- **Replication:** single cohort, single country. The direct replication attempt in
-  an English-language sample (`Chapman2025ADHDMenopauseNull`) is **null**. Not
-  replicated.
+- **Replication:** single cohort, single country. The direct replication attempt in an
+  English-language sample (`Chapman2025ADHDMenopauseNull`) is **null**. No second body retrieved in this cycle's search base; replication was not systematically searched.
 - **PDF:** full text filed (PMC12538516), 28 p, title check pass.
 
 ### 2. Chapman2025ADHDMenopauseNull
@@ -103,9 +102,10 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 - **Limitations:** cross-sectional, self-selected sample; "existing ADHD
   diagnosis" as ascertainment; medication status confounds symptom reporting;
   symptom-attribution interpretation is post-hoc; online sample.
-- **Replication:** first and only direct test of the cohort claim in an
-  independent population — negative. The Jakobsdottir Smári cohort finding is
-  **not replicated**.
+- **Replication:** in this cycle's search base, the first direct test of the cohort claim
+  retrieved, in an independent population — negative; replication was not systematically
+  searched. The Jakobsdottir Smári cohort finding has **no second body retrieved in this
+  cycle's search base**.
 - **PDF:** full text filed (PMC12569137), 39 p, title check pass.
 
 ### 3. Osianlis2025ADHDSexHormones
@@ -213,7 +213,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   `Mosconi2017PerimenopauseBioenergetic` (Mosconi is a co-author) — **not
   independent** of it.
 - **Replication:** the overall null is **concordant with** `Gleason2024KEEPSContinuation`. Independence is not established — whether the meta-analysis contains that trial is an open verification item — so this is not a replication. The
-  positive surgical-menopause cell is unreplicated.
+  positive surgical-menopause cell has no second body in this cycle's search base, and
+  replication was not systematically searched.
 - **PDF:** full text filed (Frontiers, open access), 24 p, title check pass.
 
 ### 7. Mosconi2017PerimenopauseBioenergetic
@@ -246,8 +247,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   estradiol-level correlation reported in the primary result.
 - **Concordance:** the AD bioenergetic phenotype line is reported in the
   literature the book already cites (`Mosconi2013GlucoseAD`,
-  `Swerdlow2014MitoCascadeAD`). The perimenopause-specific stage gradient is
-  **not independently replicated**.
+  `Swerdlow2014MitoCascadeAD`). The perimenopause-specific stage gradient has **no second body
+  retrieved in this cycle's search base** (no second body retrieved in this cycle's search base; replication not systematically searched).
 - **PDF:** full text filed (PLOS One, open access), 16 p, title check pass.
 
 ### 8. Metcalf2024LisdexamfetamineRSO
@@ -275,8 +276,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   population; short exposure, no long-term safety; crossover design vulnerable to
   unblinding through side effects. Co-author Epperson reports Sage Therapeutics
   and HealthRhythms grant support plus advisory-board equity and consulting.
-- **Replication:** single trial, single site. Not replicated. It is the **only
-  randomized test** of a stimulant for new-onset midlife executive complaints.
+- **Replication:** single trial, single site; No second body retrieved in this cycle's search base; replication was not systematically searched. In the retrieved set no other
+  randomized test of a stimulant for new-onset midlife executive complaints was retrieved.
 - **PDF:** full text filed (PMC11702344), title check pass.
 
 ### 9. Wynchank2026ADHDPerimenopauseMx
@@ -319,9 +320,11 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   **Weight 0.75** · **Discounted 0.64**
 - **Key findings:**
   1. Combined continuous estrogen + medroxyprogesterone (n=16,608, mean 5.6 y):
-     coronary event **RR 1.17 (0.95–1.44**, moderate certainty); stroke
-     **RR 1.39 (1.09–2.09**, low); venous thromboembolism **RR 2.03
-     (1.55–6.64**, low); breast cancer **RR 1.27 (1.03–1.56**, moderate);
+     coronary event **RR 1.17 (0.95–1.44**, moderate certainty); stroke **RR 1.39
+     (1.09–1.77 by the text and the findings table at mean 5.6 y; the abstract prints
+     1.09–2.09** — a source-internal discrepancy, low); venous thromboembolism **RR 2.03
+     (1.55–2.64 by the text and the findings table, 10 → 20 per 1000; the abstract prints
+     1.55–6.64**, low); breast cancer **RR 1.27 (1.03–1.56**, moderate);
      gallbladder disease requiring surgery **RR 1.64 (1.30–2.06)**; all clinical
      fractures **RR 0.78**.
   2. Oestrogen-only (n=10,739 post-hysterectomy, mean 7 y): coronary event
@@ -425,7 +428,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 - **Limitations:** **only 7 ADHD cases**; single clinic; no formal cognitive
   follow-up; no hormonal/menopause staging; childhood symptom history reconstructed
   retrospectively; Japanese clinical setting.
-- **Replication:** not replicated. The concept rests on 7 cases.
+- **Replication:** No second body retrieved in this cycle's search base; replication was not systematically searched. The concept rests on 7 cases.
 - **PDF:** full text filed (PMC9128193), title check pass.
 
 ### 14. Haavisto2026LateDiagnosedADHD
@@ -458,8 +461,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   staging; no cognitive testing; the `fewer adolescent symptoms` finding is based
   on clinician-recorded adolescent symptoms, which can be under-recorded in
   females — the same bias the finding is used to demonstrate.
-- **Replication:** not replicated; the Finnish Care Register is the source and no
-  comparable Nordic follow-up with the same design was found.
+- **Replication:** No second body retrieved in this cycle's search base; replication was not systematically searched; the Finnish Care Register is the source and no comparable
+  Nordic follow-up with the same design was retrieved in that base.
 - **PDF:** **PDF unavailable — Taylor & Francis paywall.** Filed file is the
   publisher landing page (title + metadata, no full text). Abstract-level only.
 
@@ -494,7 +497,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   stratified.
 - **Replication:** the null PD result is consistent with the older
   epidemiological literature (the 2006 Swiss cohort null); the parkinsonism signal
-  is new and unreplicated.
+  is new, with no second body in this cycle's search base (replication was not
+  systematically searched).
 - **PDF:** **PDF unavailable — Elsevier bot challenge.** Europe PMC confirms
   `isOpenAccess=N`, no PMCID, only a subscription-required URL; the publisher DOI
   route returned a Cloudflare challenge page. Routes tried: publisher DOI →
@@ -522,7 +526,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   site; SPECT has coarse spatial resolution; **COI: co-author Ohnishi is a
   full-time Janssen employee**; no estradiol/menopause stratification; no ME/CFS
   comparison.
-- **Replication:** the accumbens DAT result is not replicated. The caudate
+- **Replication:** the accumbens DAT result has no second body in this cycle's search base
+  (replication was not systematically searched). The caudate
   inattention correlation is consistent in direction with the book's existing
   `Volkow2011adhddopamine` dopamine-transporter work.
 - **PDF:** full text filed (PMC11114433), title check pass.
@@ -556,8 +561,8 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 - **Limitations:** n=21, restudied n=12; short follow-up; stimulant dose not
   fixed; no women-specific stratification reported in the primary result; PET
   ligand specificity limits.
-- **Replication:** first longitudinal dual-tracer DAT+NET ADHD PET. Not
-  replicated. Its direction (DAT decrease on stimulant) is consistent with the
+- **Replication:** in this cycle's search base, the first longitudinal dual-tracer DAT+NET
+  ADHD PET retrieved; No second body retrieved in this cycle's search base; replication was not systematically searched. Its direction (DAT decrease on stimulant) is consistent with the
   known stimulant-induced transporter regulation literature.
 - **PDF:** full text filed (PMC12757760), title check pass.
 
@@ -590,7 +595,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   cycle; no hormonal stratification; raclopride is sensitive to endogenous
   dopamine, so `lower availability` may reflect reduced dopamine release, not
   receptor density.
-- **Replication:** not replicated. The striatal D2R direction in autism is
+- **Replication:** No second body retrieved in this cycle's search base; replication was not systematically searched. The striatal D2R direction in autism is
   consistent with the reward-circuit model the book already carries.
 - **PDF:** full text filed (PMC12860854), title check pass.
 
@@ -657,7 +662,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   methylation not established; **shares authorship and cohort with
   `@Hendrix2025AdrenergicDysfunction`** (Polli, Hendrix, Ickmans, Nijs, Godderis) —
   count as one body of work, not two replications.
-- **Replication:** not independently replicated.
+- **Replication:** No second body retrieved in this cycle's search base; replication was not systematically searched.
 - **PDF:** full text filed (PMC9598022), title check pass.
 
 ---
@@ -746,10 +751,11 @@ use. This agent does **not** edit chapter files.
     adolescent ADHD symptoms than the no-ADHD group, and 7 of 446 dementia-clinic
     referrals turned out to be ADHD. Midlife female ADHD is a **diagnostic
     category under active contention**, not a settled aetiology.
-11. **`@Ali2024OophorectomyPD` (0.45)** → *limitation* that caps the
-    estrogen→neurodegeneration version of the claim: PD **RR 1.38 (0.76–2.49,
-    I²=89%)** null, parkinsonism **RR 1.80 (1.29–2.52)**, HRT not protective
-    **RR 1.07 (0.92–1.26)**.
+11. **`@Ali2024OophorectomyPD` (0.45)** → *limitation*: **fails to confirm** the
+    estrogen→neurodegeneration version, and caps nothing — the pooled PD interval spans a
+    2.5-fold increase, so the test cannot resolve the effect it does not detect. `@Ali2024OophorectomyPD`
+    PD **RR 1.38 (0.76–2.49, I²=89%)** null, parkinsonism **RR 1.80 (1.29–2.52)**, HRT not protective
+    **RR 1.07 (0.92–1.26)** — the two-sided record, cited together.
 12. **`@Oya2026MethylphenidateDATNET` (0.33, G0-corrected)** → methodological *limitation*
     wherever the book cites dopaminergic findings in medicated ADHD: stimulant
     treatment **lowers measured DAT and NET**, so medicated cohorts cannot be

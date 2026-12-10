@@ -5,8 +5,7 @@ Plan: `ops/plans/adhd-menopause-dopamine-midlife-integration-plan.md`
 Search log: `ops/research/search-log-adhd-menopause-dopamine-midlife-2026-12-09.md`
 Per-paper scoring: `ops/research/literature-summary-adhd-menopause-dopamine-midlife-2026-12-09.md`
 
-**This agent did not edit any chapter file.** All 20 bib entries and 21 appendix-H
-entries are already on disk. The main session writes the chapter content below.
+**This agent did not edit any chapter file.** All 20 bib entries carrying `research_stream` and the 20 appendix-H blocks (19 papers + the labelled grey-literature block) are already on disk. The main session writes the chapter content below.
 
 ## Bib keys produced (awk-extracted from the bib files — paste-ready)
 
@@ -24,8 +23,9 @@ Hendrix2025AdrenergicDysfunction             Polli2022COMTCFSFM
 ```
 
 Routing: `endocrine-reproductive.bib` 7 · `neurology-comorbidities.bib` 5 ·
-`treatments.bib` 5 · `epidemiology.bib` 1 · `autonomic-cardiovascular.bib` 1 ·
-`genetics-epigenetics.bib` 1. Every entry carries `certainty`,
+`treatments.bib` 5 · `epidemiology.bib` 1 · `neuroinflammation.bib` 1 (`Hendrix2025AdrenergicDysfunction`) ·
+`genetics-epigenetics.bib` 1 · `autonomic-cardiovascular.bib` **0** (round 6 counted the
+`research_stream` fields: the file names no entry of this cycle). Every entry carries `certainty`,
 `tier`, `research_stream = {adhd-menopause-dopamine-midlife}` and a long `note`
 with the effect sizes.
 
@@ -140,9 +140,10 @@ Contributing driver — estradiol withdrawal (midlife women):
   evidence: @Hendrix2025AdrenergicDysfunction (ME/CFS at rest: adrenaline SMD 0.49
     [0.31–0.67], β1-AR SMD 0.79 [0.06–1.52]; exercise-induced COMT SMD 0.42
     [0.03–0.81]); @Polli2022COMTCFSFM (COMT methylation/expression in CFS and FM)
-  constraint: the ME/CFS catecholamine profile is ADRENERGIC, not dopaminergic,
-    and the one direct CSF test of the dopaminergic pathway in ME/CFS is negative
-    @Aregawi2026Noradrenergic
+  constraint: in this cycle's search base the adrenergic arm has a substantial peripheral
+    measured literature in ME/CFS @Hendrix2025AdrenergicDysfunction; the dopaminergic arm in
+    ME/CFS has one central test, and it is **normal** @Aregawi2026Noradrenergic, with no
+    imaging study of dopaminergic tone in ME/CFS in the retrieved set
   confound: stimulant treatment lowers measured DAT and NET @Oya2026MethylphenidateDATNET,
     so medicated cohorts cannot be pooled with drug-naive ones
   probe: cycle-phase (or menopause-stage) stratification of platelet COMT and
@@ -173,7 +174,8 @@ late diagnosis @Haavisto2026LateDiagnosedADHD.
 *Consequence:* a new ADHD label after 50 cannot be read as a lifelong exposure
 without childhood evidence, so the ADHD→dementia association and the
 mimicry pathway must be reported as two separate, competing readings.
-(Certainty: 0.38 and 0.45; n=7 and n=55; not replicated.)
+(Certainty: 0.38 and 0.45; n=7 and n=55; no replication retrieved in this cycle's search
+base, which was not systematically searched for replication.)
 ]
 ```
 
@@ -185,8 +187,7 @@ indirect-link chain, with the **documented gaps stated**:
 
 - estradiol → tyrosine hydroxylase/dopamine synthesis: 182 PubMed records on the
   mechanism side; `tyrosine hydroxylase AND (ME/CFS OR CFS)` → **5**, none adequate
-- estradiol → COMT: 67 records; ME/CFS side closed by `@Hendrix2025AdrenergicDysfunction`
-  + `@Polli2022COMTCFSFM` (18 records)
+- estradiol → COMT: 67 records retrieved, 20 screened, **0 included** (QL8), **no stated sign**; the ME/CFS end (COMT methylation/expression altered in CFS/FM) is documented by `@Hendrix2025AdrenergicDysfunction` + `@Polli2022COMTCFSFM` (18 records) — **one end documented, the estradiol end unmeasured**, which is the gap this placement must state (plan:63)
 - estradiol → brain glucose / mitochondrial complex I: 401 and 49 records,
   containing `@Mosconi2017PerimenopauseBioenergetic`;
   `(estradiol OR estrogen) AND platelet mitochondrial AND chronic fatigue` → **0 records**
@@ -215,7 +216,9 @@ Write these as search results, not as biological facts.
    diagnosis required; surgical menopause; BRCA-risk population
    `@Metcalf2024LisdexamfetamineRSO`.
 4. Harm block (must sit with any recommendation):
-   - HRT: stroke RR 1.39 (1.09–2.09), VTE RR 2.03 (1.55–6.64), breast cancer
+   - HRT: stroke RR 1.39 (1.09–1.77 by the text and findings table at mean 5.6 y; the abstract
+     prints 1.09–2.09 — a source-internal discrepancy), VTE RR 2.03 (1.55–2.64 by the text
+     and findings table, 10 → 20 per 1000; the abstract prints 1.55–6.64), breast cancer
      RR 1.27 (1.03–1.56), gallbladder RR 1.64; oestrogen-only stroke RR 1.33
      (1.06–1.67), VTE RR 1.32 (1.00–1.74); mean trial age >60, only ~30% aged
      50–59 `@BofillRodriguez2025CochraneHT` — **check the 2026 pub7 update before
@@ -266,7 +269,7 @@ Write these as search results, not as biological facts.
 | Literature folders (PDF + `abstract.txt`) | 20, sidecars 20/20, PDFs 19/20 |
 | Full-text PDF unavailable | Ali2024OophorectomyPD (Elsevier bot challenge, no OA copy); Camara2022SexHormonesADHD and Haavisto2026LateDiagnosedADHD = landing-page PDFs, abstract-level |
 | Bib entries appended | 20 across 6 existing files; no new `.bib`; keys awk-verified, surname-capitalized |
-| Appendix-H entries appended | 21 in `<sec:bib-adhd-menopause-dopamine-midlife>` (20 papers + Booth 2024 notes) |
+| Appendix-H entries appended | 20 `===` blocks in `<sec:bib-adhd-menopause-dopamine-midlife>` (19 papers + the Booth 2024 grey-literature block), counted 2026-12-10 |
 | Typst full-document compile | PASS (typst 0.14.2, exit 0) after escaping `p \< 0.001` / `p \< 0.01` |
 | Scrape registry | section appended, incl. paywall failures and the wrong-paper PII record |
 | git | untouched — all work uncommitted |
