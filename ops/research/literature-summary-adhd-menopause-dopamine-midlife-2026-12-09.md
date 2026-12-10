@@ -338,8 +338,13 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      may not represent current practice.
 - **Limitations:** the population is older than the midlife window this cycle is
   about; parenteral/transdermal and micronized-progesterone regimens are
-  under-represented; a **pub7 update was published in September 2026** — check it
-  before any final citation of the effect sizes.
+  under-represented. The **pub7 update (published 2026-09-04, PMID 42695385, recorded in
+  PubMed as an update of the filed pub6, PMID 41307293) was checked 2026-12-10**: its
+  abstract prints the same 24 studies, the same 45,660 participants, the same search date
+  (26 September 2024), and the same magnitudes — stroke RR 1.39 (1.09 to 2.09), VTE RR 2.03
+  (1.55 to 6.64), breast cancer RR 1.27 (1.03 to 1.56). The pre-citation check is therefore
+  discharged. Scope that stays: pub7's body and findings tables are behind the publisher
+  paywall and are not filed, so the text/findings-table intervals quoted below are pub6's.
 - **Replication:** Cochrane review is itself the synthesis; the stroke and VTE
   signals are consistent with `Gu2024MHTCV`.
 - **Integration rule:** any proposal of estradiol as a cognitive/ADHD intervention
@@ -710,8 +715,9 @@ use. This agent does **not** edit chapter files.
 2. **`@BofillRodriguez2025CochraneHT` (0.64)** → *warning* environment wherever
    the cycle proposes estradiol/MHT as a cognitive strategy: **stroke RR 1.39
    (1.09–2.09)**, **VTE RR 2.03 (1.55–6.64)**, **breast cancer RR 1.27
-   (1.03–1.56)**, with the "mean age >60, only ~30% aged 50–59" caveat. Check the
-   2026 **pub7** update before final citation.
+   (1.03–1.56)**, with the "mean age >60, only ~30% aged 50–59" caveat.
+   **pub7 checked 2026-12-10 — the magnitudes are unchanged** (block 10; scrape-registry
+   entry dated 2026-12-10).
 3. **`@Gleason2024KEEPSContinuation` (0.60)** + **`@Andy2024MHTCognitionMeta`
    (0.60)** → paired ***clinical-finding*** (measured, ≥0.60)/*limitation* (the `achievement` class is forbidden by the caps): **no long-term cognitive benefit
    or harm** from estradiol started in early menopause; timing- and

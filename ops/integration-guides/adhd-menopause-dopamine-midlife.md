@@ -221,8 +221,8 @@ Write these as search results, not as biological facts.
      and findings table, 10 → 20 per 1000; the abstract prints 1.55–6.64), breast cancer
      RR 1.27 (1.03–1.56), gallbladder RR 1.64; oestrogen-only stroke RR 1.33
      (1.06–1.67), VTE RR 1.32 (1.00–1.74); mean trial age >60, only ~30% aged
-     50–59 `@BofillRodriguez2025CochraneHT` — **check the 2026 pub7 update before
-     final citation**.
+     50–59 `@BofillRodriguez2025CochraneHT` — **pub7 checked 2026-12-10: the harm
+     magnitudes are unchanged** (PMID 42695385; scrape-registry entry dated 2026-12-10).
    - Cognition: MHT has no overall cognitive effect; estrogen–progestogen in
      spontaneous menopause was associated with MMSE **decline** SMD −1.853
      (−2.974 to −0.733) `@Andy2024MHTCognitionMeta`; ~10-year KEEPS follow-up

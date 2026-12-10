@@ -1754,7 +1754,7 @@ records). Nothing in this cycle duplicated an already-integrated URL.
 | https://pubmed.ncbi.nlm.nih.gov/29016679/ | pubmed | 2026-12-09 | 2026-12-09 | Mosconi2017PerimenopauseBioenergetic (F4 anchor) |
 | https://pubmed.ncbi.nlm.nih.gov/39146756/ | pubmed | 2026-12-09 | 2026-12-09 | Metcalf2024LisdexamfetamineRSO (NCT03187353) |
 | https://pubmed.ncbi.nlm.nih.gov/42018215/ | pubmed | 2026-12-09 | 2026-12-09 | Wynchank2026ADHDPerimenopauseMx (COI: ADHD Powerbank) |
-| https://pubmed.ncbi.nlm.nih.gov/41307293/ | pubmed | 2026-12-09 | 2026-12-09 | BofillRodriguez2025CochraneHT (harm anchor; pub7 update 2026-09 exists — check before final citation) |
+| https://pubmed.ncbi.nlm.nih.gov/41307293/ | pubmed | 2026-12-09 | 2026-12-09 | BofillRodriguez2025CochraneHT (harm anchor; pub7 2026-09-04 checked 2026-12-10 → magnitudes unchanged, see the pub7 pre-citation section at the end of this file) |
 | https://pubmed.ncbi.nlm.nih.gov/36416824/ | pubmed | 2026-12-09 | 2026-12-09 | Zhang2022ADHDMedCV (harm) |
 | https://pubmed.ncbi.nlm.nih.gov/38263123/ | pubmed | 2026-12-09 | 2026-12-09 | Gu2024MHTCV (harm) |
 | https://pubmed.ncbi.nlm.nih.gov/35610630/ | pubmed | 2026-12-09 | 2026-12-09 | Sasaki2022LateManifestationADHD (F2 anchor) |
@@ -1823,3 +1823,18 @@ records). Nothing in this cycle duplicated an already-integrated URL.
 self-declared incomplete. Used only for qualitative clinical framing. The
 quantitative items are **not independent** of `@JakobsdottirSmari2025PerimenopADHD`
 (same presenter). Appendix-h entry `Booth 2024` carries this label; no bib entry.
+
+### Cochrane pub7 pre-citation check (2026-12-10; plan `[C-OC-4][C-R2-12]`)
+
+Direct fetch of `cochranelibrary.com` returns **403**; the pages were read through BrowserOS neo.
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004143.pub7/information | cochranelibrary (BrowserOS neo) | 2026-12-10 | 2026-12-10 | version history: pub7 published 2026 Sep 04, pub6 2025 Nov 27, 2017 Jan 17; same author team for pub6/pub7 |
+| https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004143.pub7/full | cochranelibrary (BrowserOS neo; abstract only, full text paywalled) | 2026-12-10 | 2026-12-10 | pub7 abstract main results: 24 studies (two newly added in this update), 45,660 participants, search date 26 Sep 2024, stroke RR 1.39 (1.09 to 2.09), VTE RR 2.03 (1.55 to 6.64), breast cancer RR 1.27 (1.03 to 1.56) |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CD004143+AND+menopausal | pubmed/eutils | 2026-12-10 | 2026-12-10 | 6 versions; newest PMID 42695385 |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42695385&retmode=json | pubmed/eutils | 2026-12-10 | 2026-12-10 | pub7 = 2026 Sep 4, Issue 9, DOI 10.1002/14651858.CD004143.pub7, "Update of" PMID 41307293 (the filed pub6); PMC13543657 embargoed to 2027-09-04 |
+| https://www.cochrane.org/evidence/CD004143_perimenopausal-and-postmenopausal-women-what-are-long-term-effects-using-hormone-therapy-least-one | cochrane plain language summary | 2026-12-10 | 2026-12-10 | combined continuous HT at ~5.5 y: stroke 13 to 18, VTE 10 to 20, breast cancer 19 to 24, fractures 111 to 87 per 1000 |
+| https://gpnotebook.com/en-GB/pages/gynaecology/cochrane-review-cd004143-longterm-hormone-therapy-for-perimenopausal-and-postmenopausal-women | gpnotebook (third-party summary, 2026-09-17) | 2026-12-10 | — | corroborates the pub7 magnitudes; pointer only, not used as evidence |
+
+**Result:** pub7 exists and its abstract carries the same study count, search date and harm magnitudes as the filed pub6, so the pre-citation check is discharged and the `#warning-env` magnitudes are unblocked. The cycle's key stays at pub6 (`10.1002/14651858.CD004143.pub6`, PMID 41307293), because that is the full text filed and the source of the text/findings-table intervals quoted in appendix H. pub7's revision log was not retrieved; the version-history page lists the version with no change list.
