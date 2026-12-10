@@ -218,12 +218,17 @@ def main():
     targets = a.scan
     print(f'bans ({len(bans)}): ' + ', '.join(f'"{b}"' for b in bans))
     hits, scanned = [], 0
+    dropped = []
     for p in targets:
         if not os.path.isfile(p):
             # A named file that does not exist must not pass as "0 hits in 1 file(s)".
             hits.append(('MISSING_FILE', p))
             continue
         if a.scope == 'doc' and not (p.endswith('.typ') or 'synthesis-' in p):
+            # Scope-filtered is not scanned. An explicit request that the scope discards, printing
+            # "0 hit(s) in 0 scanned scope(s)", is a pass over nothing — the same vacuous-pass class
+            # this gate was fixed for. Say which files the scope dropped, and fail on an empty set.
+            dropped.append(p)
             continue
         scanned += 1
         hits += scan_lines(p, open(p, encoding='utf-8', errors='replace').read().split('\n'), bans)
@@ -239,10 +244,15 @@ def main():
         end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('== ')), len(lines))
         scanned += 1
         hits += scan_lines(path, lines[start:end], bans, offset=start + 1)
+    for p in dropped:
+        hits.append(('SCOPE_DROPPED', f'{p} — not scanned by --scope {a.scope}'))
     for kind, where in sorted(hits):
         tag = 'BAN_HIT' if kind in bans else kind
         print(f'  [{tag}] ' + (f'"{kind}" at {where}' if tag == 'BAN_HIT' else where))
-    print(f'banned_strings: {len(hits)} hit(s) in {scanned} scanned scope(s)')
+    if not scanned and not hits:
+        hits.append(('EMPTY_SCAN', 'nothing was scanned'))
+    print(f'banned_strings: {len(hits)} hit(s) in {scanned} scanned scope(s); '
+          f'{len(dropped)} path(s) dropped by scope')
     return 1 if (a.strict and hits) else 0
 
 
