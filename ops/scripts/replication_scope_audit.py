@@ -49,7 +49,17 @@ UNIVERSAL = [
     (r'\bno\s+independent\s+replication\b', 'claims no independent replication exists'),
     (r'\bno\s+(published|peer-reviewed|comparable|adequate)\s+(study|studies|trial|trials|cohort|design|body)\b',
      'claims an absent literature'),
-    (r'\bzero\s+(independent\s+)?(replications?|studies|trials|cohorts?|bodies)\b', 'counts the literature as empty'),
+    (r'\bzero\s+(independent\s+)?(replications?|studies|trials|cohorts?|bodies)\b', 'counts the literature as empty'),    # Round 8 (F10, HIGH): the forms this cycle writes that no entry covered. Measured on
+    # /tmp/opencode/probe9/probeC.md: "No trial was found ..." fired, "No trials report ..." and
+    # "No trial measured ..." did not — an unbounded absence claim in the cycle's own idiom was
+    # invisible to the gate built for it. These forms claim an absent literature by their own noun.
+    (r'\bno\s+(published\s+|identified\s+|retrieved\s+)?(trial|trials|study|studies|cohort|cohorts|body|bodies)'
+     r'\b[^.;\n]{0,60}\b(report|measure|show|exist|include|enrol|recruit|stratif|examin|stud|describ|'
+     r'evaluat|compar|find|analys|randomi[sz]|stratif|monitor|assess|document|trial|test)\w*\b',
+     'claims an absent literature'),
+    (r'\bno\s+(any\s+)?(trials?|studies?|cohorts?)\s+(in|among|for|that)\b', 'claims an empty literature in a named base'),
+    (r'\bthere\s+(is|are)\s+no\s+(published\s+)?(trial|trials|study|studies|cohort|cohorts|body|bodies)\b',
+     'claims an empty literature'),
 ]
 # Any of these binds the claim to the artifact that produced it.
 MARKER = [
@@ -73,7 +83,17 @@ REPLICATION_FIELD = re.compile(r'\*Replication:\*\*?|\*\*Replication:\*\*|Replic
 # is printed by --show-keywords so a reviewer can see exactly what the gate considers a replication claim.
 KEYWORD = re.compile(
     r'replicat|second body|independent|corroborat|converge|consisten|confirm|corroborat|'
-    r'cohort|study|design|body|literature', re.I)
+    r'cohort|stud(?:y|ies)|design|body|literature|trial', re.I)
+# STRONG: a universal that makes its coverage claim **by its own noun** needs no neighbouring keyword.
+# Round 8 (F10, HIGH): pass 2 required KEYWORD **and** a universal. A sentence whose only noun is
+# "trial" ("No trial was found that stratifies the outcome by ME/CFS severity") matched no keyword,
+# so the line was never examined — measured on /tmp/opencode/probe9/probeC.md: 4 unbounded absence
+# sentences, 1 line examined. The gate's own UNIVERSAL list names "no … trial" and "zero trials" as
+# claims that count the literature as empty; requiring a second word to look at them made the list
+# decorative. A STRONG universal fires on its own.
+# Every entry in UNIVERSAL is a coverage claim by its own noun, so every one is STRONG: the lists
+# cannot drift, and no claim on the list is demoted to keyword-dependent by an edit to the other list.
+STRONG = tuple(pat for pat, _why in UNIVERSAL)
 
 
 def section_slice(lines, label):
@@ -118,7 +138,8 @@ def main():
         print('KEYWORD:', KEYWORD.pattern)
         print('MARKER:', ' | '.join(MARKER))
         for pat, why in UNIVERSAL:
-            print(f'UNIVERSAL: {pat}  ({why})')
+            strong = ' [STRONG: fires without a keyword]' if pat in STRONG else ''
+            print(f'UNIVERSAL: {pat}  ({why}){strong}')
         return 0
 
     targets = []
@@ -158,11 +179,25 @@ def main():
               file=sys.stderr)
         return 1
 
+    FIELD_HEAD = re.compile(r'^\s*[-*]?\s*\*(?:[A-Za-z][^*]{0,40}):\*|^\s*[-\d]{2,4}\s', re.I)
+
     def body_with_continuation(lines, i):
-        """A labeled field plus its indented wrapped continuation, so a marker on the next line counts."""
+        """A labeled field plus its indented wrapped continuation, so a marker on the next line counts.
+
+        Round 8 (F12, MEDIUM): the continuation rule stopped only on indentation, so a field absorbed
+        the **next labelled field's** text. Probe (/tmp/opencode/probe9/probeD.md): a `*Replication:*`
+        field carrying "No second body was retrieved", followed by a `*Concordance:*` field carrying
+        "bounded by this cycle's search base", printed **0 findings** — the bound belonging to the
+        second field excused the first field's unbounded claim. A bound binds the claim it sits with.
+        The body therefore stops at the next labelled field.
+        """
         body = lines[i]
         j = i + 1
         while j < len(lines) and lines[j].startswith('  ') and len(body) < 600:
+            # Stop at a labelled field, **including the line immediately after**: sibling fields in
+            # the appendix sit at the same indent, so the next field is the common case (F12).
+            if FIELD_HEAD.match(lines[j]):
+                break
             body += ' ' + lines[j].strip()
             j += 1
         return body, j
@@ -193,7 +228,8 @@ def main():
         for i, line in enumerate(lines):
             if i in cov or not line.strip():
                 continue
-            if not KEYWORD.search(line):
+            strong = any(re.search(pat, line, re.I) for pat in STRONG)
+            if not (strong or KEYWORD.search(line)):
                 continue
             scanned_lines += 1
             hit = None
