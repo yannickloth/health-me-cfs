@@ -45727,7 +45727,7 @@ This stream assembles evidence for the claim that pathological fatigue across au
     - Children: SBP +1.07 (atomoxetine) to +1.81 (methylphenidate) mm Hg; pulse +2.79 to +5.58 bpm
     - Guanfacine decreases BP/pulse; only 4 RCTs medium-term, none long-term
 / *Conclusion:*: ADHD medications (not only stimulants) raise blood pressure and pulse — monitor haemodynamics; long-term cardiovascular causal data lacking.
-/ *Limitations:*: Short-term RCTs (median 7 weeks); no long-term mortality/cardiovascular-event data.
+/ *Limitations:*: Short-term RCTs — the filed record is the abstract, which names outcome timepoints "near 12/26/52 weeks" and prints *no median trial duration*; the median 7 weeks an earlier draft stated is unverified and is not used (human-review item: obtain the full text, or the duration stays out). No long-term mortality/cardiovascular-event data.
 / *Certainty Assessment:*:
     - *Quality:* High (network meta-analysis)
     - *Sample:* Large (n≈22.7k)
@@ -46111,8 +46111,7 @@ this appendix, in the microclot literature section, and is not duplicated here.
 Research stream `adhd-menopause-dopamine-midlife` (2026-12-09). Twenty entries.
 Certainty scores are raw certainty × population-relevance weight, floored at 0.05.
 Search log and per-paper scoring:
-`ops/research/search-log-adhd-menopause-dopamine-midlife-2026-12-09.md`,
-`ops/research/literature-summary-adhd-menopause-dopamine-midlife-2026-12-09.md`.
+the cycle's search log and its literature summary (pipeline working records; they are not part of the document and are not citable paths).
 
 === Jakobsdóttir Smári et al.\ 2025 — Perimenopausal Symptoms in Women With ADHD
 
@@ -46209,7 +46208,7 @@ Search log and per-paper scoring:
         - Original randomization: oral conjugated equine estrogens 0.45 mg/d, transdermal estradiol 50 µg/d, or placebo — each with micronized progesterone 200 mg/d for 12 d/month for 48 months, started within 3 y of the final menstrual period
         - 299 of 622 invited women enrolled; 275 with paired cognitive data analysed
         - Every test of hormone allocation on cognitive slopes during the trial and across ~10 y of follow-up was statistically non-significant
-        - Conclusion: no signal of long-term cognitive harm, and no signal of cognitive benefit or protection against decline — both are non-significant tests. Intervals from the filed report span zero on every hormone contrast (during the trial: oCEE −0.090 to 0.066; over ~10 y of follow-up: oCEE slope −0.098 to 0.439, 3-MSE slope −0.233 to 1.076), so a small benefit and a small harm are both consistent with them. The KEEPS-Cog primary report is not in this cycle's filed set, so no interval from it is quoted here
+        - Conclusion: no signal of long-term cognitive harm, and no signal of cognitive benefit or protection against decline — both are non-significant tests. Intervals from the filed Table 2 span zero on every hormone contrast, with the period named as the table labels it: *on later cognitive function measured at the Continuation visit* — Verbal Attention and Executive Function, oCEE −0.090 to 0.066; *on the slope during mHT* — Global Cognition (Modified Mini-Mental State Test), oCEE −0.098 to 0.439, and that panel's unconditional slope −0.233 to 1.076 (the group slope, not a hormone contrast). A small benefit and a small harm are both consistent with the hormone intervals. The KEEPS-Cog primary report is not in this cycle's filed set, so no interval from it is quoted here
     *Conclusion:*: Estradiol started in early menopause neither helps nor harms midlife-to-late-life cognition. The `estrogen protects midlife cognition` lever is not available.
     *Limitations:*: 299 of 622 invited women enrolled (48 %), and paired cognitive data exist for 275 of
       the original 727 (37.8 %) — both denominators named; cognitively healthy, highly educated participants; no attention/vigilance battery sensitive to ADHD phenotype. Kantarci reports Pfizer/Takeda DSMB roles and Avid research support.
@@ -46358,10 +46357,10 @@ Search log and per-paper scoring:
     *Article Type:*: Systematic review and meta-analysis (harm anchor)
     *Key Findings:*:
         - Documents both cardiovascular benefits and cardiovascular risks of menopause hormone therapy in postmenopausal women
-        - Initiation timing is the decisive modifier of the benefit/risk balance
+        - Initiation timing modified the *benefit* side in this meta-analysis: within 10 y of menopause vs later, all-cause death P = 0.02, cardiovascular events P = 0.002, FMD P = 0.0003, NMD P = 0.08. It did *not* modify the harm side: stroke P = 0.53 and venous thromboembolism P = 0.79 showed no subgroup difference. Timing is a benefit modifier, not a benefit/risk balance modifier
         - Read with @BofillRodriguez2025CochraneHT for stroke and venous-thromboembolism magnitudes, and with @Gleason2024KEEPSContinuation / @Andy2024MHTCognitionMeta for the null cognition base
     *Conclusion:*: The cardiovascular risk–benefit profile of MHT must be weighed before estradiol is offered as a cognitive or attention intervention in midlife women.
-    *Limitations:*: Pools observational and trial sources; benefit framing must be read against the Cochrane risk estimates, which are the guideline-tier source.
+    *Limitations:*: *RCTs only* — the authors state their included studies "were randomized controlled trials with a low overall risk of bias rather than open-label or observational studies" (33 RCTs, 44,639 postmenopausal women, mean age 60.3 y, range 48–72). The population is a decade past the midlife window this cycle addresses, and the benefit framing must be read against the Cochrane risk estimates, which are the guideline-tier source.
     *ME/CFS Relevance:*: Second quantification of the treatment risk side for the midlife female population the cycle addresses. Its relation to @BofillRodriguez2025CochraneHT is stated in the Replication field below — convergent direction, *not* an independent body — and that qualifier governs this line.
     *Certainty Assessment:*:
         - *Quality:* Medium-high (meta-analysis, BMC series)
@@ -46530,7 +46529,7 @@ Search log and per-paper scoring:
         - Symptoms described as emerging from the mid-40s; the peak of new ADHD diagnoses coincides with perimenopause/menopause
         - ADHD reported as a post-partum depression risk factor (57% vs 13–19%)
         - Rapid luteal-phase SSRI response; option to raise the psychostimulant dose during the symptomatic cycle phase; HRT presented as a replacement strategy
-        - PCOS and endometriosis reported as elevated in ADHD; Mirena reported to worsen depressive ADHD symptoms, mechanism unclear; no breastfeeding/ADHD studies reported to exist
+        - PCOS and endometriosis reported as elevated in ADHD; Mirena reported to worsen depressive ADHD symptoms, mechanism unclear; no breastfeeding/ADHD studies were *reported by the speaker* — this cycle ran no query on breastfeeding and ADHD, so the absence is Wynchank's report as relayed by Booth, not a finding of this cycle's search base (replication was not systematically searched)
     *Conclusion:*: One clinician's conference framing, taken down by a note-taker who arrived mid-session: the perimenopausal ADHD question is treated as live *in that room*. It does *not* establish what the clinical community treats as live — a self-declared-incomplete, second-hand, non-peer-reviewed session note cannot carry a claim about a community, and no systematic survey of clinician opinion was retrieved in this cycle's search base (replication was not systematically searched). No evidentiary weight for the quantitative items.
     *Limitations:*: Notes are explicitly incomplete (the note-taker arrived mid-session, notes taken on a phone); second-hand; not peer-reviewed. Non-independence: the perimenopausal symptom excess is the same presenter's peer-reviewed cohort @JakobsdottirSmari2025PerimenopADHD, and the post-partum depression figure has no citable source in the notes. Cite as clinical-experience report only.
     *ME/CFS Relevance:*: Source for the qualitative clinical framing (cycle-phase-dependent dosing, HRT as replacement) that the book's clinical sections need, at the correct evidence label.
