@@ -231,10 +231,25 @@ Write these as search results, not as biological facts.
      female subgroup RR 1.88 (0.43–8.24) uninformative; cardiac
      arrest/arrhythmia 1.60 (0.94–2.72) not significant `@Zhang2022ADHDMedCV`.
    - HRT cardiovascular balance and initiation timing `@Gu2024MHTCV`.
-5. Severity applicability + interactions: state that the trials exclude severe
-   ME/CFS, that pregnancy/lactation are out of scope, and that stimulant
-   cardiovascular monitoring interacts with the common ME/CFS co-prescription
-   list (sympathomimetics, thyroid, stimulants for orthostatic intolerance).
+ 5. Severity applicability + interactions: write **structurally unrepresented**, never an
+    exclusion-criterion claim. No filed source names an ME/CFS severity exclusion: the KEEPS
+    PDF lists cardiovascular history (myocardial infarction, angina, congestive heart failure,
+    stroke, transient ischemic attack, thromboembolic disease), uncontrolled hypertension,
+    smoking >10 cigarettes daily, BMI >35 kg/m², diabetes, dyslipidemia and coronary artery
+    calcium ≥50 Agatston units, and prints zero occurrences of `ME/CFS` or `chronic fatigue`
+    (the terms, in backticks, are what the cycle searched for). State that the protocols demand
+    exertion and clinic visits a severe/very-severe ME/CFS patient cannot complete — an exercise
+    protocol plus an orthostatic test (`@Hendrix2025AdrenergicDysfunction`: catecholamines after
+    exercise and in an orthostatic test; `peak exercise` is not the paper's term), a 10-year
+    follow-up analysing 275 of the 727 original KEEPS participants
+    (`@Gleason2024KEEPSContinuation`), risk-reducing salpingo-oophorectomy in BRCA-risk women
+    (`@Metcalf2024LisdexamfetamineRSO`), and FDG-PET scanning
+    (`@Mosconi2017PerimenopauseBioenergetic`). `@Blitshteyn2026POTSmenopause` is not filed, so
+    no POTS protocol claim is made. State that the study populations are not stratified by
+    ME/CFS severity, and carry the mandated annotation verbatim: *(Severity applicability:
+    unknown — study population not stratified by severity.)* Pregnancy and lactation are out of
+    scope, and stimulant cardiovascular monitoring interacts with the common ME/CFS
+    co-prescription list (sympathomimetics, thyroid, stimulants for orthostatic intolerance).
 
 ## Placement 6 — epidemiology + registry
 
@@ -272,4 +287,4 @@ Write these as search results, not as biological facts.
 | Appendix-H entries appended | 20 `===` blocks in `<sec:bib-adhd-menopause-dopamine-midlife>` (19 papers + the Booth 2024 grey-literature block), counted 2026-12-10 |
 | Typst full-document compile | PASS (typst 0.14.2, exit 0) after escaping `p \< 0.001` / `p \< 0.01` |
 | Scrape registry | section appended, incl. paywall failures and the wrong-paper PII record |
-| git | untouched — all work uncommitted |
+| git | 29 commits over the cycle base `512d8e17^` (measured `git rev-list --count 512d8e17^..HEAD` at HEAD `a0d03de3`, 2026-12-10); the cycle's records, appendix section, bib entries and gate scripts are committed |
