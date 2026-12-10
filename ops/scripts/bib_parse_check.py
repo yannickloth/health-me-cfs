@@ -13,6 +13,10 @@ Creation card (ops/AGENTS.md rule 7)
     Expected on a clean tree: every bib file listed, "0 parse error(s)", exit 0.
     Negative control: append " certainty = {0.27} prose here" to a field in a scratch copy of a
     .bib file passed via --bib and expect a reported parse error and exit 1.
+  Control for the collision fix (2026-12-10, round 7): run two invocations concurrently
+    (`python3 ops/scripts/bib_parse_check.py & python3 ops/scripts/bib_parse_check.py; wait`) and expect
+    both to print "0 parse error(s)", exit 0 — not the `[BIB_PROBE]`/not-found output one run produced
+    when the other deleted its probe.
   Semantics:
     Compiles one throwaway Typst file that calls #bibliography() over the target .bib files,
     with --no-pdf and the repo's package cache. Reports "failed to parse BibLaTeX" locations.
@@ -40,18 +44,23 @@ def main():
         bibdir = os.path.join(ROOT, 'bib')
         files = sorted(os.path.join('bib', f) for f in os.listdir(bibdir) if f.endswith('.bib'))
 
-    probe = os.path.join(ROOT, 'g0-bib-parse-probe.typ')
+    # The probe must sit in the book root: the #bibliography() paths in it are root-relative. It is named
+    # per process (round 7, cynic F7): a fixed name in the tracked tree collides when two runs overlap, and
+    # the loser's compile reports "file not found" as a [BIB_PARSE]-style error. A gate whose failure can be
+    # produced by scheduling is not a gate.
+    probe = os.path.join(ROOT, f'g0-bib-parse-probe-{os.getpid()}.typ')
     with open(probe, 'w', encoding='utf-8') as fh:
         fh.write('#bibliography((' + ', '.join(f'"{f}"' for f in files) + '), style: "ieee")\n')
     try:
         r = subprocess.run(['typst', 'compile', '--jobs', '1',
                             '--package-cache-path', CACHE, '--root', ROOT,
-                            probe, '/tmp/opencode/g0-bib-parse-probe.pdf'],
+                            probe, f'/tmp/opencode/g0-bib-parse-probe-{os.getpid()}.pdf'],
                            capture_output=True, text=True)
     finally:
         os.remove(probe)
-        if os.path.exists('/tmp/opencode/g0-bib-parse-probe.pdf'):
-            os.remove('/tmp/opencode/g0-bib-parse-probe.pdf')
+        pdf_out = f'/tmp/opencode/g0-bib-parse-probe-{os.getpid()}.pdf'
+        if os.path.exists(pdf_out):
+            os.remove(pdf_out)
 
     out = (r.stdout or '') + (r.stderr or '')
     errs = re.findall(r'error:.*\n\s*┌─\s*(\S+):(\d+):(\d+)\n(.*)', out)

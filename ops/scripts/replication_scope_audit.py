@@ -15,7 +15,7 @@ replication was not systematically searched, or that the statement is about the 
 Usage:
   python3 ops/scripts/replication_scope_audit.py \
       --typ <appendix.typ> --section '<sec:label>' \
-      --doc <summary.md> [--doc ...] --strict
+      --doc <summary.md> [--doc ...] --base-file <search-log.md> --strict
   --show-keywords prints the keyword/universal/marker lists and exits 0.
 
 Verify: on the adhd-menopause-dopamine-midlife scopes, after the round-7 text fixes,
@@ -23,13 +23,16 @@ Verify: on the adhd-menopause-dopamine-midlife scopes, after the round-7 text fi
       --doc <guide> --strict
 prints `0 finding(s)` with the field + line counts, exit 0. Negative control (same day): the appendix line
 46264 with "no second body" restored to its unbounded form → `UNSCOPED_REPLICATION` at appendix-h:46264,
-exit 1. No scope at all is `EMPTY_SCAN`, exit 1 — a scan over nothing is not a pass.
+exit 1. No scope at all is `EMPTY_SCAN`, exit 1 — a scan over nothing is not a pass. Negative control, same day:
+the same scopes with `--base-file` pointing at a copy of the search log with its "Search base (definition)"
+block removed → `UNSCOPED_REPLICATION` on the undefined bound, exit 1.
 
 Exit 0 with no findings, 1 with findings under --strict. Creation card: added 2026-12-10 by the
 adhd-menopause-dopamine-midlife G0 round-6 batch; extended the same day at G0 round 7 (F6) from
 label-scoped fields to every claim line in scope; registered in that plan's enforcement table.
 """
 import argparse
+import os
 import re
 import sys
 
@@ -101,6 +104,13 @@ def main():
     ap.add_argument('--doc', action='append', default=[], help='Markdown record to scan')
     ap.add_argument('--show-keywords', action='store_true',
                     help='print the replication keyword list and the universal patterns, then exit')
+    ap.add_argument('--base-file', default=None,
+                    help='the record that DEFINES the bound "this cycle\'s search base". Round 7 (cynic F3): '
+                         'the phrase is named as a bound 50 times across the cycle (12 times inside published '
+                         'appendix replication fields) and was defined nowhere, so a claim bounded by it is '
+                         'bounded by a phrase with no content. When the phrase appears in scope, this gate '
+                         'requires the base file to contain a line headed "Search base (definition". Without '
+                         '--base-file the phrase is an undefined bound, which is a finding, not a pass.')
     ap.add_argument('--strict', action='store_true')
     a = ap.parse_args()
 
@@ -198,6 +208,25 @@ def main():
             if any(re.search(m, body, re.I) for m in MARKER):
                 continue
             findings.append((path, base + i, hit, why_hit, body[:220]))
+
+    # The bound itself must be defined somewhere the reader can reach.
+    base_phrase = re.compile(r"this cycle's search base", re.I)
+    used_bound = any(base_phrase.search(l) for _, _, lines in targets for l in lines)
+    if used_bound:
+        if not a.base_file:
+            findings.append(('<none>', 0, "this cycle's search base",
+                             'the bound is used in scope and no --base-file was given (undefined bound)', ''))
+        elif not os.path.isfile(a.base_file):
+            findings.append((a.base_file, 0, a.base_file, 'the --base-file named is not a file', ''))
+        else:
+            bt = open(a.base_file, encoding='utf-8', errors='replace').read()
+            # Anchored at line start, not a substring search: a cross-reference ("See `Search base
+            # (definition)` above") is not a definition. A control run showed the substring test passed a
+            # file whose definition heading had been deleted, because the cross-reference to it survived.
+            if not re.search(r'^[ \t>*#-]*Search base \(definition', bt, re.I | re.M):
+                findings.append((a.base_file, 0, 'Search base (definition',
+                                 'the bound "this cycle\'s search base" is used in scope and the base file '
+                                 'carries no definition heading at the start of a line', ''))
 
     for path, ln, hit, why, ctx in findings:
         print(f'  [UNSCOPED_REPLICATION] {path}:{ln} — {why}: "{hit}"')
