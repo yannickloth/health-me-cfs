@@ -64,6 +64,7 @@ void main() throws IOException {
 
     checkPlaceholders(allTypFiles);
     findings.addAll(checkMarkdownRemnants(allTypFiles));
+    findings.addAll(checkPipelinePaths(allTypFiles));
 
     if (!findings.isEmpty()) {
         findings.forEach(System.err::println);
@@ -269,6 +270,51 @@ void checkPlaceholders(List<Path> allTypFiles) throws IOException {
         (todoCount > baselineTodo ? " (WARNING: increased from baseline " + baselineTodo + ")" : " (baseline " + baselineTodo + ")") +
         ", " + placeholderDoiCount + " placeholder DOI" +
         (placeholderDoiCount > baselineDoi ? " (WARNING: increased from baseline " + baselineDoi + ")" : " (baseline " + baselineDoi + ")"));
+}
+
+/**
+ * Pipeline working-file paths (`ops/…`, `tmp/…`) published in the document.
+ *
+ * ops/AGENTS.md rule 4: "Never write an ops/… or tmp/… path into src/main/typst/mecfs/**". The
+ * rule had no gate. G0 round 8 (cynic F6, HIGH): the cycle's published bibliography section named
+ * its own search log and literature summary, so the PDF told a reader to check a working record
+ * that ships with no repository — an instruction the published document cannot honor.
+ *
+ * Comments are excluded: a path named in a `//` comment is a build note, not a published reference.
+ * The baseline is the pre-existing count in files outside this cycle's scopes; any NEW occurrence is
+ * a hard finding, and fixing a pre-existing one lowers the baseline, which the INFO line prints.
+ */
+List<String> checkPipelinePaths(List<Path> allTypFiles) throws IOException {
+    var pathRe = Pattern.compile("\\b(?:ops|tmp)/[A-Za-z0-9_][A-Za-z0-9_./-]*");
+    var carriers = new ArrayList<String>();
+    int total = 0;
+    for (var f : allTypFiles) {
+        int n = 0;
+        for (var line : readString(f).split("\\n")) {
+            var s = line.strip();
+            if (s.startsWith("//")) continue;              // whole-line comment
+            int c = line.indexOf("//");
+            n += countMatches(c < 0 ? line : line.substring(0, c), pathRe);   // trailing comment
+        }
+        if (n > 0) { total += n; carriers.add(f + " x" + n); }
+    }
+    int baseline = 15;
+    System.out.println("INFO — " + total + " pipeline-path reference(s) in Typst source outside comments"
+        + " (baseline " + baseline + ")" + (carriers.isEmpty() ? "" : " in " + carriers));
+    var out = new ArrayList<String>();
+    if (total > baseline) {
+        out.add("PIPELINE_PATH: " + total + " `ops/…` or `tmp/…` reference(s) published in Typst source "
+            + "outside comments, baseline " + baseline + " — the document must not name a working file "
+            + "that does not ship with it; carriers: " + carriers);
+    }
+    return out;
+}
+
+static int countMatches(String s, Pattern p) {
+    var m = p.matcher(s);
+    int n = 0;
+    while (m.find()) n++;
+    return n;
 }
 
 List<String> checkMarkdownRemnants(List<Path> allTypFiles) throws IOException {
