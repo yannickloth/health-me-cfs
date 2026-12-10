@@ -53,7 +53,10 @@ This appendix provides a comprehensive annotated bibliography of scientific lite
         - *Quality:* High (Brain Communications; novel composite index methodology)
         - *Sample:* Medium (n=122 total, n=16 PI-ME/CFS subgroup)
         - *Replication:* Partial (same NIH center as Walitt 2024, extended methodology)
-        - *Score:* 0.80
+        - *Score:* 0.80 — legacy annotation from the `central-noradrenergic-deficiency` stream. Under the
+          G0 2026-12-09 ceiling rule this is a *ceiling, not a container value*: containers cite *0.60*,
+          the design-limited score (single site; Table 1 N = 16 PI-ME/CFS and per-panel n = 15, both in the
+          filed PDF; cross-sectional CSF; no independent replication)
 
 // =============================================================================
 
@@ -9051,7 +9054,7 @@ _Note: This bibliography was compiled in January 2025 and updated March 2026. Th
         - ME/CFS at rest: elevated adrenaline SMD 0.49 (95% CI 0.31–0.67, p \< 0.01); elevated β1-adrenergic receptor expression SMD 0.79 (95% CI 0.06–1.52, p=0.03)
         - ME/CFS exercise-induced increases: α2A adrenergic receptor SMD 0.57 (0.18–0.97), β2 AR SMD 0.41 (0.02–0.81), COMT SMD 0.42 (0.03–0.81); greater noradrenaline response to orthostatic challenge
         - Fibromyalgia: no baseline differences, and a diminished adrenaline response to exercise SMD −0.79 (−1.27 to −0.30) — the *opposite polarity* to ME/CFS
-    *Conclusion:*: The only measured midlife-relevant catecholamine abnormality in ME/CFS is adrenergic; the dopaminergic arm is unmeasured in ME/CFS, and the one direct test is negative (@Aregawi2026Noradrenergic, CSF). Measurement heterogeneity limits clinical translation. The COMT result is small, exercise-provoked, direction-unresolved, and cannot separate the adrenergic from the dopaminergic arm, because COMT metabolises dopamine, noradrenaline and adrenaline.
+    *Conclusion:*: Within this cycle's search base, the adrenergic arm is the only midlife-relevant catecholamine arm with a substantial measured literature in ME/CFS. The dopaminergic arm is *not* unmeasured: it is measured centrally in one study (@Aregawi2026Noradrenergic), whose CSF Dopamine Pathway index (dopamine + DOPAC + HVA) is *normal* in PI-ME/CFS, and no study in the search base images dopaminergic tone in ME/CFS. Measurement heterogeneity limits clinical translation. The COMT result is small, exercise-provoked, direction-unresolved, and cannot separate the adrenergic from the dopaminergic arm, because COMT metabolises dopamine, noradrenaline and adrenaline.
     *Limitations:*: Heterogeneous assay types (plasma, saliva, receptor expression); small per-comparison study sets; ME/CFS–FM comorbidity not fully separable; non-standardized exercise protocols; peripheral assays only, so they do not establish central catecholamine status. Shares authorship and VUB samples with @Polli2022COMTCFSFM — one body of work, not two replications.
     *Certainty Assessment:*:
         - *Quality:* High (systematic review methodology)
@@ -46126,7 +46129,7 @@ Search log and per-paper scoring:
         - Authors conclude symptoms present at an earlier age in ADHD, indicating earlier onset of perimenopause
     *Conclusion:*: The largest and most direct population evidence that midlife menopausal symptom burden is elevated in ADHD women, and that it arrives early.
     *Limitations:*: Self-reported ADHD (no interview validation); cross-sectional symptom measurement; no hormonal assay, cognitive testing, or dopaminergic measure — the mechanism is inferred. Larsson reports Shire grants and Medice/Shire-Takeda/Evolan fees.
-    *ME/CFS Relevance:*: Anchors the "midlife hormonal transition unmasks an attention/energy phenotype" framing that the book's neuro-energetic content needs a demographic anchor for.
+    *ME/CFS Relevance:*: Anchors the `midlife hormonal transition unmasks an attention/energy phenotype` framing that the book's neuro-energetic content needs a demographic anchor for.
     *Certainty Assessment:*:
         - *Quality:* Medium-high (population cohort, peer-reviewed, self-reported exposure)
         - *Sample:* n=5,392 (535 ADHD)
@@ -46163,7 +46166,7 @@ Search log and per-paper scoring:
     *PMCID:*: PMC12145478
     *Article Type:*: Systematic review (Ovid MEDLINE, Embase, PsycINFO, 1980–Jan 2025)
     *Key Findings:*:
-        - 11 included studies; evidence "largely suggestive" of a relationship between ADHD symptoms and sex hormones in females
+        - 11 included studies (@Osianlis2025ADHDSexHormones); evidence "largely suggestive" of a relationship between ADHD symptoms and sex hormones in females
         - Evidence concentrated at puberty and across the menstrual cycle
         - Menopause explicitly named as not yet investigated
         - Authors' own limits: few studies, small samples, heterogeneous populations and outcome measures
@@ -46185,7 +46188,7 @@ Search log and per-paper scoring:
     *Key Findings:*:
         - Only 4 studies met inclusion criteria across sex hormones and all reproductive stages (adrenarche, menarche, pregnancy, postpartum, menopause)
         - Included set: one negative study (Giotakos 2005 — no relationship between Wender Utah scores and sex hormone levels), one case report of premenstrual worsening (Quinn 2005), one narrative review, one exploratory pubertal-onset study
-        - Review conclusion as worded: the literature "is limited. Available studies present contradicting information."
+        - Review conclusion as worded (@Camara2022SexHormonesADHD): the literature "is limited. Available studies present contradicting information."
     *Conclusion:*: The hormonal ADHD mechanism rests on a handful of low-level, mutually contradicting studies. It caps how far the mechanism may be claimed.
     *Limitations:*: Very small evidence base by necessity; abstract-level access (Springer paywall — full-text PDF unavailable).
     *ME/CFS Relevance:*: Guards the book against stating a hormonal–dopaminergic ADHD mechanism as established.
@@ -46207,7 +46210,7 @@ Search log and per-paper scoring:
         - 299 of 622 invited women enrolled; 275 with paired cognitive data analysed
         - Every test of hormone allocation on cognitive slopes during the trial and across ~10 y of follow-up was statistically non-significant
         - Conclusion: no signal of long-term cognitive harm, and no signal of cognitive benefit or protection against decline — both are non-significant tests; KEEPS-Cog's primary-outcome CI is [−1.0, 1.0], so a small benefit and a small harm are both consistent with it
-    *Conclusion:*: Estradiol started in early menopause neither helps nor harms midlife-to-late-life cognition. The "estrogen protects midlife cognition" lever is not available.
+    *Conclusion:*: Estradiol started in early menopause neither helps nor harms midlife-to-late-life cognition. The `estrogen protects midlife cognition` lever is not available.
     *Limitations:*: ~48% of eligible women returned; cognitively healthy, highly educated participants; no attention/vigilance battery sensitive to ADHD phenotype. Kantarci reports Pfizer/Takeda DSMB roles and Avid research support.
     *ME/CFS Relevance:*: Removes the simplest therapeutic symmetry from the hormonal hypothesis — replacing estradiol does not restore cognition in the trials that exist.
     *Certainty Assessment:*:
@@ -46257,7 +46260,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium-high (dual-modality, APOE4-matched)
         - *Sample:* n=43
-        - *Replication:* The AD bioenergetic phenotype is replicated (@Mosconi2013GlucoseAD, @Swerdlow2014MitoCascadeAD); the perimenopausal stage gradient is not
+        - *Concordance:* the AD bioenergetic phenotype is reported by @Mosconi2013GlucoseAD and @Swerdlow2014MitoCascadeAD, which share authorship (Mosconi) — same direction in two bodies with shared authorship is *not* an independent replication; the perimenopausal stage gradient has no second body
         - *Score:* 0.70 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.42; weight corrected 2026-12-09)
 
 === Metcalf et al.\ 2024 — Lisdexamfetamine After Risk-Reducing Salpingo-Oophorectomy (RCT)
@@ -46400,8 +46403,8 @@ Search log and per-paper scoring:
         - Female sex with anxiety disorders raised the likelihood of late diagnosis; conduct disorder predicted early diagnosis
         - Sharp rise in new ADHD diagnoses during 2021–2022
     *Conclusion:*: Female late-diagnosed ADHD is a distinct group whose label tracks comorbidity and ascertainment, not documented childhood symptoms — supporting a mimicry/ascertainment reading of midlife female ADHD diagnosis.
-    *Limitations:*: Register diagnoses, not structured interview; inpatient adolescent sample selected for comorbidity; no menopause staging; the "fewer adolescent symptoms" measure is itself vulnerable to the under-recording bias it is used to demonstrate. Full-text PDF unavailable (Taylor & Francis paywall) — abstract-level.
-    *ME/CFS Relevance:*: The strongest support in this set for treating "midlife ADHD" as a contested diagnostic category, which is the posture the book should take.
+    *Limitations:*: Register diagnoses, not structured interview; inpatient adolescent sample selected for comorbidity; no menopause staging; the `fewer adolescent symptoms` measure is itself vulnerable to the under-recording bias it is used to demonstrate. Full-text PDF unavailable (Taylor & Francis paywall) — abstract-level.
+    *ME/CFS Relevance:*: The strongest support in this set for treating `midlife ADHD` as a contested diagnostic category, which is the posture the book should take.
     *Certainty Assessment:*:
         - *Quality:* Medium (national register, long follow-up, small group cells)
         - *Sample:* n=508 (55 late-diagnosed)
@@ -46486,7 +46489,7 @@ Search log and per-paper scoring:
         - D2R–MOR regional correlations weaker in ASD in amygdala and nucleus accumbens
         - Authors' interpretation: disrupted modulation of social motivation and reward
     *Conclusion:*: The postsynaptic arm of the dopaminergic-substrate hypothesis is testable and positive in a neighbouring neurodivergent population, in the same accumbens territory where @Itagaki2024DATDrugNaiveADHD found presynaptic DAT reduction.
-    *Limitations:*: n=16; males only, high-functioning only — not a female finding, a direct weakness for a midlife-women cycle; no hormonal stratification; raclopride sensitivity to endogenous dopamine means "lower availability" may reflect reduced release, not receptor density.
+    *Limitations:*: n=16; males only, high-functioning only — not a female finding, a direct weakness for a midlife-women cycle; no hormonal stratification; raclopride sensitivity to endogenous dopamine means `lower availability` may reflect reduced release, not receptor density.
     *ME/CFS Relevance:*: Two independent imaging modalities converging on nucleus accumbens in neurodivergent populations — the substrate the book's reward/arousal-fatigue account assumes.
     *Certainty Assessment:*:
         - *Quality:* Medium (dual-tracer PET, small male-only sample)
@@ -46503,9 +46506,9 @@ Search log and per-paper scoring:
     *Article Type:*: Non-randomized molecular study (COMT methylation and expression)
     *Key Findings:*:
         - COMT gene methylation and expression regulation reported in chronic fatigue syndrome and fibromyalgia samples, related to inflammatory measures
-        - Establishes that the catecholamine-clearance enzyme is measurably altered in the fatigue syndromes themselves. (G0 2026-12-09: the clause "estradiol is known to regulate" was removed from this sentence — that link has *no included paper in the adhd-menopause-dopamine-midlife cycle* (QA5 58/30/0, QL8 67/20/0) and *no stated sign*, so it is a candidate bridge, not an established one `[S-R3-16]`.)
+        - Establishes that the catecholamine-clearance enzyme is measurably altered in the fatigue syndromes themselves. (G0 2026-12-09 removed the earlier claim that estradiol regulates this enzyme from this sentence — that link has *no included paper in the adhd-menopause-dopamine-midlife cycle* (QA5 58/30/0, QL8 67/20/0) and *no stated sign*, so it is a candidate bridge, not an established one `[S-R3-16]`.)
         - Supplies the ME/CFS-side half of the chain estradiol → COMT → catecholamine availability, which the ADHD–menopause literature asserts in the opposite direction
-    *Conclusion:*: With @Hendrix2025AdrenergicDysfunction (exercise-induced COMT SMD 0.42), the estradiol → COMT → catecholamine → adrenergic-dysregulation chain has its ME/CFS end documented: the enzyme is measurably altered (G0 2026-12-09: "estradiol is known to modulate" withdrawn from this clause — 0 included papers at the estradiol end, no stated sign `[S-R3-16]`) in the fatigue syndromes. The estradiol → COMT end has no study retrieved by this search (two targeted queries returned 58 and 67 records, zero included), and no retrieved source states the sign of either link, so this is a candidate bridge with two named gaps, not a closed chain. COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the adrenergic and dopaminergic arms.
+    *Conclusion:*: With @Hendrix2025AdrenergicDysfunction (exercise-induced COMT SMD 0.42), the estradiol → COMT → catecholamine → adrenergic-dysregulation chain has its ME/CFS end documented: the enzyme is measurably altered (G0 2026-12-09: `estradiol is known to modulate` withdrawn from this clause — 0 included papers at the estradiol end, no stated sign `[S-R3-16]`) in the fatigue syndromes. The estradiol → COMT end has no study retrieved by this search (two targeted queries returned 58 and 67 records, zero included), and no retrieved source states the sign of either link, so this is a candidate bridge with two named gaps, not a closed chain. COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the adrenergic and dopaminergic arms.
     *Limitations:*: Limited sample size; methylation measured in peripheral blood, not brain; causation direction between inflammation and COMT methylation not established; shares authorship and cohort with @Hendrix2025AdrenergicDysfunction — count as one body of work, not two replications. Fibromyalgia is treated here as a molecular sample population, while the paired meta-analysis uses fibromyalgia as the polarity contrast to ME/CFS; the two roles are not interchangeable.
     *ME/CFS Relevance:*: Documents one end of the indirect biochemical link and names the unmeasured middle step, and the un-studied estradiol → COMT end, as research targets.
     *Certainty Assessment:*:
