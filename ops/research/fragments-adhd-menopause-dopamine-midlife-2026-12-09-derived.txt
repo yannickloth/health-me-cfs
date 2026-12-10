@@ -1,1 +1,4 @@
+# Derived expressions for fragment_ledger.py --derived. One line per figure: KEY | figure | expression.
+# The cycle-record figures are NOT here — they live in fragments-adhd-menopause-dopamine-midlife-2026-12-09-record.txt,
+# because this file is parsed line-by-line as 3 pipe-separated fields.
 Andy2024MHTCognitionMeta | 27,593 | 14914 + 12679
