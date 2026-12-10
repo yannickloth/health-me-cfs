@@ -6,17 +6,29 @@ Creation card (ops/AGENTS.md rule 7)
     general (strong-claim language); this script checks a named, per-cycle ban list.
   Why: the adhd-menopause-dopamine-midlife cycle wrote twelve word bans into its Active Caps
     with no artifact behind them, so the bans were a preference, not a gate.
-  Verify:
+  Verify (every invocation needs an explicit scope; a default scan is refused):
     python3 ops/scripts/banned_strings.py --plan ops/plans/<slug>-integration-plan.md \
-        --scan src/main/typst/mecfs/path/to/changed.typ
-    Expected: the parsed ban list is printed, then every hit as file:line with the matched
-    string; exit 0 with no hits, exit 1 in --strict mode with any hit.
+        --scan tmp/synthesis-<slug>-<date>.md --strict                        # the Phase 3 text
+    python3 ops/scripts/banned_strings.py --plan ops/plans/<slug>-integration-plan.md \
+        --section '<sec:label>' src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ --strict
+    python3 ops/scripts/banned_strings.py --plan ops/plans/<slug>-integration-plan.md \
+        --base <pre-cycle-commit> --diff --strict                              # the cycle's added lines
+    Expected: the parsed ban list, then every hit as file:line with the matched string; exit 0 with no
+    hits; exit 1 in --strict mode with any hit, with a missing --scan/--section file, with a --section
+    label that matches no heading, and with no scope at all (an empty scan is never a pass).
+    Negative control: a .typ line naming a banned phrase inside backticks must report a hit; a record
+    line doing the same must not.
   Semantics:
     Ban list source, in priority order: --ban (repeatable), then the plan line beginning
     "**Word bans this cycle:**" (comma-split), then nothing.
     Contextual bans (for example "replicates" only for flagged study pairs) are surfaced, not
     adjudicated: every hit is a finding for the gate pass to read. A ban that must never appear
     in any context is passed with --ban and is a hard finding.
+    A record line that only *names* a banned phrase — inside backticks, straight quotes, or curly quotes —
+    states the ban, so it is skipped; fenced blocks are skipped, because the ban list lives in a fence and
+    a rule that reports its own definition as a violation cannot be run in strict mode at all. Document
+    text (.typ) gets neither skip: there the phrase is a hit, quoted or not.
+    Verify the scope: a .typ line with a banned phrase inside backticks must still report a hit.
     Warn mode prints hits and exits 0; --strict exits 1 on any hit.
 """
 import argparse
@@ -64,6 +76,45 @@ SKIP_MARKERS = ('withdraw', 'withdrew', 'banned', 'ban list', 'do not use', 'mus
                 'provenance', 'forbidden', 'quarantin', 'retired as a term', 'no literal', 'not a term')
 
 
+# A span that *names* a phrase rather than using it: backticks, straight quotes, or curly quotes.
+NAMED = re.compile(r'`[^`]*`|"[^"]*"|\u201c[^\u201d]*\u201d')
+
+
+def spans(s):
+    out = []
+    for m in NAMED.finditer(s):
+        out.extend(range(m.start(), m.end()))
+    return set(out)
+
+
+def occurrences(s, needle):
+    i, out = 0, []
+    while True:
+        j = s.find(needle, i)
+        if j < 0:
+            return out
+        out.extend(range(j, j + len(needle)))
+        i = j + 1
+
+
+def names_only(path, text, ban):
+    """True when every occurrence of `ban` in the line sits inside a quoted or backticked span.
+
+    A rule line that forbids a phrase has to be able to name it. Without this rule, the plan's own cap
+    lines and its fenced ban list were reported as violations of the bans they define (33 of 33 findings
+    on a record scan), so the gate could not run in strict mode at all — and a gate that cannot run leaves
+    the record files, which Phase 3 reads, unguarded. Document text (.typ) never gets this skip: there the
+    phrase is a hit, quoted or not, because a quotation in the paper is a use of the phrase.
+    """
+    if path.endswith('.typ'):
+        return False
+    low = text.lower()
+    hits = occurrences(low, ban.lower())
+    if not hits:
+        return True
+    return set(hits) <= spans(low)
+
+
 def skip_line(path, text):
     """Records may name a phrase to withdraw it; document text may not use it at all."""
     if path.endswith('.typ'):
@@ -97,11 +148,33 @@ def added_lines(base):
     return rows
 
 
+def scan_lines(path, lines, bans, offset=0):
+    """The bans over one file (or one section of it): fence content and naming-only lines are skipped
+    for records, never for document text. `offset` labels lines by their position in the whole file."""
+    hits, fence = [], False
+    for i, line in enumerate(lines):
+        if line.strip().startswith('```'):
+            fence = not fence   # a fence is the ban list, a cap table, a command — not prose
+            continue
+        if fence:
+            continue
+        if skip_line(path, line):
+            continue
+        for b in bans:
+            if b.lower() in line.lower() and not names_only(path, line, b):
+                hits.append((b, f'{path}:{i + offset + 1}'))
+    return hits
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--plan')
     ap.add_argument('--ban', action='append', default=[])
     ap.add_argument('--scan', nargs='*', default=[])
+    ap.add_argument('--section', nargs=2, action='append', default=[], metavar=('LABEL', 'FILE'),
+                    help='scan only the lines of FILE from the heading carrying LABEL to the next top-level '
+                         'heading: a cycle owns a section of a shared appendix, and a whole-file scan there '
+                         'reports other cycles\' text, which is why a whole-file ban scan is not the gate')
     ap.add_argument('--base', default='HEAD')
     ap.add_argument('--scope', choices=['doc', 'all'], default='doc',
                     help='doc (default): document text (.typ) and the Phase 3 synthesis — the text that '
@@ -134,23 +207,42 @@ def main():
             print(f'  [BAN_HIT] "{b}" at {where}')
         print(f'banned_strings: {len(hits)} hit(s) in {len(targets)} added line(s)')
         return 1 if (a.strict and hits) else 0
-    targets = a.scan or changed(a.base)
+    # Explicit scope only. The old default (a whole-file scan of `git diff --name-only HEAD`) reports
+    # 177 findings from other cycles' prose in a shared appendix, and on a clean tree it scans nothing:
+    # both are unusable as a gate. A pass names what it covers with --scan, --section, or --diff.
+    if not a.scan and not a.section and not a.diff:
+        print('banned_strings: no scope — pass --diff, --scan FILE…, or --section LABEL FILE. '
+              'A default scan of `git diff --name-only HEAD` is not a gate: it is empty on a clean tree, '
+              'and over whole shared files it reports other cycles\' text.')
+        return 1
+    targets = a.scan
     print(f'bans ({len(bans)}): ' + ', '.join(f'"{b}"' for b in bans))
-    hits = []
+    hits, scanned = [], 0
     for p in targets:
         if not os.path.isfile(p):
+            # A named file that does not exist must not pass as "0 hits in 1 file(s)".
+            hits.append(('MISSING_FILE', p))
             continue
         if a.scope == 'doc' and not (p.endswith('.typ') or 'synthesis-' in p):
             continue
-        for ln, line in enumerate(open(p, encoding='utf-8', errors='replace').read().split('\n'), 1):
-            if skip_line(p, line):
-                continue
-            for b in bans:
-                if b.lower() in line.lower():
-                    hits.append((b, f'{p}:{ln}'))
-    for b, where in sorted(hits):
-        print(f'  [BAN_HIT] "{b}" at {where}')
-    print(f'banned_strings: {len(hits)} hit(s) in {len(targets)} file(s)')
+        scanned += 1
+        hits += scan_lines(p, open(p, encoding='utf-8', errors='replace').read().split('\n'), bans)
+    for label, path in a.section:
+        if not os.path.isfile(path):
+            hits.append(('MISSING_FILE', path))
+            continue
+        lines = open(path, encoding='utf-8', errors='replace').read().split('\n')
+        start = next((i for i, l in enumerate(lines) if label in l), None)
+        if start is None:
+            hits.append(('LABEL_NOT_FOUND', f'{path}: no heading carries {label}'))
+            continue
+        end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('== ')), len(lines))
+        scanned += 1
+        hits += scan_lines(path, lines[start:end], bans, offset=start + 1)
+    for kind, where in sorted(hits):
+        tag = 'BAN_HIT' if kind in bans else kind
+        print(f'  [{tag}] ' + (f'"{kind}" at {where}' if tag == 'BAN_HIT' else where))
+    print(f'banned_strings: {len(hits)} hit(s) in {scanned} scanned scope(s)')
     return 1 if (a.strict and hits) else 0
 
 

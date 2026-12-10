@@ -171,7 +171,12 @@ def main():
     per_file = {}
     shorthand = {}
     for p in targets:
-        if not os.path.isfile(p) or not p.endswith(TEXT_EXT):
+        if not os.path.isfile(p):
+            # A missing file counted as scanned: "scanned 1 file(s), 0 findings" for a path that does not
+            # exist is a pass over nothing, which is the vacuous-pass class this gate was fixed for.
+            findings.append(('MISSING_FILE', f'{p} does not exist; the invocation scanned nothing'))
+            continue
+        if not p.endswith(TEXT_EXT):
             continue
         scope = scope_of(p, a.scope)
         lines = added_lines(a.base, p) if a.added_only else list(enumerate(read_text(p).split('\n'), 1))
@@ -191,8 +196,11 @@ def main():
                     kind = 'SHORTHAND' if scope == 'doc' else 'INFO'
                     findings.append((kind, f'{p}:{ln} `{tok}` abbreviates `{cands[0]}`'))
                 elif tok in merged:
-                    findings.append(('MERGED', f'{p}:{ln} `{tok}` was merged into `{merged[tok]}` — '
-                                               f'allowed in the merge record only, never in document text'))
+                    # The merge record names the retired key; document text must not. A single soft class for
+                    # MERGED let a live merged key in a .typ print "never in document text" and exit 0.
+                    kind = 'MERGED_IN_DOC' if scope == 'doc' else 'MERGED'
+                    findings.append((kind, f'{p}:{ln} `{tok}` was merged into `{merged[tok]}` — '
+                                           f'allowed in the merge record only, never in document text'))
                 else:
                     findings.append(('UNRESOLVED', f'{p}:{ln} `{tok}` resolves to no bib key'))
 
@@ -209,13 +217,13 @@ def main():
     referenced = set()
     for p in targets:
         if not os.path.isfile(p) or not p.endswith(TEXT_EXT):
-            continue
+            continue  # the scan loop already reported MISSING_FILE
         txt = '\n'.join(l for _, l in added_lines(a.base, p)) if a.added_only else read_text(p)
         referenced |= {k for k in keys if k in txt}
     unused = sorted(stream_keys - referenced)
 
     # MERGED is a record's business: the merge record must be able to name the key it retired
-    soft_ok = {'UNUSED', 'INFO', 'MERGED', 'ALLOWED'}
+    soft_ok = {'UNUSED', 'INFO', 'MERGED', 'ALLOWED'}   # MERGED_IN_DOC is deliberately absent: hard
     hard = [f for f in findings if f[0] not in soft_ok]
     print(f'citation_key_audit: scanned {len(targets)} file(s)'
           + ('' if not a.added_only else ' (added lines only)')

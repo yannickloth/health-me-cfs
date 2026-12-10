@@ -50,7 +50,12 @@ import tempfile
 SENTINEL = 'NOT-FOUND-IN-FILED-SOURCE this figure has no literal support in the source'
 NUM = re.compile(r'(?<![\w.])\d{1,3}(?:,\d{3})*(?:\.\d+)?(?![\w])')
 KEYRE = re.compile(r'`@?([A-Z][A-Za-z]+\d{4}[A-Za-z]*)`')
-XREF = re.compile(r'\[[^\]]*\]|:\s*\d+(?:[-\u2013]\s*\d+)?')
+# Strips reference syntax, not content. The original pattern dropped every bracketed span, and Typst writes
+# content in brackets: a fabricated CI "[−1.0, 1.0]" in a cycle appendix line vanished from the ledger's
+# token set, so the gate never inventoried the figure it exists to catch (G0 round 5, CRITICAL). The colon
+# branch had the same defect in prose — "patients: 1.88" lost its leading digit. Keep only cross-reference
+# shapes: a bracketed span followed by a link target, and digits that follow a section/line label.
+XREF = re.compile(r'\[[^\]]*\]\([^)]*\)|\b(?:sec|subsec|ch|line|fig|tab)[\w-]*:\s*\d+(?:[-\u2013]\s*\d+)?')
 YEAR = re.compile(r'(19|20)\d\d')
 ALLOWED_EXPR = re.compile(r'^[\d+\-*/(). ]+$')
 
@@ -357,6 +362,11 @@ def main():
     derived = {}
     if a.derived and os.path.isfile(a.derived):
         for ln in open(a.derived, encoding='utf-8'):
+            # Comment lines are documentation inside the data file (where the record figures live). Reading
+            # them as expressions would create rows for keys nobody cites, and a record line, which has many
+            # pipe fields, would silently become a bogus derived entry.
+            if ln.lstrip().startswith('#'):
+                continue
             parts = [p.strip() for p in ln.split('|')]
             if len(parts) == 3:
                 derived[(parts[0], parts[1])] = parts[2]
