@@ -13,7 +13,7 @@ PDFs filed:      19/20   (Ali2024OophorectomyPD: no PDF — Elsevier bot challen
                           publisher landing-page PDFs only, marked abstract-level)
 abstract sidecars: 20/20 (Literature/<cat>/<KEY>/abstract.txt)
 bib entries:     20      (6 routed .bib files; awk-verified key list in the run report)
-appendix-H entries: 21/21 (20 papers + Booth 2024 conference notes,
+appendix-H entries: 20/21 (20 papers; Booth 2024 conference notes have no bibliography block — non-peer-reviewed notes are cited in text, not given an annotated-bibliography entry,
                      new section <sec:bib-adhd-menopause-dopamine-midlife>)
 scrape-registry: appended (section "ADHD × Menopause × Midlife Dopamine
                    (adhd-menopause-dopamine-midlife) — Literature Search (2026-12-09)")
@@ -175,7 +175,7 @@ ME/CFS side. Hit counts are PubMed results.
    → **50**, mixed direction, no synthesis paper included.
 4. **Estradiol → COMT / catecholamine clearance.** `estradiol AND COMT` →
    **67**. ME/CFS side: `COMT AND CFS` → **18**, of which
-   `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42, 95% CI
+   `@Hendrix2025AdrenergicDysfunction` (exercise-induced COMT SMD 0.42, interval
    0.03–0.81) and `@Polli2022COMTCFSFM` (COMT methylation/expression in CFS and
    FM) complete the chain. ⇒ **Chain closed with included papers.**
 

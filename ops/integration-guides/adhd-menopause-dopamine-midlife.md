@@ -51,10 +51,10 @@ and belongs in differential diagnosis, not in that section.
 |-----------------|-----|
 | `@JakobsdottirSmari2025PerimenopADHD` + `@Chapman2025ADHDMenopauseNull` | Positive cohort PR 1.80 (1.64–1.98) vs FDR-corrected null in an independent sample. Citing one without the other is an overclaim |
 | `@Osianlis2025ADHDSexHormones` + `@Camara2022SexHormonesADHD` | "Suggestive" 11-study review vs "contradicting information" 4-study review; both state menopause is unstudied |
-| `@Metcalf2024LisdexamfetamineRSO` + `@Zhang2022ADHDMedCV` + `@Wynchank2026ADHDPerimenopauseMx` | Positive stimulant RCT (n=69, no ADHD requirement) + null/uninformative CV safety + "no RCTs exist" consensus, with the authors' commercial COI |
+| `@Metcalf2024LisdexamfetamineRSO` + `@Zhang2022ADHDMedCV` + `@Wynchank2026ADHDPerimenopauseMx` | Positive stimulant RCT (n=69, no ADHD requirement) + null/uninformative CV safety + `no RCTs exist` consensus, with the authors' commercial COI |
 | `@Gleason2024KEEPSContinuation` + `@Andy2024MHTCognitionMeta` + `@BofillRodriguez2025CochraneHT` | Cognitive null + timing-dependent effects incl. an MMSE decline signal + guideline-tier stroke/VTE/breast-cancer risk. No hormone recommendation may be written without all three |
 | `@Itagaki2024DATDrugNaiveADHD` + `@Noppari2026D2AutismPET` + `@Aregawi2026Noradrenergic` | Two positive dopaminergic imaging findings (n=20, n=16 males) balanced by the direct ME/CFS CSF null on the dopaminergic pathway |
-| `@Hendrix2025AdrenergicDysfunction` + `@Polli2022COMTCFSFM` | **Candidate bridge, not chain closure** (G0 2026-12-09: "chain closure" withdrawn — the Active Caps ban "chain closed"): the ME/CFS end is documented, the estradiol → COMT end has **0 included papers** (QA5 58/30/0, QL8 67/20/0) and **no stated sign**; COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the arms. Shared-authorship/VUB-sample non-independence stated: one body, not two replications |
+| `@Hendrix2025AdrenergicDysfunction` + `@Polli2022COMTCFSFM` | **Candidate bridge, not chain closure** (G0 2026-12-09: `chain closure` withdrawn — the Active Caps ban `chain closed`): the ME/CFS end is documented, the estradiol → COMT end has **0 included papers** (QA5 58/30/0, QL8 67/20/0) and **no stated sign**; COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the arms. Shared-authorship/VUB-sample non-independence stated: one body, not two replications |
 
 ## Placement 1 — ch21 female reproductive axis (primary home)
 
@@ -64,9 +64,11 @@ section aggregator (per the plan's Phase 3 target map).
 **Environment types (G0 2026-12-09 — `## Active Caps` in the plan govern; the Phase-1 list below is superseded):**
 `speculation` / `open-question` (F1 mechanism, capped), `limitation` (F3 nulls, evidence boundaries),
 `speculation` (F4 between-stage observation), `warning-env` / `practical-warning` (MHT and stimulant
-harm magnitudes), `clinical-finding` (**measured sources ≥0.60 only**; `Hendrix2025AdrenergicDysfunction`
-at its corpus value 0.65, labelled a rival positive finding; the checklist-#6 clinical-consensus route is the
-one floor exemption and must state its evidence type in the container).
+harm magnitudes), `clinical-finding` (**measured sources ≥0.60 only, with no exemption** — the checklist-#6
+clinical-consensus route was withdrawn at G0 round 3: skill:748 is conjunctive and the preclinical limb is
+unretrievable). `Hendrix2025AdrenergicDysfunction` at its corpus value 0.65, labelled a **parallel positive
+finding**, not a constraint. `Aregawi2026Noradrenergic` is cited at **0.60** (design-limited under the
+ceiling rule); its bib 0.90 is a legacy annotation and is not a container value.
 **`#hypothesis`, `#fhypothesis`, `#achievement` and `#prediction` are FORBIDDEN for the contested mechanism** —
 so the sample blocks below, written before G0, are shown in their permitted form.
 **Rationale:** the plan names this the primary home, beside
@@ -204,7 +206,7 @@ Write these as search results, not as biological facts.
    `@Wynchank2026ADHDPerimenopauseMx` (conference-note provenance for the
    cycle-phase dosing idea: Geneva 2024 colloquium notes — label as such).
 2. Evidence gap to quote, not paraphrase: **no RCTs specific to (peri)menopausal
-   women** `@Wynchank2026ADHDPerimenopauseMx`; menopause "not yet studied"
+   women** `@Wynchank2026ADHDPerimenopauseMx`; menopause `not yet studied`
    `@Osianlis2025ADHDSexHormones`; `estrogen therapy AND ADHD AND (trial)` → 2
    records, no RCT.
 3. Positive signal, with its limits: randomized crossover lisdexamfetamine after
