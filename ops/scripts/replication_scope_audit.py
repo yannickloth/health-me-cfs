@@ -16,9 +16,18 @@ Usage:
   python3 ops/scripts/replication_scope_audit.py \
       --typ <appendix.typ> --section '<sec:label>' \
       --doc <summary.md> [--doc ...] --strict
+  --show-keywords prints the keyword/universal/marker lists and exits 0.
+
+Verify: on the adhd-menopause-dopamine-midlife scopes, after the round-7 text fixes,
+  ... --typ appendix-h --section '<sec:bib-adhd-menopause-dopamine-midlife>' --doc <synthesis> --doc <summary>
+      --doc <guide> --strict
+prints `0 finding(s)` with the field + line counts, exit 0. Negative control (same day): the appendix line
+46264 with "no second body" restored to its unbounded form → `UNSCOPED_REPLICATION` at appendix-h:46264,
+exit 1. No scope at all is `EMPTY_SCAN`, exit 1 — a scan over nothing is not a pass.
 
 Exit 0 with no findings, 1 with findings under --strict. Creation card: added 2026-12-10 by the
-adhd-menopause-dopamine-midlife G0 round-6 batch; registered in that plan's enforcement table.
+adhd-menopause-dopamine-midlife G0 round-6 batch; extended the same day at G0 round 7 (F6) from
+label-scoped fields to every claim line in scope; registered in that plan's enforcement table.
 """
 import argparse
 import re
@@ -31,6 +40,13 @@ UNIVERSAL = [
     (r'\bfirst\s+independent\s+test\b', 'claims primacy over all literature'),
     (r'\bonly\s+randomi[sz]ed\s+test\b', 'claims exclusivity over all literature'),
     (r'\bno\b[^.;\n]{0,80}\bfound\b', 'claims an absence found by non-systematic search'),
+    # Round 7 (F6): the appendix form this gate was built to catch, in the field the gate did not open.
+    (r'\bno\s+second\s+body\b', 'claims no second body exists'),
+    (r'\bhas\s+no\s+second\b', 'claims no second body exists'),
+    (r'\bno\s+independent\s+replication\b', 'claims no independent replication exists'),
+    (r'\bno\s+(published|peer-reviewed|comparable|adequate)\s+(study|studies|trial|trials|cohort|design|body)\b',
+     'claims an absent literature'),
+    (r'\bzero\s+(independent\s+)?(replications?|studies|trials|cohorts?|bodies)\b', 'counts the literature as empty'),
 ]
 # Any of these binds the claim to the artifact that produced it.
 MARKER = [
@@ -42,6 +58,19 @@ MARKER = [
 ]
 
 REPLICATION_FIELD = re.compile(r'\*Replication:\*\*?|\*\*Replication:\*\*|Replication:', re.I)
+
+# Round 7 (sophist F6): the gate opened only the field labelled `Replication:`, and the cycle's replication
+# claims do not all live there. appendix-h:46264 asserts "the perimenopausal stage gradient has no second
+# body" inside a `*Concordance:*` field; :46365 asserts independence inside `*ME/CFS Relevance:*`. The gate
+# printed "0 finding(s); 37 replication field(s) examined" while never opening the line that carries the
+# claim. A gate whose input is a field *label* is a gate over labels, not over claims.
+#
+# Pass 2 therefore reads every line in scope. It fires on a coverage universal that sits next to a
+# replication-family keyword, so it does not police ordinary prose containing "no … found"; the keyword list
+# is printed by --show-keywords so a reviewer can see exactly what the gate considers a replication claim.
+KEYWORD = re.compile(
+    r'replicat|second body|independent|corroborat|converge|consisten|confirm|corroborat|'
+    r'cohort|study|design|body|literature', re.I)
 
 
 def section_slice(lines, label):
@@ -70,8 +99,17 @@ def main():
     ap.add_argument('--typ', action='append', default=[], help='Typst appendix file')
     ap.add_argument('--section', help='appendix section label, used with --typ')
     ap.add_argument('--doc', action='append', default=[], help='Markdown record to scan')
+    ap.add_argument('--show-keywords', action='store_true',
+                    help='print the replication keyword list and the universal patterns, then exit')
     ap.add_argument('--strict', action='store_true')
     a = ap.parse_args()
+
+    if a.show_keywords:
+        print('KEYWORD:', KEYWORD.pattern)
+        print('MARKER:', ' | '.join(MARKER))
+        for pat, why in UNIVERSAL:
+            print(f'UNIVERSAL: {pat}  ({why})')
+        return 0
 
     targets = []
     if a.typ:
@@ -103,18 +141,32 @@ def main():
         targets.append((p, 1, lines))
 
     findings = []
+    scanned_fields = 0
     scanned_lines = 0
+    if not targets:
+        print('replication_scope_audit: [EMPTY_SCAN] no scope (--typ requires --section; --doc names records)',
+              file=sys.stderr)
+        return 1
+
+    def body_with_continuation(lines, i):
+        """A labeled field plus its indented wrapped continuation, so a marker on the next line counts."""
+        body = lines[i]
+        j = i + 1
+        while j < len(lines) and lines[j].startswith('  ') and len(body) < 600:
+            body += ' ' + lines[j].strip()
+            j += 1
+        return body, j
+
+    covered = {}
+    # Pass 1 — the labelled replication fields (the round-6 behaviour, kept so its count stays checkable).
     for path, base, lines in targets:
+        cov = covered.setdefault(path, set())
         for i, line in enumerate(lines):
             if not REPLICATION_FIELD.search(line):
                 continue
-            # Join the field with its wrapped continuation so a marker on the next line counts.
-            body = line
-            j = i + 1
-            while j < len(lines) and lines[j].startswith('  ') and len(body) < 600:
-                body += ' ' + lines[j].strip()
-                j += 1
-            scanned_lines += 1
+            body, j = body_with_continuation(lines, i)
+            scanned_fields += 1
+            cov.update(range(i, j))
             if not any(re.search(m, body, re.I) for m in MARKER):
                 for pat, why in UNIVERSAL:
                     m = re.search(pat, body, re.I)
@@ -122,11 +174,36 @@ def main():
                         findings.append((path, base + i, m.group(0)[:48], why, body[:220]))
                         break
 
+    # Pass 2 — every other line in scope: a coverage universal next to a replication keyword needs the bound.
+    # The universal must occur **in the line**; only the marker may arrive on a wrapped continuation. Without
+    # that rule a paragraph reporting one unbounded claim is reported once per line of its wrapping
+    # (measured: appendix 46259–46264 for the single clause at 46264), which burrows the finding.
+    for path, base, lines in targets:
+        cov = covered.get(path, set())
+        for i, line in enumerate(lines):
+            if i in cov or not line.strip():
+                continue
+            if not KEYWORD.search(line):
+                continue
+            scanned_lines += 1
+            hit = None
+            for pat, why in UNIVERSAL:
+                m = re.search(pat, line, re.I)
+                if m:
+                    hit, why_hit = m.group(0)[:48], f'{why} (outside a Replication field)'
+                    break
+            if not hit:
+                continue
+            body, _ = body_with_continuation(lines, i)
+            if any(re.search(m, body, re.I) for m in MARKER):
+                continue
+            findings.append((path, base + i, hit, why_hit, body[:220]))
+
     for path, ln, hit, why, ctx in findings:
         print(f'  [UNSCOPED_REPLICATION] {path}:{ln} — {why}: "{hit}"')
         print(f'      {ctx}')
-    print(f'replication_scope_audit: {len(findings)} finding(s); '
-          f'{scanned_lines} replication field(s) examined in {len(targets)} scope(s)')
+    print(f'replication_scope_audit: {len(findings)} finding(s); {scanned_fields} replication field(s) '
+          f'(label-scoped) + {scanned_lines} claim line(s) (line-scoped) examined in {len(targets)} scope(s)')
     return 1 if (a.strict and findings) else 0
 
 

@@ -69,14 +69,8 @@ def changed(base):
     return [p for p in out.split('\n') if p.endswith(('.typ', '.md'))]
 
 
-# A record (plan, guide, search log, summary) withdraws a phrase by naming it, so those lines are
-# skipped. This is not a loophole: the scope rule keeps only document text (.typ) and the Phase 3
-# synthesis, and neither gets the skip, so a banned phrase in text that reaches the paper is a hit.
-SKIP_MARKERS = ('withdraw', 'withdrew', 'banned', 'ban list', 'do not use', 'must not reach', 'must not be copied',
-                'provenance', 'forbidden', 'quarantin', 'retired as a term', 'no literal', 'not a term')
-
-
 # A span that *names* a phrase rather than using it: backticks, straight quotes, or curly quotes.
+# This is the only excusal (records only). Round 6's withdrawal-marker excusal is gone — see `excused`.
 NAMED = re.compile(r'`[^`]*`|"[^"]*"|\u201c[^\u201d]*\u201d')
 
 
@@ -97,36 +91,18 @@ def occurrences(s, needle):
         i = j + 1
 
 
-SENT_ENDS = ('.', ';', '|', '\u2014', '\n')
-
-
-def sentence_of(low, i):
-    """The sentence containing offset `i` (a sentence runs between the terminators . ; | em-dash)."""
-    start = 0
-    for term in SENT_ENDS:
-        j = low.rfind(term, 0, i)
-        if j >= start:
-            start = j + 1
-    end = len(low)
-    for term in SENT_ENDS:
-        j = low.find(term, i)
-        if j != -1 and j < end:
-            end = j
-    return low[start:end]
-
-
 def excused(path, text, ban):
     """Per-occurrence excusal, records only. Document text (.typ) never gets one.
 
-    An occurrence is excused when it is *named* rather than used: it sits inside a quoted/backticked
-    span, or inside the same sentence as a withdrawal marker.
+    An occurrence is excused only when it is *named*, i.e. written inside a quoted/backticked span.
 
-    Round 6 found why the marker test cannot be line-level: these records write a whole phase's findings
-    as one table row, and plan:157 (2,099 characters) carries "withdrawn" once. Under the line-level test
-    that one word silenced the ban check for every phrase in the row — including "KEEPS governs", which is
-    on the ban list and was used there in the affirmative. A marker excuses the naming around it; it does
-    not excuse the row. Round 5's per-ban quoted-span test (`names_only`) is folded in here as the first
-    excusal; the line-level `skip_line` it replaces is gone.
+    Round 6 removed the line-level marker skip (one "withdrawn" in a 2,099-character table row silenced the
+    check for the whole row) and replaced it with a per-sentence marker test. Round 7 found the same move at
+    sentence scale: guide:57 writes **Candidate bridge, not chain closure** — a banned phrase, used
+    affirmatively as a term of the guide — and the sentence also contains "withdrawn", so all 13 occurrences
+    in that row were excused. A sentence that mentions a ban cannot make the ban inert inside that sentence:
+    the marker is a claim about the phrase's status, and a claim about status is not a use-licence. Naming is
+    a *form* (quotes/backticks), and only the form excuses. The marker words are gone from the gate.
     """
     if path.endswith('.typ'):
         return False
@@ -138,8 +114,6 @@ def excused(path, text, ban):
     for h in hits:
         if h in spans_named:
             continue                                    # named: quoted or backticked
-        if any(m in sentence_of(low, h) for m in SKIP_MARKERS):
-            continue                                    # named: same sentence as the withdrawal
         return False
     return True
 
@@ -198,8 +172,9 @@ def main():
     ap.add_argument('--base', default='HEAD')
     ap.add_argument('--scope', choices=['doc', 'all'], default='doc',
                     help='doc (default): document text (.typ) and the Phase 3 synthesis — the text that '
-                         'reaches the paper. all: every changed file, including records, which name a '
-                         'banned phrase in order to withdraw it (those lines are skipped by a marker).')
+                         'reaches the paper. all: every scanned file, including records, which name a '
+                         'banned phrase to withdraw it; a named occurrence is excused only when it sits '
+                         'inside quotes or backticks.')
     ap.add_argument('--diff', action='store_true',
                     help='scan the lines this tree adds (git diff), not whole files: a cycle\'s ban list '
                          'applies to the text the cycle writes, not to every pre-existing sentence')

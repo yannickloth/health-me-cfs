@@ -61,14 +61,38 @@ def mapping_from_plan(text):
 
 
 def used_containers(cell):
-    """The containers a row *uses*: the container column writes the container(s) first, then a
-    parenthetical justification. Tokens inside that justification are mentions, not uses — §8 rows 1, 8 and
-    9 all carry "so not `#clinical-finding`" / "**not** `#clinical-finding`: 0.53 < 0.60" / "below the
-    `#clinical-finding` floor", and counting a negated mention as a use makes the gate report the plan's own
-    prohibition as a violation of it (6 of the 7 findings on this cycle's first run were that)."""
-    head = cell.split('(')[0]
-    found = re.findall(r'#\w[\w-]*', head)
-    return found
+    """The containers a row *uses*.
+
+    The container column writes the container(s) it uses, then a parenthetical justification. A token inside
+    that justification is a mention, not a use: §8 rows 1, 8 and 9 write "so not `#clinical-finding`" /
+    "**not** `#clinical-finding`: 0.53 < 0.60", and row 11 writes "`#speculation` … equally admissible"
+    inside its parentheses. Counting a mention as a use makes the gate report the plan's own prohibition as a
+    violation of it (6 of the 7 findings on this gate's first run were that).
+
+    Round 7 (sophist F2) found the opposite failure: the cell was **truncated** at the first `(`, so a
+    container written *after* the parenthetical — §8 row 11's `#limitation` — was never read, and identical
+    content passed or failed purely by token order. The rule is now the one the fence states: delete every
+    parenthetical span (nested included) and read what remains. A container that needs a parenthetical to be
+    legitimate is a row that has not stated it uses one.
+    """
+    depth, out = 0, []
+    for ch in cell:
+        if ch == '(':
+            depth += 1
+            continue
+        if ch == ')':
+            depth = max(0, depth - 1)
+            continue
+        if depth == 0:
+            out.append(ch)
+    return re.findall(r'#\w[\w-]*', ''.join(out))
+
+
+def class_key(label):
+    """The fence line a row's class matches: the full label first (so `mechanism (capped)` can be licensed
+    separately), then the label before any `(` (`mechanism`). Round 7, sophist F2/F3: a mapping keyed only on
+    the prefix cannot express a per-label rule, and the cap table speaks of `mechanism (capped)` specifically."""
+    return [label.strip().lower(), label.split('(')[0].strip().lower()]
 
 
 def rows_from_synthesis(text):
@@ -84,10 +108,6 @@ def rows_from_synthesis(text):
         cert = cells[3] if len(cells) > 3 else ''
         out.append((num, cls, container, cert))
     return out
-
-
-def base_class(label):
-    return label.split('(')[0].strip().lower()
 
 
 def cert_value(cell):
@@ -112,10 +132,18 @@ def main():
     checked = 0
     for path in a.doc:
         text = open(path, encoding='utf-8', errors='replace').read()
-        for num, cls, container, cert in rows_from_synthesis(text):
+        rows = rows_from_synthesis(text)
+        if not rows:
+            # A --doc that carries no §8 table is not a pass: it is a scan that read nothing.
+            findings.append(('NO_ROWS', f'{path}: no §8 row parsed (the gate read no container in this file)'))
+            continue
+        for num, cls, container, cert in rows:
             checked += 1
-            bc = base_class(cls)
-            allowed = mapping.get(bc)
+            allowed = None
+            for key in class_key(cls):
+                if key in mapping:
+                    allowed = mapping[key]
+                    break
             if allowed is None:
                 findings.append(('CLASS_NOT_MAPPED', f'{path} §8 row {num}: class "{cls}" has no mapping line'))
                 continue
@@ -126,7 +154,7 @@ def main():
                                      f'{path} §8 row {num}: {name} is forbidden for the contested mechanism'))
                 elif name not in allowed:
                     findings.append(('CONTAINER_NOT_LICENSED',
-                                     f'{path} §8 row {num}: {name} not allowed for class "{bc}" '
+                                     f'{path} §8 row {num}: {name} not allowed for class "{cls}" '
                                      f'(mapping: {", ".join(allowed)})'))
             if '#clinical-finding' in used:
                 cval = cert_value(cert)
