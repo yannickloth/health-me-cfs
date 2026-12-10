@@ -46209,9 +46209,10 @@ Search log and per-paper scoring:
         - Original randomization: oral conjugated equine estrogens 0.45 mg/d, transdermal estradiol 50 µg/d, or placebo — each with micronized progesterone 200 mg/d for 12 d/month for 48 months, started within 3 y of the final menstrual period
         - 299 of 622 invited women enrolled; 275 with paired cognitive data analysed
         - Every test of hormone allocation on cognitive slopes during the trial and across ~10 y of follow-up was statistically non-significant
-        - Conclusion: no signal of long-term cognitive harm, and no signal of cognitive benefit or protection against decline — both are non-significant tests; KEEPS-Cog's primary-outcome CI is [−1.0, 1.0], so a small benefit and a small harm are both consistent with it
+        - Conclusion: no signal of long-term cognitive harm, and no signal of cognitive benefit or protection against decline — both are non-significant tests. Intervals from the filed report span zero on every hormone contrast (during the trial: oCEE −0.090 to 0.066; over ~10 y of follow-up: oCEE slope −0.098 to 0.439, 3-MSE slope −0.233 to 1.076), so a small benefit and a small harm are both consistent with them. The KEEPS-Cog primary report is not in this cycle's filed set, so no interval from it is quoted here
     *Conclusion:*: Estradiol started in early menopause neither helps nor harms midlife-to-late-life cognition. The `estrogen protects midlife cognition` lever is not available.
-    *Limitations:*: ~48% of eligible women returned; cognitively healthy, highly educated participants; no attention/vigilance battery sensitive to ADHD phenotype. Kantarci reports Pfizer/Takeda DSMB roles and Avid research support.
+    *Limitations:*: 299 of 622 invited women enrolled (48 %), and paired cognitive data exist for 275 of
+      the original 727 (37.8 %) — both denominators named; cognitively healthy, highly educated participants; no attention/vigilance battery sensitive to ADHD phenotype. Kantarci reports Pfizer/Takeda DSMB roles and Avid research support.
     *ME/CFS Relevance:*: Removes the simplest therapeutic symmetry from the hormonal hypothesis — replacing estradiol does not restore cognition in the trials that exist.
     *Certainty Assessment:*:
         - *Quality:* High (randomized exposure, ~10 y follow-up, preregistered cohort)
@@ -46238,7 +46239,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* High (34 RCTs, meta-regression)
         - *Sample:* 27,593 participants
-        - *Concordance:* the overall null is in the same direction as @Gleason2024KEEPSContinuation — two independent samples, same direction, which is not a pre-registered replication; the surgical-menopause cell has no second sample
+        - *Concordance:* the overall null is in the same direction as @Gleason2024KEEPSContinuation. *Independence is not established:* whether the meta-analysis contains that trial is an open verification item, so this is a concordance between two bodies of unknown independence, not a replication; the surgical-menopause cell has no second sample
         - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
 
 === Mosconi et al.\ 2017 — Perimenopause and an Alzheimer's Bioenergetic Phenotype
@@ -46314,7 +46315,7 @@ Search log and per-paper scoring:
     *Article Type:*: Cochrane systematic review of 24 RCTs (harm anchor, guideline tier)
     *Key Findings:*:
         - 45,660 participants; ~70% of data from HERS and WHI; mean age >60 y in most studies; one included study in perimenopausal women; ~30% aged 50–59
-        - Combined continuous estrogen + medroxyprogesterone (n=16,608, mean 5.6 y): coronary event RR 1.17 (0.95–1.44, moderate); stroke RR 1.39 (1.09–2.09, low); venous thromboembolism RR 2.03 (1.55–6.64, low); breast cancer RR 1.27 (1.03–1.56, moderate); gallbladder disease requiring surgery RR 1.64 (1.30–2.06); all clinical fractures RR 0.78
+        - Combined continuous estrogen + medroxyprogesterone (n=16,608, mean 5.6 y): coronary event RR 1.17 (0.95–1.44, moderate); stroke RR 1.39 (1.09–2.09, low); venous thromboembolism RR 2.03 (1.55–2.64 by the text and the findings table, 10 → 20 per 1000; the abstract prints 1.55–6.64 — the discrepancy is in the source, low); breast cancer RR 1.27 (1.03–1.56, moderate); gallbladder disease requiring surgery RR 1.64 (1.30–2.06); all clinical fractures RR 0.78
         - Oestrogen-only (n=10,739 post-hysterectomy, mean 7 y): coronary event RR 0.94 (0.78–1.13); VTE RR 1.32 (1.00–1.74); breast cancer RR 0.79 (0.61–1.01); stroke RR 1.33 (1.06–1.67, moderate); gallbladder RR 1.78; fractures RR 0.73
         - Reviewers warn the estimates rest largely on oral formulations that may not represent current practice
     *Conclusion:*: Long-term hormone therapy carries quantified stroke, thromboembolic, breast-cancer and gallbladder risks with modest fracture benefit. Guideline-tier constraint on any estradiol-as-cognitive-intervention proposal.
@@ -46423,7 +46424,7 @@ Search log and per-paper scoring:
         - Oophorectomy WITH hysterectomy: RR 1.40 (95% CI 1.13–1.74)
         - Age at surgery not significant: RR 0.88 (95% CI 0.59–1.3)
         - Post-menopausal hormone use: NO significant association with Parkinson's disease, RR 1.07 (95% CI 0.92–1.26)
-    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This sets the ceiling on estrogen-withdrawal → dopaminergic degeneration: the midlife dopaminergic story must be framed as functional modulation, not neurodegeneration.
+    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This *fails to confirm* estrogen-withdrawal → dopaminergic degeneration. It does not cap the mechanism: the pooled interval spans a 2.5-fold increase, so the finding is compatible with the effect it does not detect: the midlife dopaminergic story must be framed as functional modulation, not neurodegeneration.
     *Limitations:*: Only 4 studies; I² = 89%; parkinsonism vs Parkinson's disease distinguished clinically, not by imaging; surgical indication confounds; HRT formulation/duration not stratified. Full-text PDF unavailable (Elsevier bot challenge, no open-access copy) — abstract-only.
     *ME/CFS Relevance:*: Blocks the strongest available version of the hormonal dopaminergic hypothesis, forcing the book to state the weaker, testable one.
     *Certainty Assessment:*:
@@ -46494,7 +46495,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium (dual-tracer PET, small male-only sample)
         - *Sample:* n=16 vs 24
-        - *Replication:* Not replicated
+        - *Replication:* Not replicated — no second body was retrieved in this cycle's search base; a second cohort reporting the same measure in the same population would test it
         - *Score:* 0.45 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.27; weight corrected 2026-12-09)
 
 === Polli et al.\ 2022 — COMT Genetic and Epigenetic Regulation in CFS and Fibromyalgia
@@ -46507,8 +46508,8 @@ Search log and per-paper scoring:
     *Key Findings:*:
         - COMT gene methylation and expression regulation reported in chronic fatigue syndrome and fibromyalgia samples, related to inflammatory measures
         - Establishes that the catecholamine-clearance enzyme is measurably altered in the fatigue syndromes themselves. (G0 2026-12-09 removed the earlier claim that estradiol regulates this enzyme from this sentence — that link has *no included paper in the adhd-menopause-dopamine-midlife cycle* (QA5 58/30/0, QL8 67/20/0) and *no stated sign*, so it is a candidate bridge, not an established one `[S-R3-16]`.)
-        - Supplies the ME/CFS-side half of the chain estradiol → COMT → catecholamine availability, which the ADHD–menopause literature asserts in the opposite direction
-    *Conclusion:*: With @Hendrix2025AdrenergicDysfunction (exercise-induced COMT SMD 0.42), the estradiol → COMT → catecholamine → adrenergic-dysregulation chain has its ME/CFS end documented: the enzyme is measurably altered (G0 2026-12-09: `estradiol is known to modulate` withdrawn from this clause — 0 included papers at the estradiol end, no stated sign `[S-R3-16]`) in the fatigue syndromes. The estradiol → COMT end has no study retrieved by this search (two targeted queries returned 58 and 67 records, zero included), and no retrieved source states the sign of either link, so this is a candidate bridge with two named gaps, not a closed chain. COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the adrenergic and dopaminergic arms.
+        - Supplies the ME/CFS-side half of the chain estradiol → COMT → catecholamine availability. *No direction is stated in either half*: the ADHD–menopause literature asserts the estradiol → COMT link, and this paper reports altered COMT in fatigue-syndrome samples, without measuring estradiol
+    *Conclusion:*: With @Hendrix2025AdrenergicDysfunction (exercise-induced COMT SMD 0.42), the estradiol → COMT → catecholamine → adrenergic-dysregulation chain has its ME/CFS end documented: the enzyme is measurably altered (G0 2026-12-09 removed the estradiol-modulation claim from this clause — 0 included papers at the estradiol end, no stated sign `[S-R3-16]`) in the fatigue syndromes. The estradiol → COMT end has no study retrieved by this search (two targeted queries returned 58 and 67 records, zero included), and no retrieved source states the sign of either link, so this is a candidate bridge with two named gaps, not a closed chain. COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the adrenergic and dopaminergic arms.
     *Limitations:*: Limited sample size; methylation measured in peripheral blood, not brain; causation direction between inflammation and COMT methylation not established; shares authorship and cohort with @Hendrix2025AdrenergicDysfunction — count as one body of work, not two replications. Fibromyalgia is treated here as a molecular sample population, while the paired meta-analysis uses fibromyalgia as the polarity contrast to ME/CFS; the two roles are not interchangeable.
     *ME/CFS Relevance:*: Documents one end of the indirect biochemical link and names the unmeasured middle step, and the un-studied estradiol → COMT end, as research targets.
     *Certainty Assessment:*:
