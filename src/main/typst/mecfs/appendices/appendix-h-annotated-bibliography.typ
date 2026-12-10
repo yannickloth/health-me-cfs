@@ -46239,7 +46239,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* High (34 RCTs, meta-regression)
         - *Sample:* 27,593 participants
-        - *Concordance:* the overall null is in the same direction as @Gleason2024KEEPSContinuation. *Independence is not established:* whether the meta-analysis contains that trial is an open verification item, so this is a concordance between two bodies of unknown independence, not a replication; the surgical-menopause cell has no second sample
+        - *Concordance:* the overall null is in the same direction as @Gleason2024KEEPSContinuation. *Independence is not established:* whether the meta-analysis contains that trial is an open verification item, so this is a concordance between two bodies of unknown independence, not a replication; the surgical-menopause cell has *no second sample retrieved in this cycle's search base; replication was not systematically searched*
         - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
 
 === Mosconi et al.\ 2017 — Perimenopause and an Alzheimer's Bioenergetic Phenotype
@@ -46261,7 +46261,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* Medium-high (dual-modality, APOE4-matched)
         - *Sample:* n=43
-        - *Concordance:* the AD bioenergetic phenotype is reported by @Mosconi2013GlucoseAD and @Swerdlow2014MitoCascadeAD, which share authorship (Mosconi) — same direction in two bodies with shared authorship is *not* an independent replication; the perimenopausal stage gradient has no second body
+        - *Concordance:* the AD bioenergetic phenotype is reported by @Mosconi2013GlucoseAD and @Swerdlow2014MitoCascadeAD, which share authorship (Mosconi) — same direction in two bodies with shared authorship is *not* an independent replication; the perimenopausal stage gradient has *no second body retrieved in this cycle's search base* (replication was not systematically searched)
         - *Score:* 0.70 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.42; weight corrected 2026-12-09)
 
 === Metcalf et al.\ 2024 — Lisdexamfetamine After Risk-Reducing Salpingo-Oophorectomy (RCT)
@@ -46296,8 +46296,8 @@ Search log and per-paper scoring:
         - Perimenopausal/postmenopausal neuroendocrine change can exacerbate or UNMASK underlying ADHD symptoms
         - Described set: worsening inattention, emotional dysregulation, anxiety/depressive symptoms, vasomotor disturbance, sleep disruption, brain fog, memory complaints — symptomatic overlap that complicates diagnosis
         - Authoritative evidence-gap statement: NO randomized controlled trials specific to (peri)menopausal women; practice rests on expert consensus, extrapolation from younger cohorts, small observational studies
-        - Recommends individualized dosing, cardiovascular monitoring, comorbidity consideration; MHT as adjunctive for mood/sleep/cognition; calls for stimulant–MHT combination trials
-    *Conclusion:*: The clinical community treats perimenopausal unmasking of ADHD as real and actionable, while conceding that no trial evidence exists.
+        - The review recommends individualized dosing, cardiovascular monitoring and comorbidity consideration, and calls for stimulant–MHT combination trials. On MHT as an adjunct for mood, sleep and cognitive symptoms, @Wynchank2026ADHDPerimenopauseMx does not recommend: its own words are that the potential role "is discussed"
+    *Conclusion:*: This review (@Wynchank2026ADHDPerimenopauseMx) treats perimenopausal unmasking of ADHD as real and actionable, and states its gap in its own words: "no randomised controlled trials specific to (peri)menopausal women". That is this review's consensus position, not a measured result, and it is not the claim that no midlife randomised trial exists — this cycle files a randomised crossover trial in surgical menopause (n = 69) and a Cochrane review of 24 RCTs in peri- and postmenopausal women. The authority is a narrative review with a commercial COI (below), not a community verdict.
     *Limitations:*: Narrative, not systematic — no search strategy, eligibility criteria, or quality appraisal. COI: the authors are founders/owners of the commercial ADHD Powerbank platform, an advocacy interest in widening ADHD recognition in midlife women. Cite as consensus, never as evidence.
     *ME/CFS Relevance:*: Supplies the clinical-practice framing and the explicit statement of the trial gap that the book must quote rather than paraphrase.
     *Certainty Assessment:*:
@@ -46346,7 +46346,7 @@ Search log and per-paper scoring:
     *Certainty Assessment:*:
         - *Quality:* High (largest available synthesis, JAMA network)
         - *Sample:* 3,931,532
-        - *Replication:* Consistent with the existing keys @Farhat2025CVsafety and @Hennissen2017CVmeta
+        - *Replication:* Direction only, across measurements that are not comparable: @Farhat2025CVsafety (102 RCTs, n≈22.7k, median 7 weeks) and @Hennissen2017CVmeta (18 trials, 5837, mean 28.7 weeks) report short-term blood-pressure and pulse increases, and Farhat's own conclusion is that long-term cardiovascular causal data is lacking; this paper measures hard cardiovascular events in 19 observational studies (3,931,532 participants, median 1.5 y) and reports an adult null (RR 1.04, 0.43–2.48). Same drug class, different endpoint and design — a short-term haemodynamic positive in RCTs does not corroborate a hard-event null in cohorts, and overlap between the two syntheses' study bases was not checked
         - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
 
 === Gu et al.\ 2024 — MHT Cardiovascular Benefits and Risks (Meta-Analysis)
@@ -46362,7 +46362,7 @@ Search log and per-paper scoring:
         - Read with @BofillRodriguez2025CochraneHT for stroke and venous-thromboembolism magnitudes, and with @Gleason2024KEEPSContinuation / @Andy2024MHTCognitionMeta for the null cognition base
     *Conclusion:*: The cardiovascular risk–benefit profile of MHT must be weighed before estradiol is offered as a cognitive or attention intervention in midlife women.
     *Limitations:*: Pools observational and trial sources; benefit framing must be read against the Cochrane risk estimates, which are the guideline-tier source.
-    *ME/CFS Relevance:*: Second, independent quantification of the treatment risk side for the midlife female population the cycle addresses.
+    *ME/CFS Relevance:*: Second quantification of the treatment risk side for the midlife female population the cycle addresses. Its relation to @BofillRodriguez2025CochraneHT is stated in the Replication field below — convergent direction, *not* an independent body — and that qualifier governs this line.
     *Certainty Assessment:*:
         - *Quality:* Medium-high (meta-analysis, BMC series)
         - *Sample:* pooled
@@ -46424,9 +46424,9 @@ Search log and per-paper scoring:
         - Oophorectomy WITH hysterectomy: RR 1.40 (95% CI 1.13–1.74)
         - Age at surgery not significant: RR 0.88 (95% CI 0.59–1.3)
         - Post-menopausal hormone use: NO significant association with Parkinson's disease, RR 1.07 (95% CI 0.92–1.26)
-    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This *fails to confirm* estrogen-withdrawal → dopaminergic degeneration. It does not cap the mechanism: the pooled interval spans a 2.5-fold increase, so the finding is compatible with the effect it does not detect. *Which framing to adopt is not decided by this paper*: a test that discriminates nothing cannot rule out one account and select the other. The functional reading is taken up elsewhere in this book for reasons stated there, and it is not this paper's finding.
+    *Conclusion:*: Surgical estrogen ablation does not produce a clean Parkinson's-disease signal, and hormone therapy shows no protective effect. This *fails to confirm* estrogen-withdrawal → dopaminergic degeneration. It does not cap the mechanism: the pooled interval spans a 2.5-fold increase, so the finding is compatible with the effect it does not detect. *Which framing to adopt is not decided by this paper*: a test that discriminates nothing cannot rule out one account and select the other. The reading splits by hormonal stage, and the split is checkable: the *cycle-phase* form IS stated in this book — @sec:menstrual-cycle-dopaminergic-mast-cell-probe reads perimenstrual estrogen withdrawal as unmasking `a latent DA deficiency that the preceding follicular estrogen had been compensating for`, as a diagnostic probe, conditionally — the backticks mark that book section's own words, quoted from the section named here and not from @Ali2024OophorectomyPD. The *midlife/perimenopausal* form of the same reading is *not stated by any section of this book today*; @sec:prefrontal-executive-adhd is where this cycle plans to state it, and that section carries no midlife hormonal claim. This paper decides nothing about either form.
     *Limitations:*: Only 4 studies; I² = 89%; parkinsonism vs Parkinson's disease distinguished clinically, not by imaging; surgical indication confounds; HRT formulation/duration not stratified. Full-text PDF unavailable (Elsevier bot challenge, no open-access copy) — abstract-only.
-    *ME/CFS Relevance:*: *Leaves the strongest available version of the hormonal dopaminergic hypothesis unconfirmed* — it does not block it, and a null whose interval spans a 2.5-fold increase cannot. The testable version of the claim is stated where its own evidence is stated.
+    *ME/CFS Relevance:*: *Leaves the strongest available version of the hormonal dopaminergic hypothesis unconfirmed* — it does not block it, and a null whose interval spans a 2.5-fold increase cannot. The testable version of the claim — a reversible functional dopaminergic shift, not neurodegeneration — is carried by this cycle as a capped substrate line at 0.27. Its cycle-phase form is stated as a probe at @sec:menstrual-cycle-dopaminergic-mast-cell-probe; its midlife form is stated by no section today and is this cycle's write target at @sec:prefrontal-executive-adhd.
     *Certainty Assessment:*:
         - *Quality:* Medium (meta-analysis, very high heterogeneity)
         - *Sample:* 4 studies
