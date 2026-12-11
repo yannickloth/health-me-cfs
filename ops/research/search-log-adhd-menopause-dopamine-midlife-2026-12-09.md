@@ -284,6 +284,15 @@ query rows plus 2 grey-literature rows — and the run's `esearch` output files 
 **Screened: 1,348 title/abstract records** — the sum of the table's Screened column over its 57
 rows, measured 2026-12-11 by parsing the table with its header row to locate the column, then
 summing with three engines: `LC_ALL=C.UTF-8 qalc`, `bc`, `awk` — all three print **1348**.
+**Composition of the column (measured 2026-12-11, same header-column parse, 57 rows asserted):**
+the column carries **two conventions**. **21 rows** show Screened == Hits — the hit-proxy
+convention (`full scan`), summing **435** = 32.27002967 % of the total
+(`LC_ALL=C.UTF-8 qalc "435/1348*100"`); **34 rows** show Screened < Hits, my recorded
+title-scan depth, summing **913** (`qalc "1348-435"`); 2 rows are the grey pages. **29 rows
+print Hits above the `retmax 60` retrieval cap stated above** (QA1 64/64, QA3 67/40, QA4 82/30,
+QB2 304/30, QB4 773/60), so their screening is a scan of a retrieved subset, not of every hit.
+**Wherever 1,348 is used as a bound, this composition travels with it**: 1,348 counts records
+looked at under two conventions, and the measured-depth part is 913.
 
 **Three numbers in this declaration have been wrong. The trace is printed here.** (a) The line
 printed 1,345 for eight rounds; the column sums to 1,348. (b) At round 6 an auditor computed 1,348
@@ -294,9 +303,14 @@ it was wrong. Cause, with its composition measured: a row-id regex (`^[A-Za-z]*\
 columns**, and assert that the parsed row count equals the declared row count before trusting a sum.
 
 The Hits column sums to **5,946,187** over its 55 numeric cells (`qalc` and `bc`), with two
-non-numeric cells (`2 pages`, `1 page` — the grey rows). The widest single query is **QB8,
-5,938,547**; an earlier line printed 5,940,111, which no cell prints. Total hits is not a measure of
-screen depth, so no reading in this cycle uses it. (G0 round 5: this line said `~60 queries` and
+non-numeric cells (`2 pages`, `1 page` — the grey rows). **Composition, printed 2026-12-11
+(G0 round 11): the single widest query, QB8, is 5,938,547 of that total — 99.87151430 %
+(`LC_ALL=C.UTF-8 qalc "5938547/5946187*100"`), and QB8 is the row this table marks
+`query malformed, count unusable`. The other 54 numeric query rows together sum to 7,640
+(`LC_ALL=C.UTF-8 qalc "5946187-5938547"`).** So the cycle's **search volume** is stated as
+**7,640 hits over 54 queries**; 5,946,187 is the raw column sum and is printed only with the
+QB8 composition attached. An earlier line printed 5,940,111, which no cell prints. Total hits
+is not a measure of screen depth, so no reading in this cycle uses it. (G0 round 5: this line said `~60 queries` and
 `~1,700 screened`; neither is derivable from the table, so both are withdrawn.)
 Included: 20 papers + 1 grey-literature item.
 
@@ -308,7 +322,9 @@ nothing, so it is defined here, once:
 
 - **In the base:** the 55 logged PubMed queries of this log (NCBI E-utilities `esearch` → `esummary` →
   `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,348 title/abstract records screened
-  from them. Full text was retrieved by the channels listed under PDF retrieval (curl for open-access,
+  from them — the screened set counted under two conventions (913 recorded-scan records + 435
+  hit-proxy `full scan` rows; composition printed above), so a bound stated over the base is a
+  bound on **this log's queries at this log's depth**, not on the literature. Full text was retrieved by the channels listed under PDF retrieval (curl for open-access,
   BrowserOS neo for PMC and publisher pages). The two grey-literature pages (Geneva colloquium, Booth's
   session notes) are in the base as grey items.
 - **Not in the base:** the **Cochrane Library as a search platform** — no Cochrane Library search was run.
@@ -325,7 +341,9 @@ nothing, so it is defined here, once:
 
 **Coverage claim — what is and is not established:**
 
-- **Fully searched:** menopause/perimenopause × ADHD in women; late-diagnosed /
+- **Fully searched *within this cycle's 55-query PubMed base* (55 queries, 1,348 records
+  screened under the two conventions above; EMBASE, PsycINFO, Web of Science, Scopus and
+  registry searches are **not** in the base, per the block above):** menopause/perimenopause × ADHD in women; late-diagnosed /
   late-manifestation ADHD; MHT cognition RCT syntheses; MHT cardiovascular and
   thromboembolic harm; ADHD-medication cardiovascular safety; oophorectomy →
   Parkinson disease; DAT/D2 human imaging in ADHD and autism; adrenergic/COMT
@@ -334,9 +352,14 @@ nothing, so it is defined here, once:
   claim. `estrogen therapy AND ADHD AND (trial)` returned 2 records, no RCT.
   Wynchank & Kooij 2026 state explicitly that no RCTs exist for (peri)menopausal
   women. The cycle's F1 framing therefore rests on one observational cohort
-  (n=535, self-reported ADHD), one positive crossover RCT in surgically
-  menopausal women without an ADHD diagnosis requirement, and expert consensus.
-- **Not found at all (documented gaps):** `(estradiol OR estrogen) AND platelet
+  (n=535, self-reported ADHD), one positive crossover RCT in surgically menopausal women in
+  whom **an ADHD diagnosis was exclusionary** (`Metcalf2024LisdexamfetamineRSO.pdf` :112),
+  and expert consensus. The wording `without an ADHD diagnosis requirement` is withdrawn here:
+  it is true of the entry criteria and inverted in effect.
+- **Not found at all *in this cycle's base* (documented gaps — an upper bound on these 55
+  queries, not on the literature: two reviews filed by this cycle searched wider bases, e.g.
+  @Osianlis2025ADHDSexHormones searched Ovid MEDLINE + Embase + PsycINFO 1980–Jan 2025):**
+  `(estradiol OR estrogen) AND platelet
   mitochondrial AND chronic fatigue` → 0 records; direct dopaminergic testing in
   ME/CFS → 2 records, one negative.
 - **Not searched (out of scope this cycle):** testosterone-based ADHD modulation

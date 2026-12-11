@@ -105,7 +105,13 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 - **Replication:** in this cycle's search base, the first direct test of the cohort claim
   retrieved, in an independent population — negative; replication was not systematically
   searched. The Jakobsdottir Smári cohort finding has **no second body retrieved in this
-  cycle's search base**.
+  cycle's search base in the same direction** — the retrieved second body on this question is
+  the direct null (`Chapman2025ADHDMenopauseNull`), not an independent confirmation
+  (G0 round 11, 2026-12-11: the unscoped wording let the field's own citation read as a
+  refutation of its own absence claim; the bound is kept and the claim is scoped).
+  **Non-independence disclosed: Wynchank D and Kooij S are co-authors of this cohort (filed
+  PDF :11, :13) and are the authors of `Wynchank2026ADHDPerimenopauseMx` — cohort, narrative
+  review and Geneva notes are one body of work for the midlife-ADHD framing.**
 - **PDF:** full text filed (PMC12569137), 39 p, title check pass.
 
 ### 3. Osianlis2025ADHDSexHormones
@@ -278,8 +284,12 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      the treatment arm** of the estrogen–dopamine claim — midlife estrogen loss
      with new executive complaints responded to a dopamine/noradrenaline
      stimulant.
-- **Limitations:** **no ADHD diagnosis was required** (the response is not an
-  ADHD response); **surgical**, not natural, menopause; BRCA/ovarian-cancer-risk
+- **Limitations:** **ADHD diagnosis was exclusionary** —
+  "ADHD diagnosis was exclusionary." (`Metcalf2024LisdexamfetamineRSO.pdf`, `pdftotext -q`
+  :112, after the ineligibility list at :109–111), so the participants had no ADHD diagnosis
+  and the response is not an ADHD response; the wording `no ADHD diagnosis was required` is
+  withdrawn (true of the entry criteria, inverted in effect). **Surgical**, not natural,
+  menopause; BRCA/ovarian-cancer-risk
   population; short exposure, no long-term safety; crossover design vulnerable to
   unblinding through side effects. Co-author Epperson reports Sage Therapeutics
   and HealthRhythms grant support plus advisory-board equity and consulting.
@@ -658,7 +668,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   character counts by mode (`pdftotext`): default **20,131**, `-layout` 24,680, `-raw` 19,884; body-marker counts in the default extraction: Introduction 0, Discussion 0, Table 1 0, Figure 1 0, Methods 1, Results 1, "Conclu" 1, and `REFERENCES` **1** — the reference heading is present in uppercase, so an earlier row's `0 … References` claim (a marker count, not the paper's words) is withdrawn; the file carries the title, the structured abstract, the authors' affiliations, the article metadata and the reference list. No publisher licence notice is printed in the filed text: `accepted for publication`, `Creative Commons` and `attributed` each print **0** occurrences in every mode, so the notice an earlier draft of this row asserted is withdrawn as unsupported. The DOI is 10.1111/eci.14318, not an e-location, so access is paywalled. Title check pass. G0 round 9 (2026-12-11): the earlier row
   read `full text filed (Wiley accepted manuscript, via BrowserOS neo)`, which the file does not
   support. Per
-  this cycle's rule (`search-log:11–18` — the filing split: 19 PDFs of 20, of which **16 are full text** and 3 are landing pages; the filing table at `search-log:378–390` prints the per-paper rows), a landing page is **not** full-text filed, so the
+  this cycle's rule (`search-log:11–18` — the filing split: 19 PDFs of 20, of which **16 are full text** and 3 are landing pages; the filing table at `search-log:393–414` prints (re-pointed 2026-12-11: this log's own round-11 edits added lines above it, so 378–390 landed on a blank line — the gate printed `LINE_BLANK`) the per-paper rows), a landing page is **not** full-text filed, so the
   Status count is 16/20 full text, not 19/20. Every figure in this record's findings comes
   from the publisher's structured abstract, and is labelled abstract-level in the ledger.
 
