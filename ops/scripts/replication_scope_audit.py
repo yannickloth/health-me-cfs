@@ -97,27 +97,66 @@ KEYWORD = re.compile(
 STRONG = tuple(pat for pat, _why in UNIVERSAL)
 
 
+TEX_CMD = re.compile(r"\\[a-zA-Z]+|\\[^a-zA-Z]")
+
+
+def _author_field(text, start):
+    """The `author = { ... }` value at `start`, braces balanced; None when absent.
+
+    Round 12 (2026-12-11): the previous regex `[{\"](.+?)[}\"]` stopped at the first `}`, so a
+    brace-accented surname truncated the whole list (JakobsdottirSmari2025PerimenopADHD read as 1
+    author instead of 14; Farhat2025CVsafety as 11 instead of 14). Verified after the fix against the
+    author-overlap inventory, which parsed with balanced braces independently.
+    """
+    m = re.search(r"author\s*=\s*", text[start:start + 3000])
+    if not m:
+        return None
+    i = start + m.end()
+    while i < len(text) and text[i] in " \t\r\n":
+        i += 1
+    if i >= len(text):
+        return None
+    if text[i] == '"':
+        j = text.find('"', i + 1)
+        return text[i + 1:j] if j > 0 else None
+    if text[i] != "{":
+        return None
+    depth = 0
+    j = i
+    while j < len(text):
+        if text[j] == "{":
+            depth += 1
+        elif text[j] == "}":
+            depth -= 1
+            if depth == 0:
+                return text[i + 1:j]
+        j += 1
+    return None
+
+
+def _one_name(part):
+    import unicodedata
+    part = TEX_CMD.sub("", part).replace("{", "").replace("}", "").strip()
+    if not part:
+        return None
+    sur, given = (part.split(",", 1) + [""])[:2] if "," in part else (part, "")
+    sur = unicodedata.normalize("NFKD", sur.strip()).encode("ascii", "ignore").decode()
+    sur = re.sub(r"[^A-Za-z]", "", sur).lower()
+    init = "".join(re.findall(r"\b([A-Z])", given.strip()))
+    return (sur, init) if len(sur) >= 2 else None
+
+
 def load_authors(bib_dir):
     """key -> [(surname_lower, initials)] from every `author = {...}` field under bib_dir."""
-    import unicodedata
     out = {}
     for bib in sorted(Path(bib_dir).glob('*.bib')):
         t = bib.read_text(encoding='utf-8', errors='replace')
         for m in re.finditer(r'@\w+\{([^,]+),', t):
             key = m.group(1).strip()
-            seg = t[m.start():m.start() + 3000]
-            am = re.search(r'author\s*=\s*[{\"](.+?)[}\"]', seg, re.S)
-            if not am:
+            raw = _author_field(t, m.end())
+            if raw is None:
                 continue
-            names = []
-            for part in re.split(r'\s+and\s+', am.group(1)):
-                part = part.strip().replace('{', '').replace('}', '')
-                sur, given = (part.split(',', 1) + [''])[:2] if ',' in part else (part, '')
-                sur = unicodedata.normalize('NFKD', sur.strip()).encode('ascii', 'ignore').decode()
-                sur = re.sub(r'[^A-Za-z]', '', sur).lower()
-                init = ''.join(re.findall(r'\b([A-Z])', given.strip()))
-                if len(sur) > 2:
-                    names.append((sur, init))
+            names = [n for n in (_one_name(p) for p in re.split(r"\s+and\s+", raw)) if n]
             out.setdefault(key, names)
     return out
 

@@ -107,15 +107,28 @@ def is_internal_ref(clean, start):
 
 
 def index_sources(literature, wanted):
+    """key -> the source PDF and the abstract sidecar.
+
+    Round 12 (2026-12-11): the first version kept the LAST `*.pdf` an `os.walk` happened to reach, so
+    filing a supplementary PDF beside the main one silently re-pointed the key's source at the
+    supplement. The ledger then quoted captions from `Andy2024MHTCognitionMeta_SupplementaryImages.pdf`
+    while the drift gate resolved the main PDF and reported both rows as drift. Prefer the corpus
+    convention `<KEY>.pdf` (the file named after the key); fall back to the sorted first PDF only when
+    that file is absent, so an added supplement cannot move a source.
+    """
     pdf, sidecar = {}, {}
     for root, _, files in os.walk(literature):
         base = os.path.basename(root)
-        if base in wanted:
-            for f in files:
-                if f.endswith('.pdf'):
-                    pdf[base] = os.path.join(root, f)
-                elif f == 'abstract.txt':
-                    sidecar[base] = os.path.join(root, f)
+        if base not in wanted:
+            continue
+        pdfs = sorted(f for f in files if f.endswith('.pdf'))
+        named = f'{base}.pdf'
+        if named in pdfs:
+            pdf[base] = os.path.join(root, named)
+        elif pdfs:
+            pdf[base] = os.path.join(root, pdfs[0])
+        if 'abstract.txt' in files:
+            sidecar[base] = os.path.join(root, 'abstract.txt')
     return pdf, sidecar
 
 
