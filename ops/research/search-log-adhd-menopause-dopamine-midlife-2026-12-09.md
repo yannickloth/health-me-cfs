@@ -278,18 +278,28 @@ Screened and **excluded** (with reasons):
 
 ## Coverage declaration
 
-Search depth: **55 logged PubMed queries** (4 rounds; the query table has 55 rows and the run's
-`esearch` output files carry 55 distinct `Q…` ids — the two counts agree) + 2 grey-literature pages,
-2015–2026, humans, English. **Screened: 1,308 title/abstract records** — the sum of the table's
-Screened column over its 55 rows (G0 round 9, 2026-12-11: the row values are 64, 30, 40, 30, 30,
-26, 44, 36, 10, 30, 13, 60, 50, 30, 16, 0, 35, 30, 40, 30, 20, 30, 20, 40, 40, 30, 20, 30, 17, 6,
-30, 30, 12, 40, 2, 20, 20, 13, 20, 16, 20, 20, 20, 20, 20, 20, 5, 2, 0, 18, 20, 20, 20, 2, 1;
-`LC_ALL=C.UTF-8 qalc "64+30+40+…+2+1"` = 1308. The line printed 1,345, which the table does not
-sum to; the difference is 37 records, and the number is the denominator every bounded absence
-claim in this cycle cites, so it is corrected at every site that quotes it.) (G0 round 5: this line said `~60 queries` and `~1,700 screened`; neither is
-derivable from the table, so both are withdrawn. The Hits column sums to 5,945,639 (49 numeric cells), dominated
-by one over-broad query returning 5,938,547 records — total hits is not a measure of screen depth,
-so no reading in this cycle uses it.)
+Search depth: **55 logged PubMed queries** (4 rounds; the query table has **57** rows — 55 PubMed
+query rows plus 2 grey-literature rows — and the run's `esearch` output files carry 55 distinct
+`Q…` ids, which are the 55 query rows) + 2 grey-literature pages, 2015–2026, humans, English.
+**Screened: 1,348 title/abstract records** — the sum of the table's Screened column over its 57
+rows, measured 2026-12-11 by parsing the table with its header row to locate the column, then
+summing with three engines: `LC_ALL=C.UTF-8 qalc`, `bc`, `awk` — all three print **1348**.
+
+**Three numbers in this declaration have been wrong. The trace is printed here.** (a) The line
+printed 1,345 for eight rounds; the column sums to 1,348. (b) At round 6 an auditor computed 1,348
+and this log recorded that as *the auditor's* arithmetic error; the verdict was backwards — the
+auditor's 1,348 is right and the log's 1,345 was wrong. (c) At round 9 I re-measured the total to
+1,308 and propagated it into the plan, the synthesis and the record. That measurement was mine and
+it was wrong. Cause: a row-id regex (`^[A-Za-z]*\d+$`) silently dropped the two rows whose ids end
+in a letter — `QF3a` (20 screened) and `QF3b` (20 screened) — and the bold cells `**2** **5** **2**
+**0**` were treated as non-numeric: 1,308 = 1,348 − 40. Rule taken: parse a table by its **header
+columns**, and assert that the parsed row count equals the declared row count before trusting a sum.
+
+The Hits column sums to **5,946,187** over its 55 numeric cells (`qalc` and `bc`), with two
+non-numeric cells (`2 pages`, `1 page` — the grey rows). The widest single query is **QB8,
+5,938,547**; an earlier line printed 5,940,111, which no cell prints. Total hits is not a measure of
+screen depth, so no reading in this cycle uses it. (G0 round 5: this line said `~60 queries` and
+`~1,700 screened`; neither is derivable from the table, so both are withdrawn.)
 Included: 20 papers + 1 grey-literature item.
 
 **Search base (definition, added 2026-12-10 at G0 round 7).** The phrase `this cycle's search base` is
@@ -299,7 +309,7 @@ appendix replication fields** — and until now it was defined nowhere. A bound 
 nothing, so it is defined here, once:
 
 - **In the base:** the 55 logged PubMed queries of this log (NCBI E-utilities `esearch` → `esummary` →
-  `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,308 title/abstract records screened
+  `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,348 title/abstract records screened
   from them. Full text was retrieved by the channels listed under PDF retrieval (curl for open-access,
   BrowserOS neo for PMC and publisher pages). The two grey-literature pages (Geneva colloquium, Booth's
   session notes) are in the base as grey items.
