@@ -46235,12 +46235,12 @@ the cycle's search log and its literature summary (pipeline working records; the
         - Estrogen–progestogen for spontaneous menopause associated with DECLINE in MMSE: SMD −1.853 (95% CI −2.974 to −0.733, p=0.030), mostly late-life initiation
         - Duration >1 y worsened visual memory
     *Conclusion:*: MHT cognitive effects are timing- and formulation-dependent, with a possible harm signal, not a general cognitive benefit.
-    *Limitations:*: Sparse subgroup cells drive the largest effects; MMSE insensitive to attention/executive function; progestogen type not fully harmonized; Mosconi is a co-author, so this review is not independent of @Mosconi2017PerimenopauseBioenergetic.
+    *Limitations:*: Sparse subgroup cells drive the largest effects; MMSE insensitive to attention/executive function; progestogen type not fully harmonized; Mosconi L and Brinton RD are co-authors of this review and of @Mosconi2017PerimenopauseBioenergetic (bib author lists), so the two are not independent; Mosconi L is also a co-author of @Mosconi2013GlucoseAD, a third body from the same author group. The concordance this entry reports with those bodies is therefore within one author group, not across two.
     *ME/CFS Relevance:*: The precise constraint on any hormone-based cognitive proposal in midlife women, stated at meta-analytic strength.
     *Certainty Assessment:*:
         - *Quality:* High (34 RCTs, meta-regression)
         - *Sample:* 27,593 participants
-        - *Concordance:* the overall null is in the same direction as @Gleason2024KEEPSContinuation. *Independence is not established:* whether the meta-analysis contains that trial is an open verification item, so this is a concordance between two bodies of unknown independence, not a replication; the surgical-menopause cell has *no second sample retrieved in this cycle's search base; replication was not systematically searched*
+        - *Concordance:* the overall null is in the same direction as @Gleason2024KEEPSContinuation. *Not independent:* the meta-analysis contains the KEEPS data — its forest plots print the study labels `Espeland 2013` and `Espeland et al., 2017` (verified 2026-12-11 from the filed supplementary figures: `pdftotext -q` prints the captions only, because the plots are raster, so the labels were read by `pdftoppm -r 300 -png` + `tesseract 5.5.4`; no `Gleason` label appears), and those labels are its refs 56 and 59, the KEEPS long-term cognitive reports (ref 57 is the KEEPS-cog trial paper itself). The concordance is therefore between a meta-analysis and a trial inside it, not between two independent bodies, and it is not a replication; the surgical-menopause cell has *no second sample retrieved in this cycle's search base; replication was not systematically searched*
         - *Score:* 0.80 (raw; population 0.75 → discounted 0.60)
 
 === Mosconi et al.\ 2017 — Perimenopause and an Alzheimer's Bioenergetic Phenotype
@@ -46262,7 +46262,7 @@ the cycle's search log and its literature summary (pipeline working records; the
     *Certainty Assessment:*:
         - *Quality:* Medium-high (dual-modality, APOE4-matched)
         - *Sample:* n=43
-        - *Concordance:* the AD bioenergetic phenotype is reported by @Mosconi2013GlucoseAD and @Swerdlow2014MitoCascadeAD, which share authorship (Mosconi) — same direction in two bodies with shared authorship is *not* an independent replication; the perimenopausal stage gradient has *no second body retrieved in this cycle's search base* (replication was not systematically searched)
+        - *Concordance:* the AD bioenergetic phenotype is reported by @Mosconi2013GlucoseAD and @Swerdlow2014MitoCascadeAD. Two separate author overlaps, not one: Mosconi L is the single author of @Mosconi2013GlucoseAD and the first author here, and Swerdlow RH is a co-author here and of @Swerdlow2014MitoCascadeAD (bib author lists). Same direction in bodies that share an author is *not* an independent replication — and the two pairs must be named separately, because a single "shared authorship (Mosconi)" line attributes the Swerdlow overlap to the wrong person; the perimenopausal stage gradient has *no second body retrieved in this cycle's search base* (replication was not systematically searched)
         - *Score:* 0.70 (raw; population weight 0.60 — narrow single-site small-n imaging band → discounted 0.42; weight corrected 2026-12-09)
 
 === Metcalf et al.\ 2024 — Lisdexamfetamine After Risk-Reducing Salpingo-Oophorectomy (RCT)
@@ -46367,7 +46367,7 @@ the cycle's search log and its literature summary (pipeline working records; the
     *Certainty Assessment:*:
         - *Quality:* Medium-high (meta-analysis, BMC series)
         - *Sample:* 33 RCTs, 44,639 participants (mean age 60.3, range 48–72)
-        - *Replication:* Converges with @BofillRodriguez2025CochraneHT; not an independent replication of it
+        - *Replication:* Converges with @BofillRodriguez2025CochraneHT, and is *not an independent replication of it*: the two syntheses pool the same landmark trials — this one lists WHI, WHI II, HERS and WHISP among its 33 RCTs (filed text :373, :387, :400, :526), and those are the trials the Cochrane review pools. The agreement is shared-trial agreement, not two bodies confirming each other. The two syntheses do not pool identical sets (33 against 24 trials, different outcome windows), so the concordance is directional
         - *Score:* 0.75 (raw; population 0.75 → discounted 0.56)
 
 === Sasaki et al.\ 2022 — Late-Manifestation ADHD in Older Adults
@@ -46533,7 +46533,7 @@ the cycle's search log and its literature summary (pipeline working records; the
         - Rapid luteal-phase SSRI response; option to raise the psychostimulant dose during the symptomatic cycle phase; HRT presented as a replacement strategy
         - PCOS and endometriosis reported as elevated in ADHD; Mirena reported to worsen depressive ADHD symptoms, mechanism unclear; no breastfeeding/ADHD studies were *reported by the speaker* — this cycle ran no query on breastfeeding and ADHD, so the absence is Wynchank's report as relayed by Booth, not a finding of this cycle's search base (replication was not systematically searched)
     *Conclusion:*: One clinician's conference framing, taken down by a note-taker who arrived mid-session: the perimenopausal ADHD question is treated as live *in that room*. It does *not* establish what the clinical community treats as live — a self-declared-incomplete, second-hand, non-peer-reviewed session note cannot carry a claim about a community, and no systematic survey of clinician opinion was retrieved in this cycle's search base (replication was not systematically searched). No evidentiary weight for the quantitative items.
-    *Limitations:*: Notes are explicitly incomplete (the note-taker arrived mid-session, notes taken on a phone); second-hand; not peer-reviewed. Non-independence: the perimenopausal symptom excess is the same presenter's peer-reviewed cohort @JakobsdottirSmari2025PerimenopADHD, and the post-partum depression figure has no citable source in the notes. Cite as clinical-experience report only.
+    *Limitations:*: Notes are explicitly incomplete (the note-taker arrived mid-session, notes taken on a phone); second-hand; not peer-reviewed. Non-independence: the presenter (Wynchank D) is a co-author of the peer-reviewed cohort @JakobsdottirSmari2025PerimenopADHD and the sole author of @Wynchank2026ADHDPerimenopauseMx, so the notes, the cohort and the review are one body of work for the midlife-ADHD framing; the post-partum depression figure has no citable source in the notes. Cite as clinical-experience report only.
     *ME/CFS Relevance:*: Source for the qualitative clinical framing (cycle-phase-dependent dosing, HRT as replacement) that the book's clinical sections need, at the correct evidence label.
     *Certainty Assessment:*:
         - *Quality:* None for evidentiary purposes (conference notes)
