@@ -319,14 +319,15 @@ is not a measure of screen depth, so no reading in this cycle uses it. (G0 round
 Included: 20 papers + 1 grey-literature item.
 
 **Search base (definition, added 2026-12-10 at G0 round 7).** The phrase `this cycle's search base` is
-named as a bound **50 times** across this cycle's records (measured at `a0d03de3`: plan 6, synthesis 12,
-summary 15, guide 3, appendix cycle section 12, log 0, registry 0) — **12 of them inside published
+named as a bound **60 times** across this cycle's records (measured 2026-12-11 by counting the phrase literally in each record — the phrase is the one this sentence names
+in backticks above: plan 8, synthesis 15, summary 15, guide 3, appendix cycle section 18, log 1 (this sentence),
+registry 0). The earlier `50 times` did not reproduce (its own parts summed to 48) and is withdrawn — **12 of them inside published
 appendix replication fields** — and until now it was defined nowhere. A bound that is never defined bounds
 nothing, so it is defined here, once:
 
 - **In the base:** the 55 logged PubMed queries of this log (NCBI E-utilities `esearch` → `esummary` →
   `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,348 title/abstract records screened
-  from them — the screened set counted under two conventions (913 recorded-scan records + 435
+  from them — the screened set counted under two conventions (910 recorded-scan records + 3 grey + 435
   hit-proxy `full scan` rows; composition printed above), so a bound stated over the base is a
   bound on **this log's queries at this log's depth**, not on the literature. Full text was retrieved by the channels listed under PDF retrieval (curl for open-access,
   BrowserOS neo for PMC and publisher pages). The two grey-literature pages (Geneva colloquium, Booth's

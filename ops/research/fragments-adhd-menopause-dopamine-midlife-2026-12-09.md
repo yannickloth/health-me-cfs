@@ -4,15 +4,15 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
 
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 
-- distinct numeric tokens in the scanned scope: **391**
-- numeral sites read: **1840** = examined **1808** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
-- ledger rows (verified claims; one figure may sit in several rows): **191**
+- distinct numeric tokens in the scanned scope: **393**
+- numeral sites read: **1859** = examined **1827** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
+- ledger rows (verified claims; one figure may sit in several rows): **192**
 - distinct figures covered by a verified row: **126**
 - distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **63**
-- distinct figures with no verification class: **349** (946 findings, one per site)
+- distinct figures with no verification class: **351** (952 findings, one per site)
 - score arithmetic recomputed: **3** statement(s), findings: **1**
-- findings total (uncovered sites + refused arithmetic): **947**
-- row content sha256 (first 16 hex): **8a33c10184057d54** — two runs over the same input must print the same hash
+- findings total (uncovered sites + refused arithmetic): **953**
+- row content sha256 (first 16 hex): **d6e0f21d6fef7bcc** — two runs over the same input must print the same hash
 - note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap
 
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -64,6 +64,9 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 59 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Gu2024MHTCV)
   - `(unattributed)` 16,608 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 10,739 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 377 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 391 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 404 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 373 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 387 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 400 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -134,6 +137,8 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 1.40 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
   - `(unattributed)` 1.13 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
   - `(unattributed)` 1.74 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
+  - `(unattributed)` 50 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
+  - `(unattributed)` 52 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
   - `(unattributed)` 1.07 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
   - `(unattributed)` 0.92 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
   - `(unattributed)` 1.26 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Andy2024MHTCognitionMeta, @Aregawi2026Noradrenergic, @Gleason2024KEEPSContinuation)
@@ -940,6 +945,7 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `JakobsdottirSmari2025PerimenopADHD` 0.53 — cited under @JakobsdottirSmari2025PerimenopADHD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Metcalf2024LisdexamfetamineRSO` 0.53 — cited under @Metcalf2024LisdexamfetamineRSO; the only literal support is in @Andy2024MHTCognitionMeta
   - `Metcalf2024LisdexamfetamineRSO` 0.60 — cited under @Metcalf2024LisdexamfetamineRSO; the only literal support is in @Aregawi2026Noradrenergic
+  - `Metcalf2024LisdexamfetamineRSO` 112 — cited under @Metcalf2024LisdexamfetamineRSO; the only literal support is in @Andy2024MHTCognitionMeta
   - `Mosconi2017PerimenopauseBioenergetic` 0.42 — cited under @Mosconi2017PerimenopauseBioenergetic; the only literal support is in @Aregawi2026Noradrenergic
   - `Osianlis2025ADHDSexHormones` 0.04 — cited under @Osianlis2025ADHDSexHormones; the only literal support is in @Aregawi2026Noradrenergic
   - `Osianlis2025ADHDSexHormones` 0.45 — cited under @Osianlis2025ADHDSexHormones; the only literal support is in @Andy2024MHTCognitionMeta
@@ -1091,67 +1097,68 @@ note-score | @Wynchank2026ADHDPerimenopauseMx | 0.38 | bib certainty = 0.38 | ve
 @Gu2024MHTCV | 5 | "[5], has been in the spotlight since the 70s of last century. Observational studies" | verifiable-source=pdf-fragment; pdf-text-line-66; ledger-row-125
 @Gu2024MHTCV | 37 | "37. Blümel JE, Castelo-Branco C, Leal T, Gallardo L, Saini J, Ferron S," | verifiable-source=pdf-fragment; pdf-text-line-1145; ledger-row-126
 @Gu2024MHTCV | 131 | "10.1038/nrcardio.2012.131. [DOI ] [PubMed] [Google Scholar" | verifiable-source=pdf-fragment; pdf-text-line-1274; ledger-row-127
-@Hendrix2025AdrenergicDysfunction | 37 | "This meta-analysis of 37 studies, encompassing 543 ME/CFS patients and 651 FM patients," | verifiable-source=pdf-fragment; pdf-text-line-32; ledger-row-128
-@Hendrix2025AdrenergicDysfunction | 0.31, 0.49, 0.67, 0.79, 5 | "(SMD = .49 [.31–.67]; Z = 5.29, p < .01) and β1 adrenergic receptor expression (SMD = .79" | verifiable-source=pdf-fragment; pdf-text-line-34; ledger-row-129
-@Hendrix2025AdrenergicDysfunction | 0.03, 0.06, 1.52, 2, 52 | "[.06–1.52]; Z = 2.13; p = .03) in blood of ME/CFS patients at rest. Additionally, patients with" | verifiable-source=pdf-fragment; pdf-text-line-35; ledger-row-130
-@Hendrix2025AdrenergicDysfunction | 0.57 | "ME/CFS had a greater increase in the expression of α2A adrenergic receptor (AR, SMD = .57" | verifiable-source=pdf-fragment; pdf-text-line-36; ledger-row-131
-@Hendrix2025AdrenergicDysfunction | 0.02, 0.18, 0.41, 0.42, 0.81, 0.97 | "[.18–.97]; Z = 2.85, p < .01), β2 AR (SMD = .41 [.02–.81]; Z = 2.04; p = .04) and COMT (SMD = .42" | verifiable-source=pdf-fragment; pdf-text-line-37; ledger-row-132
-@Hendrix2025AdrenergicDysfunction | 0.11, 0.70 | "orthostatic test (SMD = .11 [−.47 to −.70]; Z = 2.10; p = .04), both found in blood. FM patients" | verifiable-source=pdf-fragment; pdf-text-line-39; ledger-row-133
-@Hendrix2025AdrenergicDysfunction | 1.27, 14, 3 | "response to exercise (SMD = −.79 [−1.27 to −.30]; Z = −3.14; p < .01)." | verifiable-source=pdf-fragment; pdf-text-line-41; ledger-row-134
-@Hendrix2025AdrenergicDysfunction | 4 | "similarities, and differences. Clin Ther. 2019; 41(4): 612-618." | verifiable-source=pdf-fragment; pdf-text-line-65; ledger-row-135
-@Hendrix2025AdrenergicDysfunction | 20 | "and interstitial cystitis: a review of case-control studies. J Clin Rheumatol. 2014; 20(3): 146-150." | verifiable-source=pdf-fragment; pdf-text-line-84; ledger-row-136
-@Hendrix2025AdrenergicDysfunction | 7 | "7 Nelson MJ, Bahl JS, Buckley JD, Thomson RL, Davison K. Evidence of altered cardiac autonomic" | verifiable-source=pdf-fragment; pdf-text-line-95; ledger-row-137
-@Hendrix2025AdrenergicDysfunction | 9 | "9 Pongratz G, Straub RH. Chronic effects of the sympathetic nervous system in inflammatory" | verifiable-source=pdf-fragment; pdf-text-line-104; ledger-row-138
-@Hendrix2025AdrenergicDysfunction | 12 | "12 Giske L, Vøllestad NK, Mengshoel AM, Jensen J, Knardahl S, Røe C. Attenuated adrenergic" | verifiable-source=pdf-fragment; pdf-text-line-119; ledger-row-139
-@Hendrix2025AdrenergicDysfunction | 15 | "15 Maes M, Libbrecht I, Delmeire L, et al. Changes in platelet alpha-2-adrenoceptors in" | verifiable-source=pdf-fragment; pdf-text-line-138; ledger-row-140
-@Hendrix2025AdrenergicDysfunction | 16 | "16 Rus A, Molina F, Del Moral ML, Ramírez-Expósito MJ, Martínez-Martos JM. Catecholamine and" | verifiable-source=pdf-fragment; pdf-text-line-143; ledger-row-141
-@Hendrix2025AdrenergicDysfunction | 50 | "50 Light AR, Bateman L, Jo D, et al. Gene expression alterations at baseline and following moderate" | verifiable-source=pdf-fragment; pdf-text-line-342; ledger-row-142
-@Hendrix2025AdrenergicDysfunction | 62 | "62 Hartwig J, Sotzny F, Bauer S, et al. IgG stimulated β2 adrenergic receptor activation is attenuated" | verifiable-source=pdf-fragment; pdf-text-line-414; ledger-row-143
-@Itagaki2024DATDrugNaiveADHD | 1, 3 | "PCN Rep. 2024 Feb 18;3(1):e177. doi: 10.1002/pcn5.177" | verifiable-source=pdf-fragment; pdf-text-line-6; ledger-row-144
-@Itagaki2024DATDrugNaiveADHD | 20, 25 | "in 20 drug‐naive patients with ADHD [mean age ± standard deviation (SD)]: 25 ± 3.44" | verifiable-source=pdf-fragment; pdf-text-line-20; ledger-row-145
-@Itagaki2024DATDrugNaiveADHD | 11 | "years; male:female = 11:9] and 20 age‐ and sex‐matched healthy controls (HCs) (mean age" | verifiable-source=pdf-fragment; pdf-text-line-21; ledger-row-146
-@Itagaki2024DATDrugNaiveADHD | 12 | "ADHD group were analyzed using Statistical Parametric Mapping 12." | verifiable-source=pdf-fragment; pdf-text-line-24; ledger-row-147
-@Itagaki2024DATDrugNaiveADHD | 6 | "Manual of Mental Disorders, 4th edition, text revision 6 (DSM‐IV TR) to" | verifiable-source=pdf-fragment; pdf-text-line-58; ledger-row-148
-@Itagaki2024DATDrugNaiveADHD | 8 | "ADHD Self‐Report Scale (ASRS). 7 , 8 However, the development of biomarkers to assist in" | verifiable-source=pdf-fragment; pdf-text-line-62; ledger-row-149
-@Itagaki2024DATDrugNaiveADHD | 28 | "administration. Data were collected for 28 min for each patient. Two radiologists" | verifiable-source=pdf-fragment; pdf-text-line-128; ledger-row-150
-@Metcalf2024LisdexamfetamineRSO | 69 | "Published in final edited form as: Gynecol Oncol. 2024 Aug 14;190:62–69. doi: 10.1016/j.ygyno.2024.07.689" | verifiable-source=pdf-fragment; pdf-text-line-7; ledger-row-151
-@Metcalf2024LisdexamfetamineRSO | 8 | "age (51 years) for natural menopause [8]. RRSO leads to abrupt withdrawal of estradiol" | verifiable-source=pdf-fragment; pdf-text-line-47; ledger-row-152
-@Metcalf2024LisdexamfetamineRSO | 01 | "−0.01 0.047 −3.38 −4.20 −2.55 <0.001 −0.76 −1.51 0.01 0.052 −2.01 −2.76 −1.27 <0.001 −0.48 −1.14 0.18 0.155 −2.57 −3.22 −1.92 <0.001 Endpoint (6 week) - baseline" | verifiable-source=pdf-fragment; pdf-text-line-306; ledger-row-153
-@Mosconi2017PerimenopauseBioenergetic | 1, 2, 3 | "Lisa Mosconi1,2*, Valentina Berti3, Crystal Guyara-Quinn2, Pauline McHugh2," | verifiable-source=pdf-fragment; pdf-text-line-5; ledger-row-154
-@Mosconi2017PerimenopauseBioenergetic | 5 | "Shankar Vallabhajosula4, Richard S. Isaacson1, Mony J. de Leon2, Russell H. Swerdlow5," | verifiable-source=pdf-fragment; pdf-text-line-7; ledger-row-155
-@Mosconi2017PerimenopauseBioenergetic | 40, 60 | "sustained thereafter. This study bridges basic to clinical science to characterize brain bioenergetics in a cohort of forty-three, 40–60 year-old clinically and cognitively normal women at" | verifiable-source=pdf-fragment; pdf-text-line-56; ledger-row-156
-@Mosconi2017PerimenopauseBioenergetic | 03 | "CNT, and reduced plasma folate compared to both CNT and PERI groups (p’s<0.03)." | verifiable-source=pdf-fragment; pdf-text-line-217; ledger-row-157
-@Mosconi2017PerimenopauseBioenergetic | 0.11 | "PERI vs CNT. Both CMRglc and COX showed non-significant trends towards discriminating PERI from CNT, yielding 74% and 67% accuracy, respectively (p0.11). Adding COX and" | verifiable-source=pdf-fragment; pdf-text-line-480; ledger-row-158
-@Osianlis2025ADHDSexHormones | 1 | "Elyssa Osianlis 1, Elizabeth H X T homas 1, Lisanne Michelle Jenkins 1, Caroline Gurvich 1,✉" | verifiable-source=pdf-fragment; pdf-text-line-8; ledger-row-159
-@Osianlis2025ADHDSexHormones | 11 | "A total of 11 studies were included in this review. Evidence was largely suggestive of a" | verifiable-source=pdf-fragment; pdf-text-line-27; ledger-row-160
-@Osianlis2025ADHDSexHormones | 2, 4 | "boys, with current prevalence estimates in childhood of a 2.4:1 ratio of boys to girls" | verifiable-source=pdf-fragment; pdf-text-line-43; ledger-row-161
-@Osianlis2025ADHDSexHormones | 3 | "and estriol (E3; primary estrogen during pregnancy). Progesterone is the second key sex" | verifiable-source=pdf-fragment; pdf-text-line-76; ledger-row-162
-@Osianlis2025ADHDSexHormones | 6 | "estrogen and progesterone, has been associated with a subjective decline in cognition 6" | verifiable-source=pdf-fragment; pdf-text-line-95; ledger-row-163
-@Osianlis2025ADHDSexHormones | 5 | "bias risk was scored on a scale of 0 to 9: 0 to 4 = unsatisfactory, 5 to 6 =" | verifiable-source=pdf-fragment; pdf-text-line-210; ledger-row-164
-@Osianlis2025ADHDSexHormones | 8 | "satisfactory, 7 to 8 = good, and 9 = very good. Risk of bias assessment was completed by" | verifiable-source=pdf-fragment; pdf-text-line-211; ledger-row-165
-@Osianlis2025ADHDSexHormones | 61 | "evaluation and treatment. Clinical Obstetrics and Gynecology, 61(1)," | verifiable-source=pdf-fragment; pdf-text-line-1150; ledger-row-166
-@Osianlis2025ADHDSexHormones | 579, 587 | "Gender-specific issues. Journal of Clinical Psychology, 61(5), 579–587." | verifiable-source=pdf-fragment; pdf-text-line-1452; ledger-row-167
-@Oya2026MethylphenidateDATNET | 1 | "Psychiatry Clin Neurosci. 2025 Oct 23;80(1):48–54. doi: 10.1111/pcn.13911" | verifiable-source=pdf-fragment; pdf-text-line-6; ledger-row-168
-@Oya2026MethylphenidateDATNET | 6 | "Kokubo 1,5, Keisuke Takahata 1,6, Chie Seki 1, Hironobu Endo 1, Kenji Tagai 1, Yuhei Takado 7, Kosei Hirata" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-169
-@Oya2026MethylphenidateDATNET | 12 | "Shunsuke Takagi 2, Wakako Ito 11, Motoaki Nakamura 9, Makoto Higuchi 1, Hidehiko Takahashi 2,12,✉" | verifiable-source=pdf-fragment; pdf-text-line-13; ledger-row-170
-@Oya2026MethylphenidateDATNET | 21 | "assessments were conducted on 21 adults with ADHD before MPH treatment, and 12 of these" | verifiable-source=pdf-fragment; pdf-text-line-28; ledger-row-171
-@Oya2026MethylphenidateDATNET | 28 | "28.5 24.7 38.2 21.2 −0.978 0.349 460.5 67.4 425.3 59.5 2.662 0.022 Score of CANTAB RTIF" | verifiable-source=pdf-fragment; pdf-text-line-319; ledger-row-172
-@Polli2022COMTCFSFM | 1 | "Andrea Polli 1,2,3,✉, Jolien Hendrix 1,2, Kelly Ickmans 1,3,4, Jelena Bakusic 2, Manosij Ghosh 2,3, Dora" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-173
-@Polli2022COMTCFSFM | 0.31 | "0.92 (0.28) 0.98 (0.31) 0.059 (-0.71; 0.82) 0.878 Cytokines IL-6 (pg/mL)" | verifiable-source=pdf-fragment; pdf-text-line-282; ledger-row-174
-@Wynchank2026ADHDPerimenopauseMx | 3 | "hyperactive-impulsive presentation more common in men [3]. Many women also adopt" | verifiable-source=pdf-fragment; pdf-text-line-48; ledger-row-175
-@Wynchank2026ADHDPerimenopauseMx | 6 | "childhood [6], and in adult women, behaviours such as binge eating [7], self-harm [8]" | verifiable-source=pdf-fragment; pdf-text-line-51; ledger-row-176
-@Wynchank2026ADHDPerimenopauseMx | 13 | "complaints are especially common [13]. Declining oestrogen levels also contribute to an" | verifiable-source=pdf-fragment; pdf-text-line-62; ledger-row-177
-@Wynchank2026ADHDPerimenopauseMx | 15, 17 | "diminish [15, 16]. Other common symptoms include sleep disturbances [17]," | verifiable-source=pdf-fragment; pdf-text-line-65; ledger-row-178
-@Wynchank2026ADHDPerimenopauseMx | 20 | "persist much longer in many [20]. Symptoms are influenced by ethnicity [21]," | verifiable-source=pdf-fragment; pdf-text-line-72; ledger-row-179
-@Wynchank2026ADHDPerimenopauseMx | 27 | "in the general population is 51 years [27]. Hormones stabilise at very low levels in" | verifiable-source=pdf-fragment; pdf-text-line-76; ledger-row-180
-@Wynchank2026ADHDPerimenopauseMx | 30 | "study as well as in a population study from Iceland [30]. While the background and" | verifiable-source=pdf-fragment; pdf-text-line-81; ledger-row-181
-@Wynchank2026ADHDPerimenopauseMx | 58 | "distribution, metabolism and clearance—as well as pharmacodynamic responses and adverseeffect profiles [58, 59]. Women often show different drug responses to men, partly due" | verifiable-source=pdf-fragment; pdf-text-line-144; ledger-row-182
-@Wynchank2026ADHDPerimenopauseMx | 67 | "remain intact [38, 39, 67]. Consistent with this, in a large cross-sectional sample (N =" | verifiable-source=pdf-fragment; pdf-text-line-187; ledger-row-183
-@Zhang2022ADHDMedCV | 11 | "JAMA Netw Open. 2022 Nov 23;5(11):e2243597. doi: 10.1001/jamanetworkopen.2022.43597" | verifiable-source=pdf-fragment; pdf-text-line-6; ledger-row-184
-@Zhang2022ADHDMedCV | 1, 2 | "Le Zhang 1,✉, Honghui Yao 1, Lin Li 1,2, Ebba Du Rietz 1, Pontus Andell 3,4, Miguel Garcia-Argibay 2, Brian M" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-185
-@Zhang2022ADHDMedCV | 7 | "D’Onofrio 1,5, Samuele Cortese 6,7,8, Henrik Larsson 1,2, Zheng Chang 1,✉" | verifiable-source=pdf-fragment; pdf-text-line-11; ledger-row-186
-@Zhang2022ADHDMedCV | 19 | "This systematic review and meta-analysis based on 19 observational studies with more" | verifiable-source=pdf-fragment; pdf-text-line-21; ledger-row-187
-@Zhang2022ADHDMedCV | 3 931 532 | "Nineteen studies (with 3 931 532 participants including children, adolescents, and" | verifiable-source=pdf-fragment; pdf-text-line-56; text renders 3,931,532 as 3 931 532; ledger-row-188
-@Zhang2022ADHDMedCV | 1.5 | "(median, 1.5 years). Pooled adjusted relative risk (RR) did not show a statistically" | verifiable-source=pdf-fragment; pdf-text-line-59; ledger-row-189
-@Zhang2022ADHDMedCV | 0.43 | "CI, 0.43-2.48), or older adults (RR, 1.59; 95% CI, 0.62-4.05). No significant" | verifiable-source=pdf-fragment; pdf-text-line-62; ledger-row-190
-@Zhang2022ADHDMedCV | 1.88, 8.24 | "CVD in female patients (RR, 1.88; 95% CI, 0.43-8.24) and in those with preexisting CVD" | verifiable-source=pdf-fragment; pdf-text-line-68; ledger-row-191
+@Hendrix2025AdrenergicDysfunction | 1 | "European Journal of Clinical Investigation / Volume 55, Issue 1 / e14318" | verifiable-source=pdf-fragment; pdf-text-line-2; ledger-row-128
+@Hendrix2025AdrenergicDysfunction | 37 | "This meta-analysis of 37 studies, encompassing 543 ME/CFS patients and 651 FM patients," | verifiable-source=pdf-fragment; pdf-text-line-32; ledger-row-129
+@Hendrix2025AdrenergicDysfunction | 0.31, 0.49, 0.67, 0.79, 5 | "(SMD = .49 [.31–.67]; Z = 5.29, p < .01) and β1 adrenergic receptor expression (SMD = .79" | verifiable-source=pdf-fragment; pdf-text-line-34; ledger-row-130
+@Hendrix2025AdrenergicDysfunction | 0.03, 0.06, 1.52, 13, 2, 52 | "[.06–1.52]; Z = 2.13; p = .03) in blood of ME/CFS patients at rest. Additionally, patients with" | verifiable-source=pdf-fragment; pdf-text-line-35; ledger-row-131
+@Hendrix2025AdrenergicDysfunction | 0.57 | "ME/CFS had a greater increase in the expression of α2A adrenergic receptor (AR, SMD = .57" | verifiable-source=pdf-fragment; pdf-text-line-36; ledger-row-132
+@Hendrix2025AdrenergicDysfunction | 0.02, 0.18, 0.41, 0.42, 0.81, 0.97 | "[.18–.97]; Z = 2.85, p < .01), β2 AR (SMD = .41 [.02–.81]; Z = 2.04; p = .04) and COMT (SMD = .42" | verifiable-source=pdf-fragment; pdf-text-line-37; ledger-row-133
+@Hendrix2025AdrenergicDysfunction | 0.11, 0.70 | "orthostatic test (SMD = .11 [−.47 to −.70]; Z = 2.10; p = .04), both found in blood. FM patients" | verifiable-source=pdf-fragment; pdf-text-line-39; ledger-row-134
+@Hendrix2025AdrenergicDysfunction | 1.27, 14, 3 | "response to exercise (SMD = −.79 [−1.27 to −.30]; Z = −3.14; p < .01)." | verifiable-source=pdf-fragment; pdf-text-line-41; ledger-row-135
+@Hendrix2025AdrenergicDysfunction | 4 | "similarities, and differences. Clin Ther. 2019; 41(4): 612-618." | verifiable-source=pdf-fragment; pdf-text-line-65; ledger-row-136
+@Hendrix2025AdrenergicDysfunction | 20 | "and interstitial cystitis: a review of case-control studies. J Clin Rheumatol. 2014; 20(3): 146-150." | verifiable-source=pdf-fragment; pdf-text-line-84; ledger-row-137
+@Hendrix2025AdrenergicDysfunction | 7 | "7 Nelson MJ, Bahl JS, Buckley JD, Thomson RL, Davison K. Evidence of altered cardiac autonomic" | verifiable-source=pdf-fragment; pdf-text-line-95; ledger-row-138
+@Hendrix2025AdrenergicDysfunction | 9 | "9 Pongratz G, Straub RH. Chronic effects of the sympathetic nervous system in inflammatory" | verifiable-source=pdf-fragment; pdf-text-line-104; ledger-row-139
+@Hendrix2025AdrenergicDysfunction | 12 | "12 Giske L, Vøllestad NK, Mengshoel AM, Jensen J, Knardahl S, Røe C. Attenuated adrenergic" | verifiable-source=pdf-fragment; pdf-text-line-119; ledger-row-140
+@Hendrix2025AdrenergicDysfunction | 15 | "15 Maes M, Libbrecht I, Delmeire L, et al. Changes in platelet alpha-2-adrenoceptors in" | verifiable-source=pdf-fragment; pdf-text-line-138; ledger-row-141
+@Hendrix2025AdrenergicDysfunction | 16 | "16 Rus A, Molina F, Del Moral ML, Ramírez-Expósito MJ, Martínez-Martos JM. Catecholamine and" | verifiable-source=pdf-fragment; pdf-text-line-143; ledger-row-142
+@Hendrix2025AdrenergicDysfunction | 50 | "50 Light AR, Bateman L, Jo D, et al. Gene expression alterations at baseline and following moderate" | verifiable-source=pdf-fragment; pdf-text-line-342; ledger-row-143
+@Hendrix2025AdrenergicDysfunction | 62 | "62 Hartwig J, Sotzny F, Bauer S, et al. IgG stimulated β2 adrenergic receptor activation is attenuated" | verifiable-source=pdf-fragment; pdf-text-line-414; ledger-row-144
+@Itagaki2024DATDrugNaiveADHD | 1, 3 | "PCN Rep. 2024 Feb 18;3(1):e177. doi: 10.1002/pcn5.177" | verifiable-source=pdf-fragment; pdf-text-line-6; ledger-row-145
+@Itagaki2024DATDrugNaiveADHD | 20, 25 | "in 20 drug‐naive patients with ADHD [mean age ± standard deviation (SD)]: 25 ± 3.44" | verifiable-source=pdf-fragment; pdf-text-line-20; ledger-row-146
+@Itagaki2024DATDrugNaiveADHD | 11 | "years; male:female = 11:9] and 20 age‐ and sex‐matched healthy controls (HCs) (mean age" | verifiable-source=pdf-fragment; pdf-text-line-21; ledger-row-147
+@Itagaki2024DATDrugNaiveADHD | 12 | "ADHD group were analyzed using Statistical Parametric Mapping 12." | verifiable-source=pdf-fragment; pdf-text-line-24; ledger-row-148
+@Itagaki2024DATDrugNaiveADHD | 6 | "Manual of Mental Disorders, 4th edition, text revision 6 (DSM‐IV TR) to" | verifiable-source=pdf-fragment; pdf-text-line-58; ledger-row-149
+@Itagaki2024DATDrugNaiveADHD | 8 | "ADHD Self‐Report Scale (ASRS). 7 , 8 However, the development of biomarkers to assist in" | verifiable-source=pdf-fragment; pdf-text-line-62; ledger-row-150
+@Itagaki2024DATDrugNaiveADHD | 28 | "administration. Data were collected for 28 min for each patient. Two radiologists" | verifiable-source=pdf-fragment; pdf-text-line-128; ledger-row-151
+@Metcalf2024LisdexamfetamineRSO | 69 | "Published in final edited form as: Gynecol Oncol. 2024 Aug 14;190:62–69. doi: 10.1016/j.ygyno.2024.07.689" | verifiable-source=pdf-fragment; pdf-text-line-7; ledger-row-152
+@Metcalf2024LisdexamfetamineRSO | 8 | "age (51 years) for natural menopause [8]. RRSO leads to abrupt withdrawal of estradiol" | verifiable-source=pdf-fragment; pdf-text-line-47; ledger-row-153
+@Metcalf2024LisdexamfetamineRSO | 01 | "−0.01 0.047 −3.38 −4.20 −2.55 <0.001 −0.76 −1.51 0.01 0.052 −2.01 −2.76 −1.27 <0.001 −0.48 −1.14 0.18 0.155 −2.57 −3.22 −1.92 <0.001 Endpoint (6 week) - baseline" | verifiable-source=pdf-fragment; pdf-text-line-306; ledger-row-154
+@Mosconi2017PerimenopauseBioenergetic | 1, 2, 3 | "Lisa Mosconi1,2*, Valentina Berti3, Crystal Guyara-Quinn2, Pauline McHugh2," | verifiable-source=pdf-fragment; pdf-text-line-5; ledger-row-155
+@Mosconi2017PerimenopauseBioenergetic | 5 | "Shankar Vallabhajosula4, Richard S. Isaacson1, Mony J. de Leon2, Russell H. Swerdlow5," | verifiable-source=pdf-fragment; pdf-text-line-7; ledger-row-156
+@Mosconi2017PerimenopauseBioenergetic | 40, 60 | "sustained thereafter. This study bridges basic to clinical science to characterize brain bioenergetics in a cohort of forty-three, 40–60 year-old clinically and cognitively normal women at" | verifiable-source=pdf-fragment; pdf-text-line-56; ledger-row-157
+@Mosconi2017PerimenopauseBioenergetic | 03 | "CNT, and reduced plasma folate compared to both CNT and PERI groups (p’s<0.03)." | verifiable-source=pdf-fragment; pdf-text-line-217; ledger-row-158
+@Mosconi2017PerimenopauseBioenergetic | 0.11 | "PERI vs CNT. Both CMRglc and COX showed non-significant trends towards discriminating PERI from CNT, yielding 74% and 67% accuracy, respectively (p0.11). Adding COX and" | verifiable-source=pdf-fragment; pdf-text-line-480; ledger-row-159
+@Osianlis2025ADHDSexHormones | 1 | "Elyssa Osianlis 1, Elizabeth H X T homas 1, Lisanne Michelle Jenkins 1, Caroline Gurvich 1,✉" | verifiable-source=pdf-fragment; pdf-text-line-8; ledger-row-160
+@Osianlis2025ADHDSexHormones | 11 | "A total of 11 studies were included in this review. Evidence was largely suggestive of a" | verifiable-source=pdf-fragment; pdf-text-line-27; ledger-row-161
+@Osianlis2025ADHDSexHormones | 2, 4 | "boys, with current prevalence estimates in childhood of a 2.4:1 ratio of boys to girls" | verifiable-source=pdf-fragment; pdf-text-line-43; ledger-row-162
+@Osianlis2025ADHDSexHormones | 3 | "and estriol (E3; primary estrogen during pregnancy). Progesterone is the second key sex" | verifiable-source=pdf-fragment; pdf-text-line-76; ledger-row-163
+@Osianlis2025ADHDSexHormones | 6 | "estrogen and progesterone, has been associated with a subjective decline in cognition 6" | verifiable-source=pdf-fragment; pdf-text-line-95; ledger-row-164
+@Osianlis2025ADHDSexHormones | 5 | "bias risk was scored on a scale of 0 to 9: 0 to 4 = unsatisfactory, 5 to 6 =" | verifiable-source=pdf-fragment; pdf-text-line-210; ledger-row-165
+@Osianlis2025ADHDSexHormones | 8 | "satisfactory, 7 to 8 = good, and 9 = very good. Risk of bias assessment was completed by" | verifiable-source=pdf-fragment; pdf-text-line-211; ledger-row-166
+@Osianlis2025ADHDSexHormones | 61 | "evaluation and treatment. Clinical Obstetrics and Gynecology, 61(1)," | verifiable-source=pdf-fragment; pdf-text-line-1150; ledger-row-167
+@Osianlis2025ADHDSexHormones | 579, 587 | "Gender-specific issues. Journal of Clinical Psychology, 61(5), 579–587." | verifiable-source=pdf-fragment; pdf-text-line-1452; ledger-row-168
+@Oya2026MethylphenidateDATNET | 1 | "Psychiatry Clin Neurosci. 2025 Oct 23;80(1):48–54. doi: 10.1111/pcn.13911" | verifiable-source=pdf-fragment; pdf-text-line-6; ledger-row-169
+@Oya2026MethylphenidateDATNET | 6 | "Kokubo 1,5, Keisuke Takahata 1,6, Chie Seki 1, Hironobu Endo 1, Kenji Tagai 1, Yuhei Takado 7, Kosei Hirata" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-170
+@Oya2026MethylphenidateDATNET | 12 | "Shunsuke Takagi 2, Wakako Ito 11, Motoaki Nakamura 9, Makoto Higuchi 1, Hidehiko Takahashi 2,12,✉" | verifiable-source=pdf-fragment; pdf-text-line-13; ledger-row-171
+@Oya2026MethylphenidateDATNET | 21 | "assessments were conducted on 21 adults with ADHD before MPH treatment, and 12 of these" | verifiable-source=pdf-fragment; pdf-text-line-28; ledger-row-172
+@Oya2026MethylphenidateDATNET | 28 | "28.5 24.7 38.2 21.2 −0.978 0.349 460.5 67.4 425.3 59.5 2.662 0.022 Score of CANTAB RTIF" | verifiable-source=pdf-fragment; pdf-text-line-319; ledger-row-173
+@Polli2022COMTCFSFM | 1 | "Andrea Polli 1,2,3,✉, Jolien Hendrix 1,2, Kelly Ickmans 1,3,4, Jelena Bakusic 2, Manosij Ghosh 2,3, Dora" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-174
+@Polli2022COMTCFSFM | 0.31 | "0.92 (0.28) 0.98 (0.31) 0.059 (-0.71; 0.82) 0.878 Cytokines IL-6 (pg/mL)" | verifiable-source=pdf-fragment; pdf-text-line-282; ledger-row-175
+@Wynchank2026ADHDPerimenopauseMx | 3 | "hyperactive-impulsive presentation more common in men [3]. Many women also adopt" | verifiable-source=pdf-fragment; pdf-text-line-48; ledger-row-176
+@Wynchank2026ADHDPerimenopauseMx | 6 | "childhood [6], and in adult women, behaviours such as binge eating [7], self-harm [8]" | verifiable-source=pdf-fragment; pdf-text-line-51; ledger-row-177
+@Wynchank2026ADHDPerimenopauseMx | 13 | "complaints are especially common [13]. Declining oestrogen levels also contribute to an" | verifiable-source=pdf-fragment; pdf-text-line-62; ledger-row-178
+@Wynchank2026ADHDPerimenopauseMx | 15, 17 | "diminish [15, 16]. Other common symptoms include sleep disturbances [17]," | verifiable-source=pdf-fragment; pdf-text-line-65; ledger-row-179
+@Wynchank2026ADHDPerimenopauseMx | 20 | "persist much longer in many [20]. Symptoms are influenced by ethnicity [21]," | verifiable-source=pdf-fragment; pdf-text-line-72; ledger-row-180
+@Wynchank2026ADHDPerimenopauseMx | 27 | "in the general population is 51 years [27]. Hormones stabilise at very low levels in" | verifiable-source=pdf-fragment; pdf-text-line-76; ledger-row-181
+@Wynchank2026ADHDPerimenopauseMx | 30 | "study as well as in a population study from Iceland [30]. While the background and" | verifiable-source=pdf-fragment; pdf-text-line-81; ledger-row-182
+@Wynchank2026ADHDPerimenopauseMx | 58 | "distribution, metabolism and clearance—as well as pharmacodynamic responses and adverseeffect profiles [58, 59]. Women often show different drug responses to men, partly due" | verifiable-source=pdf-fragment; pdf-text-line-144; ledger-row-183
+@Wynchank2026ADHDPerimenopauseMx | 67 | "remain intact [38, 39, 67]. Consistent with this, in a large cross-sectional sample (N =" | verifiable-source=pdf-fragment; pdf-text-line-187; ledger-row-184
+@Zhang2022ADHDMedCV | 11 | "JAMA Netw Open. 2022 Nov 23;5(11):e2243597. doi: 10.1001/jamanetworkopen.2022.43597" | verifiable-source=pdf-fragment; pdf-text-line-6; ledger-row-185
+@Zhang2022ADHDMedCV | 1, 2 | "Le Zhang 1,✉, Honghui Yao 1, Lin Li 1,2, Ebba Du Rietz 1, Pontus Andell 3,4, Miguel Garcia-Argibay 2, Brian M" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-186
+@Zhang2022ADHDMedCV | 7 | "D’Onofrio 1,5, Samuele Cortese 6,7,8, Henrik Larsson 1,2, Zheng Chang 1,✉" | verifiable-source=pdf-fragment; pdf-text-line-11; ledger-row-187
+@Zhang2022ADHDMedCV | 19 | "This systematic review and meta-analysis based on 19 observational studies with more" | verifiable-source=pdf-fragment; pdf-text-line-21; ledger-row-188
+@Zhang2022ADHDMedCV | 3 931 532 | "Nineteen studies (with 3 931 532 participants including children, adolescents, and" | verifiable-source=pdf-fragment; pdf-text-line-56; text renders 3,931,532 as 3 931 532; ledger-row-189
+@Zhang2022ADHDMedCV | 1.5 | "(median, 1.5 years). Pooled adjusted relative risk (RR) did not show a statistically" | verifiable-source=pdf-fragment; pdf-text-line-59; ledger-row-190
+@Zhang2022ADHDMedCV | 0.43 | "CI, 0.43-2.48), or older adults (RR, 1.59; 95% CI, 0.62-4.05). No significant" | verifiable-source=pdf-fragment; pdf-text-line-62; ledger-row-191
+@Zhang2022ADHDMedCV | 1.88, 8.24 | "CVD in female patients (RR, 1.88; 95% CI, 0.43-8.24) and in those with preexisting CVD" | verifiable-source=pdf-fragment; pdf-text-line-68; ledger-row-192
