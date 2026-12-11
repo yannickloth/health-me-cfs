@@ -46177,7 +46177,7 @@ the cycle's search log and its literature summary (pipeline working records; the
     *Certainty Assessment:*:
         - *Quality:* Medium-high (systematic, recent)
         - *Sample:* 11 studies
-        - *Replication:* Pairs with @Camara2022SexHormonesADHD, which found contradicting information on the same question — with a qualifier this cycle applies elsewhere: the two reviews share an included study (Quinn 2005, *J Clin Psychol* 61:579–587, sits in both included sets: `Osianlis2025ADHDSexHormones` :561–562, :2132–2133; the Camara sidecar prints it as its case report). The rest of the overlap was not checked (Camara is filed as a landing page, so its included-studies table is unavailable), so this is direction agreement between reviews with a shared primary study, not agreement between independent bodies
+        - *Replication:* Pairs with @Camara2022SexHormonesADHD, which found contradicting information on the same question — with a qualifier this cycle applies elsewhere: the two reviews share an included study (Quinn 2005, *J Clin Psychol* 61:579–587, sits in both included sets: `Osianlis2025ADHDSexHormones` :561–562, :2132–2134; the Camara sidecar prints it as its case report). The rest of the overlap was not checked (Camara is filed as a landing page, so its included-studies table is unavailable), so this is direction agreement between reviews with a shared primary study, not agreement between independent bodies
         - *Score:* 0.65 (raw; population 0.75 → discounted 0.49)
 
 === Camara et al.\ 2022 — Sex Hormones, Reproductive Stages and ADHD (Contradicting)
@@ -46254,7 +46254,7 @@ the cycle's search log and its literature summary (pipeline working records; the
         - 43 clinically and cognitively normal women aged 40–60 y: premenopausal n=15, perimenopausal n=14, postmenopausal n=14
         - Both perimenopausal and postmenopausal groups showed reduced cerebral glucose metabolism (CMRglc) in AD-vulnerable regions
         - Reduced CMRglc correlated with reduced platelet mitochondrial cytochrome-oxidase activity (p \< 0.001)
-        - Biomarker gradient: postmenopause > perimenopause > premenopause (p \< 0.001), after matching for APOE4 and age covariates
+        - Biomarker gradient: postmenopause > perimenopause > premenopause — CNT > PERI > MENO in the covariate model at \< 0.001 for COX activity and p = 0.01 for the overall gradient (filed text :68, :261). *The groups were not matched:* the MENO group was older than PERI and controls (:66), so age is adjusted for, never matched, and the abstract's unqualified p \< 0.001 is the unadjusted test
         - Biomarkers correlated with immediate and delayed memory (0.26 ≤ r ≤ 0.32, p ≤ 0.05)
     *Conclusion:*: The perimenopause is a human neuroenergetic between-stage gradient — brain glucose hypometabolism with peripheral mitochondrial enzyme decline, not only a dopaminergic event.
     *Limitations:*: n=43; platelet COX is a peripheral proxy; between-stage comparison, not longitudinal within women; modest memory correlations; no attention/ADHD measures.
@@ -46443,7 +46443,7 @@ the cycle's search log and its literature summary (pipeline working records; the
     *Article Type:*: Controlled imaging study (I-123 β-CIT SPECT)
     *Key Findings:*:
         - 20 drug-naive adults with ADHD (mean 25.0 ± 3.4 y) vs 20 age/sex-matched controls
-        - Significantly reduced dopamine transporter availability in the bilateral nucleus accumbens in ADHD
+        - Significantly reduced dopamine transporter availability in the bilateral nucleus accumbens in ADHD — left Mann–Whitney p = 0.00093, right p = 0.0051 (filed text :370–371), *with a confounder the entry must carry*: full-scale IQ differed by 12 points (110 ± 16.7 vs 122 ± 8.4, p = 0.002, :277–281), and with IQ as a covariate the left side survives (p = 0.0076) while the right side becomes a trend (p = 0.054, :372–379). The bilateral reading is therefore a primary-analysis reading, not an adjusted one
         - Inattentive-symptom severity correlated negatively with DAT availability in the bilateral caudate head
     *Conclusion:*: In-vivo human evidence of reduced presynaptic dopaminergic signalling in medication-naive adult ADHD, in reward (accumbens) and fronto-striatal (caudate) territories that overlap the fatigue–attention phenotype.
     *Limitations:*: n=20; mean age 25 y, not midlife; single site; coarse SPECT resolution; COI: *the study itself was funded by the drug maker* — "This study received funding from Janssen Pharmaceutical K.K. of Johnson and Johnson, Japan." (`Itagaki2024DATDrugNaiveADHD.pdf`, `pdftotext -q` :576–578); co-author Ohnishi is a full-time Janssen employee (:553); co-author Yabe sits on the journal's Editorial Board and was excluded from editorial decisions on the paper (:554–556); no estradiol/menopause stratification; no ME/CFS comparison.
