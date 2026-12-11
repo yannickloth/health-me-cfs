@@ -1838,3 +1838,32 @@ Direct fetch of `cochranelibrary.com` returns **403**; the pages were read throu
 | https://gpnotebook.com/en-GB/pages/gynaecology/cochrane-review-cd004143-longterm-hormone-therapy-for-perimenopausal-and-postmenopausal-women | gpnotebook (third-party summary, 2026-09-17) | 2026-12-10 | — | corroborates the pub7 magnitudes; pointer only, not used as evidence |
 
 **Result:** pub7 exists and its abstract carries the same study count, search date and harm magnitudes as the filed pub6, so the pre-citation check is discharged and the `#warning-env` magnitudes are unblocked. The cycle's key stays at pub6 (`10.1002/14651858.CD004143.pub6`, PMID 41307293), because that is the full text filed and the source of the text/findings-table intervals quoted in appendix H. pub7's revision log was not retrieved; the version-history page lists the version with no change list.
+
+### Andy2024MHTCognitionMeta supplementary material — KEEPS containment check (2026-12-11; plan open verification item)
+
+Direct `curl` works on the Frontiers CDN host; `data.frontiersin.org` returns a 302 to a
+JavaScript page (the same URLs fetched there returned HTML, not the file), so the files were read
+from `public-pages-files-2025.frontiersin.org`.
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://public-pages-files-2025.frontiersin.org/articles/1350318/file/Table_1.DOCX/1350318_supplementary-materials_tables_1_docx/1 | Frontiers CDN (curl, 200, 41,229 B DOCX) | 2026-12-11 | 2026-12-11 | Supplementary Tables 1–6. Table 1 = **cognitive tests by domain**, not an included-study list; Tables 2–6 = SMDs by test with heterogeneity and publication-bias p-values |
+| https://public-pages-files-2025.frontiersin.org/articles/1350318/file/Image_1.pdf/1350318_supplementary-materials_images_1_pdf/1 | Frontiers CDN (curl, 200, 442,170 B PDF, 10 pages) | 2026-12-11 | 2026-12-11 | e-Figures 1–10: forest plots per cognitive domain. Study labels are **raster**, so `pdftotext -q` prints captions only; labels were read by OCR (`pdftoppm -r 300 -png` + `tesseract 5.5.4 --psm 6`) |
+
+**Result (the plan's open verification item closes).** The forest plots print these study labels
+(OCR counts): `Espeland 2004` ×2, `Espeland 2010` ×14+, `Espeland 2013` ×14, `Espeland et al., 2017`
+×12, `Henderson 2016` ×3, plus Wolf, Dunkin, Resnick, Marinho, Maki, Linzmayer, Sherwin, LeBlanc,
+Alhola, Gorenstein, Yaffe, Joffe, Almeida, Binder, Spillson, Maras, Davison, Duka, Schiff,
+Jayachandran, Rapp, Moradi, Greenspan, Tierney. **No `Gleason` label appears.** The paper's own
+reference list identifies the KEEPS reports: ref 56 = Espeland MA et al., *JAMA Intern Med* (2013),
+"Long-term effects on cognitive function of postmenopausal hormone therapy prescribed to women aged
+50 to 55 years" (the KEEPS long-term cognitive report); ref 57 = Gleason CE et al., *PLOS Med*
+(2015), "…findings from the randomized, controlled KEEPS-cognitive and affective study"; ref 59 =
+Espeland MA et al., *J Gerontol A* (2017), "Long-term effects on cognitive trajectories of
+postmenopausal hormone therapy in two age groups". The introduction groups refs 56–59 as "WHIMS-Y,
+KEEPS-cog, and ELITEcog … predominantly indicated neutral effects of MHT on cognitive function".
+So the KEEPS data sits **inside** the 34-RCT base through the `Espeland 2013` / `Espeland et al.,
+2017` labels: `Andy2024MHTCognitionMeta` and `Gleason2024KEEPSContinuation` are **not independent
+bodies** (same trial data), which is stronger than the "Independence is not established" wording the
+appendix carried. File metadata note: the supplementary PDF's Author field is **Lisa Mosconi**
+(Andy's co-author), consistent with the disclosed Mosconi↔Andy overlap.
