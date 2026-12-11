@@ -48,6 +48,11 @@ UNIVERSAL = [
     (r'\bno\s+second\s+body\b', 'claims no second body exists'),
     (r'\bhas\s+no\s+second\b', 'claims no second body exists'),
     (r'\bno\s+independent\s+replication\b', 'claims no independent replication exists'),
+    # Round 13 (2026-12-11, scoped sophist HIGH): plan:71 prescribes the bounded form, and the gate
+    # passed its unbounded counterpart. 'no replication of X exists' printed 0 findings, and so did
+    # 'There is no replication of the stage gradient.' — the pattern list named 'no independent
+    # replication' but not 'no replication of', and MARKER accepted a bare 'retrieved' as a bound.
+    (r'\bno\s+replication\s+of\b', 'claims no replication exists'),
     (r'\bno\s+(published|peer-reviewed|comparable|adequate)\s+(study|studies|trial|trials|cohort|design|body)\b',
      'claims an absent literature'),
     (r'\bzero\s+(independent\s+)?(replications?|studies|trials|cohorts?|bodies)\b', 'counts the literature as empty'),    # Round 8 (F10, HIGH): the forms this cycle writes that no entry covered. Measured on
@@ -67,8 +72,8 @@ MARKER = [
     r'this cycle\'s search base',
     r'not systematically searched',
     r'search base',
-    r'in the retrieved set',
-    r'retrieved',
+    # Round 13: a bare 'retrieved' ('no replication was retrieved') is a verb, not a bound — the bound is
+    # the named base. Keeping it excused every sentence that said 'retrieved' anywhere near the claim.
 ]
 
 REPLICATION_FIELD = re.compile(r'\*Replication:\*\*?|\*\*Replication:\*\*|Replication:', re.I)
