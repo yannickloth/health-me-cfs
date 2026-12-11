@@ -46214,7 +46214,7 @@ the cycle's search log and its literature summary (pipeline working records; the
     *Conclusion:*: Estradiol started in early menopause neither helps nor harms midlife-to-late-life cognition. The `estrogen protects midlife cognition` lever is not available.
     *Limitations:*: 299 of 622 invited women enrolled (48 %), and paired cognitive data exist for 275 of
       the original 727 (37.8 %) — both denominators named; cognitively healthy, highly educated participants; the cognitive battery is *4 composite factor scores from 11 tests* — verbal learning and memory (VLM), auditory attention and working memory (AAWM), visual attention and executive function (VAEF), speeded language and mental flexibility (SLMF), as the filed PDF prints — so attention measures *are* in the battery; what is absent is an ADHD-phenotype-specific attention or vigilance measure (`vigilance` prints 0 occurrences in the filed text). Kantarci reports Pfizer/Takeda DSMB roles and Avid research support.
-    *ME/CFS Relevance:*: Removes the simplest therapeutic symmetry from the hormonal hypothesis — replacing estradiol does not restore cognition in the trials that exist.
+    *ME/CFS Relevance:*: Removes the simplest therapeutic symmetry from the hormonal hypothesis in the population those trials enrolled. *Scope stated:* KEEPS enrolled cognitively healthy, highly educated women, and the filed PDF prints the ceiling reading — `the relatively healthy and well-educated study population performed near their cognitive potential, leaving little room for measurable improvements or declines` (:1313–1315). Estradiol's cognitive effect in that population is null — no detected improvement, no harm; a *restoration* claim in a cognitively impaired ME/CFS population is untested by these trials, not refuted by them.
     *Certainty Assessment:*:
         - *Quality:* High (randomized exposure, ~10 y follow-up, preregistered cohort)
         - *Sample:* n=275 (of 622 invited)
@@ -46366,7 +46366,7 @@ the cycle's search log and its literature summary (pipeline working records; the
     *ME/CFS Relevance:*: Second quantification of the treatment risk side for the midlife female population the cycle addresses. Its relation to @BofillRodriguez2025CochraneHT is stated in the Replication field below — convergent direction, *not* an independent body — and that qualifier governs this line.
     *Certainty Assessment:*:
         - *Quality:* Medium-high (meta-analysis, BMC series)
-        - *Sample:* pooled
+        - *Sample:* 33 RCTs, 44,639 participants (mean age 60.3, range 48–72)
         - *Replication:* Converges with @BofillRodriguez2025CochraneHT; not an independent replication of it
         - *Score:* 0.75 (raw; population 0.75 → discounted 0.56)
 
