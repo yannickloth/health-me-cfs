@@ -10,3 +10,5 @@ The early-menopause finding is the more solid: population-based case-control dat
 #include "subsec-01-early-menopause-and-ovarian-aging/subsec-01-early-menopause-and-ovarian-aging.typ"
 
 #include "subsec-02-menopause-transition-and-symptom-acceleration/subsec-02-menopause-transition-and-symptom-acceleration.typ"
+
+#include "subsec-03-perimenopausal-dopaminergic-exacerbation/subsec-03-perimenopausal-dopaminergic-exacerbation.typ"
