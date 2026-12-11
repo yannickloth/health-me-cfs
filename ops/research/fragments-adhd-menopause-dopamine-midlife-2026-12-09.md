@@ -5,13 +5,13 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 
 - distinct numeric tokens in the scanned scope: **394**
-- numeral sites read: **1880** = examined **1848** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
+- numeral sites read: **1880** = examined **1847** + dropped by keep_token **33** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
 - ledger rows (verified claims; one figure may sit in several rows): **192**
 - distinct figures covered by a verified row: **126**
 - distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **63**
-- distinct figures with no verification class: **352** (961 findings, one per site)
+- distinct figures with no verification class: **352** (960 findings, one per site)
 - score arithmetic recomputed: **3** statement(s), findings: **1**
-- findings total (uncovered sites + refused arithmetic): **962**
+- findings total (uncovered sites + refused arithmetic): **961**
 - row content sha256 (first 16 hex): **da2290f17e4e5caa** — two runs over the same input must print the same hash
 - note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap
 
@@ -907,7 +907,6 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `Ali2024OophorectomyPD` 0.45 — cited under @Ali2024OophorectomyPD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Ali2024OophorectomyPD` 03 — cited under @Ali2024OophorectomyPD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Ali2024OophorectomyPD` 1.40 — cited under @Ali2024OophorectomyPD; the only literal support is in @BofillRodriguez2025CochraneHT
-  - `Ali2024OophorectomyPD` 2.5 — cited under @Ali2024OophorectomyPD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Ali2024OophorectomyPD` 8 — cited under @Ali2024OophorectomyPD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Andy2024MHTCognitionMeta` 0.60 — cited under @Andy2024MHTCognitionMeta; the only literal support is in @Aregawi2026Noradrenergic
   - `Aregawi2026Noradrenergic` 0.27 — cited under @Aregawi2026Noradrenergic; the only literal support is in @BofillRodriguez2025CochraneHT
