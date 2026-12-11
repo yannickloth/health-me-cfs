@@ -52,6 +52,25 @@ SELF_AUTHOR = ('our wording', 'our own wording', 'this cycle\'s wording', 'our e
                'this book', 'the book\'s')
 
 CLAUSE = re.compile(r'[;|]|\n|\bvs\.?\b|\.(?!\d)(?=\s|$)')
+
+
+def clause_around(text, pos, qlen):
+    """The clause that holds the quotation, not the whole paragraph.
+
+    Round 12c (2026-12-11, cynic F8): the self-authorship test read `clause_text` = the enclosing unit,
+    and a Typst entry is one paragraph of bullet lines, so a single `the book's` anywhere in the entry
+    exempted every quotation in it from source verification. Control measured: a fabricated sentence
+    inserted next to a real quotation left the findings at 0 and the denominators unmoved; deleting the
+    quotation moved examined 46 -> 45 and self-attributed 12 -> 11, which is what proved it had never
+    been checked. The clause is now cut at the nearest CLAUSE boundaries around the quotation.
+    """
+    start = 0
+    for m in CLAUSE.finditer(text, 0, pos):
+        start = m.end()
+    m = CLAUSE.search(text, pos + qlen)
+    end = m.start() if m else len(text)
+    return text[start:end]
+
 BLOCK = re.compile(r'^=== .*?—', re.M)
 
 
@@ -269,7 +288,7 @@ def main():
             return
         attributed += 1
         q = norm(quote)
-        low = (where + ' ' + clause_text).lower()
+        low = clause_text.lower()   # the quotation's own clause, never the where-string
         if any(m in low for m in SELF_AUTHOR):
             selfattr += 1
             return
@@ -385,7 +404,8 @@ def main():
                 keys = keys_in(unit)
                 if not keys:
                     keys = keys_in(' '.join(KEY.findall(' '.join(block_key(blocks, unit, off + q_open)))))
-                check(q, keys, f'{p}:{ln + 1 + line_offset}', unit, keys_in(unit))
+                check(q, keys, f'{p}:{ln + 1 + line_offset}',
+                      clause_around(unit, q_open, len(q)), keys_in(unit))
 
     for kind, where in sorted(findings):
         print(f'  [{kind}] {where}')
