@@ -65,7 +65,7 @@ import re
 import sys
 from pathlib import Path
 
-CITE = re.compile(r'\b(plan|skill|SKILL\.md|literature-summary|search-log):(\d+)')
+CITE = re.compile(r'\b(plan|skill|SKILL\.md|summary|literature-summary|log|search-log):(\d+)')
 ID_ = re.compile(r'\[([A-Za-z]{1,6}(?:-[A-Za-z0-9]{1,10}){1,4})\]')
 LABEL = re.compile(r'`([^`]{4,60})`')
 LABEL_SHORT = LABEL            # a backticked row/bullet label adjacent (left) of the pointer
@@ -92,12 +92,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--plan', required=True)
     ap.add_argument('--skill', required=True)
+    ap.add_argument('--summary', help='literature-summary file: target of `summary:`/`literature-summary:` cites')
+    ap.add_argument('--log', help='search-log file: target of `log:`/`search-log:` cites')
     ap.add_argument('--doc', action='append', required=True)
     ap.add_argument('--strict', action='store_true')
     ap.add_argument('--report', action='store_true', help='print every pointer with its anchor')
     a = ap.parse_args()
 
     targets = {'plan': Path(a.plan), 'skill': Path(a.skill), 'SKILL.md': Path(a.skill)}
+    if a.summary:
+        targets['summary'] = Path(a.summary)
+        targets['literature-summary'] = Path(a.summary)
+    if a.log:
+        targets['log'] = Path(a.log)
+        targets['search-log'] = Path(a.log)
     cache = {}
     for key, path in targets.items():
         if not path.is_file():
