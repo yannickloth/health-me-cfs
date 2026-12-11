@@ -120,8 +120,18 @@ def excused(path, text, ban):
 
 def scan_lines(path, lines, bans, offset=0):
     """The bans over one file (or one section of it): fence content and naming-only lines are skipped
-    for records, never for document text. `offset` labels lines by their position in the whole file."""
+    for records, never for document text. `offset` labels lines by their position in the whole file.
+
+    Two passes. (1) Per line, as the gate has always done. (2) G0 round 9: the joined text, because a
+    hard line break splits a phrase the ban list names whole. The cycle's own signature banned claim
+    — "adrenergic, not dopaminergic" — sat in a literature record across two lines: line 634 ended at
+    "adrenergic," and line 635 began "not dopaminergic", so the per-line matcher saw two fragments
+    and reported 0 hits, exit 0, while the ban was in fact present. Joining lines with a space, and
+    with no separator, makes a wrapped phrase visible. Round 7's hard-wrap control passed, so the
+    plan row now carries the split-phrase control too.
+    """
     hits, fence = [], False
+    kept = []                                             # (index, line) outside any fence
     for i, line in enumerate(lines):
         if line.strip().startswith('```'):
             fence = not fence   # a fence is the ban list, a cap table, a command — not prose
@@ -131,6 +141,36 @@ def scan_lines(path, lines, bans, offset=0):
         for b in bans:
             if b.lower() in line.lower() and not excused(path, line, b):
                 hits.append((b, f'{path}:{i + offset + 1}'))
+        kept.append((i, line))
+
+    # Pass 2: wrapped phrases. A ban found whole on one line is already reported above, so a wrap
+    # finding is only raised when no single line contains the ban.
+    for sep in (' ', ''):
+        joined = sep.join(l for _, l in kept)
+        low = joined.lower()
+        for b in bans:
+            bl = b.lower()
+            if not bl:
+                continue
+            starts = occurrences(low, bl)
+            if not starts:
+                continue
+            if any(b.lower() in l.lower() for _, l in kept):
+                continue                                  # reported by the per-line pass
+            pos = starts[0]
+            consumed, line_no = 0, None
+            for i, l in kept:
+                if consumed + len(l) + len(sep) >= pos + 1:
+                    line_no = i
+                    break
+                consumed += len(l) + len(sep)
+            if line_no is None:
+                line_no = kept[-1][0]
+            span_end = min(len(kept) - 1, line_no + 3)
+            span = sep.join(l for _, l in kept[line_no:span_end + 1])
+            if excused(path, span, b):
+                continue
+            hits.append((b, f'{path}:{line_no + offset + 1} (phrase spans a line break)'))
     return hits
 
 
