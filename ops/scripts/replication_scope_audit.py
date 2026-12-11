@@ -53,6 +53,10 @@ UNIVERSAL = [
     # 'There is no replication of the stage gradient.' — the pattern list named 'no independent
     # replication' but not 'no replication of', and MARKER accepted a bare 'retrieved' as a bound.
     (r'\bno\s+replication\s+of\b', 'claims no replication exists'),
+    # Round 14 (2026-12-11, scoped pass 3 HIGH): the cycle's own summary form — 'no randomised trial of a
+    # hormonal intervention for ADHD outcomes' — is an unbounded absence claim, and the list had no RCT form.
+    (r'\bno\s+randomi[sz]ed\s+(trial|controlled\s+trial|rct)\b', 'claims no randomised trial exists'),
+    (r'\bno\s+rcts?\b', 'claims no RCT exists'),
     (r'\bno\s+(published|peer-reviewed|comparable|adequate)\s+(study|studies|trial|trials|cohort|design|body)\b',
      'claims an absent literature'),
     (r'\bzero\s+(independent\s+)?(replications?|studies|trials|cohorts?|bodies)\b', 'counts the literature as empty'),    # Round 8 (F10, HIGH): the forms this cycle writes that no entry covered. Measured on
@@ -70,11 +74,26 @@ UNIVERSAL = [
 # Any of these binds the claim to the artifact that produced it.
 MARKER = [
     r'this cycle\'s search base',
+    r'this cycle\'s search\b',
     r'not systematically searched',
     r'search base',
     # Round 13: a bare 'retrieved' ('no replication was retrieved') is a verb, not a bound — the bound is
     # the named base. Keeping it excused every sentence that said 'retrieved' anywhere near the claim.
 ]
+
+QUOTED = re.compile(r'`[^`]*`|"[^"]*"|\u201c[^\u201d]*\u201d')
+
+
+def unquoted(s):
+    """The line with quoted and backticked spans blanked.
+
+    Round 14 (2026-12-11, scoped pass 3): the new RCT-absence patterns fired inside spans the cycle
+    uses to *name a source's phrase* ('no RCTs' in backticks, "no randomised controlled trials specific to
+    (peri)menopausal women"). Those are named strings, not the cycle's own coverage claims — the same
+    rule the quotation gate applies. A claim outside a span still fires.
+    """
+    return QUOTED.sub(lambda m: ' ' * len(m.group(0)), s)
+
 
 REPLICATION_FIELD = re.compile(r'\*Replication:\*\*?|\*\*Replication:\*\*|Replication:', re.I)
 
@@ -306,7 +325,7 @@ def main():
             cov.update(range(i, j))
             if not any(re.search(m, body, re.I) for m in MARKER):
                 for pat, why in UNIVERSAL:
-                    m = re.search(pat, body, re.I)
+                    m = re.search(pat, unquoted(body), re.I)
                     if m:
                         findings.append((path, base + i, m.group(0)[:48], why, body[:220]))
                         break
@@ -318,15 +337,21 @@ def main():
     for path, base, lines in targets:
         cov = covered.get(path, set())
         for i, line in enumerate(lines):
+            # The search log is the base definition: a bare absence claim inside it is a statement about
+            # its own queries, and the file is the bound. Round 14 measured the alternative: opening the
+            # log as a scope produced ten findings on its own net-result table cells ('No RCT', 'NO
+            # RCTs'), every one of which the log's own base paragraph already bounds.
+            if a.base_file and path == a.base_file:
+                continue
             if i in cov or not line.strip():
                 continue
-            strong = any(re.search(pat, line, re.I) for pat in STRONG)
+            strong = any(re.search(pat, unquoted(line), re.I) for pat in STRONG)
             if not (strong or KEYWORD.search(line)):
                 continue
             scanned_lines += 1
             hit = None
             for pat, why in UNIVERSAL:
-                m = re.search(pat, line, re.I)
+                m = re.search(pat, unquoted(line), re.I)
                 if m:
                     hit, why_hit = m.group(0)[:48], f'{why} (outside a Replication field)'
                     break
