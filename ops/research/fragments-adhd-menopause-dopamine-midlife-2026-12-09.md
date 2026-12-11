@@ -4,19 +4,20 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
 
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 
-- distinct numeric tokens in the scanned scope: **292**
-- numeral sites read: **1534** = examined **1502** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
+- distinct numeric tokens in the scanned scope: **296**
+- numeral sites read: **1547** = examined **1515** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
 - ledger rows (verified claims; one figure may sit in several rows): **156**
 - distinct figures covered by a verified row: **105**
 - distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **62**
-- distinct figures with no verification class: **261** (742 findings, one per site)
+- distinct figures with no verification class: **265** (754 findings, one per site)
 - score arithmetic recomputed: **3** statement(s), findings: **1**
-- findings total (uncovered sites + refused arithmetic): **743**
-- row content sha256 (first 16 hex): **9816f2fa764b9a38** — two runs over the same input must print the same hash
+- findings total (uncovered sites + refused arithmetic): **755**
+- row content sha256 (first 16 hex): **c6180745456377e9** — two runs over the same input must print the same hash
 - note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap
 
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 1,345 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 17 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -137,6 +138,8 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 0 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 9 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 1,345 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.49 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 7 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -313,6 +316,9 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 281 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 355 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 489 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 18 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 6 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -566,7 +572,8 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 22,702 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 13,315 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 9,387 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 7 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 9 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 18 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 28.7 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3,931,532 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -612,6 +619,10 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 29 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 18 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 424 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 13 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 17 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 39 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 9 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 508 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 121 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 10.1016 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -719,6 +730,7 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `Gu2024MHTCV` 0.56 — cited under @Gu2024MHTCV; the only literal support is in @BofillRodriguez2025CochraneHT
   - `Gu2024MHTCV` 398 — cited under @Gu2024MHTCV; the only literal support is in @Andy2024MHTCognitionMeta
   - `Haavisto2026LateDiagnosedADHD` 0.45 — cited under @Haavisto2026LateDiagnosedADHD; the only literal support is in @Andy2024MHTCognitionMeta
+  - `Hendrix2025AdrenergicDysfunction` 0 — cited under @Hendrix2025AdrenergicDysfunction; the only literal support is in @Ali2024OophorectomyPD
   - `Hendrix2025AdrenergicDysfunction` 0.10 — cited under @Hendrix2025AdrenergicDysfunction; the only literal support is in @BofillRodriguez2025CochraneHT
   - `Hendrix2025AdrenergicDysfunction` 0.65 — cited under @Hendrix2025AdrenergicDysfunction; the only literal support is in @BofillRodriguez2025CochraneHT
   - `Hendrix2025AdrenergicDysfunction` 0.75 — cited under @Hendrix2025AdrenergicDysfunction; the only literal support is in @BofillRodriguez2025CochraneHT
@@ -765,7 +777,7 @@ note-score | @Hendrix2025AdrenergicDysfunction | 0.75 (stated) | recomputed 0.75
 note-score | @(unattributed) | 0.525 (stated) | recomputed 0.70 x 0.75 = 0.5250; bib certainty checked: no-bib-value | verifiable-source=score-arithmetic; the score formula is recomputed here, not trusted; ledger-row-3
 note-score | @(cycle) | 0.01, 0.02, 0.05, 0.10, 0.26, 0.27, 0.30, 0.32, 0.33, 0.35, 0.38, 0.40, 0.41, 0.42, 0.45, 0.47, 0.49, 0.50, 0.53, 0.55, 0.56, 0.59, 0.60, 0.64, 0.65, 0.70, 0.75, 0.80, 0.85, 1.03, 1.27, 1.55, 1.56, 2.03, 2.5, 2.64 | recorded in bib / Phase 1 score table | verifiable-source=cycle-score-vocabulary; the pipeline's own scores and skill band constants: no PDF prints them, the bib and the score table do, and cert_drift.py gates every container against the bib value. Ledger comment by design.; ledger-row-4
 note-score | @(cycle) | 1 | stated by: weight table rows at 1.00 (ME/CFS population band) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-5
-note-score | @(cycle) | 1,345 | stated by: search log (sum of the Screened column) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-6
+note-score | @(cycle) | 1,308 | stated by: search log (sum of the Screened column over its 55 rows | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-6
 note-score | @(cycle) | 11 | stated by: Osianlis included studies | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-7
 note-score | @(cycle) | 14 | stated by: weight table rows at 0.75 (general-population midlife-women band) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-8
 note-score | @(cycle) | 15 | stated by: score table rows at >=0.40 | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-9
@@ -774,12 +786,12 @@ note-score | @(cycle) | 20 | stated by: score table rows | verifiable-source=cyc
 note-score | @(cycle) | 24 | stated by: Cochrane included studies | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-12
 note-score | @(cycle) | 34 | stated by: Andy included RCTs | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-13
 note-score | @(cycle) | 37 | stated by: Hendrix included studies | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-14
-note-score | @(cycle) | 37.8 | stated by: derived from Gleason2024KEEPSContinuation 275 paired / 727 original (LC_ALL=C.UTF-8 qalc "275/727*100" = 37.82668501, printed at 1 dp | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-15
+note-score | @(cycle) | 37.8 | stated by: derived from Gleason2024KEEPSContinuation 275 paired / 727 original (LC_ALL=C.UTF-8 qalc "275/727*100" = 37.82668501, printed at 1 dp —  at 3 dp it is 37.827, which is not printed anywhere in the cycle) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-15
 note-score | @(cycle) | 4 | stated by: weight table rows at 0.60 (narrow single-site imaging/PET band) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-16
 note-score | @(cycle) | 40 | stated by: Aregawi PDF HV N = 40 | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-17
 note-score | @(cycle) | 48 | stated by: derived from Gleason2024KEEPSContinuation 299 enrolled / 622 invited (48.07 -> 48) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-18
 note-score | @(cycle) | 5 | stated by: score table rows at >=0.60 | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-19
-note-score | @(cycle) | 55 | stated by: search log (logged query rows | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-20
+note-score | @(cycle) | 55 | stated by: search log (logged query rows —  the esearch files carry 55 distinct Q ids) | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-20
 note-score | @(cycle) | 62 | stated by: derived from Gleason2024KEEPSContinuation loss of the original cohort: (727-275)/727 = 62.2 -> 62 percent | verifiable-source=cycle-record; a count of the cycle itself, verified in the named artifact, not in a study. Ledger comment by design.; ledger-row-21
 note-score | @Ali2024OophorectomyPD | 0.45 | bib certainty = 0.45 | verifiable-source=bib-certainty; the pipeline score, checked against the bib entry. Ledger comment: the PDF gate checks figures a PDF can confirm; scores are checked here and by cert_drift.py.; ledger-row-22
 note-score | @Ali2024OophorectomyPD | 0.76, 1.38, 2.49 | recorded in the Phase 1 score table / skill bands | verifiable-source=cycle-score-vocabulary; raw, weight, superseded value, or gate threshold named by the text — not the paper's number, and not the bib certainty (0.45). A container may not cite these as the paper's effect size.; ledger-row-23
