@@ -641,12 +641,13 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      catecholamine-clearance step whose estradiol regulation is **asserted in the general endocrine literature and not measured in this cycle** (0 included papers, no stated sign), which
      is the mechanistic bridge between the menopause and the ME/CFS catecholamine
      picture.
-- **Limitations:** high heterogeneity across assay types — the review's own comparator axis is
-  plasma adrenaline vs mononuclear-cell adrenoceptor expression. The site triple
-  `plasma/saliva/serum` is withdrawn from the record (G0 round 9, 2026-12-11): the filed
-  text's assay-site word is `blood`, and `saliva`/`salivary` print 0 occurrences, with the
-  single `plasma` and `serum` hits inside reference-list titles. Small per-comparison study
-  sets; ME/CFS and FM co-morbidity not fully separable; exercise protocols not standardized.
+- **Limitations:** assay heterogeneity is asserted by the review and is **not verifiable in the
+  filed file**, which is the landing page: its text prints `blood` 2× (the abstract sentence
+  measures adrenaline and β1-adrenergic receptor expression "in blood of ME/CFS patients at
+  rest"), `plasma` 1×, `serum` 1×, `mononuclear` 1× — the last three inside reference-list
+  titles — and `saliva` 0×. No comparator axis is stated in the filed text, so none is asserted
+  here. Small per-comparison study sets; ME/CFS and FM co-morbidity not fully separable;
+  exercise protocols not standardized.
   Author-overlap with `Polli2022COMTCFSFM` (same VUB group, shared samples) —
   **not independent**.
 - **Replication:** is itself a meta-analysis; the adrenergic findings are
@@ -654,13 +655,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
 - **PDF:** **the filed `Hendrix2025AdrenergicDysfunction` file is the publisher landing page, not
   full text** (Wiley Online Library: the PDF `Title` metadata ends `. - Wiley Online Library`,
   Producer Skia/PDF m155, 13 pages,
-  20,131 extracted characters, 0 occurrences of Introduction / Discussion / Table 1 / Figure 1
-  / References; the `Hendrix2025AdrenergicDysfunction` file carries the title, the structured
-  abstract, the authors' affiliations, the article metadata, the reference list, and a Wiley
-  notice reading `This article has been accepted for publication and published by Wiley, under a
-  Creative Commons Attribution License, which permits use, distribution, and reproduction in any
-  medium, provided the work is properly cited`; the DOI is 10.1111/eci.14318, which is not an e-
-  location, so access is paywalled). Title check pass. G0 round 9 (2026-12-11): the earlier row
+  character counts by mode (`pdftotext`): default **20,131**, `-layout` 24,680, `-raw` 19,884; body-marker counts in the default extraction: Introduction 0, Discussion 0, Table 1 0, Figure 1 0, Methods 1, Results 1, "Conclu" 1, and `REFERENCES` **1** — the reference heading is present in uppercase, so an earlier row's `0 … References` claim (a marker count, not the paper's words) is withdrawn; the file carries the title, the structured abstract, the authors' affiliations, the article metadata and the reference list. No publisher licence notice is printed in the filed text: `accepted for publication`, `Creative Commons` and `attributed` each print **0** occurrences in every mode, so the notice an earlier draft of this row asserted is withdrawn as unsupported. The DOI is 10.1111/eci.14318, not an e-location, so access is paywalled. Title check pass. G0 round 9 (2026-12-11): the earlier row
   read `full text filed (Wiley accepted manuscript, via BrowserOS neo)`, which the file does not
   support. Per
   this cycle's rule (`search-log:378-382`), a landing page is **not** full-text filed, so the
