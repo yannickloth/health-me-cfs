@@ -4,14 +4,14 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
 
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 
-- distinct numeric tokens in the scanned scope: **389**
-- numeral sites read: **1825** = examined **1793** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
+- distinct numeric tokens in the scanned scope: **391**
+- numeral sites read: **1840** = examined **1808** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
 - ledger rows (verified claims; one figure may sit in several rows): **191**
 - distinct figures covered by a verified row: **126**
 - distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **63**
-- distinct figures with no verification class: **347** (936 findings, one per site)
+- distinct figures with no verification class: **349** (946 findings, one per site)
 - score arithmetic recomputed: **3** statement(s), findings: **1**
-- findings total (uncovered sites + refused arithmetic): **937**
+- findings total (uncovered sites + refused arithmetic): **947**
 - row content sha256 (first 16 hex): **8a33c10184057d54** — two runs over the same input must print the same hash
 - note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap
 
@@ -274,6 +274,7 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 0.42 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.40 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 69 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 112 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -576,11 +577,20 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 60 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.001 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.001 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 656 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 13 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 8 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.01 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 68 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 257 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 261 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 66 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 30 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.04 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 57 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.003 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 243 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.001 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 68 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 69 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 43 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 43 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 190 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -749,11 +759,11 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 44,639 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 60.3 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 72 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 33 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 373 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 387 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 400 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 387 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 526 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 33 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 354 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0 — src/main/typst/mecfs/appendices/appendix-h-annotated-bibliography.typ [<sec:bib-adhd-menopause-dopamine-midlife>]: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
