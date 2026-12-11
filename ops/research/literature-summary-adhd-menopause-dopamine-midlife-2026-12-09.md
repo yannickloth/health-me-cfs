@@ -27,7 +27,7 @@ Tier certainty cap = the maximum raw certainty the design can support.
 | Camara2022SexHormonesADHD | A | F3 contradicting | systematic review (4 studies) | 4 studies | systematic-review | 0.70 | 0.55 | 0.75 | **0.41** |
 | Gleason2024KEEPSContinuation | C | F3 null | RCT + observational continuation | 275 | randomized-controlled-trial | 0.85 | 0.80 | 0.75 | **0.60** |
 | Andy2024MHTCognitionMeta | C | F3 null overall | meta-analysis of 34 RCTs | 14,914 treated + 12,679 placebo | meta-analysis | 0.85 | 0.80 | 0.75 | **0.60** |
-| Mosconi2017PerimenopauseBioenergetic | C | F4 | prospective imaging cohort | 43 | prospective-imaging-cohort | 0.75 | 0.70 | **0.60** | **0.42** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
+| Mosconi2017PerimenopauseBioenergetic | C | F4 | prospective imaging cohort | 43 | prospective-imaging-cohort | 0.75 | 0.70 | **0.60** | **0.42** — *G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)* |
 | Metcalf2024LisdexamfetamineRSO | A/treatment | F1 support + harm | randomized crossover RCT | 69 | randomized-controlled-trial | 0.85 | 0.70 | 0.75 | **0.53** |
 | Wynchank2026ADHDPerimenopauseMx | A/treatment | F1 clinical | narrative review | n/a | narrative-review | 0.60 | 0.50 | 0.75 | **0.38** |
 | BofillRodriguez2025CochraneHT | treatment/harm | F3 constraint | Cochrane review of 24 RCTs | 45,660 | guideline-cochrane-review | 0.90 | 0.85 | 0.75 | **0.64** |
@@ -36,10 +36,10 @@ Tier certainty cap = the maximum raw certainty the design can support.
 | Sasaki2022LateManifestationADHD | B | F2 | observational clinic series | 446 (7 ADHD) | observational-clinic-series | 0.55 | 0.50 | 0.75 | **0.38** |
 | Haavisto2026LateDiagnosedADHD | B | F2 | register retrospective cohort | 508 | retrospective-cohort | 0.70 | 0.60 | 0.75 | **0.45** |
 | Ali2024OophorectomyPD | C | F3 fails to confirm F1 (not a cap) | meta-analysis of 4 studies | 4 studies | meta-analysis | 0.85 | 0.60 | 0.75 | **0.45** |
-| Itagaki2024DATDrugNaiveADHD | D | dopaminergic support | controlled imaging (SPECT) | 20 vs 20 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
-| Oya2026MethylphenidateDATNET | D | confound control | longitudinal dual-tracer PET | 21 (12 repeat) | prospective-imaging-cohort | 0.75 | 0.55 | **0.60** | **0.33** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
-| Noppari2026D2AutismPET | D | dopaminergic support (autism) | controlled imaging (PET) | 16 vs 24 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** | [G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)]
-| Hendrix2025AdrenergicDysfunction | D | F4 / adrenergic (parallel positive finding) | meta-analysis of 37 studies | 543 ME/CFS + 651 FM | meta-analysis | 0.85 | 0.75 | 1.00 | **0.65** | **[G0 2026-12-09: corpus annotation 0.65 governs — the cycle's 0.75 was a +0.10 bump request that fails the n≥50 pre-registered-replication test; the paper was also filed under a duplicate key and merged]**
+| Itagaki2024DATDrugNaiveADHD | D | dopaminergic support | controlled imaging (SPECT) | 20 vs 20 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** — *G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)* |
+| Oya2026MethylphenidateDATNET | D | confound control | longitudinal dual-tracer PET | 21 (12 repeat) | prospective-imaging-cohort | 0.75 | 0.55 | **0.60** | **0.33** — *G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)* |
+| Noppari2026D2AutismPET | D | dopaminergic support (autism) | controlled imaging (PET) | 16 vs 24 | non-randomized-controlled-imaging | 0.60 | 0.45 | **0.60** | **0.27** — *G0-corrected 2026-12-09: **population weight** 0.60 — the cycle weight table's `narrow single-site small-n imaging` band (population relevance, not the tier cap)* |
+| Hendrix2025AdrenergicDysfunction | D | F4 / adrenergic (parallel positive finding) | meta-analysis of 37 studies | 543 ME/CFS + 651 FM | meta-analysis | 0.85 | 0.75 | 1.00 | **0.65** — ***[G0 2026-12-09: corpus annotation 0.65 governs — the cycle's 0.75 was a +0.10 bump request that fails the n≥50 pre-registered-replication test; the paper was also filed under a duplicate key and merged]*** |
 | Polli2022COMTCFSFM | D link | F4 candidate bridge (one end documented; G0 withdrew `chain closure`) | non-randomized molecular | CFS+FM samples | non-randomized | 0.65 | 0.55 | 0.85 | **0.47** |
 
 Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.65, corpus value governs** — G0 2026-12-09, see the table row),
@@ -668,7 +668,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   character counts by mode (`pdftotext`): default **20,131**, `-layout` 24,680, `-raw` 19,884; body-marker counts in the default extraction: Introduction 0, Discussion 0, Table 1 0, Figure 1 0, Methods 1, Results 1, "Conclu" 1, and `REFERENCES` **1** — the reference heading is present in uppercase, so an earlier row's `0 … References` claim (a marker count, not the paper's words) is withdrawn; the file carries the title, the structured abstract, the authors' affiliations, the article metadata and the reference list. No publisher licence notice is printed in the filed text: `accepted for publication`, `Creative Commons` and `attributed` each print **0** occurrences in every mode, so the notice an earlier draft of this row asserted is withdrawn as unsupported. The DOI is 10.1111/eci.14318, not an e-location, so access is paywalled. Title check pass. G0 round 9 (2026-12-11): the earlier row
   read `full text filed (Wiley accepted manuscript, via BrowserOS neo)`, which the file does not
   support. Per
-  this cycle's rule (`search-log:11–18` — the filing split: 19 PDFs of 20, of which **16 are full text** and 3 are landing pages; the filing table at `search-log:393–414` prints (re-pointed 2026-12-11: this log's own round-11 edits added lines above it, so 378–390 landed on a blank line — the gate printed `LINE_BLANK`) the per-paper rows), a landing page is **not** full-text filed, so the
+  this cycle's rule (`search-log:11–18` — the filing split: 19 PDFs of 20, of which **16 are full text** and 3 are landing pages; the filing table at `search-log:397–418` prints (re-pointed 2026-12-11: this log's own round-11 edits added lines above it, so 378–390 landed on a blank line — the gate printed `LINE_BLANK`) the per-paper rows), a landing page is **not** full-text filed, so the
   Status count is 16/20 full text, not 19/20. Every figure in this record's findings comes
   from the publisher's structured abstract, and is labelled abstract-level in the ledger.
 
@@ -752,9 +752,9 @@ use. This agent does **not** edit chapter files.
    (1.03–1.56)**, with the review's own patient-selection caveat, in its words: "Most of the included
     studies had a mean participant age over 60 years, and only one focused on perimenopausal women. In
     all but one of the 24 studies that reported mean participant age, the mean age at enrolment was over
-    50 years." (verbatim, `@BofillRodriguez2025CochraneHT`, filed PDF). The cycle's shorthand for this
-    — `mean age >60`, `~30% aged 50–59` — is the cycle's, not the review's: the review prints no 50–59
-    percentage. The appendix prints the same reading as a derived summary line.
+    50 years." (verbatim, `@BofillRodriguez2025CochraneHT`, filed PDF), and it prints the age band
+    itself: "only about 30% of women were 50 to 59 years old at baseline" (:97–98, :214–215). So
+    `~30% aged 50–59` is the review's figure; only `mean age >60` is the cycle's compression.
    **pub7 checked 2026-12-10 — the magnitudes are unchanged** (block 10; scrape-registry
    entry dated 2026-12-10).
 3. **`@Gleason2024KEEPSContinuation` (0.60)** + **`@Andy2024MHTCognitionMeta`

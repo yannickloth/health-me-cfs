@@ -81,7 +81,7 @@ supported. Each query below is tagged to the framing(s) it serves.
 | **F4** energetic | `Mosconi2017PerimenopauseBioenergetic`, `Hendrix2025AdrenergicDysfunction` (the ME/CFS arm measured here is adrenergic; the one central dopaminergic test in ME/CFS is normal), `Polli2022COMTCFSFM` | `Itagaki2024DATDrugNaiveADHD`, `Oya2026MethylphenidateDATNET`, `Noppari2026D2AutismPET` (dopaminergic specificity) | **2 energetic / 3 dopaminergic.** The dopamine arm is direct but small-n; the energetic arm is single-study. |
 
 **F1 null test (must be reported with equal visibility):**
-`Aregawi2026Noradrenergic` (PMID 42205163, already in bib) is a direct null test
+`Aregawi2026Noradrenergic` (the bib key; the PubMed record's PMID is 42205163 — a bibliographic identifier, not a figure the filed PDF prints) is a direct null test
 of the dopaminergic hypothesis in ME/CFS CSF: noradrenergic deficiency was found,
 the dopaminergic pathway was normal. It is the strongest single constraint on F1/D
 in this cycle and must appear alongside the positive dopaminergic findings.
@@ -154,8 +154,9 @@ examined. Included = papers that reached the final list.
 | GL2 | Web (grey) | Stéphanie Booth's notes page on the Wynchank Geneva talk | 1 page | 1 | (same as GL1) | F1 |
 
 **Counts reconstruction note:** all hit counts above are the live
-`esearch COUNT` values recorded in `/tmp/opencode/adhd/round[1-4].txt` at run
-time. "Screened" values below the hit count are my own title-scan depth and are
+`esearch COUNT` values recorded in `/tmp` at run time and **not filed**; the
+query table below is the record of record, and a count that cannot be rebuilt
+from it is marked `count unusable`. "Screened" values below the hit count are my own title-scan depth and are
 recorded as executed; where I did not record a screening depth, the column shows
 the hit count (full scan) or `0` where the query was diagnostic only. No count is
 `unrecorded` except the QB8 malformed query, which is marked unusable.
@@ -279,8 +280,8 @@ Screened and **excluded** (with reasons):
 ## Coverage declaration
 
 Search depth: **55 logged PubMed queries** (4 rounds; the query table has **57** rows — 55 PubMed
-query rows plus 2 grey-literature rows — and the run's `esearch` output files carry 55 distinct
-`Q…` ids, which are the 55 query rows) + 2 grey-literature pages, 2015–2026, humans, English.
+query rows plus 2 grey-literature rows, each PubMed row carrying a distinct `Q…` id; the raw
+`esearch` outputs were written to `/tmp` at run time and are **not filed**, so this table is the record) + 2 grey-literature pages, 2015–2026, humans, English.
 **Screened: 1,348 title/abstract records** — the sum of the table's Screened column over its 57
 rows, measured 2026-12-11 by parsing the table with its header row to locate the column, then
 summing with three engines: `LC_ALL=C.UTF-8 qalc`, `bc`, `awk` — all three print **1348**.
@@ -288,11 +289,14 @@ summing with three engines: `LC_ALL=C.UTF-8 qalc`, `bc`, `awk` — all three pri
 the column carries **two conventions**. **21 rows** show Screened == Hits — the hit-proxy
 convention (`full scan`), summing **435** = 32.27002967 % of the total
 (`LC_ALL=C.UTF-8 qalc "435/1348*100"`); **34 rows** show Screened < Hits, my recorded
-title-scan depth, summing **913** (`qalc "1348-435"`); 2 rows are the grey pages. **29 rows
+title-scan depth, summing **910**; 2 rows are the grey pages and carry 3 records between them
+(`2` + `1`), and `LC_ALL=C.UTF-8 qalc "910+435+3"` = **1348**. The earlier `913` was computed as
+`1348-435` and therefore counted those 3 grey records as recorded-scan depth (G0 round 12b,
+2026-12-11: the sum of the 34 rows is 910, measured from the same parse). **29 rows
 print Hits above the `retmax 60` retrieval cap stated above** (QA1 64/64, QA3 67/40, QA4 82/30,
 QB2 304/30, QB4 773/60), so their screening is a scan of a retrieved subset, not of every hit.
 **Wherever 1,348 is used as a bound, this composition travels with it**: 1,348 counts records
-looked at under two conventions, and the measured-depth part is 913.
+looked at under two conventions, and the recorded-scan part is **910** (435 hit-proxy + 3 grey).
 
 **Three numbers in this declaration have been wrong. The trace is printed here.** (a) The line
 printed 1,345 for eight rounds; the column sums to 1,348. (b) At round 6 an auditor computed 1,348
@@ -399,7 +403,7 @@ link chain, Metcalf serves both F1 and the harm class).
 | Gleason2024KEEPSContinuation | yes, 21 p | pass | PLOS Med (OA) via curl |
 | Andy2024MHTCognitionMeta | yes, 24 p + supplementary filed 2026-12-11 (Supplementary Tables DOCX; e-Figures 1–10 PDF, 10 p) | pass | Frontiers (OA) via curl; supplementary from the Frontiers CDN via curl (`data.frontiersin.org` returns a JS page, the CDN host serves the file) |
 | Mosconi2017PerimenopauseBioenergetic | yes, 16 p | pass | PLOS One (OA) via curl |
-| Sasaki2022LateManifestationADHD | yes, 8 p | pass | PMC9128193 via BrowserOS neo |
+| Sasaki2022LateManifestationADHD | yes, 24 p | pass | PMC9128193 via BrowserOS neo |
 | Haavisto2026LateDiagnosedADHD | yes — **publisher landing page, not full text** | title present | Taylor & Francis (paywall). **PDF unavailable — T&F paywall; abstract-only** |
 | Ali2024OophorectomyPD | **no PDF** | n/a | Elsevier ScienceDirect bot challenge (`Heath Advance` challenge page returned for the DOI). **PDF unavailable — Elsevier bot challenge; abstract-only** |
 | Itagaki2024DATDrugNaiveADHD | yes | pass | PMC11114433 via BrowserOS neo |
