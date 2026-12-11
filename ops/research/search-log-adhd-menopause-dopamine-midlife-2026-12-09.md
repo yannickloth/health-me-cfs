@@ -320,8 +320,10 @@ Included: 20 papers + 1 grey-literature item.
 
 **Search base (definition, added 2026-12-10 at G0 round 7).** The phrase `this cycle's search base` is
 named as a bound **60 times** across this cycle's records (measured 2026-12-11 by counting the phrase literally in each record — the phrase is the one this sentence names
-in backticks above: plan 8, synthesis 15, summary 15, guide 3, appendix cycle section 18, log 1 (this sentence),
-registry 0). The earlier `50 times` did not reproduce (its own parts summed to 48) and is withdrawn — **12 of them inside published
+in backticks above: plan 8, synthesis 15, summary 15, guide 3, appendix **cycle section 16**, log 1 (this sentence),
+registry 0 — that is **58 in scope**; the whole appendix file prints 18, and the 2 extra sit at appendix-h:9059 and :9064,
+above the cycle section header, in the region this cycle's scopes exclude. The earlier headline of 60 counted them under a
+label that excluded them; the earlier `50 times` did not reproduce at all (its parts summed to 48) and is withdrawn. The earlier `50 times` did not reproduce (its own parts summed to 48) and is withdrawn — **12 of them inside published
 appendix replication fields** — and until now it was defined nowhere. A bound that is never defined bounds
 nothing, so it is defined here, once:
 
