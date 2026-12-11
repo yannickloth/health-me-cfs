@@ -129,6 +129,18 @@ def index_sources(literature, wanted):
             pdf[base] = os.path.join(root, pdfs[0])
         if 'abstract.txt' in files:
             sidecar[base] = os.path.join(root, 'abstract.txt')
+    # A PDF filed loose at a category root is named after its key
+    # (`Literature/neurological/Aregawi2026Noradrenergic.pdf`), not folded into a
+    # `<KEY>/` directory. Keying sources by directory name alone reported "no source
+    # file" for those keys, so 20 Aregawi figures sat outside the gate that exists to
+    # catch invented numbers (round 12, 2026-12-11, sophist F2). Index those too.
+    for root, _, files in os.walk(literature):
+        for f in files:
+            if not f.endswith('.pdf'):
+                continue
+            stem = f[:-len('.pdf')]
+            if stem in wanted and stem not in pdf:
+                pdf[stem] = os.path.join(root, f)
     return pdf, sidecar
 
 

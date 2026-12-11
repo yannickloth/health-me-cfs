@@ -59,19 +59,32 @@ def load_bib(bib_dir):
 
 
 def tables(text):
-    rows, i = [], 0
+    """Every table row, plus every pipe row that belongs to no parsed table.
+
+    Round 12 (2026-12-11, sophist F1): section 8's row 16 sat below a blank line, so the parser stopped
+    at the blank and row 16 was never emitted — `rows with a certainty: 13` was the count of rows the
+    gate read, presented as the count of rows that carry a certainty. A mutation control (row 16's
+    certainty raised above the bib ceiling) produced `0 finding(s)`, because the gate never opened the
+    row. The table is joined now, and an orphan pipe row is a finding, so a split table cannot hide a
+    row again.
+    """
+    rows, consumed, i = [], set(), 0
     lines = text.split('\n')
     while i < len(lines) - 1:
         if lines[i].strip().startswith('|') and re.match(r'^\|[\s:|-]+\|$', lines[i + 1].strip()):
             header = [c.strip().lower() for c in lines[i].strip().strip('|').split('|')]
+            consumed.update((i, i + 1))
             i += 2
             while i < len(lines) and lines[i].strip().startswith('|'):
                 cells = [c.strip() for c in lines[i].strip().strip('|').split('|')]
                 rows.append((header, cells, i + 1))
+                consumed.add(i)
                 i += 1
         else:
             i += 1
-    return rows
+    orphans = [(i + 1, lines[i][:80]) for i in range(len(lines))
+               if i not in consumed and lines[i].strip().startswith('|')]
+    return rows, orphans
 
 
 def is_finding_container(container):
@@ -103,7 +116,10 @@ def main():
         if not os.path.isfile(p):
             findings.append(('MISSING_DOC', p))
             continue
-        for header, cells, ln in tables(open(p, encoding='utf-8', errors='replace').read()):
+        _rows, _orphans = tables(open(p, encoding='utf-8', errors='replace').read())
+        for _ln, _txt in _orphans:
+            findings.append(('ORPHAN_ROW', f'{p}:{_ln} pipe row in no table — {_txt}'))
+        for header, cells, ln in _rows:
             cert_i = next((j for j, h in enumerate(header) if h.startswith('cert')), None)
             cont_i = next((j for j, h in enumerate(header) if 'container' in h), None)
             if cert_i is None or cert_i >= len(cells):
