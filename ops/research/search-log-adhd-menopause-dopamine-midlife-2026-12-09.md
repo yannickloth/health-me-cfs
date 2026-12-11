@@ -8,9 +8,15 @@ Plan file: `ops/plans/adhd-menopause-dopamine-midlife-integration-plan.md`
 
 ```
 papers assessed: 20/20
-PDFs filed:      19/20   (Ali2024OophorectomyPD: no PDF — Elsevier bot challenge, no OA copy.
-                          Camara2022SexHormonesADHD + Haavisto2026LateDiagnosedADHD:
-                          publisher landing-page PDFs only, marked abstract-level)
+PDFs filed:      19/20 files, of which **16 are full text** and **3 are publisher landing
+                          pages** (Camara2022SexHormonesADHD, Haavisto2026LateDiagnosedADHD, and
+                          `Hendrix2025AdrenergicDysfunction` — its PDF `Title` metadata ends
+                          `. - Wiley Online Library`, Producer Skia/PDF m155, 13 pages, and 0
+                          occurrences of Introduction / Discussion / Table 1 / Figure 1 / References).
+                          Ali2024OophorectomyPD: no PDF at all — Elsevier bot challenge, no OA copy.
+                          (G0 round 9, 2026-12-11: Hendrix was counted as full text; it is a landing
+                          page, so the full-text count is 16/20, not 19/20. Its abstract sidecar and
+                          the publisher's structured abstract are the filed evidence.)
 abstract sidecars: 20/20 (Literature/<cat>/<KEY>/abstract.txt)
 bib entries:     20      (6 routed .bib files; awk-verified key list in the run report)
 appendix-H entries: 20/21 (20 papers; Booth 2024 conference notes have no bibliography block — non-peer-reviewed notes are cited in text, not given an annotated-bibliography entry,
@@ -274,10 +280,16 @@ Screened and **excluded** (with reasons):
 
 Search depth: **55 logged PubMed queries** (4 rounds; the query table has 55 rows and the run's
 `esearch` output files carry 55 distinct `Q…` ids — the two counts agree) + 2 grey-literature pages,
-2015–2026, humans, English. **Screened: 1,345 title/abstract records**, the sum of the table's
-Screened column. (G0 round 5: this line said `~60 queries` and `~1,700 screened`; neither is
-derivable from the table, so both are withdrawn. The sum of the Hits column is 5,946,187, dominated
-by one over-broad query returning 5,940,111 records — total hits is not a measure of screen depth.)
+2015–2026, humans, English. **Screened: 1,308 title/abstract records** — the sum of the table's
+Screened column over its 55 rows (G0 round 9, 2026-12-11: the row values are 64, 30, 40, 30, 30,
+26, 44, 36, 10, 30, 13, 60, 50, 30, 16, 0, 35, 30, 40, 30, 20, 30, 20, 40, 40, 30, 20, 30, 17, 6,
+30, 30, 12, 40, 2, 20, 20, 13, 20, 16, 20, 20, 20, 20, 20, 20, 5, 2, 0, 18, 20, 20, 20, 2, 1;
+`LC_ALL=C.UTF-8 qalc "64+30+40+…+2+1"` = 1308. The line printed 1,345, which the table does not
+sum to; the difference is 37 records, and the number is the denominator every bounded absence
+claim in this cycle cites, so it is corrected at every site that quotes it.) (G0 round 5: this line said `~60 queries` and `~1,700 screened`; neither is
+derivable from the table, so both are withdrawn. The Hits column sums to 5,945,639 (49 numeric cells), dominated
+by one over-broad query returning 5,938,547 records — total hits is not a measure of screen depth,
+so no reading in this cycle uses it.)
 Included: 20 papers + 1 grey-literature item.
 
 **Search base (definition, added 2026-12-10 at G0 round 7).** The phrase `this cycle's search base` is
@@ -287,7 +299,7 @@ appendix replication fields** — and until now it was defined nowhere. A bound 
 nothing, so it is defined here, once:
 
 - **In the base:** the 55 logged PubMed queries of this log (NCBI E-utilities `esearch` → `esummary` →
-  `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,345 title/abstract records screened
+  `efetch`), run 2026-12-09, humans, English, 2015–2026, and the 1,308 title/abstract records screened
   from them. Full text was retrieved by the channels listed under PDF retrieval (curl for open-access,
   BrowserOS neo for PMC and publisher pages). The two grey-literature pages (Geneva colloquium, Booth's
   session notes) are in the base as grey items.
@@ -379,7 +391,9 @@ Publisher landing-page PDFs (`Camara2022SexHormonesADHD`,
 `Haavisto2026LateDiagnosedADHD`) contain the paper title and metadata, not the
 full article. They are marked as **abstract-level** in the bib `note` field where
 applicable, and counted as **not full-text filed** in the Status line count of
-19/20 PDFs (Ali2024 has no PDF at all).
+16/20 full-text PDFs (3 landing pages, Ali2024 has no PDF at all). G0 round 9 (2026-12-11)
+applies this rule to `Hendrix2025AdrenergicDysfunction` as well: its filed PDF is the Wiley
+Online Library landing page.
 
 Key-name correction: the PubMed first author of PMID 38263123 is **Gu Y**, not
 Zhang. The key was renamed from `Zhang2024MHTCV` to `Gu2024MHTCV` before the bib

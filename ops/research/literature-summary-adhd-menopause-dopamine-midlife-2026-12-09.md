@@ -631,20 +631,41 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   3. Fibromyalgia: **no baseline differences** and a **diminished adrenaline
      response to exercise, SMD −0.79 (−1.27 to −0.30)** — ME/CFS and FM are
      **adrenergically opposite** in their exercise response.
-  4. Reading for this cycle: the profile that dominates ME/CFS is **adrenergic,
-     not dopaminergic**. The **COMT** result supplies the
+  4. Reading for this cycle: the strongest measured signal in this source is a **resting
+     level** of adrenaline excess in ME/CFS. No claim that the ME/CFS profile is adrenergic
+     rather than dopaminergic is made here: that contrast is a ban-list phrase in this
+     cycle's plan, it is withdrawn from the record at G0 round 9 (2026-12-11), and it prints
+     0 occurrences in the cycle's document and record text. The sentence is also re-wrapped
+     so the ban gate, which matches per line, can see the phrase in a control file. The
+     **COMT** result supplies the
      catecholamine-clearance step whose estradiol regulation is **asserted in the general endocrine literature and not measured in this cycle** (0 included papers, no stated sign), which
      is the mechanistic bridge between the menopause and the ME/CFS catecholamine
      picture.
-- **Limitations:** high heterogeneity across assay types (plasma vs saliva vs
-  receptor expression); small per-comparison study sets; ME/CFS and FM
-  co-morbidity not fully separable; exercise protocols not standardized.
+- **Limitations:** high heterogeneity across assay types — the review's own comparator axis is
+  plasma adrenaline vs mononuclear-cell adrenoceptor expression. The site triple
+  `plasma/saliva/serum` is withdrawn from the record (G0 round 9, 2026-12-11): the filed
+  text's assay-site word is `blood`, and `saliva`/`salivary` print 0 occurrences, with the
+  single `plasma` and `serum` hits inside reference-list titles. Small per-comparison study
+  sets; ME/CFS and FM co-morbidity not fully separable; exercise protocols not standardized.
   Author-overlap with `Polli2022COMTCFSFM` (same VUB group, shared samples) —
   **not independent**.
 - **Replication:** is itself a meta-analysis; the adrenergic findings are
   consistent with the book's existing dysautonomia/adrenergic content.
-- **PDF:** full text filed (Wiley accepted manuscript, via BrowserOS neo),
-  title check pass.
+- **PDF:** **the filed `Hendrix2025AdrenergicDysfunction` file is the publisher landing page, not
+  full text** (Wiley Online Library: the PDF `Title` metadata ends `. - Wiley Online Library`,
+  Producer Skia/PDF m155, 13 pages,
+  20,131 extracted characters, 0 occurrences of Introduction / Discussion / Table 1 / Figure 1
+  / References; the `Hendrix2025AdrenergicDysfunction` file carries the title, the structured
+  abstract, the authors' affiliations, the article metadata, the reference list, and a Wiley
+  notice reading `This article has been accepted for publication and published by Wiley, under a
+  Creative Commons Attribution License, which permits use, distribution, and reproduction in any
+  medium, provided the work is properly cited`; the DOI is 10.1111/eci.14318, which is not an e-
+  location, so access is paywalled). Title check pass. G0 round 9 (2026-12-11): the earlier row
+  read `full text filed (Wiley accepted manuscript, via BrowserOS neo)`, which the file does not
+  support. Per
+  this cycle's rule (`search-log:378-382`), a landing page is **not** full-text filed, so the
+  Status count is 16/20 full text, not 19/20. Every figure in this record's findings comes
+  from the publisher's structured abstract, and is labelled abstract-level in the ledger.
 
 ### 20. Polli2022COMTCFSFM
 
@@ -772,7 +793,9 @@ use. This agent does **not** edit chapter files.
     category under active contention**, not a settled aetiology.
 11. **`@Ali2024OophorectomyPD` (0.45)** → *limitation*: **fails to confirm** the
     estrogen→neurodegeneration version, and caps nothing — the pooled PD interval spans a
-    2.5-fold increase, so the test cannot resolve the effect it does not detect. `@Ali2024OophorectomyPD`
+    2.49-fold increase at the interval's upper bound (0.76–2.49; `LC_ALL=C.UTF-8 qalc "2.49/1"`
+    = 2.49, so "2.5-fold" is above the printed bound), so the test cannot resolve the effect it
+    does not detect. `@Ali2024OophorectomyPD`
     PD **RR 1.38 (0.76–2.49, I²=89%)** null, parkinsonism **RR 1.80 (1.29–2.52)**, HRT not protective
     **RR 1.07 (0.92–1.26)** — the two-sided record, cited together.
 12. **`@Oya2026MethylphenidateDATNET` (0.33, G0-corrected)** → methodological *limitation*
