@@ -4,15 +4,15 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
 
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 
-- distinct numeric tokens in the scanned scope: **393**
-- numeral sites read: **1859** = examined **1827** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
+- distinct numeric tokens in the scanned scope: **394**
+- numeral sites read: **1874** = examined **1842** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
 - ledger rows (verified claims; one figure may sit in several rows): **192**
 - distinct figures covered by a verified row: **126**
 - distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **63**
-- distinct figures with no verification class: **351** (952 findings, one per site)
+- distinct figures with no verification class: **352** (957 findings, one per site)
 - score arithmetic recomputed: **3** statement(s), findings: **1**
-- findings total (uncovered sites + refused arithmetic): **953**
-- row content sha256 (first 16 hex): **d6e0f21d6fef7bcc** — two runs over the same input must print the same hash
+- findings total (uncovered sites + refused arithmetic): **958**
+- row content sha256 (first 16 hex): **da2290f17e4e5caa** — two runs over the same input must print the same hash
 - note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap
 
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -32,6 +32,10 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 0.27 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.27 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.34 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 100 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 6 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 160 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 8 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -193,6 +197,7 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 0.42 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.03 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.81 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.03 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 60 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 22 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 7 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -203,6 +208,8 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 1.27 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.30 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.49 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.42 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.03 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed score)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: a score in no vocabulary — the row must name its source key, or the number must appear in the bib / Phase 1 score table
   - `(unattributed)` 2 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 8 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -249,6 +256,7 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 646 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 648 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 8 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 8 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 3 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.64 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.60 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -269,14 +277,11 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 25 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.40 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.40 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 0.34 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 0.27 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 0.34 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 0.27 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.41 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.33 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 0.53 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
-  - `(unattributed)` 0.42 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.34 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.27 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.34 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 0.40 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 69 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 112 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
@@ -1032,7 +1037,7 @@ note-score | @Wynchank2026ADHDPerimenopauseMx | 0.38 | bib certainty = 0.38 | ve
 @Andy2024MHTCognitionMeta | 43 | "43-56 Average 3 years Y (BlattKupperman Index" | verifiable-source=pdf-fragment; pdf-text-line-840; ledger-row-60
 @Andy2024MHTCognitionMeta | 12 679, 14 914 (addends in the fragment) | "14,914 treated and 12,679 placebo participants." | verifiable-source=derived; the cycle computes 27,593 as 14914 + 12679 = 27593; evaluated OK; the total is not reported by the paper; ledger-row-61
 @Aregawi2026Noradrenergic | 1 | "| 1 BRAIN COMMUNICATIONS Lillian Aregawi,1 Brian Walitt,1 Patti Sullivan,2 Gina Norato,3 Rohit Ninan Benjamin1" | verifiable-source=pdf-fragment; pdf-text-line-3; ledger-row-62
-@Aregawi2026Noradrenergic | 2 | "Lillian Aregawi,1 Brian Walitt,1 Patti Sullivan,2 Gina Norato,3 Rohit Ninan Benjamin1" | verifiable-source=pdf-fragment; pdf-text-line-5; ledger-row-63
+@Aregawi2026Noradrenergic | 2, 3 | "Lillian Aregawi,1 Brian Walitt,1 Patti Sullivan,2 Gina Norato,3 Rohit Ninan Benjamin1" | verifiable-source=pdf-fragment; pdf-text-line-5; ledger-row-63
 @Aregawi2026Noradrenergic | 4 | "Clinical Center we measured CSF levels of catecholamines and metabolites in the four groups and assessed correlations with neurobehavioral measures. CSF indices of the central Norepinephrine Pathway (norepinephrine + 3,4" | verifiable-source=pdf-fragment; pdf-text-line-10; ledger-row-64
 @Aregawi2026Noradrenergic | 15, 5, 7 | "the healthy volunteer cohort (post-infectious myalgic encephalomyelitis/chronic fatigue syndrome (−15.9, 95% confidence interval [−26.1, −5.7], P" | verifiable-source=pdf-fragment; pdf-text-line-13; ledger-row-65
 @Aregawi2026Noradrenergic | 0 | "= 0.0006); post-acute sequelae of severe acute respiratory syndrome coronavirus 2 (−9.62, [−17.9, −1.4], P = 0.015); Parkinson’s disease (−19.4," | verifiable-source=pdf-fragment; pdf-text-line-14; ledger-row-66

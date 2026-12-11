@@ -359,7 +359,7 @@ nothing, so it is defined here, once:
   claim. `estrogen therapy AND ADHD AND (trial)` returned 2 records, no RCT.
   Wynchank & Kooij 2026 state explicitly that no RCTs exist for (peri)menopausal
   women. The cycle's F1 framing therefore rests on one observational cohort
-  (n=535, self-reported ADHD), one positive crossover RCT in surgically menopausal women in
+  (n=535 of the 5,392 respondents — the exposed subgroup, self-reported ADHD; the full cohort is `synthesis:61`'s 5,392), one positive crossover RCT in surgically menopausal women in
   whom **an ADHD diagnosis was exclusionary** (`Metcalf2024LisdexamfetamineRSO.pdf` :112),
   and expert consensus. The wording `without an ADHD diagnosis requirement` is withdrawn here:
   it is true of the entry criteria and inverted in effect.
@@ -368,7 +368,7 @@ nothing, so it is defined here, once:
   @Osianlis2025ADHDSexHormones searched Ovid MEDLINE + Embase + PsycINFO 1980–Jan 2025):**
   `(estradiol OR estrogen) AND platelet
   mitochondrial AND chronic fatigue` → 0 records; direct dopaminergic testing in
-  ME/CFS → 2 records, one negative.
+  ME/CFS → 2 records: the Aregawi CSF bioprofile (negative in its dopaminergic arm) and a fibromyalgia PET review (a different condition, not a second ME/CFS test).
 - **Not searched (out of scope this cycle):** testosterone-based ADHD modulation
   in women; thyroid–catecholamine interaction; non-US/non-Scandinavian midlife
   female ADHD cohorts (the available literature is Scandinavian, Japanese,
