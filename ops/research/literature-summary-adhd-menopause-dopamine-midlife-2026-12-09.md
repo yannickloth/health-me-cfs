@@ -323,7 +323,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   and owners of the commercial ADHD Powerbank platform**, an advocacy interest in
   widening ADHD recognition in midlife women. Must be cited as clinical
   opinion/consensus, never as evidence for the mechanism.
-- **Replication:** not applicable (review). Its `no RCTs exist` statement is
+- **Replication:** not applicable (review). Its `no RCTs exist` statement is the review's own, bounded to (peri)menopausal women — and this cycle's search for an estrogen-ADHD trial retrieved 2 records, neither an RCT, so the claim is corroborated within the cycle's base and attributed to the review outside it. Detail:
   corroborated by this cycle's own search: `estrogen therapy AND ADHD AND (trial)`
   → 2 records, no RCT.
 - **PDF:** full text filed (PMC13149623), 32 p, title check pass.

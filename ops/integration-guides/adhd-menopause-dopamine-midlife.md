@@ -51,7 +51,7 @@ and belongs in differential diagnosis, not in that section.
 |-----------------|-----|
 | `@JakobsdottirSmari2025PerimenopADHD` + `@Chapman2025ADHDMenopauseNull` | Positive cohort PR 1.80 (1.64–1.98) vs FDR-corrected null in an independent sample. Citing one without the other is an overclaim |
 | `@Osianlis2025ADHDSexHormones` + `@Camara2022SexHormonesADHD` | "Suggestive" 11-study review vs "contradicting information" 4-study review; both state menopause is unstudied |
-| `@Metcalf2024LisdexamfetamineRSO` + `@Zhang2022ADHDMedCV` + `@Wynchank2026ADHDPerimenopauseMx` | Positive stimulant RCT (n=69; **ADHD diagnosis was exclusionary**, filed PDF:112, so the response is not an ADHD response) + null/uninformative CV safety + consensus that there are `no randomised controlled trials specific to (peri)menopausal women` (`@Wynchank2026ADHDPerimenopauseMx`, the paper's words; this cycle's `estrogen therapy AND ADHD AND (trial)` search: 2 records, no RCT), with the authors' commercial COI. The scoped form is the paper's own words; the shorthand `no RCTs exist` is the cycle's, not the paper's, and this row's own first item is a randomised crossover trial in surgical menopause (n=69) |
+| `@Metcalf2024LisdexamfetamineRSO` + `@Zhang2022ADHDMedCV` + `@Wynchank2026ADHDPerimenopauseMx` | Positive stimulant RCT (n=69; **ADHD diagnosis was exclusionary**, filed PDF:112, so the response is not an ADHD response) + null/uninformative CV safety + consensus that there are `no randomised controlled trials specific to (peri)menopausal women` — the review's own words, not the cycle's coverage claim (this cycle retrieved 2 estrogen-ADHD trial records, neither an RCT) (`@Wynchank2026ADHDPerimenopauseMx`, the paper's words; this cycle's `estrogen therapy AND ADHD AND (trial)` search: 2 records, neither an RCT), with the authors' commercial COI. The scoped form is the paper's own words; the shorthand `no RCTs exist` is the cycle's, not the paper's, and this row's own first item is a randomised crossover trial in surgical menopause (n=69) |
 | `@Gleason2024KEEPSContinuation` + `@Andy2024MHTCognitionMeta` + `@BofillRodriguez2025CochraneHT` | Cognitive null + timing-dependent effects incl. an MMSE decline signal + guideline-tier stroke/VTE/breast-cancer risk. No hormone recommendation may be written without all three |
 | `@Itagaki2024DATDrugNaiveADHD` + `@Noppari2026D2AutismPET` + `@Aregawi2026Noradrenergic` | Two positive dopaminergic imaging findings (n=20, n=16 males) balanced by the direct ME/CFS CSF null on the dopaminergic pathway |
 | `@Hendrix2025AdrenergicDysfunction` + `@Polli2022COMTCFSFM` | **Candidate bridge, not a closed chain** (G0 2026-12-09: the phrases `chain closure` and `chain closed` are withdrawn and on this cycle's ban list, so this row uses neither; the bridge is stated as a candidate with its gap named): the ME/CFS end is documented, the estradiol → COMT end has **0 included papers** (QA5 58/30/0, QL8 67/20/0) and **no stated sign**; COMT metabolises dopamine, noradrenaline and adrenaline, so a COMT result cannot adjudicate between the arms. Shared-authorship/VUB-sample non-independence stated: one body, not two replications |
@@ -90,7 +90,7 @@ menopausal complaints after FDR correction; the authors attribute the
 divergence to symptom attribution @Chapman2025ADHDMenopauseNull. The systematic
 reviews agree that menopause is not yet studied @Osianlis2025ADHDSexHormones and
 that the available studies "present contradicting information"
-@Camara2022SexHormonesADHD. No randomized trial of estrogen for ADHD symptoms
+@Camara2022SexHormonesADHD. No randomized trial of estrogen for ADHD symptoms was retrieved in this cycle's search base
 exists @Wynchank2026ADHDPerimenopauseMx.
 
 *Falsifiable prediction:* in a cohort of women with ME/CFS, symptom onset should
@@ -205,10 +205,10 @@ Write these as search results, not as biological facts.
    interview for women over 40; symptoms may be cycle-phase dependent
    `@Wynchank2026ADHDPerimenopauseMx` (conference-note provenance for the
    cycle-phase dosing idea: Geneva 2024 colloquium notes — label as such).
-2. Evidence gap to quote, not paraphrase: **no RCTs specific to (peri)menopausal
+2. Evidence gap to quote, not paraphrase: **no RCTs specific to (peri)menopausal women were retrieved in this cycle's search base** (the review states none exist); the figure
    women** `@Wynchank2026ADHDPerimenopauseMx`; menopause `not yet studied`
    `@Osianlis2025ADHDSexHormones`; `estrogen therapy AND ADHD AND (trial)` → 2
-   records, no RCT.
+   records, neither an RCT.
 3. Positive signal, with its limits: randomized crossover lisdexamfetamine after
    risk-reducing salpingo-oophorectomy, n=69, improved total Brown ADD score and
    attention/working memory, **more side effects on active drug**; **ADHD diagnosis was
@@ -271,7 +271,7 @@ Write these as search results, not as biological facts.
 2. `(estradiol OR estrogen) AND platelet mitochondrial AND chronic fatigue`
    returns **0** records: the book's platelet-mitochondrial content has never been
    stratified by reproductive stage.
-3. No RCT of estrogen or HRT for ADHD symptoms (2 records, no trial).
+3. No RCT of estrogen or HRT for ADHD symptoms was retrieved in this cycle's search base (2 records, neither a trial).
 4. Stimulant cardiovascular safety in women is uninformative, not negative
    (RR 1.88, 0.43–8.24) `@Zhang2022ADHDMedCV`.
 5. The perimenopausal-ADHD cohort finding is Icelandic and self-reported; the

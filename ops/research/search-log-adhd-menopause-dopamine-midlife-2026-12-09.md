@@ -78,7 +78,7 @@ supported. Each query below is tagged to the framing(s) it serves.
 | **F1** hormonal unmasking | `JakobsdottirSmari2025PerimenopADHD`, `Wynchank2026ADHDPerimenopauseMx`, `Osianlis2025ADHDSexHormones` (menstrual cycle/puberty only), `Metcalf2024LisdexamfetamineRSO`, `Mosconi2017PerimenopauseBioenergetic` (adjacent) | `Chapman2025ADHDMenopauseNull`, `Camara2022SexHormonesADHD`, `Ali2024OophorectomyPD`, `Gleason2024KEEPSContinuation` | **Balanced, leaning weak.** 5 support / 4 direct refutation. No RCT of the hormonal ADHD claim. |
 | **F2** mimicry / ascertainment | `Sasaki2022LateManifestationADHD`, `Haavisto2026LateDiagnosedADHD` | none in this set | **2 supporting, 0 refuting.** Small n (7 and 55 cases). |
 | **F3** null / contradicting | `Chapman2025ADHDMenopauseNull`, `Camara2022SexHormonesADHD`, `Gleason2024KEEPSContinuation`, `Ali2024OophorectomyPD`, `Andy2024MHTCognitionMeta` (null overall), `Zhang2022ADHDMedCV` (null overall), `Osianlis2025ADHDSexHormones` (explicit gap) | `JakobsdottirSmari2025PerimenopADHD` | **Strongest framing: 7 of 20 papers.** |
-| **F4** energetic | `Mosconi2017PerimenopauseBioenergetic`, `Hendrix2025AdrenergicDysfunction` (the ME/CFS arm measured here is adrenergic; the one central dopaminergic test in ME/CFS is normal), `Polli2022COMTCFSFM` | `Itagaki2024DATDrugNaiveADHD`, `Oya2026MethylphenidateDATNET`, `Noppari2026D2AutismPET` (dopaminergic specificity) | **2 energetic / 3 dopaminergic.** The dopamine arm is direct but small-n; the energetic arm is single-study. |
+| **F4** energetic | `Mosconi2017PerimenopauseBioenergetic`, `Hendrix2025AdrenergicDysfunction` (the ME/CFS arm measured here is adrenergic; the one central dopaminergic test in ME/CFS is normal), `Polli2022COMTCFSFM` | `Itagaki2024DATDrugNaiveADHD`, `Oya2026MethylphenidateDATNET`, `Noppari2026D2AutismPET` (dopaminergic specificity) | **3 energetic / 3 dopaminergic** (the supporting list carries Mosconi, Hendrix, Polli; the dopaminergic-specificity list carries Itagaki, Oya, Noppari). Denominators named: the dopamine arm is direct but every study is small-n; the energetic arm is one imaging cohort (n=43) plus one meta-analysis and one molecular sample, so "single-study" would undercount the list this cell prints — the cell is a key count, not a study count. |
 
 **F1 null test (must be reported with equal visibility):**
 `Aregawi2026Noradrenergic` (the bib key; the PubMed record's PMID is 42205163 — a bibliographic identifier, not a figure the filed PDF prints) is a direct null test
@@ -223,7 +223,7 @@ ME/CFS side. Hit counts are PubMed results.
 | Bilateral oophorectomy NOT associated with Parkinson disease (RR 1.38, 0.76–2.49, I²=89%); post-menopausal hormone use not protective (RR 1.07, 0.92–1.26) | `Ali2024OophorectomyPD` | Fails to confirm estrogen-withdrawal→dopaminergic-degeneration |
 | No significant cardiovascular association for ADHD medication overall (3.9M participants); female subgroup RR 1.88 (0.43–8.24) uninformative | `Zhang2022ADHDMedCV` | Safety evidence is null overall, uninformative for women specifically |
 | ME/CFS CSF dopaminergic pathway normal; noradrenergic deficiency only | `Aregawi2026Noradrenergic` (existing key) | Direct null on the dopaminergic hypothesis in ME/CFS |
-| `estrogen therapy AND ADHD AND (trial)` → **2 hits, no RCT** | PubMed | Evidence gap: no estrogen RCT for ADHD symptoms exists |
+| `estrogen therapy AND ADHD AND (trial)` → **2 hits, no RCT** | PubMed | Evidence gap: no estrogen RCT for ADHD symptoms was retrieved in this cycle's search base (the review states the same for (peri)menopausal women) |
 
 ## Harm findings found (required search)
 
@@ -319,9 +319,9 @@ is not a measure of screen depth, so no reading in this cycle uses it. (G0 round
 Included: 20 papers + 1 grey-literature item.
 
 **Search base (definition, added 2026-12-10 at G0 round 7).** The phrase `this cycle's search base` is
-named as a bound **60 times** across this cycle's records (measured 2026-12-11 by counting the phrase literally in each record — the phrase is the one this sentence names
-in backticks above: plan 8, synthesis 15, summary 15, guide 3, appendix **cycle section 16**, log 1 (this sentence),
-registry 0 — that is **58 in scope**; the whole appendix file prints 18, and the 2 extra sit at appendix-h:9059 and :9064,
+named as a bound **61 times** across this cycle's records (measured 2026-12-11 by counting the phrase literally in each record — the phrase is the one this sentence names
+in backticks above: plan 8, synthesis 16, summary 15, guide 3, appendix **cycle section 16**, log 1 (this sentence),
+registry 0 — that is **59 in scope**; the whole appendix file prints 18, and the 2 extra sit at appendix-h:9059 and :9064,
 above the cycle section header, in the region this cycle's scopes exclude. The earlier headline of 60 counted them under a
 label that excluded them; the earlier `50 times` did not reproduce at all (its parts summed to 48) and is withdrawn. The earlier `50 times` did not reproduce (its own parts summed to 48) and is withdrawn — **12 of them inside published
 appendix replication fields** — and until now it was defined nowhere. A bound that is never defined bounds
@@ -356,7 +356,7 @@ nothing, so it is defined here, once:
   Parkinson disease; DAT/D2 human imaging in ADHD and autism; adrenergic/COMT
   measures in ME/CFS and FM.
 - **Thin by evidence, not by search:** any *randomized* test of the hormonal ADHD
-  claim. `estrogen therapy AND ADHD AND (trial)` returned 2 records, no RCT.
+  claim. `estrogen therapy AND ADHD AND (trial)` returned 2 records and neither is an RCT.
   Wynchank & Kooij 2026 state explicitly that no RCTs exist for (peri)menopausal
   women. The cycle's F1 framing therefore rests on one observational cohort
   (n=535 of the 5,392 respondents — the exposed subgroup, self-reported ADHD; the full cohort is `synthesis:61`'s 5,392), one positive crossover RCT in surgically menopausal women in

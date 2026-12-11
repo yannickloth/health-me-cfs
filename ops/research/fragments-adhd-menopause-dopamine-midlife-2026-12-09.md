@@ -5,13 +5,13 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 
 - distinct numeric tokens in the scanned scope: **394**
-- numeral sites read: **1874** = examined **1842** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
+- numeral sites read: **1880** = examined **1848** + dropped by keep_token **32** (per-scope counts print with --count-scope; a drop count with no examined count is how a gate narrows itself unnoticed)
 - ledger rows (verified claims; one figure may sit in several rows): **192**
 - distinct figures covered by a verified row: **126**
 - distinct figures in pipeline-value classes (bib certainty / score table / band constant / cycle record / derived arithmetic): **63**
-- distinct figures with no verification class: **352** (957 findings, one per site)
+- distinct figures with no verification class: **352** (961 findings, one per site)
 - score arithmetic recomputed: **3** statement(s), findings: **1**
-- findings total (uncovered sites + refused arithmetic): **958**
+- findings total (uncovered sites + refused arithmetic): **962**
 - row content sha256 (first 16 hex): **da2290f17e4e5caa** — two runs over the same input must print the same hash
 - note: a token can sit in two classes; the ledger prints both counts and does not hide the overlap
 
@@ -434,6 +434,9 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `(unattributed)` 9 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Haavisto2026LateDiagnosedADHD, @Sasaki2022LateManifestationADHD)
   - `(unattributed)` 22 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Haavisto2026LateDiagnosedADHD)
   - `(unattributed)` 0.38 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 8 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.38 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
+  - `(unattributed)` 0.45 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key — the row names no source key, and it is not a declared cycle record
   - `(unattributed)` 13 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Camara2022SexHormonesADHD, @Osianlis2025ADHDSexHormones)
   - `(unattributed)` 0.41 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Camara2022SexHormonesADHD, @Osianlis2025ADHDSexHormones)
   - `(unattributed)` 0.41 — tmp/synthesis-adhd-menopause-dopamine-midlife-2026-12-09.md: figure has no adjacent key (line cites @Camara2022SexHormonesADHD, @Osianlis2025ADHDSexHormones)
@@ -946,6 +949,7 @@ Built by `ops/scripts/fragment_ledger.py`; gated by:
   - `Itagaki2024DATDrugNaiveADHD` 0.75 — cited under @Itagaki2024DATDrugNaiveADHD; the only literal support is in @BofillRodriguez2025CochraneHT
   - `Itagaki2024DATDrugNaiveADHD` 06 — cited under @Itagaki2024DATDrugNaiveADHD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Itagaki2024DATDrugNaiveADHD` 09 — cited under @Itagaki2024DATDrugNaiveADHD; the only literal support is in @Ali2024OophorectomyPD
+  - `Itagaki2024DATDrugNaiveADHD` 160 — cited under @Itagaki2024DATDrugNaiveADHD; the only literal support is in @BofillRodriguez2025CochraneHT
   - `Itagaki2024DATDrugNaiveADHD` 772 — cited under @Itagaki2024DATDrugNaiveADHD; the only literal support is in @BofillRodriguez2025CochraneHT
   - `JakobsdottirSmari2025PerimenopADHD` 0.53 — cited under @JakobsdottirSmari2025PerimenopADHD; the only literal support is in @Andy2024MHTCognitionMeta
   - `Metcalf2024LisdexamfetamineRSO` 0.53 — cited under @Metcalf2024LisdexamfetamineRSO; the only literal support is in @Andy2024MHTCognitionMeta
