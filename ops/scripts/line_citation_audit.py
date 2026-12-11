@@ -65,7 +65,8 @@ import re
 import sys
 from pathlib import Path
 
-CITE = re.compile(r'\b(plan|skill|SKILL\.md|summary|literature-summary|log|search-log):(\d+)')
+CITE = re.compile(r'\b(plan|skill|SKILL\.md|summary|literature-summary|log|search-log|'
+                  r'appendix-h|appendix):(\d+)')
 ID_ = re.compile(r'\[([A-Za-z]{1,6}(?:-[A-Za-z0-9]{1,10}){1,4})\]')
 LABEL = re.compile(r'`([^`]{4,60})`')
 LABEL_SHORT = LABEL            # a backticked row/bullet label adjacent (left) of the pointer
@@ -94,6 +95,16 @@ def main():
     ap.add_argument('--skill', required=True)
     ap.add_argument('--summary', help='literature-summary file: target of `summary:`/`literature-summary:` cites')
     ap.add_argument('--log', help='search-log file: target of `log:`/`search-log:` cites')
+    ap.add_argument('--appendix',
+                    help='appendix file: target of `appendix-h:`/`appendix:` cites. Added at G0 '
+                         'round 11 (2026-12-11) because record text cites published appendix lines '
+                         '(`appendix-h:46154`, `appendix-h:46318`) and the gate parsed none of '
+                         'them: a repair inside the cycle section moves every appendix line below '
+                         'it, and no gate saw those pointers. The same three strict verdicts apply '
+                         '(OOB / blank / structural) on the whole file; anchors are checked '
+                         'against the cited line like any other target. Measured: 0 findings over '
+                         'the cycle\'s appendix pointers, and the control (`appendix-h:99999`) '
+                         'prints `LINE_OOB`.')
     ap.add_argument('--doc', action='append', required=True)
     ap.add_argument('--strict', action='store_true')
     ap.add_argument('--report', action='store_true', help='print every pointer with its anchor')
@@ -106,6 +117,9 @@ def main():
     if a.log:
         targets['log'] = Path(a.log)
         targets['search-log'] = Path(a.log)
+    if a.appendix:
+        targets['appendix-h'] = Path(a.appendix)
+        targets['appendix'] = Path(a.appendix)
     cache = {}
     for key, path in targets.items():
         if not path.is_file():

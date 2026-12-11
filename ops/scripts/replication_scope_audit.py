@@ -35,6 +35,7 @@ import argparse
 import os
 import re
 import sys
+from pathlib import Path
 
 # Coverage universals: properties of the literature asserted from a property of the search.
 UNIVERSAL = [
@@ -96,6 +97,41 @@ KEYWORD = re.compile(
 STRONG = tuple(pat for pat, _why in UNIVERSAL)
 
 
+def load_authors(bib_dir):
+    """key -> [(surname_lower, initials)] from every `author = {...}` field under bib_dir."""
+    import unicodedata
+    out = {}
+    for bib in sorted(Path(bib_dir).glob('*.bib')):
+        t = bib.read_text(encoding='utf-8', errors='replace')
+        for m in re.finditer(r'@\w+\{([^,]+),', t):
+            key = m.group(1).strip()
+            seg = t[m.start():m.start() + 3000]
+            am = re.search(r'author\s*=\s*[{\"](.+?)[}\"]', seg, re.S)
+            if not am:
+                continue
+            names = []
+            for part in re.split(r'\s+and\s+', am.group(1)):
+                part = part.strip().replace('{', '').replace('}', '')
+                sur, given = (part.split(',', 1) + [''])[:2] if ',' in part else (part, '')
+                sur = unicodedata.normalize('NFKD', sur.strip()).encode('ascii', 'ignore').decode()
+                sur = re.sub(r'[^A-Za-z]', '', sur).lower()
+                init = ''.join(re.findall(r'\b([A-Z])', given.strip()))
+                if len(sur) > 2:
+                    names.append((sur, init))
+            out.setdefault(key, names)
+    return out
+
+
+def overlap_surnames(na, nb):
+    """Shared surnames, with the initial test relaxed when one list carries no initials."""
+    shared = set()
+    for x in na:
+        for y in nb:
+            if x[0] == y[0] and (not x[1] or not y[1] or x[1][0] == y[1][0]):
+                shared.add(x[0])
+    return sorted(shared)
+
+
 def section_slice(lines, label):
     """Lines of the appendix section whose Typst label is `label`.
 
@@ -124,6 +160,11 @@ def main():
     ap.add_argument('--doc', action='append', default=[], help='Markdown record to scan')
     ap.add_argument('--show-keywords', action='store_true',
                     help='print the replication keyword list and the universal patterns, then exit')
+    ap.add_argument('--bib-dir', default=None,
+                    help='directory of .bib files; enables the author-overlap pass (added '
+                         '"2026-12-11, G0 round 11: no gate read author lists, so the class '
+                         '"Wynchank/Kooij co-author the cohort they advocate for) was invisible '
+                         '"to every gate. Run it: --bib-dir src/main/typst/mecfs/bib')
     ap.add_argument('--base-file', default=None,
                     help='the record that DEFINES the bound "this cycle\'s search base". Round 7 (cynic F3): '
                          'the phrase is named as a bound 50 times across the cycle (12 times inside published '
@@ -174,6 +215,13 @@ def main():
     findings = []
     scanned_fields = 0
     scanned_lines = 0
+    scanned_selfref = 0
+    scoped_selfref = 0
+    total_pairs = [0]
+    disclosed = [0]
+    DISCLOSURE = re.compile(r'co-auth|coauthor|co-author|not independent|not independently|'
+                            r'share[sd]? authorship|shared authorship|same presenter|one body of work|'
+                            r'non-independence', re.I)
     if not targets:
         print('replication_scope_audit: [EMPTY_SCAN] no scope (--typ requires --section; --doc names records)',
               file=sys.stderr)
@@ -264,12 +312,118 @@ def main():
                                  'the bound "this cycle\'s search base" is used in scope and the base file '
                                  'carries no definition heading at the start of a line', ''))
 
+    # ---- Pass 3 (added 2026-12-11, G0 round 11): a body-level absence claim refuted by the
+    # body it names in the same field. The round-11 finding was appendix 46137: the field asserted
+    # `No second body retrieved in this cycle's search base` and, in the same field, cited
+    # @Chapman2025ADHDMenopauseNull as the direct test of that very claim. Pass 1 does not see it:
+    # it checks that a coverage universal **names a bound**, and the bound was named. Deterministic
+    # shape: an unscoped body-absence phrase + a citation key in the same field. Scoping words
+    # (`positive`, `same direction`, `same measure`, `direction consistent with`, …) discharge it.
+    ABSENT = re.compile(r'\bno\s+second\s+body\b|\bno\s+other\b[^.;]{0,90}?\bretrieved\b', re.I)
+    SCOPE3 = re.compile(r'positive|same\s+direction|same\s+measure|measure\s+the\s+same|'
+                        r'in\s+the\s+same\s+population|direction\s+consist|consistent\s+with|'
+                        r'direction-only|not\s+an\s+independent', re.I)
+    self_refute = []
+    for path, base, lines in targets:
+        for i, line in enumerate(lines):
+            m = ABSENT.search(line)
+            if not m:
+                continue
+            body, _ = body_with_continuation(lines, i)
+            # Only a key that appears **after** the absence phrase can refute it. When the key
+            # precedes the phrase, the field is talking about that key's own finding ("the only
+            # test of X is normal; no second body retrieved") — the cycle's normal shape for an
+            # ascertainment constraint. Measured 2026-12-11: synthesis:201 (§8 row 16) is that
+            # shape; appendix 46137 (the round-11 CRITICAL-class site) is the after-position shape.
+            tail = body[m.end():]
+            cited = re.findall(r'@([A-Za-z][A-Za-z0-9]+)', tail)
+            if cited and SCOPE3.search(body):
+                scoped_selfref += 1
+            if cited and not SCOPE3.search(body):
+                self_refute.append((path, base + i, m.group(0)[:40], sorted(set(cited)), body[:200]))
+                scanned_selfref += 1
+
+    # ---- Pass 4 (added 2026-12-11, G0 round 11): author overlap between cited keys must be
+    # disclosed where the keys sit together. The round-11 finding: Wynchank D and Kooij S are
+    # co-authors of @JakobsdottirSmari2025PerimenopADHD (filed PDF author list :11, :13) and are
+    # the two authors of @Wynchank2026ADHDPerimenopauseMx — the review with the commercial-platform
+    # COI. The cycle disclosed that overlap only through the Booth grey item. No gate read author
+    # lists, so the class was invisible to every gate in the battery.
+    overlaps = []
+    if a.bib_dir:
+        key_authors = load_authors(a.bib_dir)
+        blocks = []
+        for path, base, lines in targets:
+            cur = None
+            for n, l in enumerate(lines):
+                if re.match(r'^\s*(===|#{2,4}\s)', l):
+                    cur = {'path': path, 'start': base + n, 'text': []}
+                    blocks.append(cur)
+                elif cur is not None:
+                    cur['text'].append(l)
+        cited_all = set()
+        for path, base, lines in targets:
+            cited_all.update(re.findall(r'@?([A-Z][A-Za-z0-9]{5,})', '\n'.join(lines)))
+        present = [k for k in sorted(cited_all) if k in key_authors]
+        for i, ka in enumerate(present):
+            for kb in present[i + 1:]:
+                shared = overlap_surnames(key_authors[ka], key_authors[kb])
+                if not shared:
+                    continue
+                total_pairs[0] += 1
+                hit_blk = None
+                for blk in blocks:
+                    txt = '\n'.join(blk['text'])
+                    if ka in txt and kb in txt:
+                        hit_blk = blk
+                        # A disclosure line sits in the block that contains both keys and names the
+                        # other key in citation form next to the overlap words (measured: the Andy
+                        # entry's `Mosconi is a co-author, so this review is not independent of
+                        # @Mosconi2017PerimenopauseBioenergetic` names one key in prose and the other
+                        # as @Key — requiring BOTH key strings on one line rejected a true disclosure).
+                        if any(DISCLOSURE.search(l) and re.search(r'@' + kb, l) for l in blk['text']):
+                            disclosed[0] += 1
+                        elif any(DISCLOSURE.search(l) and re.search(r'@' + ka, l) for l in blk['text']):
+                            disclosed[0] += 1
+                        else:
+                            overlaps.append((blk['path'], blk['start'], ka, kb, shared,
+                                             blk['path'].endswith('.typ')))
+                        break
+
+    unscoped_selfref = len(self_refute)
     for path, ln, hit, why, ctx in findings:
         print(f'  [UNSCOPED_REPLICATION] {path}:{ln} — {why}: "{hit}"')
         print(f'      {ctx}')
-    print(f'replication_scope_audit: {len(findings)} finding(s); {scanned_fields} replication field(s) '
-          f'(label-scoped) + {scanned_lines} claim line(s) (line-scoped) examined in {len(targets)} scope(s)')
-    return 1 if (a.strict and findings) else 0
+    for path, ln, hit, cited, ctx in self_refute:
+        print(f'  [SELF_REFUTING_ABSENCE] {path}:{ln} — the field asserts "{hit}" and cites, in the '
+              f'same field, {", ".join("@" + k for k in cited)}: the cited body is a retrieved body, '
+              f'so the field refutes its own absence claim. Scope the claim (name what kind of body '
+              f'is absent — e.g. "no second body testing the same measure in the same direction") '
+              f'and keep the bound.')
+        print(f'      {ctx}')
+    doc_pairs = [o for o in overlaps if not o[5]]
+    typst_pairs = [o for o in overlaps if o[5]]
+    for path, ln, ka, kb, shared, _ in doc_pairs:
+        print(f'  [AUTHOR_OVERLAP_REVIEW] {path}:{ln} — {ka} and {kb} share authorship '
+              f'({", ".join(shared)}) in a Markdown record block. Signal, not a finding: guides and '
+              f'records cite prior literature lists, and a disclosure duty there is not a claim the '
+              f'published document makes. It becomes a finding when the same pair sits in a '
+              f'published appendix entry.')
+    for path, ln, ka, kb, shared, _ in typst_pairs:
+        print(f'  [AUTHOR_OVERLAP_UNDISCLOSED] {path}:{ln} — {ka} and {kb} share authorship '
+              f'({", ".join(shared)}) and sit in the same entry block with no disclosure line '
+              f'naming both keys. Disclose it: name the overlap and say what it does to the '
+              f'independence of the two bodies (measured 2026-12-11: Wynchank/Kooij co-author the '
+              f'Jakobsdóttir cohort; Mosconi co-authors the Andy meta-analysis; Chang/Larsson/'
+              f'Garcia-Argibay co-author Zhang and Farhat).')
+    print(f'replication_scope_audit: {len(findings) + len(self_refute) + len(typst_pairs)} '
+          f'finding(s); '
+          f'{scanned_fields} replication field(s) (label-scoped) + {scanned_lines} claim line(s) '
+          f'(line-scoped) examined in {len(targets)} scope(s); {unscoped_selfref} unscoped '
+          f'self-refuting absence field(s) reported and {scoped_selfref} scoped; '
+          f'{disclosed[0]}/{total_pairs[0]} author-overlap pair(s) disclosed '
+          f'({len(typst_pairs)} undisclosed in published scopes, {len(doc_pairs)} in records)')
+    return 1 if (a.strict and (findings or self_refute or typst_pairs)) else 0
 
 
 if __name__ == '__main__':
