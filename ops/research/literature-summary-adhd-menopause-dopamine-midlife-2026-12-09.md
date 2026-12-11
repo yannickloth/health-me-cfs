@@ -782,8 +782,8 @@ use. This agent does **not** edit chapter files.
    the cohort without the null is an overclaim.
 7. **`@Metcalf2024LisdexamfetamineRSO` (0.53)** → *speculation* with the
    stimulant-safety warning attached: a randomized stimulant response in
-   **new-onset midlife executive complaints after surgical menopause**, n=69, no
-   ADHD diagnosis requirement, more side effects.
+   **new-onset midlife executive complaints after surgical menopause**, n=69, ADHD diagnosis was an eligibility
+   exclusion (PDF :112), more side effects.
 8. **`@Osianlis2025ADHDSexHormones` (0.49)** + **`@Camara2022SexHormonesADHD`
    (0.41)** → *limitation* / *open-question*: the hormonal ADHD evidence base is
    4 → 11 studies, @Camara2022SexHormonesADHD's own conclusion "available studies
