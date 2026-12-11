@@ -67,8 +67,7 @@ section aggregator (per the plan's Phase 3 target map).
 harm magnitudes), `clinical-finding` (**measured sources ≥0.60 only, with no exemption** — the checklist-#6
 clinical-consensus route was withdrawn at G0 round 3: skill:748 is conjunctive and the preclinical limb is
 unretrievable). `Hendrix2025AdrenergicDysfunction` at its corpus value 0.65, labelled a **parallel positive
-finding**, not a constraint. `Aregawi2026Noradrenergic` is cited at **0.60** (design-limited under the
-ceiling rule); its bib 0.90 is a legacy annotation and is not a container value.
+finding**, not a constraint. `Aregawi2026Noradrenergic` is cited at **0.60**, with its scheme operands stated: cap 0.65 (non-randomized-cross-sectional) × weight 1.00 (ME/CFS patients directly), raw 0.60 assigned as a judgment (`qalc "0.60*1.00"` = 0.60); design-limited under the ceiling rule, and the `0.60 = narrow single-site small-n imaging` weight band is **not** its derivation (Aregawi is CSF, not imaging). Its bib 0.90 is a legacy annotation and is not a container value.
 **`#hypothesis`, `#fhypothesis`, `#achievement` and `#prediction` are FORBIDDEN for the contested mechanism** —
 so the sample blocks below, written before G0, are shown in their permitted form.
 **Rationale:** the plan names this the primary home, beside

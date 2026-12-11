@@ -405,9 +405,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      `@BofillRodriguez2025CochraneHT` for stroke and VTE magnitudes and with
      `@Gleason2024KEEPSContinuation` / `@Andy2024MHTCognitionMeta` for the null
      cognition base.
-- **Limitations:** pooled observational + trial sources; the review's benefit
-  framing must be read alongside the Cochrane risk estimates, which are the
-  guideline-tier source.
+- **Limitations:** **RCTs only.** The filed PDF's exclusion criteria name `observational research` as an exclusion (`Gu2024MHTCV.pdf`, `pdftotext` default :130–131) and exclude "non-randomized trial design (n = 1)" (:208–209); the review includes **33 RCTs, 44,639 postmenopausal women, mean age 60.3 (range 48–72)** (:37–38, :209–210) and states its own strength as `randomized controlled trials with a low overall risk of bias rather than open-label or observational studies` (:1158–1159). **The wording this row carried for two rounds, "pooled observational + trial sources", is withdrawn: it contradicts the filed PDF and this record's own appendix block (appendix-h:46365, `RCTs only`).** The review's benefit framing must be read alongside the Cochrane risk estimates, which are the guideline-tier source.
 - **Key-name correction:** PubMed first author is **Gu Y**. The key was
   `Zhang2024MHTCV` in the working notes and was corrected to **Gu2024MHTCV**
   before the bib append; the Literature folder/PDF and abstract sidecar were
@@ -660,7 +658,7 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   character counts by mode (`pdftotext`): default **20,131**, `-layout` 24,680, `-raw` 19,884; body-marker counts in the default extraction: Introduction 0, Discussion 0, Table 1 0, Figure 1 0, Methods 1, Results 1, "Conclu" 1, and `REFERENCES` **1** — the reference heading is present in uppercase, so an earlier row's `0 … References` claim (a marker count, not the paper's words) is withdrawn; the file carries the title, the structured abstract, the authors' affiliations, the article metadata and the reference list. No publisher licence notice is printed in the filed text: `accepted for publication`, `Creative Commons` and `attributed` each print **0** occurrences in every mode, so the notice an earlier draft of this row asserted is withdrawn as unsupported. The DOI is 10.1111/eci.14318, not an e-location, so access is paywalled. Title check pass. G0 round 9 (2026-12-11): the earlier row
   read `full text filed (Wiley accepted manuscript, via BrowserOS neo)`, which the file does not
   support. Per
-  this cycle's rule (`search-log:378-382`), a landing page is **not** full-text filed, so the
+  this cycle's rule (`search-log:11–18` — the filing split: 19 PDFs of 20, of which **16 are full text** and 3 are landing pages; the filing table at `search-log:378–390` prints the per-paper rows), a landing page is **not** full-text filed, so the
   Status count is 16/20 full text, not 19/20. Every figure in this record's findings comes
   from the publisher's structured abstract, and is labelled abstract-level in the ledger.
 
