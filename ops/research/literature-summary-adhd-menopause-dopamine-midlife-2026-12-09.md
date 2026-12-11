@@ -225,10 +225,10 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
   progestogen type and dose not fully harmonized; author overlap with
   `Mosconi2017PerimenopauseBioenergetic` (Mosconi is a co-author) — **not
   independent** of it.
-- **Replication:** the overall null is **concordant with** `Gleason2024KEEPSContinuation`. Independence is not established — whether the meta-analysis contains that trial is an open verification item — so this is not a replication. The
+- **Replication:** the overall null is **concordant with** `Gleason2024KEEPSContinuation` and is **not independent of it**: the review contains the KEEPS data. Verified 2026-12-11 from the filed supplementary forest plots — labels `Espeland 2013` and `Espeland et al., 2017` are present (`pdftotext -q` prints captions only; the plots are raster, so labels were read by `pdftoppm -r 300 -png` + `tesseract 5.5.4 --psm 6`), and refs 56/59 are the KEEPS long-term cognitive reports (ref 57 is the KEEPS-cog trial paper). So this is a meta-analysis agreeing with a trial inside it — not a replication, and not a second body. The
   positive surgical-menopause cell has no second body in this cycle's search base, and
   replication was not systematically searched.
-- **PDF:** full text filed (Frontiers, open access), 24 p, title check pass.
+- **PDF:** full text filed (Frontiers, open access), 24 p, title check pass. Supplementary material filed 2026-12-11 (curl from the Frontiers CDN: Supplementary Tables DOCX, e-Figures 1–10 PDF, 10 p) — the containment check above reads that file, so the claim is checkable in the corpus and not from the publisher page.
 
 ### 7. Mosconi2017PerimenopauseBioenergetic
 

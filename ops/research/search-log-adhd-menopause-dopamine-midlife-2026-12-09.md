@@ -397,7 +397,7 @@ link chain, Metcalf serves both F1 and the harm class).
 | Osianlis2025ADHDSexHormones | yes | pass | PMC12145478 via BrowserOS neo |
 | Camara2022SexHormonesADHD | yes, 12 p — **publisher landing page, not full text** | title present, body paywalled | Springer (paywall). **PDF unavailable — Springer paywall; abstract-only** |
 | Gleason2024KEEPSContinuation | yes, 21 p | pass | PLOS Med (OA) via curl |
-| Andy2024MHTCognitionMeta | yes, 24 p | pass | Frontiers (OA) via curl |
+| Andy2024MHTCognitionMeta | yes, 24 p + supplementary filed 2026-12-11 (Supplementary Tables DOCX; e-Figures 1–10 PDF, 10 p) | pass | Frontiers (OA) via curl; supplementary from the Frontiers CDN via curl (`data.frontiersin.org` returns a JS page, the CDN host serves the file) |
 | Mosconi2017PerimenopauseBioenergetic | yes, 16 p | pass | PLOS One (OA) via curl |
 | Sasaki2022LateManifestationADHD | yes, 8 p | pass | PMC9128193 via BrowserOS neo |
 | Haavisto2026LateDiagnosedADHD | yes — **publisher landing page, not full text** | title present | Taylor & Francis (paywall). **PDF unavailable — T&F paywall; abstract-only** |
