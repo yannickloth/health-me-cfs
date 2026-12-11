@@ -121,7 +121,7 @@ bioenergetic signature that does not require a dopaminergic hypothesis — which
 why the axis can be stated for ME/CFS without settling the ADHD debate.
 (Certainty: **0.42** — raw 0.70 × population weight 0.60, the narrow single-site small-n imaging band,
 corrected at G0 2026-12-09 from 0.53; single study, n=43, cross-sectional **between stages**, no estradiol
-estradiol not measured against the gradient, no replication of the stage gradient in this cycle's search base.)
+level measured against the gradient, no replication of the stage gradient in this cycle's search base.)
 ]
 ```
 
@@ -282,9 +282,9 @@ Write these as search results, not as biological facts.
 | Item | Count |
 |------|-------|
 | Literature folders (PDF + `abstract.txt`) | 20, sidecars 20/20, PDFs 19/20 |
-| Full-text PDF unavailable | Ali2024OophorectomyPD (Elsevier bot challenge, no OA copy); Camara2022SexHormonesADHD and Haavisto2026LateDiagnosedADHD = landing-page PDFs, abstract-level |
+| Full-text PDF unavailable | Ali2024OophorectomyPD (Elsevier bot challenge, no OA copy); Camara2022SexHormonesADHD, Haavisto2026LateDiagnosedADHD and **Hendrix2025AdrenergicDysfunction** = landing-page PDFs, abstract-level — **16 of 20 papers are full text** |
 | Bib entries appended | 20 across 6 existing files; no new `.bib`; keys awk-verified, surname-capitalized |
-| Appendix-H entries appended | 20 `===` blocks in `<sec:bib-adhd-menopause-dopamine-midlife>` (19 papers + the Booth 2024 grey-literature block), counted 2026-12-10 |
+| Appendix-H entries appended | 20 `===` blocks in `<sec:bib-adhd-menopause-dopamine-midlife>` (19 papers + the Booth 2024 grey-literature block), counted 2026-12-11. **The 21st cycle paper sits outside that section:** `Hendrix2025AdrenergicDysfunction` keeps its pre-existing block at appendix 9048–9065, because the cycle's duplicate key was merged into it — so it is outside every `--section`/`--appendix` scope this cycle uses, and repairs there are verified by direct read, not by a gate |
 | Typst full-document compile | PASS (typst 0.14.2, exit 0) after escaping `p \< 0.001` / `p \< 0.01` |
 | Scrape registry | section appended, incl. paywall failures and the wrong-paper PII record |
 | git | 29 commits over the cycle base `512d8e17^` (measured `git rev-list --count 512d8e17^..HEAD` at HEAD `a0d03de3`, 2026-12-10); the cycle's records, appendix section, bib entries and gate scripts are committed |

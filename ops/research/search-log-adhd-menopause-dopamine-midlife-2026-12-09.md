@@ -290,9 +290,7 @@ printed 1,345 for eight rounds; the column sums to 1,348. (b) At round 6 an audi
 and this log recorded that as *the auditor's* arithmetic error; the verdict was backwards — the
 auditor's 1,348 is right and the log's 1,345 was wrong. (c) At round 9 I re-measured the total to
 1,308 and propagated it into the plan, the synthesis and the record. That measurement was mine and
-it was wrong. Cause: a row-id regex (`^[A-Za-z]*\d+$`) silently dropped the two rows whose ids end
-in a letter — `QF3a` (20 screened) and `QF3b` (20 screened) — and the bold cells `**2** **5** **2**
-**0**` were treated as non-numeric: 1,308 = 1,348 − 40. Rule taken: parse a table by its **header
+it was wrong. Cause, with its composition measured: a row-id regex (`^[A-Za-z]*\d+$`) silently dropped the two rows whose ids end in a letter — `QF3a` (465 hits, 20 screened) and `QF3b` (74 hits, 20 screened). The **Screened** difference is entirely those two rows: 1,348 − 1,308 = 40 = 20 + 20 (`qalc`). The **Hits** difference is 5,946,187 − 5,945,639 = **548** = 465 + 74 + 9 (`qalc`), where the 9 is four **bold** Hits cells my round-9 parser rejected as non-numeric (`QN2` 2, `QL9` 5, `QL10` 2, `QL11` 0), leaving 49 numeric cells instead of 55. An earlier version of this trace attributed the whole −40 to the dropped rows *and* the bold cells: the bold cells are Hits cells and contribute nothing to the Screened column. Rule taken: parse a table by its **header
 columns**, and assert that the parsed row count equals the declared row count before trusting a sum.
 
 The Hits column sums to **5,946,187** over its 55 numeric cells (`qalc` and `bc`), with two
@@ -389,7 +387,7 @@ link chain, Metcalf serves both F1 and the harm class).
 | Metcalf2024LisdexamfetamineRSO | yes | pass | PMC11702344 via BrowserOS neo |
 | Zhang2022ADHDMedCV | yes | pass | PMC9685490 via BrowserOS neo |
 | Gu2024MHTCV | yes | pass | PMC10804786 via BrowserOS neo |
-| Hendrix2025AdrenergicDysfunction | yes | pass | Wiley accepted-manuscript PDF via BrowserOS neo |
+| Hendrix2025AdrenergicDysfunction | **landing page, not full text** (13 p) | title check pass; body markers Introduction / Discussion / Table 1 / Figure 1 = 0 | Wiley Online Library page via BrowserOS neo — `pdfinfo` Title ends `… - Wiley Online Library` (file metadata, not the paper's words), Producer Skia/PDF m155; 3 of 20 papers are landing pages (Camara2022, Haavisto2026, Hendrix2025), so 16 of 20 are full text |
 | Polli2022COMTCFSFM | yes | pass | PMC9598022 via BrowserOS neo |
 
 Title check method: `pdftotext <file> - | tr '\n' ' ' | tr -s ' ' | grep -ic

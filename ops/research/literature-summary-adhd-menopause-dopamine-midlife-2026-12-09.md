@@ -182,8 +182,10 @@ Highest-weighted items for integration: `Hendrix2025AdrenergicDysfunction` (**0.
      The conclusion sentence is the trial's battery in recently postmenopausal women — not an ADHD instrument.
 - **Limitations:** 299 of 622 invited women enrolled (48 %), and paired cognitive data exist for 275 of the original 727 (37.8 %) — attrition, with both denominators named;
   cognitively healthy, largely highly educated participants; cognitive tests are
-  not ADHD-sensitive (no attention/vigilance battery); the null is for cognition
-  in general, not for attention specifically. Co-author Kantarci reports DSMB
+  not ADHD-sensitive in the ADHD-phenotype sense: the battery scores attention only as two
+  **composite** factors (auditory attention and working memory; visual attention and
+  executive function) drawn from 11 tests, and prints no vigilance-type measure; the null is
+  for cognition in general, not for attention measured at the ADHD-phenotype level. Co-author Kantarci reports DSMB
   roles for Pfizer and Takeda and research support from Avid.
 - **Replication:** consistent with the WHI-adjacent CEE literature and with
   `Andy2024MHTCognitionMeta` (no overall effect). The cycle's own label `estrogen protects midlife
