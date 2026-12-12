@@ -40,10 +40,14 @@ developmental history — childhood onset, stable trait course — before attrib
 the picture to the menopause, and to treat the menopause component and the ADHD
 component as separate targets. The consensus source is a narrative review by
 authors who report a commercial conflict (@Wynchank2026ADHDPerimenopauseMx), and no
-trial in perimenopausal women supports any specific sequencing; the review's own
-sequencing rule for specialist practice is quoted in full at
-@sec:fra-perimenopausal-dopaminergic-exacerbation, where its consensus status is
-argued; this note does not restate it as an instruction.
+trial in perimenopausal women supports any specific sequencing. Its own rule is
+quoted here because the consensus is what this note is about: "when a
+perimenopausal woman with ADHD is already taking an optimally titrated stimulant
+with minimal side effects but continues to experience perimenopausal symptoms, we
+add MHT where clinically indicated, rather than adjusting ADHD medication
+pre-emptively" (filed text :370-372). That is the review's consensus statement; it
+is not an instruction this document gives, and the next paragraph says what it does
+not licence.
 
 *Certainty:* 0.38. The `#clinical-finding` floor of 0.60 is not met and no exemption
 is claimed; the note states a consensus position, not a protocol.

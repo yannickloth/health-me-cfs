@@ -7484,22 +7484,11 @@ This registry collects all hypotheses, speculations, open questions, and predict
   evidence: [Cochrane, 24 RCTs, 45,660 participants: stroke RR 1.39, venous thromboembolism RR 2.03, breast cancer RR 1.27; combined arm mean 5.6 y, oestrogen-only arm mean 7 y. Outcome denominators differ (gallbladder 14,203; 5.6-year breast and fracture 1 study, 16,608).],
   citations: [@BofillRodriguez2025CochraneHT],
   mechanism: [Harm bound for any hormone-therapy discussion; population a decade past the midlife window, so transfer is directional.],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: hormone replacement therapy],
   prediction: [An adequately powered midlife-window trial finding no excess of stroke, venous thromboembolism or breast cancer refutes the transfer of these magnitudes.],
   treatment: [Hormone therapy carries these risks; no recommendation is made.],
 )
 
-#registry-entry(
-  [Clinical Consensus, Not Trial Evidence, on Hormone Therapy in Perimenopausal ADHD],
-  type: "L",
-  certainty: "0.38",
-  evidence: [Narrative review by authors reporting a commercial platform; one body of work with the cohort (co-authors Wynchank, Kooij) and the presenter's conference notes; recommends individualised dosing, cardiovascular monitoring and combination trials.],
-  citations: [@Wynchank2026ADHDPerimenopauseMx],
-  mechanism: [Consensus-level guidance; the clinical-finding floor is not met and no exemption is claimed.],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [A controlled trial of the recommended sequencing showing no benefit, or a revision withdrawing the rule, refutes it.],
-  treatment: [Consensus only; not a protocol for ME/CFS.],
-)
 
 #registry-entry(
   [The Perimenopausal Energy and Dopaminergic Gradients Are Separate Axes],
@@ -7521,7 +7510,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Aregawi2026Noradrenergic],
   mechanism: [Estradiol raises D1 availability and lowers COMT clearance; withdrawal moves prefrontal catecholamine tone along the same load-dependent curve the section attributes to substrate limitation.],
   chapter-ref: [ch07: prefrontal energy failure as unifying substrate],
-  prediction: [In a within-woman design across the transition, load-dependent prefrontal performance degrades with estradiol decline and improves with catecholamine support, while resting performance does not move.],
+  prediction: [In a within-woman design across the transition, load-dependent prefrontal performance tracks estradiol decline *and* improves on catecholamine support while resting performance is stable. If load-dependent performance is stable across the transition, the claimed input does not exist.],
   treatment: [None; predicts a transient, potentially treatable worsening, not a therapy.],
 )
 

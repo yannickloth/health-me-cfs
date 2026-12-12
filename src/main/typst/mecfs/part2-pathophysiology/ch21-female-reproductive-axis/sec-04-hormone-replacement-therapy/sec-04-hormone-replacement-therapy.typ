@@ -25,8 +25,8 @@ trial cannot be read as evidence of safety in ME/CFS: long-term menopausal hormo
 combined continuous arm at a mean 5.6 years of follow-up and the oestrogen-only arm
 at a mean 7 years after hysterectomy.
 
-*Certainty:* *0.60* = min(0.90 legacy ceiling, 0.60 design-limited) — the value §8 row 7
-prints, carried here unchanged rather than recomputed. The trial populations are a decade
+*Certainty:* *0.60* = min(0.64, 0.60) — §8 row 7's value, carried here unchanged rather
+than recomputed (`LC_ALL=C.UTF-8 qalc "min(0.64,0.60)"` = 0.60; 0.64 is Bofill's bib value). The trial populations are a decade
 past the midlife window this document addresses, so the magnitudes transfer to the
 perimenopausal case only directionally. *(Severity
 applicability: unknown — the trials enrolled postmenopausal women, not ME/CFS

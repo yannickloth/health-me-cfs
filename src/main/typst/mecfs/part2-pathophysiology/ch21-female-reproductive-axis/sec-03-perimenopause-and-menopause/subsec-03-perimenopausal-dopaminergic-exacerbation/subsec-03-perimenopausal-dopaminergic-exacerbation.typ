@@ -99,8 +99,8 @@ repeat it.
 
 
 The consensus position on treating perimenopausal ADHD — its status, its
-authors' conflict and what it does not licence — is carried once, in the treatment
-chapter at @subsec:adhd-comorbidity-screening.
+authors' conflict, the review's own sequencing words and what they do not licence —
+is carried once, in the treatment chapter at @subsec:adhd-comorbidity-screening.
 
 
 #speculation(title: [The Perimenopausal Energy Gradient and the Dopaminergic Gradient Are Separate Axes])[
