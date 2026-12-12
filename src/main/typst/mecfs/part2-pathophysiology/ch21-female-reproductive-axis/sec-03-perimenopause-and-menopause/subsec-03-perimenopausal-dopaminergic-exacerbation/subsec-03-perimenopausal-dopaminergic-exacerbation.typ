@@ -92,57 +92,16 @@ story in this document. Any statement that relies on a central dopaminergic defi
 in ME/CFS is unsupported and must be written as such.
 ] <lim:fra-perimenopausal-normal-dopaminergic-arm>
 
-#warning-env(title: [Menopausal Hormone Therapy Carries Established Vascular and Cancer Risks])[
-The harm base is the strongest evidence in this subsection and it is not about
-cognition: long-term menopausal hormone therapy in the Cochrane review
-(@BofillRodriguez2025CochraneHT, 24 RCTs, 45,660 participants) raises stroke
-(RR 1.39), venous thromboembolism (RR 2.03) and breast cancer (RR 1.27), with the
-combined continuous arm at a mean 5.6 years of follow-up and the oestrogen-only arm
-at a mean 7 years after hysterectomy.
+The harm evidence for long-term hormone therapy — its magnitudes, its
+outcome denominators and its capped certainty — is stated in the HRT section at
+@sec:fra-hrt, where it belongs; this subsection does not
+repeat it.
 
-*Certainty:* *0.60* = min(0.90 legacy ceiling, 0.60 design-limited) — the value §8 row 7
-prints, carried here unchanged rather than recomputed. The trial populations are a decade
-past the midlife window this document addresses, so the magnitudes transfer to the
-perimenopausal case only directionally. *(Severity
-applicability: unknown — the trials enrolled postmenopausal women, not ME/CFS
-patients.)* The subgroup counts behind the estimates are printed in the appendix
-entry, because the gallbladder estimate (14,203 participants) and the 5.6-year
-breast-cancer and fracture estimates (1 study, 16,608) do not share a denominator.
 
-*Falsifiable prediction:* an adequately powered trial in the midlife window (women
-within 3 years of the final menstrual period) that finds no excess of stroke, venous
-thromboembolism or breast cancer would refute the transfer of these magnitudes to
-the perimenopausal case.
+The consensus position on treating perimenopausal ADHD — its status, its
+authors' conflict and what it does not licence — is carried once, in the treatment
+chapter at @subsec:adhd-comorbidity-screening.
 
-*Consequence:* the risks are real and must travel with any discussion of hormone
-therapy. They are also the reason a perimenopausal symptom trial cannot be read as
-evidence that hormone therapy is safe for ME/CFS patients.
-] <warn:fra-perimenopausal-mht-harm>
-
-#limitation(title: [Clinical Consensus, Not Trial Evidence, on Hormone Therapy in Perimenopausal ADHD])[
-The one clinical-consensus source on treating perimenopausal women with ADHD
-(@Wynchank2026ADHDPerimenopauseMx) is a narrative review by authors who report
-serving a commercial platform in this space, and it is one body of work with the
-cohort above (co-authors Wynchank and Kooij) and with the conference notes of the
-same presenter. It recommends individualised dosing, cardiovascular monitoring and
-comorbidity consideration, calls for stimulant–hormone-therapy combination trials,
-and states the practice rule that when perimenopausal symptoms persist on an
-optimally titrated stimulant, hormone therapy is added where clinically indicated
-rather than the stimulant dose being raised pre-emptively.
-
-*Certainty:* 0.38 — clinician opinion without trial support; the `#clinical-finding`
-floor of 0.60 is not met and no exemption is claimed. *(Severity applicability:
-unknown — the review addresses symptom management generally, not ME/CFS-specific
-severity.)*
-
-*Falsifiable prediction:* a controlled trial of the recommended sequencing that
-fails to reproduce the consensus expectation, or a revision of the review
-withdrawing the rule, would refute it.
-
-*Consequence:* the recommendation is consensus-level guidance for specialist
-practice. It is not evidence, it is not a protocol for ME/CFS, and it must not be
-written as one.
-] <lim:fra-perimenopausal-consensus-not-evidence>
 
 #speculation(title: [The Perimenopausal Energy Gradient and the Dopaminergic Gradient Are Separate Axes])[
 A single-site FDG-PET cohort of 43 healthy midlife women in three endocrine stages

@@ -16,3 +16,30 @@ Two mechanistic threads connect HRT to ME/CFS. First, if the menopause transitio
 #include "subsec-02-estrogen-progesterone-mast-cell-axis/subsec-02-estrogen-progesterone-mast-cell-axis.typ"
 
 #include "subsec-03-hrt-in-mecfs-unproven-benefit/subsec-03-hrt-in-mecfs-unproven-benefit.typ"
+
+#warning-env(title: [Menopausal Hormone Therapy Carries Established Vascular and Cancer Risks])[
+The harm base for long-term hormone therapy, and the reason a perimenopausal
+trial cannot be read as evidence of safety in ME/CFS: long-term menopausal hormone therapy in the Cochrane review
+(@BofillRodriguez2025CochraneHT, 24 RCTs, 45,660 participants) raises stroke
+(RR 1.39), venous thromboembolism (RR 2.03) and breast cancer (RR 1.27), with the
+combined continuous arm at a mean 5.6 years of follow-up and the oestrogen-only arm
+at a mean 7 years after hysterectomy.
+
+*Certainty:* *0.60* = min(0.90 legacy ceiling, 0.60 design-limited) — the value §8 row 7
+prints, carried here unchanged rather than recomputed. The trial populations are a decade
+past the midlife window this document addresses, so the magnitudes transfer to the
+perimenopausal case only directionally. *(Severity
+applicability: unknown — the trials enrolled postmenopausal women, not ME/CFS
+patients.)* The subgroup counts behind the estimates are printed in the appendix
+entry, because the gallbladder estimate (14,203 participants) and the 5.6-year
+breast-cancer and fracture estimates (1 study, 16,608) do not share a denominator.
+
+*Falsifiable prediction:* an adequately powered trial in the midlife window (women
+within 3 years of the final menstrual period) that finds no excess of stroke, venous
+thromboembolism or breast cancer would refute the transfer of these magnitudes to
+the perimenopausal case.
+
+*Consequence:* the risks are real and must travel with any discussion of hormone
+therapy. They are also the reason a perimenopausal symptom trial cannot be read as
+evidence that hormone therapy is safe for ME/CFS patients.
+] <warn:fra-perimenopausal-mht-harm>
