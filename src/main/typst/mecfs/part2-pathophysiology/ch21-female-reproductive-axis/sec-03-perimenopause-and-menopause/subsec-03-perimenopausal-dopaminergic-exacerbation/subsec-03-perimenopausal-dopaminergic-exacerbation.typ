@@ -27,7 +27,7 @@ dopaminergic tone through receptor and transporter density and through COMT and 
 clearance, so perimenopausal withdrawal has a plausible dopaminergic consequence —
 but that link is unmeasured in this cycle's base, and it is stated here as a
 mechanism under test, not as a measurement. No retrieved study measures a
-dopaminergic marker across the perimenopausal transition in ME/CFS, and the only
+dopaminergic marker across the perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
 central catecholamine test in ME/CFS patients reports a *noradrenergic deficiency*
 with a normal dopaminergic pathway — see the ascertainment constraint below. The
 prefrontal-energy account of the interaction is developed in
@@ -43,11 +43,11 @@ diagnosis-by-stage interaction (@Chapman2025ADHDMenopauseNull, FDR-corrected). T
 cycle's certainty difference is 0.08, below the skill's 0.15 band rule, so both
 sides are presented and neither is weighted.
 
-*Certainty:* the pair is carried at *0.45 = min(0.53, 0.45)* — the cohort at
-0.53 (cap 0.75 × weight 0.75 = 0.5625, round-half-up 0.56, less its own
-ascertainment: self-reported ADHD, cross-sectional symptom measurement) and the
-null at 0.45 (cap 0.75 × weight 0.60, because its population excludes surgical
-menopause and women on hormone therapy or hormonal contraceptives). Neither reaches
+*Certainty:* the pair is carried at *0.45 = min(0.53, 0.45)*, the scheme being raw × weight — the cohort
+at 0.53 (raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53; its own ascertainment —
+self-reported ADHD, cross-sectional symptom measurement — is carried in the record, not as an
+unnumbered deduction) and the null at 0.45 (raw 0.75 × weight 0.60 = 0.45, its population
+excluding surgical menopause and women on hormone therapy or hormonal contraceptives). Neither reaches
 the `#clinical-finding` floor of 0.60. *(Severity applicability: unknown — the
 outcome is a symptom-severity checklist in a population cohort, not a severity
 grading of ME/CFS.)*
@@ -68,10 +68,11 @@ papers together or not at all.
 #limitation(title: [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal])[
 The dopaminergic arm of this hypothesis has no central test in ME/CFS that supports
 it. The cycle's only cerebrospinal-fluid bioprofile in ME/CFS patients
-(@Aregawi2026Noradrenergic) reports its *dopaminergic pathway as normal* and its
-*central noradrenergic pathway as deficient* (−18.3 [−31.3, −5.3], P = 0.0018) —
+(@Aregawi2026Noradrenergic) reports its *dopaminergic pathway as normal* and, in its
+PI-ME/CFS cohort, a *central noradrenergic deficiency* (−15.9 [−26.1, −5.7], P = 0.0006) —
 the opposite sign to the peripheral adrenergic *excess* measured in blood, which is
-why the two are never merged. The finding is a single-site, cross-sectional CSF
+why the two are never merged. (The paper's −18.3 [−31.3, −5.3], P = 0.0018 is a different
+subgroup's figure and is not used here.) The finding is a single-site, cross-sectional CSF
 study (N=16, per-pathway panels n=15), and no second body testing the same measure
 in ME/CFS was retrieved in this cycle's search base.
 
@@ -99,10 +100,10 @@ cognition: long-term menopausal hormone therapy in the Cochrane review
 combined continuous arm at a mean 5.6 years of follow-up and the oestrogen-only arm
 at a mean 7 years after hysterectomy.
 
-*Certainty:* *0.54 = 0.90 × 0.60* (cap 0.90 × population weight 0.60 — the trial
-populations are a decade past the midlife window this document addresses, so the
-magnitudes transfer to the perimenopausal case only directionally), and it is the
-*capped* value: the container cites no more than the product. *(Severity
+*Certainty:* *0.60* = min(0.90 legacy ceiling, 0.60 design-limited) — the value §8 row 7
+prints, carried here unchanged rather than recomputed. The trial populations are a decade
+past the midlife window this document addresses, so the magnitudes transfer to the
+perimenopausal case only directionally. *(Severity
 applicability: unknown — the trials enrolled postmenopausal women, not ME/CFS
 patients.)* The subgroup counts behind the estimates are printed in the appendix
 entry, because the gallbladder estimate (14,203 participants) and the 5.6-year
@@ -153,8 +154,8 @@ lower against the perimenopausal group, 8 % between perimenopausal and premenopa
 postmenopausal group was older, and the analyses adjust for age rather than match on
 it.
 
-*Certainty:* 0.42 = min(0.90 legacy, 0.42), i.e. cap 0.75 × weight 0.60 (n=43, one
-site, `narrow single-site small-n imaging`). *(Severity applicability: unknown — the
+*Certainty:* 0.42 = raw 0.70 × population weight 0.60 (weight 0.60 = the table's
+`narrow single-site small-n imaging` band, corrected 2026-12-09 from 0.75; n=43, one site). *(Severity applicability: unknown — the
 cohort is healthy volunteers, not ME/CFS patients.)* It is `#speculation`: a
 bioenergetic gradient is not a dopaminergic measurement, and the two axes are held
 separate here so that neither borrows the other's certainty.

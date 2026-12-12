@@ -70,27 +70,3 @@ strength, and with what evidence, at
 @sec:fra-perimenopausal-dopaminergic-exacerbation. The within-woman contrast that
 would make the input testable is
 @sec:menstrual-cycle-dopaminergic-mast-cell-probe.
-
-#speculation(title: [Perimenopausal Estradiol Withdrawal Shifts Prefrontal Catecholamine Tone Along This Section's Curve])[
-The inverted-U account of prefrontal catecholamine tone has a hormonal input this
-section has not yet carried: estradiol raises D1 availability and lowers COMT
-clearance, so its perimenopausal withdrawal moves the same system the energetic
-account describes. A shift along the curve predicts a *load-dependent* failure —
-adequate at rest, degrading as demand rises — the pattern this section already
-attributes to substrate limitation.
-
-*Certainty:* 0.38 — mechanistic inference from two literatures that no single
-study joins; no retrieved study measures prefrontal catecholamine tone across the
-perimenopausal transition in ME/CFS (this cycle's search base: @Aregawi2026Noradrenergic
-reports the dopaminergic arm normal in CSF).
-
-*Falsifiable prediction:* in a within-woman design across the transition, prefrontal
-load-dependent performance (n-back or task-switching under load) degrades in step
-with estradiol decline *and* improves when catecholamine tone is supported, while
-resting performance does not move — or the two dissociate, in which case the
-hormonal input does not act through this section's curve.
-
-*Consequence:* the account predicts a transient, potentially treatable worsening in
-the perimenopausal window; it does not license hormone therapy, and it does not
-convert this section's energetic claim into a dopaminergic one.
-] <spec:prefrontal-perimenopausal-catecholamine-input>

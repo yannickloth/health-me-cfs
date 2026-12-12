@@ -41,9 +41,9 @@ the picture to the menopause, and to treat the menopause component and the ADHD
 component as separate targets. The consensus source is a narrative review by
 authors who report a commercial conflict (@Wynchank2026ADHDPerimenopauseMx), and no
 trial in perimenopausal women supports any specific sequencing; the review's own
-practice rule is that when perimenopausal symptoms persist on an optimally titrated
-stimulant, hormone therapy is added where clinically indicated rather than the
-stimulant dose being raised pre-emptively.
+sequencing rule for specialist practice is quoted in full at
+@sec:fra-perimenopausal-dopaminergic-exacerbation, where its consensus status is
+argued; this note does not restate it as an instruction.
 
 *Certainty:* 0.38. The `#clinical-finding` floor of 0.60 is not met and no exemption
 is claimed; the note states a consensus position, not a protocol.
