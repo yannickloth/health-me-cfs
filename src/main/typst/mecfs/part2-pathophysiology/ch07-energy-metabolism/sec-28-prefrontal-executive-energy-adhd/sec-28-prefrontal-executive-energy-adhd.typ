@@ -62,16 +62,14 @@ Read against the PFC-energy framework developed above, this suggests that the ex
 ] <spec:movement-urge-pacing-signal>
 
 
-The perimenopausal window adds a second input to this section's inverted-U logic.
-Estradiol modulates prefrontal dopamine tone through D1 receptor density, the
-dopamine transporter and COMT clearance, so its withdrawal across the transition
-moves catecholamine tone along the same curve this section describes from the
-energetic side. The two accounts meet at the same failure mode — a prefrontal
-system adequate at rest and collapsing under load — but they are not the same
-measurement, and the record must not let one borrow the other's certainty. The
-clinical and population evidence for the perimenopausal input is developed at
-@sec:fra-perimenopausal-dopaminergic-exacerbation; the within-woman contrast that
-makes the input testable is @sec:menstrual-cycle-dopaminergic-mast-cell-probe.
+The perimenopausal window adds a second, *hormonal* input to this section's
+inverted-U logic. The mechanism — estradiol's effect on prefrontal catecholamine
+tone — has no included paper and no stated sign in the cycle's evidence base, so
+this section does not assert it: it names where the claim is made, at what
+strength, and with what evidence, at
+@sec:fra-perimenopausal-dopaminergic-exacerbation. The within-woman contrast that
+would make the input testable is
+@sec:menstrual-cycle-dopaminergic-mast-cell-probe.
 
 #speculation(title: [Perimenopausal Estradiol Withdrawal Shifts Prefrontal Catecholamine Tone Along This Section's Curve])[
 The inverted-U account of prefrontal catecholamine tone has a hormonal input this

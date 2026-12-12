@@ -7457,11 +7457,11 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [Perimenopausal Dopaminergic Exacerbation: Two Direct Bodies, Opposite Verdicts],
   type: "OQ",
   certainty: "0.53 / 0.45",
-  evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent pre-registered test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected. Delta 0.08 is below the skill's 0.15 band rule, so neither side is weighted.],
+  evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent direct test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected (no registration statement in the paper; its power figure is a calculation). Delta 0.08 is below the skill's 0.15 band rule, so neither side is weighted.],
   citations: [@JakobsdottirSmari2025PerimenopADHD @Chapman2025ADHDMenopauseNull],
   mechanism: [Perimenopausal estradiol withdrawal shifts dopaminergic tone; the cohort and the null disagree on whether that produces a symptom excess in women with ADHD.],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [A pre-registered cohort measuring symptoms, FSH/estradiol and interview-ascertained ADHD in the same women across the transition, with surgical menopause and hormone therapy as strata, reproduces the cohort PR within its interval or the null's absence of interaction.],
+  prediction: [A cohort measuring symptoms, FSH/estradiol and interview-ascertained ADHD in the same women across the transition, with surgical menopause and hormone therapy as strata, reproduces the cohort PR within its interval or the null's absence of interaction.],
   treatment: [None; the pair is a research question, not a treatment target.],
 )
 
@@ -7469,7 +7469,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal],
   type: "L",
   certainty: "0.60",
-  evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal, noradrenergic elevated.],
+  evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal while the central noradrenergic pathway is deficient (−18.3 [−31.3, −5.3], P = 0.0018); the peripheral blood adrenergic excess is the opposite sign and is never merged with it.],
   citations: [@Aregawi2026Noradrenergic],
   mechanism: [Bounds the dopaminergic reading: a peripheral story cannot claim a central deficit.],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
