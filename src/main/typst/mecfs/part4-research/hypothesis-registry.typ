@@ -7449,3 +7449,90 @@ This registry collects all hypotheses, speculations, open questions, and predict
   treatment: [No treatment implication.],
   limitation: [This is the critical self-critique that keeps every WASF3-brain statement at or below speculation certainty and prevents the single-source WASF3-line mouse data from being read as established ME/CFS brain biology.],
 )
+
+
+=== Entries added 2026-12-09: ADHD, Menopause, Dopamine, Midlife
+
+#registry-entry(
+  [Perimenopausal Dopaminergic Exacerbation: Two Direct Bodies, Opposite Verdicts],
+  type: "OQ",
+  certainty: "0.53 / 0.45",
+  evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent pre-registered test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected. Delta 0.08 is below the skill's 0.15 band rule, so neither side is weighted.],
+  citations: [@JakobsdottirSmari2025PerimenopADHD @Chapman2025ADHDMenopauseNull],
+  mechanism: [Perimenopausal estradiol withdrawal shifts dopaminergic tone; the cohort and the null disagree on whether that produces a symptom excess in women with ADHD.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [A pre-registered cohort measuring symptoms, FSH/estradiol and interview-ascertained ADHD in the same women across the transition, with surgical menopause and hormone therapy as strata, reproduces the cohort PR within its interval or the null's absence of interaction.],
+  treatment: [None; the pair is a research question, not a treatment target.],
+)
+
+#registry-entry(
+  [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal],
+  type: "L",
+  certainty: "0.60",
+  evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal, noradrenergic elevated.],
+  citations: [@Aregawi2026Noradrenergic],
+  mechanism: [Bounds the dopaminergic reading: a peripheral story cannot claim a central deficit.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [A second independent CSF bioprofile in ME/CFS reporting a dopaminergic deficit would refute the limitation.],
+  treatment: [None; ascertainment constraint.],
+)
+
+#registry-entry(
+  [Menopausal Hormone Therapy Carries Established Vascular and Cancer Risks],
+  type: "L",
+  certainty: "0.60",
+  evidence: [Cochrane, 24 RCTs, 45,660 participants: stroke RR 1.39, venous thromboembolism RR 2.03, breast cancer RR 1.27; combined arm mean 5.6 y, oestrogen-only arm mean 7 y. Outcome denominators differ (gallbladder 14,203; 5.6-year breast and fracture 1 study, 16,608).],
+  citations: [@BofillRodriguez2025CochraneHT],
+  mechanism: [Harm bound for any hormone-therapy discussion; population a decade past the midlife window, so transfer is directional.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [An adequately powered midlife-window trial finding no excess of stroke, venous thromboembolism or breast cancer refutes the transfer of these magnitudes.],
+  treatment: [Hormone therapy carries these risks; no recommendation is made.],
+)
+
+#registry-entry(
+  [Clinical Consensus, Not Trial Evidence, on Hormone Therapy in Perimenopausal ADHD],
+  type: "L",
+  certainty: "0.38",
+  evidence: [Narrative review by authors reporting a commercial platform; one body of work with the cohort (co-authors Wynchank, Kooij) and the presenter's conference notes; recommends individualised dosing, cardiovascular monitoring and combination trials.],
+  citations: [@Wynchank2026ADHDPerimenopauseMx],
+  mechanism: [Consensus-level guidance; the clinical-finding floor is not met and no exemption is claimed.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [A controlled trial of the recommended sequencing showing no benefit, or a revision withdrawing the rule, refutes it.],
+  treatment: [Consensus only; not a protocol for ME/CFS.],
+)
+
+#registry-entry(
+  [The Perimenopausal Energy and Dopaminergic Gradients Are Separate Axes],
+  type: "S",
+  certainty: "0.42",
+  evidence: [Single-site FDG-PET cohort, n=43: brain glucose metabolism 19 % lower post- vs premenopausal, 13 % against perimenopausal, 8 % between perimenopausal and premenopausal; parallel platelet COX gradient. Groups not matched; postmenopausal group older; analyses adjust for age.],
+  citations: [@Mosconi2017PerimenopauseBioenergetic],
+  mechanism: [A bioenergetic gradient is not a dopaminergic measurement; the axes are held separate so neither borrows the other's certainty.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [A two-site age-matched cohort reproduces the gradient at the same magnitude while a dopaminergic tracer in the same women does not correlate with it.],
+  treatment: [None; neither axis is a treatment target as stated.],
+)
+
+#registry-entry(
+  [Perimenopausal Estradiol Withdrawal Shifts Prefrontal Catecholamine Tone Along the Inverted-U Curve],
+  type: "S",
+  certainty: "0.38",
+  evidence: [Mechanistic inference from two literatures no single study joins; the only central dopaminergic test in ME/CFS is normal.],
+  citations: [@Aregawi2026Noradrenergic],
+  mechanism: [Estradiol raises D1 availability and lowers COMT clearance; withdrawal moves prefrontal catecholamine tone along the same load-dependent curve the section attributes to substrate limitation.],
+  chapter-ref: [ch07: prefrontal energy failure as unifying substrate],
+  prediction: [In a within-woman design across the transition, load-dependent prefrontal performance degrades with estradiol decline and improves with catecholamine support, while resting performance does not move.],
+  treatment: [None; predicts a transient, potentially treatable worsening, not a therapy.],
+)
+
+#registry-entry(
+  [Screening for ADHD in a Perimenopausal Woman: Ask the Question, Do Not Treat From It],
+  type: "L",
+  certainty: "0.38",
+  evidence: [Consensus position: developmental history before attributing lifelong executive complaints to menopause; the review's sequencing rule stated; no trial in perimenopausal women.],
+  citations: [@Wynchank2026ADHDPerimenopauseMx],
+  mechanism: [Clinical consensus; the clinical-finding floor is not met and no exemption is claimed.],
+  chapter-ref: [ch23: ADHD comorbidity screening],
+  prediction: [A controlled trial of the sequencing showing no benefit over a stimulant increase, or a revision withdrawing the rule, refutes the advice.],
+  treatment: [Screening advice only; does not authorise starting or changing a stimulant or hormone therapy in an ME/CFS patient.],
+)

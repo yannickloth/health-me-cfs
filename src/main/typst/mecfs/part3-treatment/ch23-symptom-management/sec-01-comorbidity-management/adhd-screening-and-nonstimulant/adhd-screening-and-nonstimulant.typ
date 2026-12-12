@@ -30,3 +30,31 @@ If either drug were tried, the minimum safe protocol would be supine and standin
 
 *Consequence:* a non-stimulant option would let clinicians treat ADHD in ME/CFS without the crash risk, but until it is tested in this population the idea remains a hypothesis with a plausible mechanism and no safety data. Nothing here justifies treating ADHD to prolong life.
 ] <oq:adhd-nonstimulant-option>
+
+
+#limitation(title: [Screening for ADHD in a Perimenopausal Woman: Ask the Question, Do Not Treat From It])[
+Perimenopausal women with lifelong executive complaints are often assessed for a
+mood or anxiety disorder and rarely for ADHD, because the pictures overlap and the
+transition supplies an alternative explanation. The consensus position is to take a
+developmental history — childhood onset, stable trait course — before attributing
+the picture to the menopause, and to treat the menopause component and the ADHD
+component as separate targets. The consensus source is a narrative review by
+authors who report a commercial conflict (@Wynchank2026ADHDPerimenopauseMx), and no
+trial in perimenopausal women supports any specific sequencing; the review's own
+practice rule is that when perimenopausal symptoms persist on an optimally titrated
+stimulant, hormone therapy is added where clinically indicated rather than the
+stimulant dose being raised pre-emptively.
+
+*Certainty:* 0.38. The `#clinical-finding` floor of 0.60 is not met and no exemption
+is claimed; the note states a consensus position, not a protocol.
+
+*Falsifiable prediction:* a controlled trial of the recommended sequencing in
+perimenopausal women with ADHD that shows no benefit over a stimulant increase — or
+a revision of the review withdrawing the rule — would refute this advice.
+
+*Consequence, and what this note does *not* licence:* it does not authorise
+starting a stimulant, changing a stimulant dose, or starting hormone therapy in an
+ME/CFS patient. Stimulant cardiovascular risk and hormone-therapy vascular risk are
+real and are stated in the entries this note points to; the co-prescription and
+interaction check belongs to the treatment-safety pass, not to this note.
+] <lim:ch23-perimenopausal-adhd-screening>

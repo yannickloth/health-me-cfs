@@ -29,3 +29,13 @@ The sex-specific endocrine and immune patterns reported across studies have impo
 
 
 A further hormonal-immune mechanism with direct relevance to the female predominance of the MCAS/POTS/hEDS cluster is the direct modulation of mast cells by estradiol and progesterone — estradiol priming mast cells toward activation, progesterone modulating (often suppressing) them. This axis is developed in the reproductive-lifespan chapter (see @hyp:fra-estrogen-mastcell-axis), which also treats its implications for hormone replacement therapy.
+
+
+The reproductive-axis mechanisms above converge on one perimenopausal window in
+which hormonal, vascular and energetic changes are simultaneous. The consequence
+for this chapter is narrow: estrogen's influence on the dopaminergic system is a
+neuroendocrine mechanism that *could* link the reproductive axis to the prefrontal
+and autonomic features this document describes elsewhere, and that link is
+developed — with its evidence, its certainty and its falsifier — at
+@sec:fra-perimenopausal-dopaminergic-exacerbation. This chapter does not claim the
+link; it names where the claim is made and at what strength.

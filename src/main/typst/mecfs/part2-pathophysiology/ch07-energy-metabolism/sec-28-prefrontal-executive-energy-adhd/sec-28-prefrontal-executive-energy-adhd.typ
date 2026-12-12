@@ -60,3 +60,39 @@ Read against the PFC-energy framework developed above, this suggests that the ex
 
 *Limitations:* The inference is one step removed from the source data — the ADHD studies link movement to *concurrent* performance, not to a *predictive* load signal, and none measured a subsequent crash. Restlessness in ME/CFS could equally reflect autonomic/orthostatic discomfort rather than executive load. Cross-disease inference with no ME/CFS data. *Severity applicability: unknown — most plausibly relevant to mild/moderate patients who perform cognitive work, but untested.* *Consequence:* if it holds, patients gain an early, pre-symptomatic cue to stop cognitive work before PEM, rather than discovering the limit after the crash.
 ] <spec:movement-urge-pacing-signal>
+
+
+The perimenopausal window adds a second input to this section's inverted-U logic.
+Estradiol modulates prefrontal dopamine tone through D1 receptor density, the
+dopamine transporter and COMT clearance, so its withdrawal across the transition
+moves catecholamine tone along the same curve this section describes from the
+energetic side. The two accounts meet at the same failure mode — a prefrontal
+system adequate at rest and collapsing under load — but they are not the same
+measurement, and the record must not let one borrow the other's certainty. The
+clinical and population evidence for the perimenopausal input is developed at
+@sec:fra-perimenopausal-dopaminergic-exacerbation; the within-woman contrast that
+makes the input testable is @sec:menstrual-cycle-dopaminergic-mast-cell-probe.
+
+#speculation(title: [Perimenopausal Estradiol Withdrawal Shifts Prefrontal Catecholamine Tone Along This Section's Curve])[
+The inverted-U account of prefrontal catecholamine tone has a hormonal input this
+section has not yet carried: estradiol raises D1 availability and lowers COMT
+clearance, so its perimenopausal withdrawal moves the same system the energetic
+account describes. A shift along the curve predicts a *load-dependent* failure —
+adequate at rest, degrading as demand rises — the pattern this section already
+attributes to substrate limitation.
+
+*Certainty:* 0.38 — mechanistic inference from two literatures that no single
+study joins; no retrieved study measures prefrontal catecholamine tone across the
+perimenopausal transition in ME/CFS (this cycle's search base: @Aregawi2026Noradrenergic
+reports the dopaminergic arm normal in CSF).
+
+*Falsifiable prediction:* in a within-woman design across the transition, prefrontal
+load-dependent performance (n-back or task-switching under load) degrades in step
+with estradiol decline *and* improves when catecholamine tone is supported, while
+resting performance does not move — or the two dissociate, in which case the
+hormonal input does not act through this section's curve.
+
+*Consequence:* the account predicts a transient, potentially treatable worsening in
+the perimenopausal window; it does not license hormone therapy, and it does not
+convert this section's energetic claim into a dopaminergic one.
+] <spec:prefrontal-perimenopausal-catecholamine-input>
