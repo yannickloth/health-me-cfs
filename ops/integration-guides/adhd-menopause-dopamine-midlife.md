@@ -308,7 +308,7 @@ claim lives, what it rests on, how strong it is, and what would falsify it.
 | `ch07-energy-metabolism/sec-28-prefrontal-executive-energy-adhd/` | `<sec:prefrontal-executive-adhd>` | appended pointer paragraph + moved `#limitation` ascertainment | 0.60 = min(0.90, 0.60) |
 | `ch10-endocrine/sec-03…/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ` | — | probing paragraph only | — |
 | `ch23-symptom-management/sec-01…/adhd-screening-and-nonstimulant/` | `<subsec:adhd-comorbidity-screening>` | `#limitation` screening | 0.38 |
-| `part4-research/hypothesis-registry.typ` | "Entries added 2026-12-09" | 8 rows, `class:` present | mirrors the containers |
+| `part4-research/hypothesis-registry.typ` | the cycle block (entries added 2026-12-09) | 8 rows, `class:` present | mirrors the containers |
 
 ## 2. The argument in one page
 
@@ -374,7 +374,7 @@ cohort and the conference notes.
 |---|---|---|
 | `banned_strings` | the plan's 36-phrase fence, over added lines and the records | prose semantics |
 | `class_container_audit` | plan fence + synthesis §8 Markdown table | any `.typ` container; the 8 published `class:` values are hand-checked at G1 |
-| `cert_drift` | Markdown tables only | `.typ` certainties (a `.typ` input prints "rows with a certainty: 0") |
+| `cert_drift` | Markdown tables only | `.typ` certainties (a `.typ` input prints `rows with a certainty: 0`) |
 | `line_citation_audit` | `plan:`/`skill:`/`summary:`/`log:`/`appendix:` pointers | `.typ` coordinates, which are read by hand at G1 |
 | `replication_scope_audit` | appendix section + records | the new authored chapter files |
 | `fragment_ledger` + `fragment_drift` | synthesis, appendix, records | chapter prose |
