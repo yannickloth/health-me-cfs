@@ -3,7 +3,7 @@
 === The Noradrenergic Selectivity Node
 <sec:noradrenergic-node>
 
-*Certainty: 0.40.* Selective noradrenergic defect (CSF NE↓, DA preserved per @ach:catecholamine-deficit) is a single-cohort finding (one bioprofile; not replicated in this cycle's search base) from NIH deep phenotyping, though single-center and n=16--17.
+*Certainty: 0.40.* Selective noradrenergic defect (CSF NE↓, DA preserved per @ach:catecholamine-deficit) is a single-cohort finding (one bioprofile; no second body in this cycle's search base) from NIH deep phenotyping, though single-center and n=16--17.
 
 The selective noradrenergic defect creates a specific test:
 
