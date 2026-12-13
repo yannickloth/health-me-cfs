@@ -7511,7 +7511,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [Estrogen Withdrawal Is Not Confirmed to Produce Dopaminergic Neurodegeneration],
   type: "L",
   certainty: "0.45",
-  evidence: [Surgical-menopause cohort: PD outcome null (RR 1.38, 0.76-2.49, I2=89 %), parkinsonism outcome positive (RR 1.80, 1.29-2.52); four observational studies, case definition mixes diagnoses with symptoms.],
+  evidence: [Surgical-menopause meta-analysis of four observational studies: PD outcome null (RR 1.38, 0.76-2.49, I2=89 %), parkinsonism outcome positive (RR 1.80, 1.29-2.52); four observational studies, case definition mixes diagnoses with symptoms.],
   citations: [@Ali2024OophorectomyPD],
   mechanism: [Bounds the causal reading: a symptom association in oophorectomised women is not dopaminergic neurodegeneration.],
   class: [constraint (evidence boundary)],

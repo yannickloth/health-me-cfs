@@ -39,8 +39,8 @@ supplies an alternative explanation. The consensus position is to take a
 developmental history — childhood onset, stable trait course — before attributing
 the picture to the menopause, and to treat the menopause component and the ADHD
 component as separate targets. The consensus source is a narrative review by
-authors who report a commercial conflict (@Wynchank2026ADHDPerimenopauseMx), and no
-trial in perimenopausal women supports any specific sequencing. Its own rule is
+authors who report a commercial conflict (@Wynchank2026ADHDPerimenopauseMx), and in this cycle's search base no trial in perimenopausal women tests any specific
+sequencing (the review's own sentence is a practice rule, not trial evidence). Its own rule is
 quoted here because the consensus is what this note is about: "when a
 perimenopausal woman with ADHD is already taking an optimally titrated stimulant
 with minimal side effects but continues to experience perimenopausal symptoms, we

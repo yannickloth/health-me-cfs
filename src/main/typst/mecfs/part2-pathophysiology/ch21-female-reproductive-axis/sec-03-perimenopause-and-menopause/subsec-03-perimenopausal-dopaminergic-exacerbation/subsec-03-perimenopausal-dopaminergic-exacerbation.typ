@@ -29,8 +29,8 @@ dopaminergic tone through receptor density, transporter density and COMT clearan
 cycle's base is null: D2 availability does not differ between high- and low-estrogen states
 (@Petersen2021D2estradiol: 16 healthy women, ages 23–45, appendix entry). No MAO measurement was retrieved. The link is therefore
 stated here as a mechanism under test, not as a measurement, and its receptor limb is not
-supported by the direct evidence the cycle holds. No retrieved study measures a
-dopaminergic marker across the perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
+supported by the direct evidence the cycle holds. In this cycle's search base, no study measures a dopaminergic marker across the
+perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
 central catecholamine test in ME/CFS patients reports a *noradrenergic deficiency*
 with a normal dopaminergic pathway — see the ascertainment constraint below. The
 prefrontal-energy account of the interaction is developed in
@@ -129,7 +129,7 @@ PD-incidence claim, because parkinsonism is a symptom category, not a diagnosis.
 
 *Certainty:* 0.45 (Ali's own score: four observational studies, high
 heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Severity
-applicability: unknown — the cohort is a surgical-menopause registry, not ME/CFS.)*
+applicability: unknown — the pooled studies are surgical-menopause cohorts, not ME/CFS.)*
 
 *Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
 category) that finds *both* the parkinsonism excess and a PD-incidence excess would falsify this
