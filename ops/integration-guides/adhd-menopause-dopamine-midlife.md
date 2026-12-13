@@ -288,3 +288,96 @@ Write these as search results, not as biological facts.
 | Typst full-document compile | PASS (typst 0.14.2, exit 0) after escaping `p \< 0.001` / `p \< 0.01` |
 | Scrape registry | section appended, incl. paywall failures and the wrong-paper PII record |
 | git | 29 commits over the cycle base `512d8e17^` (measured `git rev-list --count 512d8e17^..HEAD` at HEAD `a0d03de3`, 2026-12-10); the cycle's records, appendix section, bib entries and gate scripts are committed |
+
+---
+
+## Phase 4 — integration guide (added 2026-12-13, G1 closed)
+
+# Phase 4 integration guide — adhd-menopause-dopamine-midlife
+
+Cycle date 2026-12-09; authored layer closed at G1 on 2026-12-13 (0 CRITICAL, 0 HIGH, no
+blocking MEDIUM). This guide is the reader's route into the integrated content: where each
+claim lives, what it rests on, how strong it is, and what would falsify it.
+
+## 1. Where the cycle landed
+
+| Location | Label | Containers | Certainty |
+|---|---|---|---|
+| `ch21-female-reproductive-axis/sec-03-perimenopause-and-menopause/subsec-03-perimenopausal-dopaminergic-exacerbation/` | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#open-question` pair (Jakobsdottir/Chapman); `#limitation` oophorectomy; `#limitation` evidence base; `#limitation` peripheral-not-central | 0.45; 0.45; 0.41; n/a |
+| `ch21-…/sec-04-hormone-replacement-therapy/sec-04-hormone-replacement-therapy.typ` | `<sec:fra-hrt>` | `#warning-env` harm base | 0.60 = min(0.64, 0.60) |
+| `ch07-energy-metabolism/sec-28-prefrontal-executive-energy-adhd/` | `<sec:prefrontal-executive-adhd>` | appended pointer paragraph + moved `#limitation` ascertainment | 0.60 = min(0.90, 0.60) |
+| `ch10-endocrine/sec-03…/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ` | — | probing paragraph only | — |
+| `ch23-symptom-management/sec-01…/adhd-screening-and-nonstimulant/` | `<subsec:adhd-comorbidity-screening>` | `#limitation` screening | 0.38 |
+| `part4-research/hypothesis-registry.typ` | "Entries added 2026-12-09" | 8 rows, `class:` present | mirrors the containers |
+
+## 2. The argument in one page
+
+Two direct bodies disagree about whether women with ADHD have a perimenopausal symptom
+excess: a population cohort (18.0 vs 13.0; 54.2 % vs 30.1 %; PR 1.80 [1.64–1.98]) and an
+independent test (no main effect, no diagnosis × stage interaction, FDR-corrected). The
+certainty difference is 0.08, below the 0.15 band rule, so both sides are presented and
+neither is weighted. Neither body is in ME/CFS and neither measures a dopaminergic marker.
+
+The mechanism is where the record is thin: the receptor limb has a null direct test
+(D2 availability across high/low estrogen), the COMT limb has no ME/CFS measurement
+across the transition, and no study in this cycle's search base measures a dopaminergic
+marker across the perimenopausal transition in ME/CFS. The only central catecholamine test
+(PI-ME/CFS) reports a normal dopaminergic pathway and a central noradrenergic deficiency
+(−15.9 [−26.1, −5.7], P = 0.0006) — the opposite sign to the peripheral blood excess, and
+never merged with it.
+
+The harm base is the strongest evidence here and is not about cognition: Cochrane's
+long-term hormone therapy risks (stroke 1.39, VTE 2.03, breast cancer 1.27 over 24 RCTs,
+45,660 participants), carried at 0.60 with the population weight stated. Clinical guidance
+for perimenopausal ADHD is consensus only (0.38), by authors in one body of work with the
+cohort and the conference notes.
+
+## 3. Links that must hold (all verified at G1)
+
+- ch21 subsection → `@sec:prefrontal-executive-adhd` (energy home) and
+  `@sec:menstrual-cycle-dopaminergic-mast-cell-probe` (`subsubsec-01`, not `subsubsec-05`).
+- ch07 pointer → the ch21 subsection; the ascertainment bound physically lives in ch07 and
+  is pointed at from ch21 — a cross-chapter container reference. An edit to ch07 that
+  deletes it breaks the ch21 claim's bound.
+- ch21 subsection → `@sec:fra-hrt` for the harm evidence; the container lives in sec-04.
+  Same fragility as above.
+- ch23 note → `@subsec:adhd-comorbidity-screening`; the review's sequencing words are
+  quoted **once**, in ch23.
+- ch10 → the ch21 subsection, as a pointer that makes no claim of its own.
+
+## 4. What a reader should check before citing the cycle
+
+1. Every certainty prints its operands (`raw × weight`, or `min(legacy, design-limited)`).
+   No container cites more than its bib ceiling.
+2. Every container carries a falsifier that can fail, and the falsifier bears on the
+   container's own claim (G1's recurring defect class was a falsifier that could not fail).
+3. The absences are bounded to this cycle's search base: 55 PubMed queries, 1,348 records
+   screened, 2015–2026, humans, English, plus two grey pages. Not in the base: EMBASE,
+   PsycINFO, Web of Science, Scopus, registries, reference mining, non-English literature.
+4. Pointers into the appendix cite entry titles; pointers into the record are avoided in
+   published text.
+
+## 5. Residual risk
+
+- The central question rests on one cohort and one null; the cohort, the review and the
+  notes are one body of work (shared authors and presenter), so they are not independent
+  corroboration of each other.
+- Four of the twenty papers are abstract-level or landing-page filings (`Ali`,
+  `Camara`, `Haavisto`, `Hendrix`); `Andys` supplementary forest plots were read by OCR
+  because they are raster.
+- One L2 co-author overlap class (Zhang↔Farhat, 4 shared authors) means the cardiovascular
+  agreement between those two bodies is shared-trial agreement, not independent replication.
+
+## 6. Gate coverage, stated honestly
+
+| Gate | Reads | Does not read |
+|---|---|---|
+| `banned_strings` | the plan's 36-phrase fence, over added lines and the records | prose semantics |
+| `class_container_audit` | plan fence + synthesis §8 Markdown table | any `.typ` container; the 8 published `class:` values are hand-checked at G1 |
+| `cert_drift` | Markdown tables only | `.typ` certainties (a `.typ` input prints "rows with a certainty: 0") |
+| `line_citation_audit` | `plan:`/`skill:`/`summary:`/`log:`/`appendix:` pointers | `.typ` coordinates, which are read by hand at G1 |
+| `replication_scope_audit` | appendix section + records | the new authored chapter files |
+| `fragment_ledger` + `fragment_drift` | synthesis, appendix, records | chapter prose |
+
+This table is the reason G1 ran fourteen passes: the authored layer is the one surface no
+script opens, and every defect it found was of a kind the gates above cannot see.

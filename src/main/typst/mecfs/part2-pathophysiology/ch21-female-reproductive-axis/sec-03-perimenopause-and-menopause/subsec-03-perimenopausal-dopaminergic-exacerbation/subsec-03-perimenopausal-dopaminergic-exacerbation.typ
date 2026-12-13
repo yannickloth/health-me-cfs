@@ -138,8 +138,6 @@ result — one positive, one null — confirms the bound; that is the state the 
 
 *Consequence:* the axis may claim a symptom association in oophorectomised women and
 must not claim dopaminergic neurodegeneration.
-
-*(Severity applicability: unknown — not graded in the source.)*
 ] <lim:fra-perimenopausal-oophorectomy-not-neurodegeneration>
 
 #limitation(title: [The Hormonal-ADHD Evidence Base Is Four to Eleven Studies and Has Not Studied Menopause])[

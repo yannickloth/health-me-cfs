@@ -7555,6 +7555,6 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [Clinical consensus; the clinical-finding floor is not met and no exemption is claimed.],
   class: [clinical consensus],
   chapter-ref: [ch23: ADHD comorbidity screening],
-  prediction: [A controlled trial of the sequencing showing no benefit over a stimulant increase refutes the advice. A revision of the review is a change of opinion, not a test, and is not counted as one.],
+  prediction: [A controlled trial of the sequencing showing no benefit over a stimulant increase refutes the advice. A revision of the review is a change of opinion, not a test, and is not counted as one. No trial in perimenopausal women tests any specific sequencing in this cycle's search base - that is the absence this row registers, and it is bounded to the cycle's base.],
   treatment: [Screening advice only; does not authorise starting or changing a stimulant or hormone therapy in an ME/CFS patient.],
 )
