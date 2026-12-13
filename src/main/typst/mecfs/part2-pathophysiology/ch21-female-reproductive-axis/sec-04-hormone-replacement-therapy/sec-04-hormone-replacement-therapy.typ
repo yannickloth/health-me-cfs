@@ -34,10 +34,14 @@ patients.)* The subgroup counts behind the estimates are printed in the appendix
 entry, because the gallbladder estimate (14,203 participants) and the 5.6-year
 breast-cancer and fracture estimates (1 study, 16,608) do not share a denominator.
 
-*Falsifiable prediction:* an adequately powered trial in the midlife window (women
-within 3 years of the final menstrual period) that finds no excess of stroke, venous
-thromboembolism or breast cancer would refute the transfer of these magnitudes to
-the perimenopausal case.
+*Falsifiable prediction:* an adequately powered trial in the midlife window (women within
+3 years of the final menstrual period) that finds no excess of stroke, venous thromboembolism
+or breast cancer would refute the transfer of these magnitudes to the perimenopausal case.
+The row also records two limbs: an adequately powered stimulant cardiovascular endpoint in
+women is not missing from the base (it is the Zhang female subgroup, uninformative), and an
+adequately powered female-specific MHT cardiovascular endpoint is present in the base itself
+(the combined arm, 16,608 women) — so the unmet limb is a midlife-window trial, not the
+absence of any trial.
 
 *Consequence:* the risks are real and must travel with any discussion of hormone
 therapy. They are also the reason a perimenopausal symptom trial cannot be read as
