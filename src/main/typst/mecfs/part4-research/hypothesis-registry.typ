@@ -7504,6 +7504,42 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 
 #registry-entry(
+  [Estrogen Withdrawal Is Not Confirmed to Produce Dopaminergic Neurodegeneration],
+  type: "L",
+  certainty: "0.45",
+  evidence: [Surgical-menopause cohort: PD outcome null (RR 1.38, 0.76-2.49, I2=89 %), parkinsonism outcome positive (RR 1.80, 1.29-2.52); four observational studies, case definition mixes diagnoses with symptoms.],
+  citations: [@Ali2024OophorectomyPD],
+  mechanism: [Bounds the causal reading: a symptom association in oophorectomised women is not dopaminergic neurodegeneration.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [A diagnosis-confirmed Parkinson's cohort finding no parkinsonism excess refutes the causal reading; one reproducing the excess supports it. The PD null alone decides neither way.],
+  treatment: [None; evidence boundary.],
+)
+
+#registry-entry(
+  [The Hormonal-ADHD Evidence Base Is Four to Eleven Studies and Has Not Studied Menopause],
+  type: "L",
+  certainty: "0.41",
+  evidence: [Four studies led one review to call the evidence "contradicting" (Camara, bib 0.41); eleven led a later one to call it "largely suggestive" (Osianlis, bib 0.49), and the later review states menopause is not yet studied.],
+  citations: [@Camara2022SexHormonesADHD @Osianlis2025ADHDSexHormones],
+  mechanism: [Evidence base, not mechanism: the axis may be described as suggestive, never as established.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [A menopause-stage study in ADHD women that reverses the "largely suggestive" reading, or a review that drops the caveat with no new studies, refutes this bound.],
+  treatment: [None; evidence boundary.],
+)
+
+#registry-entry(
+  [Peripheral Readouts Are Not Central Measures],
+  type: "L",
+  certainty: "n/a",
+  evidence: [Platelet COX activity, blood COMT methylation and blood catecholamines; the filed text's assay-site word is blood, and saliva prints 0 assay-site occurrences.],
+  citations: [@Mosconi2017PerimenopauseBioenergetic @Polli2022COMTCFSFM @Hendrix2025AdrenergicDysfunction],
+  mechanism: [Methodological bound: a peripheral finding may be described as peripheral, never as brain state.],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [Paired CSF/PET and peripheral measures in the same individuals showing strong concordance would refute the bound; discordance confirms it.],
+  treatment: [None; methodological bound.],
+)
+
+#registry-entry(
   [Screening for ADHD in a Perimenopausal Woman: Ask the Question, Do Not Treat From It],
   type: "L",
   certainty: "0.38",

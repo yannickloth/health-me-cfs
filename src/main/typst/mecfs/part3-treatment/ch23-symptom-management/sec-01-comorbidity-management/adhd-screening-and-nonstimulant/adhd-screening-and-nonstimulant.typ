@@ -52,9 +52,11 @@ not licence.
 *Certainty:* 0.38. The `#clinical-finding` floor of 0.60 is not met and no exemption
 is claimed; the note states a consensus position, not a protocol.
 
-*Falsifiable prediction:* a controlled trial of the recommended sequencing in
-perimenopausal women with ADHD that shows no benefit over a stimulant increase — or
-a revision of the review withdrawing the rule — would refute this advice.
+*Falsifiable prediction:* this tests the *advice*, not the underlying consensus claim.
+A controlled trial of the recommended sequencing that shows no benefit over a stimulant
+increase — or a revision of the review withdrawing the rule — would refute it. The
+consensus claim itself ("the question is live, treat it clinically") remains structurally
+unfalsifiable, as §8 row 15 records; it is carried as a `#limitation` for that reason.
 
 *Consequence, and what this note does *not* licence:* it does not authorise
 starting a stimulant, changing a stimulant dose, or starting hormone therapy in an
