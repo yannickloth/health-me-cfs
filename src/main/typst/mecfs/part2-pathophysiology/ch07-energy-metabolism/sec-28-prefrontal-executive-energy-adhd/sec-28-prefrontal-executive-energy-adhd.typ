@@ -71,7 +71,7 @@ strength, and with what evidence, at
 would make the input testable is
 @sec:menstrual-cycle-dopaminergic-mast-cell-probe.
 
-#limitation(title: [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal])[
+#limitation(title: [In This Cycle's Search Base, the Only Central ME/CFS Test of the Dopaminergic Arm Is Normal])[
 The dopaminergic arm of this hypothesis has no central test in ME/CFS that supports
 it. The cycle's only cerebrospinal-fluid bioprofile in ME/CFS patients
 (@Aregawi2026Noradrenergic) reports its *dopaminergic pathway as normal* and, in its

@@ -7457,12 +7457,12 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [Perimenopausal Dopaminergic Exacerbation: Two Direct Bodies, Opposite Verdicts],
   type: "OQ",
   certainty: "0.53 / 0.45",
-  evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent direct test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected (no registration statement in the paper; its power figure is a calculation). Delta 0.08 is below the skill's 0.15 band rule, so neither side is weighted.],
+  evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent direct test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected (no registration statement in the paper; its power figure is a calculation). Delta 0.08 is below the 0.15 band rule, so neither side is weighted.],
   citations: [@JakobsdottirSmari2025PerimenopADHD @Chapman2025ADHDMenopauseNull],
-  mechanism: [Perimenopausal estradiol withdrawal shifts dopaminergic tone; the cohort and the null disagree on whether that produces a symptom excess in women with ADHD.],
+  mechanism: [The link is untested in this cycle: its receptor limb has a null direct test and it carries no stated sign. What the two bodies disagree about is the symptom excess in women with ADHD, not the mechanism.],
   class: [observation],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [A cohort measuring symptoms, FSH/estradiol and interview-ascertained ADHD in the same women across the transition, with surgical menopause and hormone therapy as strata, reproduces the cohort PR within its interval or the null's absence of interaction.],
+  prediction: [An adequately powered study resolving the question in one direction - a diagnosis-by-stage interaction on an attention-sensitive outcome - refutes the pairing: it makes one body wrong rather than different. Two-sided confirmation of both bodies is not a refutation (the container states the same).],
   treatment: [None; the pair is a research question, not a treatment target.],
 )
 
@@ -7475,7 +7475,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [Bounds the dopaminergic reading: a peripheral story cannot claim a central deficit.],
   class: [constraint (ascertainment)],
   chapter-ref: [ch07: prefrontal energy failure as unifying substrate],
-  prediction: [A second independent CSF bioprofile in ME/CFS reporting a dopaminergic deficit would refute the limitation.],
+  prediction: [A second independent CSF bioprofile reporting a dopaminergic deficit on the dopaminergic panel, or a dopaminergic imaging study (DAT/D2R PET) showing a group-level deficit in ME/CFS, would refute the limitation (the container carries both limbs).],
   treatment: [None; ascertainment constraint.],
 )
 
@@ -7502,7 +7502,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [A bioenergetic gradient is not a dopaminergic measurement; the axes are held separate so neither borrows the other's certainty.],
   class: [observation],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [If a dopaminergic tracer in the same women correlates with the gradient at r > 0.5, the two axes are not separate and this registration fails.],
+  prediction: [If a two-site age-matched cohort reproduces the gradient AND a dopaminergic tracer in the same women correlates with it at r > 0.5, the two axes are not separate and this registration fails.],
   treatment: [None; neither axis is a treatment target as stated.],
 )
 

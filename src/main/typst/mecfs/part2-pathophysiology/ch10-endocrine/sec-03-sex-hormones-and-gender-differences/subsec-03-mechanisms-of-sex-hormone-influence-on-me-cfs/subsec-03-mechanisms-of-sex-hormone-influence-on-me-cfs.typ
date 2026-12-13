@@ -35,6 +35,6 @@ Several reproductive-axis mechanisms above have a plausible perimenopausal conse
 any of them acts together with another there is not established by anything in this chapter. The consequence
 for this chapter is narrow: estrogen's influence on the dopaminergic system is a
 neuroendocrine mechanism that *could* link the reproductive axis to the prefrontal
-and autonomic features this document describes elsewhere, and that link, if it exists, is where the perimenopausal subsection argues it:
+and autonomic features this document describes elsewhere, and that link, if it exists, is where the perimenopausal subsection examines it:
 @sec:fra-perimenopausal-dopaminergic-exacerbation. This chapter does not claim the
 link; it names the section that argues it and the evidence that section holds.
