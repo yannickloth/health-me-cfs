@@ -7511,7 +7511,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Ali2024OophorectomyPD],
   mechanism: [Bounds the causal reading: a symptom association in oophorectomised women is not dopaminergic neurodegeneration.],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [A diagnosis-confirmed Parkinson's cohort finding no parkinsonism excess refutes the causal reading; one reproducing the excess supports it. The PD null alone decides neither way.],
+  prediction: [A diagnosis-confirmed Parkinson's cohort finding no parkinsonism excess refutes the causal reading. The PD null alone decides neither way.],
   treatment: [None; evidence boundary.],
 )
 

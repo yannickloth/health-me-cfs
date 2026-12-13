@@ -23,8 +23,9 @@ That calculation is the authors' arithmetic, not a pre-registration — the pape
 prints no registration statement.
 
 The mechanistic reading is where the record is thinnest. Estradiol modulates
-dopaminergic tone through receptor and transporter density and through COMT and MAO
-clearance, so perimenopausal withdrawal has a plausible dopaminergic consequence —
+dopaminergic tone through receptor and transporter density and through COMT
+clearance (an MAO route is often named in the literature, but this cycle retrieved no MAO
+measurement and states none), so perimenopausal withdrawal has a plausible dopaminergic consequence —
 but that link is unmeasured in this cycle's base, and it is stated here as a
 mechanism under test, not as a measurement. No retrieved study measures a
 dopaminergic marker across the perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
@@ -126,8 +127,7 @@ heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Seve
 applicability: unknown — the cohort is a surgical-menopause registry, not ME/CFS.)*
 
 *Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
-category) that finds *no* parkinsonism excess would refute the causal reading; one that reproduces
-the parkinsonism excess supports it.
+category) that finds *no* parkinsonism excess would refute the causal reading.
 
 *Consequence:* the axis may claim a symptom association in oophorectomised women and
 must not claim dopaminergic neurodegeneration.
