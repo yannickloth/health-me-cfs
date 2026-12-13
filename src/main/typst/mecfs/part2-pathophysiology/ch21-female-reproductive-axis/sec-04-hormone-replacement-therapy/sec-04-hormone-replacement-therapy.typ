@@ -38,7 +38,7 @@ breast-cancer and fracture estimates (1 study, 16,608) do not share a denominato
 *Falsifiable prediction:* an adequately powered trial in the midlife window (women within
 3 years of the final menstrual period) that finds no excess of stroke, venous thromboembolism
 or breast cancer would refute the transfer of these magnitudes to the perimenopausal case.
-The row also records two limbs: an adequately powered stimulant cardiovascular endpoint in
+This container records two limbs (the registry row carries the bound, not the limbs): an adequately powered stimulant cardiovascular endpoint in
 women is not missing from the base (it is the Zhang female subgroup, uninformative), and an
 adequately powered female-specific MHT cardiovascular endpoint is present in the base itself
 (the combined arm, 16,608 women) — so the unmet limb is a midlife-window trial, not the

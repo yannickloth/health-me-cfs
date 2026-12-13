@@ -24,12 +24,15 @@ required, 656 obtained) says the null is not a power failure on the main contras
 That calculation is the authors' arithmetic, not a pre-registration — the paper
 prints no registration statement.
 
-The mechanistic reading is where the record is thinnest. One mechanism offered in the literature — untested in this cycle — is that estradiol modulates
-dopaminergic tone through receptor density, transporter density and COMT clearance. The receptor limb has a null direct test (cited below); the COMT limb has no ME/CFS measurement across the transition at all. The one direct test of the receptor limb in this
-cycle's base is null: D2 availability does not differ between high- and low-estrogen states
-(@Petersen2021D2estradiol: 16 healthy women, ages 23–45, appendix entry). No MAO measurement was retrieved. The link is therefore
-stated here as a mechanism under test, not as a measurement, and its receptor limb is not
-supported by the direct evidence the cycle holds. In this cycle's search base, no study measures a dopaminergic marker across the
+The mechanistic reading is where the record is thinnest. One mechanism offered in the
+literature — untested in this cycle — is that estradiol modulates dopaminergic tone through
+receptor density, transporter density and COMT clearance. The receptor limb has a null direct
+test, and that test comes from a pre-existing corpus key rather than from one of the twenty
+papers this cycle scored: @Petersen2021D2estradiol reports D2 availability not differing between
+high- and low-estrogen states (16 healthy women, ages 23–45). The COMT limb has no ME/CFS
+measurement across the transition in this cycle's search base, and no MAO measurement was
+retrieved. The link is therefore stated here as a mechanism under test, not as a measurement,
+and its receptor limb is not supported by the direct evidence the cycle holds. In this cycle's search base, no study measures a dopaminergic marker across the
 perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
 central catecholamine test in ME/CFS patients reports a *noradrenergic deficiency*
 with a normal dopaminergic pathway — see the ascertainment constraint below. The
@@ -44,8 +47,7 @@ with ADHD (@JakobsdottirSmari2025PerimenopADHD: total score 18.0 vs 13.0; 54.2 %
 independent test with an adequate sample reports no main effect and no
 diagnosis-by-stage interaction (@Chapman2025ADHDMenopauseNull, FDR-corrected). The
 cycle's certainty difference is 0.08, below the 0.15 band rule, so both
-sides are presented and neither is weighted. Conflicts of interest, stated because the row records
-them: the cohort's author list includes Wynchank and Kooij (filed text :11, :13), and the review states that
+sides are presented and neither is weighted. Conflicts of interest, stated here and recorded in the registry row: the cohort's author list includes Wynchank and Kooij (filed text :11, :13), and the review states that
 they are "founders and owners of the ADHD Powerbank" (:562–563); Larsson reports Shire and Medice
 fees (appendix entry).
 

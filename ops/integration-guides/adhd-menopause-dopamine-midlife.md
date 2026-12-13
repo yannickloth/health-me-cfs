@@ -305,6 +305,8 @@ claim lives, what it rests on, how strong it is, and what would falsify it.
 |---|---|---|---|
 | `ch21-female-reproductive-axis/sec-03-perimenopause-and-menopause/subsec-03-perimenopausal-dopaminergic-exacerbation/` | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#open-question` pair (Jakobsdottir/Chapman); `#limitation` oophorectomy; `#limitation` evidence base; `#limitation` peripheral-not-central | 0.45; 0.45; 0.41; n/a |
 | `ch21-…/sec-04-hormone-replacement-therapy/sec-04-hormone-replacement-therapy.typ` | `<sec:fra-hrt>` | `#warning-env` harm base | 0.60 = min(0.64, 0.60) |
+| `ch21-…/subsec-03` (same subsection) | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#speculation` two-axes (energy vs dopaminergic) | 0.42 = raw 0.70 × weight 0.60 |
+| `ch25-…/sec-09/subsec-02-the-noradrenergic-selectivity-node` | `<sec:noradrenergic-node>` | one line bounded: single-cohort, no second body in this cycle's base | 0.40 |
 | `ch07-energy-metabolism/sec-28-prefrontal-executive-energy-adhd/` | `<sec:prefrontal-executive-adhd>` | appended pointer paragraph + moved `#limitation` ascertainment | 0.60 = min(0.90, 0.60) |
 | `ch10-endocrine/sec-03…/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ` | — | probing paragraph only | — |
 | `ch23-symptom-management/sec-01…/adhd-screening-and-nonstimulant/` | `<subsec:adhd-comorbidity-screening>` | `#limitation` screening | 0.38 |
@@ -347,8 +349,10 @@ cohort and the conference notes.
 
 ## 4. What a reader should check before citing the cycle
 
-1. Every certainty prints its operands (`raw × weight`, or `min(legacy, design-limited)`).
-   No container cites more than its bib ceiling.
+1. Every certainty prints its operands (`raw × weight`, or `min(legacy, design-limited)`), with two
+documented exceptions where the value is the source's own score and the operand is the ceiling it was
+checked against: Ali 0.45 (the abstract's four-study score) and the ch23 note 0.38 (consensus, floor
+not met). No container cites more than its bib ceiling.
 2. Every container carries a falsifier that can fail, and the falsifier bears on the
    container's own claim (G1's recurring defect class was a falsifier that could not fail).
 3. The absences are bounded to this cycle's search base: 55 PubMed queries, 1,348 records
