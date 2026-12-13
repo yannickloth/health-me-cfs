@@ -63,4 +63,6 @@ starting a stimulant, changing a stimulant dose, or starting hormone therapy in 
 ME/CFS patient. Stimulant cardiovascular risk and hormone-therapy vascular risk are
 real and are stated in the entries this note points to; the co-prescription and
 interaction check belongs to the treatment-safety pass, not to this note.
+
+*(Severity applicability: unknown — not graded in the source.)*
 ] <lim:ch23-perimenopausal-adhd-screening>

@@ -42,4 +42,6 @@ the perimenopausal case.
 *Consequence:* the risks are real and must travel with any discussion of hormone
 therapy. They are also the reason a perimenopausal symptom trial cannot be read as
 evidence that hormone therapy is safe for ME/CFS patients.
+
+*(Severity applicability: unknown — not graded in the source.)*
 ] <warn:fra-perimenopausal-mht-harm>

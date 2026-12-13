@@ -127,11 +127,12 @@ applicability: unknown — the cohort is a surgical-menopause registry, not ME/C
 
 *Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
 category) that finds *no* parkinsonism excess would refute the causal reading; one that reproduces
-the parkinsonism excess supports it. (The PD null alone cannot decide either way — it is the
-confirming half of the two-sided record, not a refutation.)
+the parkinsonism excess supports it.
 
 *Consequence:* the axis may claim a symptom association in oophorectomised women and
 must not claim dopaminergic neurodegeneration.
+
+*(Severity applicability: unknown — not graded in the source.)*
 ] <lim:fra-perimenopausal-oophorectomy-not-neurodegeneration>
 
 #limitation(title: [The Hormonal-ADHD Evidence Base Is Four to Eleven Studies and Has Not Studied Menopause])[
@@ -168,4 +169,6 @@ confirm it.
 
 *Consequence:* a peripheral finding may be described as peripheral. Any sentence
 that reads a blood or platelet marker as brain state is unsupported.
+
+*(Severity applicability: unknown — not graded in the source.)*
 ] <lim:fra-perimenopausal-peripheral-not-central>
