@@ -7500,7 +7500,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   evidence: [Single-site FDG-PET cohort, n=43: brain glucose metabolism 19 % lower post- vs premenopausal, 13 % against perimenopausal, 8 % between perimenopausal and premenopausal; parallel platelet COX gradient. Groups not matched; postmenopausal group older; analyses adjust for age.],
   citations: [@Mosconi2017PerimenopauseBioenergetic],
   mechanism: [A bioenergetic gradient is not a dopaminergic measurement; the axes are held separate so neither borrows the other's certainty.],
-  class: [mechanism (capped)],
+  class: [observation],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
   prediction: [If a dopaminergic tracer in the same women correlates with the gradient at r > 0.5, the two axes are not separate and this registration fails.],
   treatment: [None; neither axis is a treatment target as stated.],
@@ -7516,7 +7516,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [Bounds the causal reading: a symptom association in oophorectomised women is not dopaminergic neurodegeneration.],
   class: [constraint (evidence boundary)],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [A diagnosis-confirmed Parkinson's cohort finding no parkinsonism excess refutes the causal reading. The PD null alone decides neither way.],
+  prediction: [A diagnosis-confirmed Parkinson's cohort that finds BOTH the parkinsonism excess and a PD-incidence excess refutes this bound: it would resolve the two-sided record upward and "not confirmed" would be wrong. A split result confirms the bound.],
   treatment: [None; evidence boundary.],
 )
 
@@ -7529,7 +7529,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [Evidence base, not mechanism: the axis may be described as suggestive, never as established.],
   class: [constraint (evidence base)],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
-  prediction: [A menopause-stage study in ADHD women that reverses the "largely suggestive" reading, or a review that drops the caveat with no new studies, refutes this bound.],
+  prediction: [A menopause-stage study in ADHD women that reverses the "largely suggestive" reading refutes this bound; a review that drops the caveat with no new studies is a change of opinion, not a test.],
   treatment: [None; evidence boundary.],
 )
 
@@ -7555,6 +7555,6 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [Clinical consensus; the clinical-finding floor is not met and no exemption is claimed.],
   class: [clinical consensus],
   chapter-ref: [ch23: ADHD comorbidity screening],
-  prediction: [A controlled trial of the sequencing showing no benefit over a stimulant increase, or a revision withdrawing the rule, refutes the advice.],
+  prediction: [A controlled trial of the sequencing showing no benefit over a stimulant increase refutes the advice. A revision of the review is a change of opinion, not a test, and is not counted as one.],
   treatment: [Screening advice only; does not authorise starting or changing a stimulant or hormone therapy in an ME/CFS patient.],
 )

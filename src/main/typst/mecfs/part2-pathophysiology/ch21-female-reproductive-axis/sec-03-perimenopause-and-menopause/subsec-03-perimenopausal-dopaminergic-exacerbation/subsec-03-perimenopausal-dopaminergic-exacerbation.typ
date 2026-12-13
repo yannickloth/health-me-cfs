@@ -3,14 +3,14 @@
 === Perimenopausal Dopaminergic Exacerbation: the Estrogen–Dopamine Axis
 <sec:fra-perimenopausal-dopaminergic-exacerbation>
 
-The perimenopausal window is the one point in the female lifespan where a
-dopaminergic symptom profile can appear *and* an energetic one can worsen at the
-same time. The question this subsection answers is narrow: does the evidence
+The perimenopausal window is one point in the female lifespan where a dopaminergic
+symptom profile can appear and an energetic one can worsen at the same time. The question this subsection answers is narrow: does the evidence
 support a perimenopausal dopaminergic contribution to ME/CFS-relevant symptom
 burden, or only a general menopausal worsening that ME/CFS shares with every other
 condition?
 
-Two bodies answer it directly, and they disagree. The Icelandic population-based
+Two bodies bear on it, and they disagree — neither is in ME/CFS and neither measures a
+dopaminergic marker, so what they test is the symptom claim, not the mechanism. The Icelandic population-based
 cohort (@JakobsdottirSmari2025PerimenopADHD) finds a large symptom excess in women
 with ADHD across the transition: total perimenopausal symptom score 18.0 vs 13.0,
 and 54.2 % vs 30.1 % reporting *severe perimenopausal symptoms* (PR 1.80, 95 %
@@ -23,7 +23,7 @@ That calculation is the authors' arithmetic, not a pre-registration — the pape
 prints no registration statement.
 
 The mechanistic reading is where the record is thinnest. One mechanism offered in the literature — untested in this cycle — is that estradiol modulates
-dopaminergic tone through receptor density, transporter density and COMT clearance. The one direct test of the receptor limb in this
+dopaminergic tone through receptor density, transporter density and COMT clearance. The receptor limb has a null direct test (cited below); the COMT limb has no ME/CFS measurement across the transition at all. The one direct test of the receptor limb in this
 cycle's base is null: D2 availability does not differ between high- and low-estrogen states
 (@Petersen2021D2estradiol, appendix entry). No MAO measurement was retrieved. The link is therefore
 stated here as a mechanism under test, not as a measurement, and its receptor limb is not
