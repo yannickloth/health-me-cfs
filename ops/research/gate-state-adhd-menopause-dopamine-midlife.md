@@ -15,7 +15,7 @@ content hash below (the file carries no timestamp, so two runs over one tree agr
 | bans (cycle appendix section) | `python3 ops/scripts/banned_strings.py --plan …` | 0 | banned_strings: 0 hit(s) in 1 scanned scope(s); 0 path(s) dropped by scope |
 | bans (records) | `python3 ops/scripts/banned_strings.py --plan …` | 0 | banned_strings: 0 hit(s) in 5 scanned scope(s); 0 path(s) dropped by scope |
 | class -> container | `python3 ops/scripts/class_container_audit.py --plan …` | 0 | class_container_audit: 0 finding(s); 16 §8 row(s) checked against 6 mapping line(s) |
-| replication scope + author overlap | `python3 ops/scripts/replication_scope_audit.py --typ …` | 1 | replication_scope_audit: 1 finding(s); 37 replication field(s) (label-scoped) + 297 claim line(s) (line-scoped) examined in 5 scope(s); 0 unscoped self-refuting absence field(s) reported and 2 scoped; 7/12 author-overlap pair(s) disclosed (0 undisclosed in published scopes, 5 in records) |
+| replication scope + author overlap | `python3 ops/scripts/replication_scope_audit.py --typ …` | 0 | replication_scope_audit: 0 finding(s); 37 replication field(s) (label-scoped) + 297 claim line(s) (line-scoped) examined in 5 scope(s); 0 unscoped self-refuting absence field(s) reported and 2 scoped; 7/12 author-overlap pair(s) disclosed (0 undisclosed in published scopes, 5 in records) |
 | quoted strings | `python3 ops/scripts/quoted_string_audit.py --stream …` | 0 | quoted_string_audit: quotations examined: 46; attributed to a key: 46; verified in that source: 42; self-attributed: 4; unfiled-source notes: 0; quoted spans skipped as non-prose (link/URL/single token): 70; record quotations naming no key: 0; verified by a key outside the quotation's own clause: 0; ambiguous short-form citations: 1; findings: 0 |
 | certainty drift + bump log | `python3 ops/scripts/cert_drift.py --stream …` | 0 | cert_drift: 0 finding(s) |
 | citation keys | `python3 ops/scripts/citation_key_audit.py --stream …` | 0 | citation_key_audit: 0 hard finding(s) |
@@ -26,4 +26,4 @@ content hash below (the file carries no timestamp, so two runs over one tree agr
 | ledger freshness | `python3 ops/scripts/fragment_ledger.py --stream …` | 0 | findings: 959 |
 | Typst source audit | `java --source 25 …` | 0 | INFO — 15 pipeline-path reference(s) in Typst source outside comments (baseline 15) in [src/main/typst/mecfs/part2-pathophysiology/ch17-speculative-hypotheses/ch14d-cross-disease.typ x1, src/main/typst/mecfs/part3-treatment/ch25-mechanistic-cascade-tracing/sec-09-cross-hypothesis-convergence-patterns/subsec-02-the-noradrenergic-selectivity-node/subsec-02-the-noradrenergic-selectivity-node.typ x1,  |
 
-content sha256: `13cbbb9903b2a077`
+content sha256: `284fdaec690d62d6`
