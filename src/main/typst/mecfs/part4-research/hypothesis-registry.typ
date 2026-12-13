@@ -7472,7 +7472,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal while the central noradrenergic pathway is deficient in the PI-ME/CFS cohort (−15.9 [−26.1, −5.7], P = 0.0006; the paper's −18.3 figure is a different subgroup); the peripheral blood adrenergic excess is the opposite sign and is never merged with it.],
   citations: [@Aregawi2026Noradrenergic],
   mechanism: [Bounds the dopaminergic reading: a peripheral story cannot claim a central deficit.],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch07: prefrontal energy failure as unifying substrate],
   prediction: [A second independent CSF bioprofile in ME/CFS reporting a dopaminergic deficit would refute the limitation.],
   treatment: [None; ascertainment constraint.],
 )
@@ -7508,7 +7508,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   certainty: "0.38",
   evidence: [Mechanistic inference from two literatures no single study joins; the only central dopaminergic test in ME/CFS is normal.],
   citations: [@Aregawi2026Noradrenergic],
-  mechanism: [Estradiol raises D1 availability and lowers COMT clearance; withdrawal moves prefrontal catecholamine tone along the same load-dependent curve the section attributes to substrate limitation.],
+  mechanism: [The estradiol-to-COMT link has no stated sign and no included paper in this cycle's base; what is registered is that the hormonal input, if it exists, would move prefrontal catecholamine tone along the load-dependent curve this section attributes to substrate limitation.],
   chapter-ref: [ch07: prefrontal energy failure as unifying substrate],
   prediction: [In a within-woman design across the transition, load-dependent prefrontal performance tracks estradiol decline *and* improves on catecholamine support while resting performance is stable. If load-dependent performance is stable across the transition, the claimed input does not exist.],
   treatment: [None; predicts a transient, potentially treatable worsening, not a therapy.],

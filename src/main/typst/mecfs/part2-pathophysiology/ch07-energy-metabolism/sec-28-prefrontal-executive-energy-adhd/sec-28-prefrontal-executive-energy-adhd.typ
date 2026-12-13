@@ -82,9 +82,9 @@ subgroup's figure and is not used here.) The finding is a single-site, cross-sec
 study (N=16, per-pathway panels n=15), and no second body testing the same measure
 in ME/CFS was retrieved in this cycle's search base.
 
-*Certainty:* 0.60 = min(0.90 legacy ceiling, 0.60 design-limited); cap 0.65
-(non-randomized cross-sectional) × weight 1.00 (ME/CFS patients), raw 0.60 recorded
-as a judgment (single site, N=16/n=15, cross-sectional CSF). *(Severity
+*Certainty:* 0.60 = min(0.90, 0.60) — the bib ceiling is 0.90 and the design-limited value is
+raw 0.60 recorded as a judgment (single site, N=16/n=15, cross-sectional CSF) × weight 1.00
+(ME/CFS patients) = 0.60. *(Severity
 applicability: unknown — no severity grading in the source.)* This is a
 `#limitation`, not a mechanism claim: it bounds what the dopaminergic reading of the
 perimenopausal window may assert.

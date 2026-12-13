@@ -46,8 +46,9 @@ sides are presented and neither is weighted.
 *Certainty:* the pair is carried at *0.45 = min(0.53, 0.45)*, the scheme being raw × weight — the cohort
 at 0.53 (raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53; its own ascertainment —
 self-reported ADHD, cross-sectional symptom measurement — is carried in the record, not as an
-unnumbered deduction) and the null at 0.45 (raw 0.75 × weight 0.60 = 0.45, its population
-excluding surgical menopause and women on hormone therapy or hormonal contraceptives). Neither reaches
+unnumbered deduction) and the null at 0.45 (raw 0.60 × population weight 0.75 = 0.45; the survey's population is
+general adult women, which is what the 0.75 weight encodes, and its own exclusions — surgical
+menopause, hormone therapy, hormonal contraceptives — are stated in C1). Neither reaches
 the `#clinical-finding` floor of 0.60. *(Severity applicability: unknown — the
 outcome is a symptom-severity checklist in a population cohort, not a severity
 grading of ME/CFS.)*
@@ -86,8 +87,9 @@ is carried once, in the treatment chapter at @subsec:adhd-comorbidity-screening.
 A single-site FDG-PET cohort of 43 healthy midlife women in three endocrine stages
 (@Mosconi2017PerimenopauseBioenergetic: 15 premenopausal controls, 14
 perimenopausal, 14 postmenopausal) reports a perimenopausal bioenergetic gradient —
-brain glucose metabolism 19 % lower in postmenopausal than premenopausal women, 13 %
-lower against the perimenopausal group, 8 % between perimenopausal and premenopausal
+brain glucose metabolism in AD-vulnerable regions (age- and pons-adjusted) 19 % lower in
+postmenopausal than premenopausal women, 13 % lower against the perimenopausal group, 8 %
+between perimenopausal and premenopausal
 — and a parallel platelet COX gradient. The groups were not matched: the
 postmenopausal group was older, and the analyses adjust for age rather than match on
 it.
@@ -123,9 +125,10 @@ PD-incidence claim, because parkinsonism is a symptom category, not a diagnosis.
 heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Severity
 applicability: unknown — the cohort is a surgical-menopause registry, not ME/CFS.)*
 
-*Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint
-(not a symptom category) that reproduces the parkinsonism excess would support the
-causal reading; one that reproduces the PD null only would refute it.
+*Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
+category) that finds *no* parkinsonism excess would refute the causal reading; one that reproduces
+the parkinsonism excess supports it. (The PD null alone cannot decide either way — it is the
+confirming half of the two-sided record, not a refutation.)
 
 *Consequence:* the axis may claim a symptom association in oophorectomised women and
 must not claim dopaminergic neurodegeneration.
@@ -152,7 +155,7 @@ established one.
 
 #limitation(title: [Peripheral Readouts Are Not Central Measures])[
 This axis leans on peripheral readouts — platelet COX activity, blood COMT
-methylation, plasma catecholamines — and none of them is a brain measurement. The
+methylation, blood catecholamines — and none of them is a brain measurement. The
 filed text's assay-site word for the catecholamine figures is `blood` (`plasma`,
 `saliva` and `serum` print 0 assay-site occurrences), so the compartment is stated
 and never generalised.
