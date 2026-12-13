@@ -70,3 +70,30 @@ strength, and with what evidence, at
 @sec:fra-perimenopausal-dopaminergic-exacerbation. The within-woman contrast that
 would make the input testable is
 @sec:menstrual-cycle-dopaminergic-mast-cell-probe.
+
+#limitation(title: [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal])[
+The dopaminergic arm of this hypothesis has no central test in ME/CFS that supports
+it. The cycle's only cerebrospinal-fluid bioprofile in ME/CFS patients
+(@Aregawi2026Noradrenergic) reports its *dopaminergic pathway as normal* and, in its
+PI-ME/CFS cohort, a *central noradrenergic deficiency* (−15.9 [−26.1, −5.7], P = 0.0006) —
+the opposite sign to the peripheral adrenergic *excess* measured in blood, which is
+why the two are never merged. (The paper's −18.3 [−31.3, −5.3], P = 0.0018 is a different
+subgroup's figure and is not used here.) The finding is a single-site, cross-sectional CSF
+study (N=16, per-pathway panels n=15), and no second body testing the same measure
+in ME/CFS was retrieved in this cycle's search base.
+
+*Certainty:* 0.60 = min(0.90 legacy ceiling, 0.60 design-limited); cap 0.65
+(non-randomized cross-sectional) × weight 1.00 (ME/CFS patients), raw 0.60 recorded
+as a judgment (single site, N=16/n=15, cross-sectional CSF). *(Severity
+applicability: unknown — no severity grading in the source.)* This is a
+`#limitation`, not a mechanism claim: it bounds what the dopaminergic reading of the
+perimenopausal window may assert.
+
+*Falsifiable prediction:* a second, independent CSF bioprofile in ME/CFS patients
+reporting a *dopaminergic* deficit, or a replication of the noradrenergic
+deficiency in the dopaminergic pathway, would refute this limitation.
+
+*Consequence:* the perimenopausal dopaminergic story is a *peripheral and clinical*
+story in this document. Any statement that relies on a central dopaminergic deficit
+in ME/CFS is unsupported and must be written as such.
+] <lim:fra-perimenopausal-normal-dopaminergic-arm>

@@ -65,32 +65,11 @@ not be attributed to a single mechanism, and the reason the record cites both
 papers together or not at all.
 ] <oq:fra-perimenopausal-dopamine-pair>
 
-#limitation(title: [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal])[
-The dopaminergic arm of this hypothesis has no central test in ME/CFS that supports
-it. The cycle's only cerebrospinal-fluid bioprofile in ME/CFS patients
-(@Aregawi2026Noradrenergic) reports its *dopaminergic pathway as normal* and, in its
-PI-ME/CFS cohort, a *central noradrenergic deficiency* (−15.9 [−26.1, −5.7], P = 0.0006) —
-the opposite sign to the peripheral adrenergic *excess* measured in blood, which is
-why the two are never merged. (The paper's −18.3 [−31.3, −5.3], P = 0.0018 is a different
-subgroup's figure and is not used here.) The finding is a single-site, cross-sectional CSF
-study (N=16, per-pathway panels n=15), and no second body testing the same measure
-in ME/CFS was retrieved in this cycle's search base.
+The ascertainment bound on this mechanism — that the only central ME/CFS test in
+this cycle's search base reports a normal dopaminergic pathway and a central
+noradrenergic deficiency — is carried where its licensed home is, at ch07
+@sec:prefrontal-executive-adhd.
 
-*Certainty:* 0.60 = min(0.90 legacy ceiling, 0.60 design-limited); cap 0.65
-(non-randomized cross-sectional) × weight 1.00 (ME/CFS patients), raw 0.60 recorded
-as a judgment (single site, N=16/n=15, cross-sectional CSF). *(Severity
-applicability: unknown — no severity grading in the source.)* This is a
-`#limitation`, not a mechanism claim: it bounds what the dopaminergic reading of the
-perimenopausal window may assert.
-
-*Falsifiable prediction:* a second, independent CSF bioprofile in ME/CFS patients
-reporting a *dopaminergic* deficit, or a replication of the noradrenergic
-deficiency in the dopaminergic pathway, would refute this limitation.
-
-*Consequence:* the perimenopausal dopaminergic story is a *peripheral and clinical*
-story in this document. Any statement that relies on a central dopaminergic deficit
-in ME/CFS is unsupported and must be written as such.
-] <lim:fra-perimenopausal-normal-dopaminergic-arm>
 
 The harm evidence for long-term hormone therapy — its magnitudes, its
 outcome denominators and its capped certainty — is stated in the HRT section at
@@ -130,3 +109,60 @@ document must not present them as a single mechanism.
 
 In this cycle's search base, no study links these two observations; the link is
 unmeasured.
+
+
+#limitation(title: [Estrogen Withdrawal Is Not Confirmed to Produce Dopaminergic Neurodegeneration])[
+The strongest causal reading of this axis — that estrogen withdrawal drives
+dopaminergic neurodegeneration — is not confirmed. The surgical-menopause cohort
+study (@Ali2024OophorectomyPD) reports its Parkinson's-disease outcome as null
+(RR 1.38, 0.76–2.49, I²=89 %) and its parkinsonism outcome as positive (RR 1.80,
+1.29–2.52); the record keeps both halves and restricts the ceiling to the
+PD-incidence claim, because parkinsonism is a symptom category, not a diagnosis.
+
+*Certainty:* 0.45 (Ali's own score: four observational studies, high
+heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Severity
+applicability: unknown — the cohort is a surgical-menopause registry, not ME/CFS.)*
+
+*Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint
+(not a symptom category) that reproduces the parkinsonism excess would support the
+causal reading; one that reproduces the PD null only would refute it.
+
+*Consequence:* the axis may claim a symptom association in oophorectomised women and
+must not claim dopaminergic neurodegeneration.
+] <lim:fra-perimenopausal-oophorectomy-not-neurodegeneration>
+
+#limitation(title: [The Hormonal-ADHD Evidence Base Is Four to Eleven Studies and Has Not Studied Menopause])[
+The hormonal-ADHD literature this axis draws on is small and its own reviews
+disagree on its direction: four studies led one review to call the evidence
+"contradicting" on the question (@Camara2022SexHormonesADHD), while eleven led a
+later one to call it "largely suggestive" (@Osianlis2025ADHDSexHormones) — and the
+later review states that menopause itself is not yet studied.
+
+*Certainty:* 0.41 = min(0.41, 0.49) over the two named sources (`LC_ALL=C.UTF-8 qalc
+"min(0.41,0.49)"` = 0.41). *(Severity applicability: unknown — neither review
+addresses ME/CFS severity.)*
+
+*Falsifiable prediction:* a study of menopause-stage effects in ADHD women that
+reverses the "largely suggestive" reading, or a review that removes the caveat
+without new studies, would refute this bound.
+
+*Consequence:* the axis may be described as a suggestive literature, never as an
+established one.
+] <lim:fra-perimenopausal-evidence-base>
+
+#limitation(title: [Peripheral Readouts Are Not Central Measures])[
+This axis leans on peripheral readouts — platelet COX activity, blood COMT
+methylation, plasma catecholamines — and none of them is a brain measurement. The
+filed text's assay-site word for the catecholamine figures is `blood` (`plasma`,
+`saliva` and `serum` print 0 assay-site occurrences), so the compartment is stated
+and never generalised.
+
+*Certainty:* n/a — this is a methodological bound, not a measured quantity.
+
+*Falsifiable prediction:* paired CSF/PET and peripheral measures in the same
+individuals showing strong concordance would refute the bound; discordance would
+confirm it.
+
+*Consequence:* a peripheral finding may be described as peripheral. Any sentence
+that reads a blood or platelet marker as brain state is unsupported.
+] <lim:fra-perimenopausal-peripheral-not-central>
