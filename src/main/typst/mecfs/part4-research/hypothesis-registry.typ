@@ -7482,7 +7482,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 #registry-entry(
   [Menopausal Hormone Therapy Carries Established Vascular and Cancer Risks],
   type: "L",
-  certainty: "0.60",
+  certainty: "0.60 = min(0.64, 0.60)",
   evidence: [Cochrane, 24 RCTs, 45,660 participants: stroke RR 1.39, venous thromboembolism RR 2.03, breast cancer RR 1.27; combined arm mean 5.6 y, oestrogen-only arm mean 7 y. Outcome denominators differ (gallbladder 14,203; 5.6-year breast and fracture 1 study, 16,608).],
   citations: [@BofillRodriguez2025CochraneHT],
   mechanism: [Harm bound for any hormone-therapy discussion; population a decade past the midlife window, so transfer is directional.],

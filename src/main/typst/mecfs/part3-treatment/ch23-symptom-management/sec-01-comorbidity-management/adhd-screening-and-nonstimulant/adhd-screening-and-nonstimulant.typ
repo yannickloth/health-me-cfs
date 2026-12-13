@@ -52,9 +52,9 @@ not licence.
 *Certainty:* 0.38. The `#clinical-finding` floor of 0.60 is not met and no exemption
 is claimed; the note states a consensus position, not a protocol.
 
-*Falsifiable prediction:* this tests the *advice*, not the underlying consensus claim.
-A controlled trial of the recommended sequencing that shows no benefit over a stimulant
-increase — or a revision of the review withdrawing the rule — would refute it. The
+*Falsifiable prediction:* this tests the *advice*: a controlled trial of the recommended sequencing
+that finds no benefit over a stimulant increase refutes it. A revision of the review is a change of
+opinion, not a test, and is not counted as one. The
 consensus claim itself ("the question is live, treat it clinically") cannot be falsified by any
 outcome this document could observe, which is why it is carried as a `#limitation`.
 

@@ -22,8 +22,8 @@ required, 656 obtained) says the null is not a power failure on the main contras
 That calculation is the authors' arithmetic, not a pre-registration — the paper
 prints no registration statement.
 
-The mechanistic reading is where the record is thinnest. The mechanism usually offered is that estradiol modulates dopaminergic tone through receptor
-density, transporter density and COMT clearance. The one direct test of the receptor limb in this
+The mechanistic reading is where the record is thinnest. One mechanism offered in the literature — untested in this cycle — is that estradiol modulates
+dopaminergic tone through receptor density, transporter density and COMT clearance. The one direct test of the receptor limb in this
 cycle's base is null: D2 availability does not differ between high- and low-estrogen states
 (@Petersen2021D2estradiol, appendix entry). No MAO measurement was retrieved. The link is therefore
 stated here as a mechanism under test, not as a measurement, and its receptor limb is not
@@ -42,7 +42,9 @@ with ADHD (@JakobsdottirSmari2025PerimenopADHD: total score 18.0 vs 13.0; 54.2 %
 independent test with an adequate sample reports no main effect and no
 diagnosis-by-stage interaction (@Chapman2025ADHDMenopauseNull, FDR-corrected). The
 cycle's certainty difference is 0.08, below the skill's 0.15 band rule, so both
-sides are presented and neither is weighted.
+sides are presented and neither is weighted. Conflicts of interest, stated because the row records
+them: the cohort's author list includes the founders of a commercial ADHD platform (Wynchank, Kooij:
+filed text :563) and Larsson, who reports Shire and Medice fees (appendix entry).
 
 *Certainty:* the pair is carried at *0.45 = min(0.53, 0.45)*, the scheme being raw × weight — the cohort
 at 0.53 (raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53; its own ascertainment —
@@ -127,9 +129,9 @@ heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Seve
 applicability: unknown — the cohort is a surgical-menopause registry, not ME/CFS.)*
 
 *Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
-category) that resolves the two-sided record in one direction — reproducing both the PD null and
-the parkinsonism excess, or finding neither — would falsify the unconfirmed reading; a split
-result leaves it unconfirmed, which is the state it is in.
+category) that finds *both* the parkinsonism excess and a PD-incidence excess would falsify this
+bound: it would resolve the two-sided record upward, and "not confirmed" would be wrong. A split
+result — one positive, one null — confirms the bound; that is the state the record is in.
 
 *Consequence:* the axis may claim a symptom association in oophorectomised women and
 must not claim dopaminergic neurodegeneration.

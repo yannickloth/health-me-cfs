@@ -92,8 +92,7 @@ perimenopausal window may assert.
 *Falsifiable prediction:* a second, independent CSF bioprofile in ME/CFS patients that reports a
 *dopaminergic* deficit on the dopaminergic panel (DA/DOPAC/HVA — not the noradrenergic panel,
 which measures a different analyte set) would refute this limitation; so would a dopaminergic
-imaging study (DAT/D2R PET) showing a group-level deficit in ME/CFS, which is the limb §8 row 11
-says the reading survives on.
+imaging study (DAT/D2R PET) showing a group-level deficit in ME/CFS, which is the limb the substrate reading survives on (the imaging limb its row names).
 
 *Consequence:* the perimenopausal dopaminergic story is a *peripheral and clinical*
 story in this document. Any statement that relies on a central dopaminergic deficit
