@@ -9,8 +9,10 @@ support a perimenopausal dopaminergic contribution to ME/CFS-relevant symptom
 burden, or only a general menopausal worsening that ME/CFS shares with every other
 condition?
 
-Two bodies bear on it, and they disagree — neither is in ME/CFS and neither measures a
-dopaminergic marker, so what they test is the symptom claim, not the mechanism. The Icelandic population-based
+Two bodies bear on it, and they disagree — neither is in ME/CFS and neither measures a dopaminergic marker, so what they test is the symptom
+claim, not the mechanism. The cohort's exposed group is 535 women with ADHD inside 5,392 respondents
+(the null study prints its own 656); the cohort's size is stated here because a 535-woman subgroup
+bounds how much the difference can carry. The Icelandic population-based
 cohort (@JakobsdottirSmari2025PerimenopADHD) finds a large symptom excess in women
 with ADHD across the transition: total perimenopausal symptom score 18.0 vs 13.0,
 and 54.2 % vs 30.1 % reporting *severe perimenopausal symptoms* (PR 1.80, 95 %
@@ -25,7 +27,7 @@ prints no registration statement.
 The mechanistic reading is where the record is thinnest. One mechanism offered in the literature — untested in this cycle — is that estradiol modulates
 dopaminergic tone through receptor density, transporter density and COMT clearance. The receptor limb has a null direct test (cited below); the COMT limb has no ME/CFS measurement across the transition at all. The one direct test of the receptor limb in this
 cycle's base is null: D2 availability does not differ between high- and low-estrogen states
-(@Petersen2021D2estradiol, appendix entry). No MAO measurement was retrieved. The link is therefore
+(@Petersen2021D2estradiol: 16 healthy women, ages 23–45, appendix entry). No MAO measurement was retrieved. The link is therefore
 stated here as a mechanism under test, not as a measurement, and its receptor limb is not
 supported by the direct evidence the cycle holds. No retrieved study measures a
 dopaminergic marker across the perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
@@ -41,7 +43,7 @@ with ADHD (@JakobsdottirSmari2025PerimenopADHD: total score 18.0 vs 13.0; 54.2 %
 30.1 % reporting severe perimenopausal symptoms, PR 1.80 [1.64–1.98]), and an
 independent test with an adequate sample reports no main effect and no
 diagnosis-by-stage interaction (@Chapman2025ADHDMenopauseNull, FDR-corrected). The
-cycle's certainty difference is 0.08, below the skill's 0.15 band rule, so both
+cycle's certainty difference is 0.08, below the 0.15 band rule, so both
 sides are presented and neither is weighted. Conflicts of interest, stated because the row records
 them: the cohort's author list includes the founders of a commercial ADHD platform (Wynchank, Kooij:
 filed text :563) and Larsson, who reports Shire and Medice fees (appendix entry).
@@ -51,7 +53,7 @@ at 0.53 (raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53; its own
 self-reported ADHD, cross-sectional symptom measurement — is carried in the record, not as an
 unnumbered deduction) and the null at 0.45 (raw 0.60 × population weight 0.75 = 0.45; the survey's population is
 general adult women, which is what the 0.75 weight encodes, and its own exclusions — surgical
-menopause, hormone therapy, hormonal contraceptives — are stated in C1). Neither reaches
+menopause, hormone therapy, hormonal contraceptives — are stated in the adjudication record). Neither reaches
 the `#clinical-finding` floor of 0.60. *(Severity applicability: unknown — the
 outcome is a symptom-severity checklist in a population cohort, not a severity
 grading of ME/CFS.)*
@@ -150,9 +152,10 @@ later review states that menopause itself is not yet studied.
 "min(0.41,0.49)"` = 0.41). *(Severity applicability: unknown — neither review
 addresses ME/CFS severity.)*
 
-*Falsifiable prediction:* a study of menopause-stage effects in ADHD women that
-reverses the "largely suggestive" reading, or a review that removes the caveat
-without new studies, would refute this bound.
+*Falsifiable prediction:* a study of menopause-stage effects in ADHD women that reverses the
+"largely suggestive" reading refutes this bound. A review that removes the caveat with no new
+studies is a change of opinion, not a test, and is not counted as one (the registry row says the
+same).
 
 *Consequence:* the axis may be described as a suggestive literature, never as an
 established one.
