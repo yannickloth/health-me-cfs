@@ -765,6 +765,7 @@
   prediction: [],
   treatment: [],
   limitation: [],
+  class: [],
 ) = {
   let (frame-color, bg-color, type-label) = if type == "H" {
     (color.hypothesis-frame, color.hypothesis-bg, "Hypothesis")
@@ -828,6 +829,7 @@
     #field("Citations", citations)
     #field("Mechanism", mechanism)
     #field("Chapter ref", chapter-ref)
+      #if class != [] [ #field("Class", class) ]
     #field("Prediction", prediction)
     #field("Treatment", treatment)
     #field("Limitation", limitation)

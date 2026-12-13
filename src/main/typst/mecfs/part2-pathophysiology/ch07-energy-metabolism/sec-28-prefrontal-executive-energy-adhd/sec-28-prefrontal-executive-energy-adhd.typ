@@ -89,9 +89,11 @@ applicability: unknown — no severity grading in the source.)* This is a
 `#limitation`, not a mechanism claim: it bounds what the dopaminergic reading of the
 perimenopausal window may assert.
 
-*Falsifiable prediction:* a second, independent CSF bioprofile in ME/CFS patients
-reporting a *dopaminergic* deficit, or a replication of the noradrenergic
-deficiency in the dopaminergic pathway, would refute this limitation.
+*Falsifiable prediction:* a second, independent CSF bioprofile in ME/CFS patients that reports a
+*dopaminergic* deficit on the dopaminergic panel (DA/DOPAC/HVA — not the noradrenergic panel,
+which measures a different analyte set) would refute this limitation; so would a dopaminergic
+imaging study (DAT/D2R PET) showing a group-level deficit in ME/CFS, which is the limb §8 row 11
+says the reading survives on.
 
 *Consequence:* the perimenopausal dopaminergic story is a *peripheral and clinical*
 story in this document. Any statement that relies on a central dopaminergic deficit

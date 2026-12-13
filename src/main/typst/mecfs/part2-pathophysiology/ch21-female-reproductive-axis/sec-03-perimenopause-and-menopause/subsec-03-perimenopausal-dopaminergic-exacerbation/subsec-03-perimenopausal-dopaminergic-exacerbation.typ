@@ -22,12 +22,12 @@ required, 656 obtained) says the null is not a power failure on the main contras
 That calculation is the authors' arithmetic, not a pre-registration — the paper
 prints no registration statement.
 
-The mechanistic reading is where the record is thinnest. Estradiol modulates
-dopaminergic tone through receptor and transporter density and through COMT
-clearance (an MAO route is often named in the literature, but this cycle retrieved no MAO
-measurement and states none), so perimenopausal withdrawal has a plausible dopaminergic consequence —
-but that link is unmeasured in this cycle's base, and it is stated here as a
-mechanism under test, not as a measurement. No retrieved study measures a
+The mechanistic reading is where the record is thinnest. The mechanism usually offered is that estradiol modulates dopaminergic tone through receptor
+density, transporter density and COMT clearance. The one direct test of the receptor limb in this
+cycle's base is null: D2 availability does not differ between high- and low-estrogen states
+(@Petersen2021D2estradiol, appendix entry). No MAO measurement was retrieved. The link is therefore
+stated here as a mechanism under test, not as a measurement, and its receptor limb is not
+supported by the direct evidence the cycle holds. No retrieved study measures a
 dopaminergic marker across the perimenopausal transition in ME/CFS, and in this cycle's search base the only retrieved
 central catecholamine test in ME/CFS patients reports a *noradrenergic deficiency*
 with a normal dopaminergic pathway — see the ascertainment constraint below. The
@@ -110,7 +110,7 @@ in which case the two axes are not separate and this container's claim fails.
 document must not present them as a single mechanism.
 ] <spec:fra-perimenopausal-two-axes>
 
-In this cycle's search base, no study links these two observations; the link is
+In this cycle's search base, no retrieved study links these two observations; the link is
 unmeasured.
 
 
@@ -127,7 +127,9 @@ heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Seve
 applicability: unknown — the cohort is a surgical-menopause registry, not ME/CFS.)*
 
 *Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
-category) that finds *no* parkinsonism excess would refute the causal reading.
+category) that resolves the two-sided record in one direction — reproducing both the PD null and
+the parkinsonism excess, or finding neither — would falsify the unconfirmed reading; a split
+result leaves it unconfirmed, which is the state it is in.
 
 *Consequence:* the axis may claim a symptom association in oophorectomised women and
 must not claim dopaminergic neurodegeneration.
