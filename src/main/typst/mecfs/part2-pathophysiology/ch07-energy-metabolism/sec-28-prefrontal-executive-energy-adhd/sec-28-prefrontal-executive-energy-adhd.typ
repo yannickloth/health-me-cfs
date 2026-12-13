@@ -95,6 +95,8 @@ which measures a different analyte set) would refute this limitation; so would a
 imaging study (DAT/D2R PET) showing a group-level deficit in ME/CFS, which is the limb the substrate reading survives on (the imaging limb its licensing row).
 
 *Consequence:* the perimenopausal dopaminergic story is a *peripheral and clinical*
-story in this document. Any statement that relies on a central dopaminergic deficit
-in ME/CFS is unsupported and must be written as such.
+story in this document. Any *perimenopausal* statement that relies on a central dopaminergic deficit in
+ME/CFS is unsupported and must be written as such. (This section's Line 4 is a
+different claim — a dopaminergic-noradrenergic tone *balance* in the section's model —
+and the bound does not reach it.)
 ] <lim:fra-perimenopausal-normal-dopaminergic-arm>

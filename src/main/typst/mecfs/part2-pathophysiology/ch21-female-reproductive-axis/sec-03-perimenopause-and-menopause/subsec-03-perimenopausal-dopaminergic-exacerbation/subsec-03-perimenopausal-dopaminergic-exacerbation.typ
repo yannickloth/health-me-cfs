@@ -45,8 +45,9 @@ independent test with an adequate sample reports no main effect and no
 diagnosis-by-stage interaction (@Chapman2025ADHDMenopauseNull, FDR-corrected). The
 cycle's certainty difference is 0.08, below the 0.15 band rule, so both
 sides are presented and neither is weighted. Conflicts of interest, stated because the row records
-them: the cohort's author list includes the founders of a commercial ADHD platform (Wynchank, Kooij:
-filed text :563) and Larsson, who reports Shire and Medice fees (appendix entry).
+them: the cohort's author list includes Wynchank and Kooij (filed text :11, :13), and the review states that
+they are "founders and owners of the ADHD Powerbank" (:562–563); Larsson reports Shire and Medice
+fees (appendix entry).
 
 *Certainty:* the pair is carried at *0.45 = min(0.53, 0.45)*, the scheme being raw × weight — the cohort
 at 0.53 (raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53; its own ascertainment —
@@ -120,8 +121,8 @@ unmeasured.
 
 #limitation(title: [Estrogen Withdrawal Is Not Confirmed to Produce Dopaminergic Neurodegeneration])[
 The strongest causal reading of this axis — that estrogen withdrawal drives
-dopaminergic neurodegeneration — is not confirmed. The surgical-menopause cohort
-study (@Ali2024OophorectomyPD) reports its Parkinson's-disease outcome as null
+dopaminergic neurodegeneration — is not confirmed. The meta-analysis of four
+observational studies (@Ali2024OophorectomyPD) reports its Parkinson's-disease outcome as null
 (RR 1.38, 0.76–2.49, I²=89 %) and its parkinsonism outcome as positive (RR 1.80,
 1.29–2.52); the record keeps both halves and restricts the ceiling to the
 PD-incidence claim, because parkinsonism is a symptom category, not a diagnosis.

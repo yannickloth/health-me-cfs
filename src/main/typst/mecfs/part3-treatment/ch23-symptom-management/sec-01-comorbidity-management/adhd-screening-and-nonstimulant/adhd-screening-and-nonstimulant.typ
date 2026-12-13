@@ -33,9 +33,9 @@ If either drug were tried, the minimum safe protocol would be supine and standin
 
 
 #limitation(title: [Screening for ADHD in a Perimenopausal Woman: Ask the Question, Do Not Treat From It])[
-Perimenopausal women with lifelong executive complaints are often assessed for a
-mood or anxiety disorder and rarely for ADHD, because the pictures overlap and the
-transition supplies an alternative explanation. The consensus position is to take a
+Perimenopausal women with lifelong executive complaints can be assessed for a mood or
+anxiety disorder instead of for ADHD, because the pictures overlap and the transition
+supplies an alternative explanation. The consensus position is to take a
 developmental history — childhood onset, stable trait course — before attributing
 the picture to the menopause, and to treat the menopause component and the ADHD
 component as separate targets. The consensus source is a narrative review by
