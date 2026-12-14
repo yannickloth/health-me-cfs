@@ -357,8 +357,9 @@ cohort and the conference notes.
   deletes it breaks the ch21 claim's bound.
 - ch21 subsection → `@sec:fra-hrt` for the harm evidence; the container lives in sec-04.
   Same fragility as above.
-- ch23 note → `@subsec:adhd-comorbidity-screening`; the review's sequencing words are
-  quoted **once**, in ch23.
+- ch23 note → `@subsec:adhd-comorbidity-screening`; the review's sequencing words are quoted in
+  ch23 and again in the appendix entry for that review (appendix entries quote their source), and
+  nowhere else.
 - ch10 → the ch21 subsection, as a pointer that makes no claim of its own.
 
 ## 4. What a reader should check before citing the cycle
