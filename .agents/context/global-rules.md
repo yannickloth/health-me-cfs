@@ -192,7 +192,7 @@ Time + compute = costs to user. Minimize.
 
 ## Code Examples in Prose / Explanations
 
-**Default language = Java ≥ 25.** Applies to any illustrative snippet, pseudo-code made concrete, or language-agnostic example in explanations, docs, chat responses, book content.
+**Default language = Java ≥ 25 — NO PYTHON EVER, unless something blocks without it.** Applies to illustrative snippets, pseudo-code made concrete, language-agnostic examples in explanations, docs, chat responses, book content, **and every script or tool written into the repo**. A Python tool may exist only where a stated hard blocker makes Java impossible (a library the task requires that has no Java equivalent); "the other scripts are Python" and "it is shorter" are not blockers.
 
 | Situation | Language |
 |-----------|----------|
@@ -202,7 +202,7 @@ Time + compute = costs to user. Minimize.
 | "Python is popular for ML so use it" | ✗ use Java |
 | Pattern-completion ("examples usually use Python") | ✗ use Java |
 
-**Python allowed only when:** the example cannot be translated to another language without losing the point. If the same idea works in Java/Kotlin/TS/Go, use Java.
+**Python allowed only when:** the work cannot be done in Java without losing something essential, and the blocker is named in the file. A short script is not a blocker; an existing Python sibling is not a blocker.
 
 ---
 
