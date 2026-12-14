@@ -7454,12 +7454,12 @@ This registry collects all hypotheses, speculations, open questions, and predict
 === Entries added 2026-12-09: ADHD, Menopause, Dopamine, Midlife
 
 #registry-entry(
-  [Perimenopausal Dopaminergic Exacerbation: Two Direct Bodies, Opposite Verdicts],
+  [Perimenopausal Symptom Excess in ADHD Women: Two Direct Bodies, Opposite Verdicts],
   type: "OQ",
   certainty: "0.53 / 0.45",
   evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent direct test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected (no registration statement in the paper; its power figure is a calculation). Delta 0.08 is below the 0.15 band rule, so neither side is weighted.],
   citations: [@JakobsdottirSmari2025PerimenopADHD @Chapman2025ADHDMenopauseNull],
-  mechanism: [The link is untested in this cycle: its receptor limb has a null direct test and it carries no stated sign. What the two bodies disagree about is the symptom excess in women with ADHD, not the mechanism.],
+  mechanism: [The link is untested in this cycle: its receptor limb has a null direct test and it carries no stated sign. What the two bodies disagree about is the symptom excess in women with ADHD, not the mechanism. Conflicts of interest are stated in the container: the cohort's authors include the platform founders, and Larsson reports Shire and Medice fees.],
   class: [observation],
   chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
   prediction: [An adequately powered study resolving the question in one direction - a diagnosis-by-stage interaction on an attention-sensitive outcome - refutes the pairing: it makes one body wrong rather than different. Two-sided confirmation of both bodies is not a refutation (the container states the same).],
@@ -7467,7 +7467,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 )
 
 #registry-entry(
-  [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal],
+  [In This Cycle's Search Base, the Only Central ME/CFS Test of the Dopaminergic Arm Is Normal],
   type: "L",
   certainty: "0.60",
   evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal while the central noradrenergic pathway is deficient in the PI-ME/CFS cohort (−15.9 [−26.1, −5.7], P = 0.0006; the paper's −18.3 figure is a different subgroup); the peripheral blood adrenergic excess is the opposite sign and is not merged in this document's text with it.],
@@ -7481,7 +7481,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [Menopausal Hormone Therapy Carries Established Vascular and Cancer Risks],
-  type: "L",
+  type: "W",
   certainty: "0.60 = min(0.64, 0.60)",
   evidence: [Cochrane, 24 RCTs, 45,660 participants: stroke RR 1.39, venous thromboembolism RR 2.03, breast cancer RR 1.27; combined arm mean 5.6 y, oestrogen-only arm mean 7 y. Outcome denominators differ (gallbladder 14,203; 5.6-year breast and fracture 1 study, 16,608).],
   citations: [@BofillRodriguez2025CochraneHT],

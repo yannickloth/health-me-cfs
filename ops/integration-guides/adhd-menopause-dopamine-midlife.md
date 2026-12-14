@@ -307,12 +307,12 @@ Seventeen containers across six files, and seventeen registry rows mirroring the
 |---|---|---|---|
 | `ch21/…/sec-03/…/subsec-03-perimenopausal-dopaminergic-exacerbation/` | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#open-question` pair (Jakobsdottir/Chapman) | 0.45 = min(0.53, 0.45) |
 | same | same | `#open-question` onset clustering | n/a |
-| same | same | `#speculation` COMT hinge | 0.47 = min(0.47, 0.47) |
+| same | same | `#speculation` COMT hinge | 0.47 = min(0.47, 0.65) |
 | same | same | `#speculation` energy vs dopaminergic axes | 0.42 = raw 0.70 × weight 0.60 |
 | same | same | `#limitation` oophorectomy not neurodegeneration | 0.45 |
 | same | same | `#limitation` evidence base 4-11 studies | 0.41 = min(0.41, 0.49) |
 | same | same | `#limitation` peripheral not central | n/a |
-| `ch21/…/sec-04-hormone-replacement-therapy.typ` | `<sec:fra-hrt>` | `#warning-env` harm base | 0.60 = min(0.64, 0.60) |
+| `ch21/…/sec-04-hormone-replacement-therapy.typ` | `<sec:fra-hrt>` | `#warning-env` harm base (two source scores, a transfer sentence; no population weight is printed) | 0.60 = min(0.64, 0.60) |
 | same | same | `#limitation` no detected long-term cognitive benefit | 0.60 = min over KEEPS/Andy |
 | `ch20/…/sec-08-family-8-autonomic-peripheral-nervous-system.typ` | family 8 | `#clinical-finding` peripheral adrenergic excess | 0.65 corpus value |
 | `ch07/…/sec-28-prefrontal-executive-energy-adhd.typ` | `<sec:prefrontal-executive-adhd>` | `#limitation` ascertainment (moved here) | 0.60 = min(0.90, 0.60) |
@@ -390,7 +390,7 @@ not met). No container cites more than its bib ceiling.
 | Gate | Reads | Does not read |
 |---|---|---|
 | `banned_strings` | the plan's 36-phrase fence, over added lines and the records | prose semantics |
-| `class_container_audit` | plan fence + synthesis §8 Markdown table | any `.typ` container; the 8 published `class:` values are hand-checked at G1 |
+| `class_container_audit` | plan fence + synthesis §8 Markdown table | any `.typ` container; the 17 published `class:` values are hand-checked at G1 |
 | `cert_drift` | Markdown tables only | `.typ` certainties (a `.typ` input prints `rows with a certainty: 0`) |
 | `line_citation_audit` | `plan:`/`skill:`/`summary:`/`log:`/`appendix:` pointers | `.typ` coordinates, which are read by hand at G1 |
 | `replication_scope_audit` | appendix section + records | the new authored chapter files |

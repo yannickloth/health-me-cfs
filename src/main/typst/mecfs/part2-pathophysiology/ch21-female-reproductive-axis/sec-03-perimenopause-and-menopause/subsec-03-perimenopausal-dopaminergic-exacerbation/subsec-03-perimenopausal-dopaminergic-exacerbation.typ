@@ -206,7 +206,7 @@ indirect: an exercise-induced COMT change in ME/CFS (@Hendrix2025AdrenergicDysfu
 SMD 0.42 [0.03–0.81]) and COMT methylation and expression in CFS and fibromyalgia
 (@Polli2022COMTCFSFM), measured in blood, not brain.
 
-*Certainty:* 0.47 = min(0.47, 0.47) over the two named sources — both design-limited,
+*Certainty:* 0.47 = min(0.47, 0.65) over the two named sources (Polli 0.47, Hendrix 0.65) — both design-limited,
 neither an intervention. *(Severity applicability: unknown — no severity grading in
 either source.)*
 

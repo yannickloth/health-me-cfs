@@ -77,7 +77,7 @@ Attention Deficit Disorder Scale (4 of 5 subdomains) with more side effects
 response is not an ADHD-treatment effect: it is a stimulant response in a
 hormonally-induced executive syndrome.
 
-*Certainty:* 0.53 = raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53, less its own limits (single trial, 6-week
+*Certainty:* 0.53 = raw 0.70 × population weight 0.75 = 0.525, round-half-up 0.53; the design limits are carried in the raw (single trial, 6-week crossover, unblinding risk, and the Epperson COI named in the entry)
 crossover, surgical menopause). *(Severity applicability: unknown — the trial does not
 grade ME/CFS severity and did not enrol ME/CFS patients.)*
 

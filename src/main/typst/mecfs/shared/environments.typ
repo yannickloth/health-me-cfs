@@ -752,7 +752,8 @@
 // Renders a single hypothesis/speculation/open-question registry entry as a
 // structured labeled-field card. Replace wide 10-column tables in hypothesis-registry.typ.
 //
-// type: "H" | "S" | "OQ" | "P"  (Hypothesis, Speculation, Open Question, Prediction)
+// type: "H" | "S" | "OQ" | "P" | "L" | "W" | "CF"
+//   (Hypothesis, Speculation, Open Question, Prediction, Limitation, Warning, Clinical Finding)
 // certainty: numeric string or "---" for open questions
 #let registry-entry(
   name,
