@@ -58,7 +58,10 @@ The best available cognitive evidence does not detect a long-term benefit of men
 hormone therapy: the Cochrane review's cognitive outcomes and the KEEPS continuation
 trial both report nulls, and the review of 34 RCTs finds small, inconsistent effects
 that do not survive attention-sensitive measurement (@BofillRodriguez2025CochraneHT;
-@Gleason2024KEEPSContinuation; @Andy2024MHTCognitionMeta).
+@Gleason2024KEEPSContinuation; @Andy2024MHTCognitionMeta). The cardiovascular-benefit
+meta-analysis (@Gu2024MHTCV) is not cognitive evidence either way: it measures coronary and
+stroke outcomes, and its apparent benefits come from the same trials, so it neither supports
+nor refutes a cognitive benefit.
 
 *Certainty:* 0.60 = min over the two sources (KEEPS and Andy), both 0.60. Instrument
 clause: attention is measured only as composite factor scores in the meta-analysis, so
