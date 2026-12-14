@@ -107,7 +107,7 @@ def main():
         ('ledger freshness', ['python3', 'ops/scripts/fragment_ledger.py', '--stream', S,
                               '--doc', syn, '--appendix', sec, apx, '--derived', der,
                               '--record', record, '--score-table', summ, '--check-committed', led]),
-        ('authored layer (containers + registry rows)', ['python3', 'ops/scripts/authored_layer_audit.py',
+        ('authored layer (containers + registry rows)', ['java', '--source', '25', 'ops/scripts/authored_layer_audit.java',
                                                            '--stream', S, '--strict']),
         ('Typst source audit', ['java', '--source', '25',
                                 'src/test/java/web/TypstSourceAuditTest.java']),
