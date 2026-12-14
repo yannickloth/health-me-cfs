@@ -129,8 +129,9 @@ observational studies (@Ali2024OophorectomyPD) reports its Parkinson's-disease o
 1.29–2.52); the record keeps both halves and restricts the ceiling to the
 PD-incidence claim, because parkinsonism is a symptom category, not a diagnosis.
 
-*Certainty:* 0.45 (Ali's own score: four observational studies, high
-heterogeneity, and a case definition that mixes diagnoses with symptoms). *(Severity
+*Certainty:* 0.45 = raw 0.60 × population weight 0.75 = 0.45 (the cycle's composite, not a number the
+abstract prints: four observational studies, high heterogeneity, and a case definition that mixes
+diagnoses with symptoms). *(Severity
 applicability: unknown — the pooled studies are surgical-menopause cohorts, not ME/CFS.)*
 
 *Falsifiable prediction:* a cohort with a diagnosis-confirmed Parkinson's endpoint (not a symptom
