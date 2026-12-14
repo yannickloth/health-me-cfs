@@ -7456,12 +7456,12 @@ This registry collects all hypotheses, speculations, open questions, and predict
 #registry-entry(
   [Perimenopausal Symptom Excess in ADHD Women: Two Direct Bodies, Opposite Verdicts],
   type: "OQ",
-  certainty: "0.53 / 0.45",
+  certainty: "0.45 = min(0.53, 0.45)",
   evidence: [Population cohort 18.0 vs 13.0 on the Menopause Rating Scale, 54.2 % vs 30.1 %, PR 1.80 (1.64-1.98); independent direct test with no diagnosis main effect and no diagnosis-by-stage interaction, FDR-corrected (no registration statement in the paper; its power figure is a calculation). Delta 0.08 is below the 0.15 band rule, so neither side is weighted.],
   citations: [@JakobsdottirSmari2025PerimenopADHD @Chapman2025ADHDMenopauseNull],
   mechanism: [The link is untested in this cycle: its receptor limb has a null direct test and it carries no stated sign. What the two bodies disagree about is the symptom excess in women with ADHD, not the mechanism. Conflicts of interest are stated in the container: the cohort's authors include the platform founders, and Larsson reports Shire and Medice fees.],
   class: [observation],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [An adequately powered study resolving the question in one direction - a diagnosis-by-stage interaction on an attention-sensitive outcome - refutes the pairing: it makes one body wrong rather than different. Two-sided confirmation of both bodies is not a refutation (the container states the same).],
   treatment: [None; the pair is a research question, not a treatment target.],
 )
@@ -7501,7 +7501,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Mosconi2017PerimenopauseBioenergetic],
   mechanism: [A bioenergetic gradient is not a dopaminergic measurement; the axes are held separate so neither borrows the other's certainty.],
   class: [observation],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [If a two-site age-matched cohort reproduces the gradient AND a dopaminergic tracer in the same women correlates with it at r > 0.5, the two axes are not separate and this registration fails.],
   treatment: [None; neither axis is a treatment target as stated.],
 )
@@ -7515,7 +7515,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Ali2024OophorectomyPD],
   mechanism: [Bounds the causal reading: a symptom association in oophorectomised women is not dopaminergic neurodegeneration.],
   class: [constraint (evidence boundary)],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [A diagnosis-confirmed Parkinson's cohort that finds BOTH the parkinsonism excess and a PD-incidence excess refutes this bound: it would resolve the two-sided record upward and "not confirmed" would be wrong. A split result confirms the bound.],
   treatment: [None; evidence boundary.],
 )
@@ -7528,7 +7528,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Camara2022SexHormonesADHD @Osianlis2025ADHDSexHormones],
   mechanism: [Evidence base, not mechanism: the axis may be described as suggestive, never as established.],
   class: [constraint (evidence base)],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [A menopause-stage study in ADHD women that reverses the "largely suggestive" reading refutes this bound; a review that drops the caveat with no new studies is a change of opinion, not a test.],
   treatment: [None; evidence boundary.],
 )
@@ -7541,7 +7541,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Mosconi2017PerimenopauseBioenergetic @Polli2022COMTCFSFM @Hendrix2025AdrenergicDysfunction],
   mechanism: [Methodological bound: a peripheral finding may be described as peripheral, never as brain state.],
   class: [constraint (methodological)],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [Paired CSF/PET and peripheral measures in the same individuals showing strong concordance would refute the bound; discordance confirms it.],
   treatment: [None; methodological bound.],
 )
@@ -7567,7 +7567,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [],
   mechanism: [Research question: no mechanism is asserted.],
   class: [research question],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [In an age-matched cohort with menstrual-cessation dates and FSH/estradiol, onset and worsening show no excess in the four years around the final menstrual period compared with the preceding decade.],
   treatment: [None; research question.],
 )
@@ -7580,7 +7580,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Hendrix2025AdrenergicDysfunction @Polli2022COMTCFSFM],
   mechanism: [Estradiol modulates COMT expression; the hinge would change central catecholamine clearance. Indirect evidence only.],
   class: [mechanism (measurement request)],
-  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  chapter-ref: [ch21: perimenopausal symptom excess and the estrogen-dopamine axis],
   prediction: [In a within-woman design, COMT activity tracks estradiol and catecholamine metabolites and a COMT inhibitor shifts them; if COMT activity is stable while estradiol falls, the hinge fails.],
   treatment: [None; measurement request.],
 )
