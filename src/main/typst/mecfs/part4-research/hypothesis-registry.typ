@@ -7470,7 +7470,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [The Only Central ME/CFS Test of the Dopaminergic Arm Is Normal],
   type: "L",
   certainty: "0.60",
-  evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal while the central noradrenergic pathway is deficient in the PI-ME/CFS cohort (−15.9 [−26.1, −5.7], P = 0.0006; the paper's −18.3 figure is a different subgroup); the peripheral blood adrenergic excess is the opposite sign and is never merged with it.],
+  evidence: [Single-site cross-sectional CSF bioprofile in ME/CFS (N=16, per-pathway panels n=15): dopaminergic pathway normal while the central noradrenergic pathway is deficient in the PI-ME/CFS cohort (−15.9 [−26.1, −5.7], P = 0.0006; the paper's −18.3 figure is a different subgroup); the peripheral blood adrenergic excess is the opposite sign and is not merged in this document's text with it.],
   citations: [@Aregawi2026Noradrenergic],
   mechanism: [Bounds the dopaminergic reading: a peripheral story cannot claim a central deficit.],
   class: [constraint (ascertainment)],

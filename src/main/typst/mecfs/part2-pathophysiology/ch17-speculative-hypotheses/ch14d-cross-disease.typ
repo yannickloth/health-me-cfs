@@ -4835,3 +4835,21 @@ Taken together, the environments above converge on a single, tightly bounded cla
 ] <syn:circadian-subtype-depression-model>
 
 #include "ch14d-brain-clearance-bridges.typ"
+
+
+
+#limitation(title: [The ADHD-to-Dementia Association Rests on Ascertainment-Sensitive Cohorts])[
+A late-life ADHD diagnosis and a subsequent dementia diagnosis are associated in register
+data, but the association is ascertainment-sensitive: diagnosis timing, access to care and
+competing explanations all move it, and the cohort families are not independent of the
+midlife literature this document cites.
+
+*Certainty:* 0.38 = min(0.38, 0.45) over the two named sources. *(Severity applicability:
+unknown — registers do not grade severity.)*
+
+*Falsifiable prediction:* an incidence-density design with diagnosis-date sensitivity
+analysis showing the association disappears when prevalent cases are excluded refutes the
+temporal reading.
+
+*Consequence:* the association is a differential to consider, not a causal chain.
+] <lim:ch14d-adhd-dementia-ascertainment>

@@ -77,7 +77,7 @@ it. The cycle's only cerebrospinal-fluid bioprofile in ME/CFS patients
 (@Aregawi2026Noradrenergic) reports its *dopaminergic pathway as normal* and, in its
 PI-ME/CFS cohort, a *central noradrenergic deficiency* (−15.9 [−26.1, −5.7], P = 0.0006) —
 the opposite sign to the peripheral adrenergic *excess* measured in blood, which is
-why the two are never merged. (The paper's −18.3 [−31.3, −5.3], P = 0.0018 is a different
+why this document keeps them apart. (The paper's −18.3 [−31.3, −5.3], P = 0.0018 is a different
 subgroup's figure and is not used here.) The finding is a single-site, cross-sectional CSF
 study (N=16, per-pathway panels n=15), and no second body testing the same measure
 in ME/CFS was retrieved in this cycle's search base.
@@ -100,3 +100,38 @@ ME/CFS is unsupported and must be written as such. (This section's Line 4 is a
 different claim — a dopaminergic-noradrenergic tone *balance* in the section's model —
 and the bound does not reach it.)
 ] <lim:fra-perimenopausal-normal-dopaminergic-arm>
+
+
+
+#open-question(title: [The Dopaminergic Substrate Claim, Set Against the ME/CFS Dopaminergic Null])[
+A dopaminergic substrate claim (presynaptic DAT in drug-naive ADHD, postsynaptic D2R in
+autism, the same accumbens territory) is set against the ME/CFS dopaminergic null: no
+central dopaminergic deficit has been measured in ME/CFS, and the only CSF bioprofile in
+the base reports the dopaminergic pathway normal (@Itagaki2024DATDrugNaiveADHD;
+@Noppari2026D2AutismPET; @Aregawi2026Noradrenergic).
+
+*Certainty:* 0.27 for the substrate reading — cap 0.60 × weight 0.45, below the 0.40
+publication bar for new content and below the 0.30 cascade gate, so it is `#open-question`
+in new content and goes no further. *(Severity applicability: unknown.)*
+
+*Falsifiable prediction:* a dopaminergic imaging study in ME/CFS showing a group-level
+deficit in the accumbens territory would move the claim from open question to candidate.
+
+*Consequence:* the substrate reading stays an open question; it does not become a
+mechanism by being placed next to the adrenergic finding.
+] <oq:substrate-dopaminergic-null>
+
+#limitation(title: [Stimulant Treatment Lowers Measured DAT and NET])[
+Stimulant treatment lowers measured dopamine and noradrenaline transporter availability
+in ADHD patients studied on medication: a longitudinal dual-tracer PET study reports
+reductions in caudate and putamen DAT and in thalamic and pontine NET (@Oya2026MethylphenidateDATNET).
+
+*Certainty:* 0.33 — cap 0.60 × weight 0.55 (small longitudinal sample, 12 restudied).
+*(Severity applicability: unknown — the sample is ADHD patients, not ME/CFS.)*
+
+*Falsifiable prediction:* a longitudinal design showing no treatment-related change in
+transporter availability refutes it.
+
+*Consequence:* a measured transporter difference in a treated patient cannot be read as
+a trait marker; the document says which it is.
+] <lim:stimulant-lowers-dat-net>

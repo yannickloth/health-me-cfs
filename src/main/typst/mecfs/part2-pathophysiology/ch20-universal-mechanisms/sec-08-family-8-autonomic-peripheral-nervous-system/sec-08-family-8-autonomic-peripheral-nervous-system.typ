@@ -23,3 +23,27 @@ Full discussion: @ch:cardiovascular and @ch:neurological.
 
 *Evidence status:* Established (POTS, baroreflex, and SFN independently replicated; IVIG response in SFN subgroup supports pathogenic role).
 
+
+
+
+#clinical-finding(title: [Peripheral Adrenergic Excess in ME/CFS Is a Measured Finding at Rest])[
+In the ME/CFS population, resting peripheral adrenaline is elevated (SMD 0.49
+[0.31–0.67]) and beta-1 adrenergic receptor expression is altered, in the largest
+meta-analysis of the adrenergic literature in ME/CFS (@Hendrix2025AdrenergicDysfunction,
+37 studies, ME/CFS population). The finding is a blood measurement: the filed text's
+assay-site word is `blood`, and fibromyalgia shows the opposite direction on the
+exercise response, a different compartment and condition.
+
+*Certainty:* 0.65 — the corpus annotation governs; this cycle's raw 0.75 × weight 1.00
+raises a +0.10 request against 0.65, and the request fails the independent-lab test, so
+every container cites 0.65. Filing: abstract-level (13-page landing page, body markers
+0), so the figures are the abstract's. *(Severity applicability: unknown — the
+meta-analysis does not grade severity.)*
+
+*Falsifiable prediction:* a resting peripheral catecholamine measurement in an
+adequately powered ME/CFS cohort showing no adrenaline excess, in the same assay and
+compartment, refutes it.
+
+*Consequence:* the autonomic phenotype has a measured peripheral marker; it is not a
+central measurement and must not be read as one.
+] <cf:ch20-peripheral-adrenergic-excess>

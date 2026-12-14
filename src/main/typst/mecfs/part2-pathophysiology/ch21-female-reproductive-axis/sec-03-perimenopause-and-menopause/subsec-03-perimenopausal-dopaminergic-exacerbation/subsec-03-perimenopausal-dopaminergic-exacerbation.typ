@@ -47,7 +47,7 @@ with ADHD (@JakobsdottirSmari2025PerimenopADHD: total score 18.0 vs 13.0; 54.2 %
 independent test with an adequate sample reports no main effect and no
 diagnosis-by-stage interaction (@Chapman2025ADHDMenopauseNull, FDR-corrected). The
 cycle's certainty difference is 0.08, below the 0.15 band rule, so both
-sides are presented and neither is weighted. Conflicts of interest, stated here and recorded in the registry row: the cohort's author list includes Wynchank and Kooij (filed text :11, :13), and the review states that
+sides are presented and neither is weighted. Conflicts of interest, stated here (the appendix entries record them): the cohort's author list includes Wynchank and Kooij (filed text :11, :13), and the review states that
 they are "founders and owners of the ADHD Powerbank" (:562–563); Larsson reports Shire and Medice
 fees (appendix entry).
 
@@ -167,7 +167,7 @@ This axis leans on peripheral readouts — platelet COX activity, blood COMT
 methylation, blood catecholamines — and none of them is a brain measurement. The
 filed text's assay-site word for the catecholamine figures is `blood` (`plasma`,
 `saliva` and `serum` print 0 assay-site occurrences), so the compartment is stated
-and never generalised.
+and not generalised in this document.
 
 *Certainty:* n/a — this is a methodological bound, not a measured quantity.
 
@@ -180,3 +180,41 @@ that reads a blood or platelet marker as brain state is unsupported.
 
 *(Severity applicability: unknown — not graded in the source.)*
 ] <lim:fra-perimenopausal-peripheral-not-central>
+
+
+
+#open-question(title: [Do ME/CFS Onset and Worsening Cluster in the Perimenopausal Window?])[
+Clinical reports place ME/CFS onset or worsening in the years around the final
+menstrual period more often than chance would suggest, but no retrieved study in
+this cycle's search base measures the association against an age-matched comparator.
+
+*Certainty:* n/a — a research question, not a measured quantity. *(Severity
+applicability: unknown — no study in the base grades severity by menopausal stage.)*
+
+*Falsifiable prediction:* in an age-matched cohort with recorded menstrual-cessation
+dates and FSH/estradiol, ME/CFS onset and worsening show no excess in the four years
+around the final menstrual period compared with the preceding decade.
+
+*Consequence:* the clustering is a hypothesis to test, not a finding to cite.
+] <oq:fra-perimenopausal-onset-clustering>
+
+#speculation(title: [COMT Is the Candidate Hinge Between Estradiol and Catecholamine Clearance])[
+COMT is the most plausible single hinge through which estradiol could change central
+catecholamine clearance, because estradiol modulates its expression and its activity
+varies with a common functional polymorphism. The evidence in this cycle's base is
+indirect: an exercise-induced COMT change in ME/CFS (@Hendrix2025AdrenergicDysfunction,
+SMD 0.42 [0.03–0.81]) and COMT methylation and expression in CFS and fibromyalgia
+(@Polli2022COMTCFSFM), measured in blood, not brain.
+
+*Certainty:* 0.47 = min(0.47, 0.47) over the two named sources — both design-limited,
+neither an intervention. *(Severity applicability: unknown — no severity grading in
+either source.)*
+
+*Falsifiable prediction:* in a within-woman design across the transition, COMT
+activity tracks estradiol and catecholamine metabolites, and a COMT inhibitor shifts
+them in the predicted direction; if COMT activity is stable while estradiol falls, the
+hinge claim fails.
+
+*Consequence:* the hinge is a measurement request, not a mechanism the document
+asserts.
+] <spec:fra-perimenopausal-comt-hinge>

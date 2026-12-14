@@ -50,3 +50,23 @@ evidence that hormone therapy is safe for ME/CFS patients.
 
 *(Severity applicability: unknown — not graded in the source.)*
 ] <warn:fra-perimenopausal-mht-harm>
+
+
+
+#limitation(title: [No Detected Long-Term Cognitive Benefit of Hormone Therapy])[
+The best available cognitive evidence does not detect a long-term benefit of menopausal
+hormone therapy: the Cochrane review's cognitive outcomes and the KEEPS continuation
+trial both report nulls, and the review of 34 RCTs finds small, inconsistent effects
+that do not survive attention-sensitive measurement (@BofillRodriguez2025CochraneHT;
+@Gleason2024KEEPSContinuation; @Andy2024MHTCognitionMeta).
+
+*Certainty:* 0.60 = min over the two sources (KEEPS and Andy), both 0.60. Instrument
+clause: attention is measured only as composite factor scores in the meta-analysis, so
+an attention-specific benefit is not excluded. *(Severity applicability: unknown — the
+trials enrolled postmenopausal women, not ME/CFS patients.)*
+
+*Falsifiable prediction:* a midlife-window trial with an attention-specific primary
+endpoint that detects a benefit refutes this bound.
+
+*Consequence:* "no detected benefit" is the claim; "no benefit" is not.
+] <lim:fra-perimenopausal-no-cognitive-benefit>

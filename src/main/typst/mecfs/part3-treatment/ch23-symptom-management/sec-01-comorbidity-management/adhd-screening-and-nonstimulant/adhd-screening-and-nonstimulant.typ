@@ -66,3 +66,39 @@ interaction check belongs to the treatment-safety pass, not to this note.
 
 *(Severity applicability: unknown — not graded in the source.)*
 ] <lim:ch23-perimenopausal-adhd-screening>
+
+
+
+#speculation(title: [A Stimulant Response in Midlife Executive Complaints After Surgical Menopause])[
+A randomised crossover in 69 women with new-onset executive complaints after
+risk-reducing salpingo-oophorectomy reports a lisdexamfetamine response on the Brown
+Attention Deficit Disorder Scale (4 of 5 subdomains) with more side effects
+(@Metcalf2024LisdexamfetamineRSO). ADHD diagnosis was an eligibility exclusion, so the
+response is not an ADHD-treatment effect: it is a stimulant response in a
+hormonally-induced executive syndrome.
+
+*Certainty:* 0.53 — cap 0.75 × weight 0.75, less its own limits (single trial, 6-week
+crossover, surgical menopause). *(Severity applicability: unknown — the trial does not
+grade ME/CFS severity and did not enrol ME/CFS patients.)*
+
+*Falsifiable prediction:* a trial in the same population showing no benefit over
+placebo on the same instrument refutes it.
+
+*Consequence:* it is a treatment *hypothesis* for one population, not a recommendation,
+and it does not transfer to ME/CFS patients without a trial in them.
+] <spec:ch23-stimulant-response-surgical-menopause>
+
+#limitation(title: [Late-Manifestation ADHD Enters the Differential of Suspected Dementia])[
+Late-manifestation attention decline is a differential the clinician should hold when an
+older adult presents with cognitive complaints: a small clinic series (7 of 446) and a
+register cohort report late diagnoses clustering in women, with fewer adolescent symptoms
+than the no-ADHD group (@Sasaki2022LateManifestationADHD; @Haavisto2026LateDiagnosedADHD).
+
+*Certainty:* 0.38 = min(0.38, 0.45), the lower of the two named sources. *(Severity
+applicability: unknown — neither source grades ME/CFS severity.)*
+
+*Falsifiable prediction:* a cohort in which late-diagnosed ADHD never precedes or
+accompanies cognitive decline refutes the differential's relevance.
+
+*Consequence:* it changes what to ask, not what to conclude.
+] <lim:ch23-late-manifestation-differential>
