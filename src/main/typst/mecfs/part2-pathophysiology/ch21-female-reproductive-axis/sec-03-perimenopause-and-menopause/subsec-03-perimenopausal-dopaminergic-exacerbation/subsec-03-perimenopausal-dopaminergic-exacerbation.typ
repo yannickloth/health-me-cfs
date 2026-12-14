@@ -18,8 +18,10 @@ with ADHD across the transition: total perimenopausal symptom score 18.0 vs 13.0
 and 54.2 % vs 30.1 % reporting *severe perimenopausal symptoms* (PR 1.80, 95 %
 CI 1.64–1.98). The independent direct test (@Chapman2025ADHDMenopauseNull) finds
 no main effect of ADHD diagnosis on menopausal symptoms and no diagnosis-by-stage
-interaction, FDR-corrected. The two cannot be ranked on effect size: the null study
-reports no confidence intervals, and its own power calculation (390 participants
+interaction, FDR-corrected. The cohort's PR 1.80 [1.64–1.98] is adjusted for age only, not for psychiatric comorbidity; its largest
+excess is the checklist's psychological subdomain (58.6 % vs 36.0 %, PR 1.63 [1.51–1.76], filed PDF
+:41), so part of the burden is mood and sleep symptomatology. The two cannot be ranked on effect size:
+the null study reports no confidence intervals, and its own power calculation (390 participants
 required, 656 obtained) says the null is not a power failure on the main contrast.
 That calculation is the authors' arithmetic, not a pre-registration — the paper
 prints no registration statement.
