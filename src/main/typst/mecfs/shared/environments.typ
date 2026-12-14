@@ -776,7 +776,7 @@
     (color.openq-frame, color.openq-bg, "Open Question")
   } else if type == "P" {
     (color.prediction-frame, color.prediction-bg, "Prediction")
-  } else if type == "L" {
+  } else if type == "L" or type == "LIM" {
     (color.limitation-frame, color.limitation-bg, "Limitation")
   } else if type == "W" {
     (color.warning-frame, color.warning-bg, "Warning")

@@ -1,6 +1,6 @@
 #import "../../../../shared/environments.typ": *
 
-=== Perimenopausal Dopaminergic Exacerbation: the Estrogen–Dopamine Axis
+=== Perimenopausal Symptom Excess and the Estrogen–Dopamine Axis
 <sec:fra-perimenopausal-dopaminergic-exacerbation>
 
 The perimenopausal window is one point in the female lifespan where a dopaminergic

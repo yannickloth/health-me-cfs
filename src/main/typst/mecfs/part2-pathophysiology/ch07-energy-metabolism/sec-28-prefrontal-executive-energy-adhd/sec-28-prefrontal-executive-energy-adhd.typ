@@ -128,7 +128,8 @@ Stimulant treatment lowers measured dopamine and noradrenaline transporter avail
 in ADHD patients studied on medication: a longitudinal dual-tracer PET study reports
 reductions in caudate and putamen DAT and in thalamic and pontine NET (@Oya2026MethylphenidateDATNET).
 
-*Certainty:* 0.33 — cap 0.75 × raw 0.55 × weight 0.60 (small longitudinal sample, 12 restudied).
+*Certainty:* 0.33 = min(0.75 tier ceiling, 0.55 × 0.60 = 0.33) — the cap is a ceiling, never a factor
+(small longitudinal sample, 12 restudied).
 *(Severity applicability: unknown — the sample is ADHD patients, not ME/CFS.)*
 
 *Falsifiable prediction:* a longitudinal design showing no treatment-related change in

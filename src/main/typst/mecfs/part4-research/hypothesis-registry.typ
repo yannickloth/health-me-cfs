@@ -1780,7 +1780,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   ["Seronegative Chronic Lyme Disease" as a Driver of ME/CFS — Claim Not Supported by High-Quality Evidence],
-  type: "LIM",
+  type: "L",
   certainty: "n/a",
   evidence: [Adjudication of the proposition (most-cited source: a retrospective uncontrolled single-author chart review, n=210, claiming 99% "seronegative Lyme" and 62–88% antibiotic response @Shor2011SeronegativeLyme, certainty 0.20). Refuted on two independent grounds. Therapeutic: three double-blind RCTs found prolonged antibiotics no better than placebo for persistent symptoms attributed to Lyme @Berende2016PLEASE @Klempner2001LymeAbx @Fallon2008LymeCeftriaxone. Diagnostic: the "seronegative Lyme" markers used (single WB band, low CD57, elevated C4a/C6, co-infection serologies) are not validated tests of active Borrelia @Lantos2015ChronicLyme @Feder2007ChronicLyme; patients labelled "chronic Lyme" by such methods are phenotypically CFS with no objective Borrelia @Patrick2015LymeCFS; genuine seronegative Lyme is confined to documented prior acute Lyme @Dattwyler1988Seronegative. Harm: prolonged antibiotics for this indication cause documented septic shock, C. difficile, and fatal outcomes @Marzec2017LymeAntibioticHarm.],
   citations: [@Shor2011SeronegativeLyme @Berende2016PLEASE @Klempner2001LymeAbx @Fallon2008LymeCeftriaxone @Lantos2015ChronicLyme @Feder2007ChronicLyme @Patrick2015LymeCFS @Dattwyler1988Seronegative @Marzec2017LymeAntibioticHarm],
@@ -6934,7 +6934,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [Heart Rate Variability Biofeedback: Mixed and Null Evidence],
-  type: "LIM",
+  type: "L",
   certainty: "n/a",
   evidence: [HRV-BF improved severe fatigue in Long COVID (H = 4.083, p = 0.043, low drop-out) @Cossu2025HRVBFLongCOVID; in ME/CFS an exploratory trial found fatigue improved after both HRV-BF and the graded-exercise comparator with no between-group advantage @Windthorst2017HRVBFCFS; in fibromyalgia a phase II trial (n = 64) found no between-group difference on any outcome (null) @Carta2024HRVBFFibromyalgia.],
   citations: [@Cossu2025HRVBFLongCOVID @Windthorst2017HRVBFCFS @Carta2024HRVBFFibromyalgia],
@@ -6990,7 +6990,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [Post-Vaccination Syndrome: Population Nulls, Cohort Overlap, and Causal-Inference Limits],
-  type: "LIM",
+  type: "L",
   certainty: "n/a",
   evidence: [The causal claim that vaccination causes a ME/CFS-like syndrome is not supported. ME/CFS-endpoint registry nulls are non-mRNA: HPV→CFS/ME HR 0.86 @Feiring2017HPVCFS; HPV→composite autonomic-dysfunction RR 0.99 (incl. CFS RR 0.38) @Hviid2020HPVautonomic; adjuvanted pandemic influenza vaccine HR 0.97 @Magnus2015influenza. The mRNA-era data concern non-ME/CFS outcomes: a Danish cohort found lower post-acute symptom odds in vaccinated/unconcerned individuals (muscular-pain OR 0.56), higher only in vaccine-concerned (OR 1.23, 95% CI 0.91–1.67, not significant) @Jensen2025DanishPVS; post-vaccination POTS was roughly five-fold below post-infection @Kwan2022POTSrisk (a small post-vaccination referral series reports the opposite direction @Leys2025POTS). Real harm (mRNA myocarditis) rare and far below infection risk @Patone2022myocarditis. Cohort overlap: Semmler2023 ↔ Mundorf2024 (same Düsseldorf PACVS n=191); Krumholz2023 ↔ Bhattacharjee2025 (same Yale LISTEN PVS population) — not independent replications. No prospective controlled PVS cohort; receptor-antibody panel discovery-cohort-only (single lab); no RCT of any PVS treatment @YangWang2026roadmap.],
   citations: [@Feiring2017HPVCFS @Hviid2020HPVautonomic @Magnus2015influenza @Jensen2025DanishPVS @Kwan2022POTSrisk @Leys2025POTS @Patone2022myocarditis @Semmler2023PACVSmarkers @Mundorf2024PACVS @Krumholz2023PVS @Bhattacharjee2025PVSsignatures @YangWang2026roadmap],
@@ -7249,7 +7249,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [Circadian-depression findings are not directly transferable to ME/CFS],
-  type: "LIM",
+  type: "L",
   certainty: "n/a",
   evidence: [Tonini 2026 depression findings are not from an ME/CFS cohort; polygenic risk associations are discovery-level; melatonin+zinc evidence is a single small pilot; direct ME/CFS circadian evidence is mixed.],
   citations: [@Tonini2026CircadianDepression @castromarrero2021melatonin @Rahman2011SleepWakeCFS @cambras2018circadian],
@@ -7385,7 +7385,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [WASF3 is a stress-response effector downstream of an upstream stress trigger (ER stress/PERK in the doxorubicin molecular model; DNA-damage/p53 stress in the Cre behavioral model), not shown to be a root cause, and not the sole brain-fog mechanism],
-  type: "LIM",
+  type: "L",
   certainty: "n/a",
   evidence: [Syed 2026: WASF3 knockout mice show no spontaneous cognitive, metabolic or mitochondrial deficit. Model by model: the knockout line --- no deficit phenotype on removal (removal raises the oxidative-metabolism markers ATPIF1 and MTCO1, the reciprocal change); the Cre line (a DNA-damage/p53 stress model, not an ER-stress model) --- WASF3 mediates stress-induced impairment, with lowering WASF3 rescuing the Cre-induced impairment; the doxorubicin line (ER-stress/PERK induction) --- induction only (WASF3 up, MTCO1 down), no rescue test, no behavioral readout; the transgenic line --- a transgenic WASF3 elevation alone (the line is a human BAC construct expressed under endogenous regulatory control for level and tissue specificity — extra copies under native regulation, not an unconditional transgene; authors: modest, comparable to doxorubicin-induced levels; whether it exceeds the endogenous stress range is unstated) produces a partial energy and learning phenotype; WASF3 elevation tracks the ER-stress marker PERK in the doxorubicin model. Competing brain-fog accounts with quantified human evidence bases: glial activation on TSPO-PET (45-199% elevation, 9 patients vs 10 controls, single centre @Nakatomi2014neuroinflammation, not reproduced in the primary follow-up study @Raijmakers2022neuroinflammation, as reported in @Bansal2025cognitive), altered regional brain activity per a meta-analysis of 65 neuroimaging studies (1529 ME/CFS patients, 1715 controls) @Lee2024neuroimaging, and reduced cerebral blood flow during upright posture @VanCampenEtAl2020; the adaptive-hypometabolism framing under which the hypometabolic state may be protective --- Naviaux et al.'s own dauer-like persistence reading of the signature @Naviaux2016metabolic --- with a neural torpor circuit demonstrated in mammals @Hrvatin2020torpor.],
   citations: [@Syed2026WASF3Brain @Nakatomi2014neuroinflammation @Raijmakers2022neuroinflammation @Lee2024neuroimaging @VanCampenEtAl2020 @Naviaux2016metabolic @Hrvatin2020torpor @Bansal2025cognitive],
@@ -7439,7 +7439,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [WASF3 brain data may be a transgenic-overexpression artifact or single-source WASF3-line evidence — two properties of the same dataset, not independent of each other; plus context-specific (non-actin) effect which rests on @Teng2016ATAD3A, a different lab, not the Syed dataset],
-  type: "LIM",
+  type: "L",
   certainty: "n/a",
   evidence: [The transgenic-line behavioral and metabolomic findings are from a WASF3 overexpression line (Syed 2026; the Tg elevation is described as modest, comparable to doxorubicin-induced levels; the line is a human BAC construct expressed "under endogenous regulatory control with respect to its levels and tissue specificity" --- extra gene copies under native regulation, not a constitutive transgene, so "forced overexpression" overstates the construct; @wang2023wasf3 reports the same transgenic line at ~3× the ~40% human muscle elevation, with similar ~30--50% downstream MTCO1/respiration decrements in mouse and human --- @wang2023wasf3 notes possible saturation of WASF3 effects on supercomplex regulation --- so a modest human elevation can drive a near-maximal effect while the Tg dose exceeds human-elevated muscle levels; no measurement places the Tg brain level relative to human ME/CFS brain); the metabolomic features (glycolytic-intermediate depletion, FAO-substrate accumulation, peroxisomal lipid accumulation) are shared with generic metabolic-stress and overexpression models, and no controlled (head-to-head) ME/CFS-specificity test has been reported (the paper's concordance argument is a loose metabolite-level resemblance to separate ME/CFS studies). The complementary CRISPR-knockout and genotype-dose data do not definitively argue against a pure artifact reading: under the source's own saturation note (Wang 2023: 'possible saturation of WASF3 effects on supercomplex regulation'), a saturated downstream node can produce reciprocal changes under BOTH the artifact and non-artifact readings, so the observed reciprocity does not discriminate. The MAM localisation was observed in non-transgenic brain (WT ± doxorubicin ER-stress induction), and the reduction direction rests on the transgenic point versus same-strain WT plus the doxorubicin induction (the combined genotype-dose series spans two strains, a printed authors' caveat; the Tg point itself is transgenic), bounding the pure-artifact concern to the hypometabolic metabolome and the behavioral phenotypes. The authors' own data show sex-specific non-cognitive effects (reduced spontaneous locomotion in male Tg mice; a water-maze deficit in female Tg mice with normal open-field activity), which complicates attribution of the behavioral phenotype to a single learning deficit. The authors note that "alternative explanations, such as altered stress responsivity and changes in emotional or behavioral processing, cannot be excluded" for the behavioral deficits @Syed2026WASF3Brain. WASF3's best-documented function, from cancer-biology work, is actin-cytoskeleton regulation and cancer-invasion promotion; the mitochondrial role is newer and first shown in a cancer context @Teng2016ATAD3A. The WASF3-specific evidence (muscle biopsies, supercomplex work, the 2026 brain model) is from one lab (NHLBI/Hwang); the serum ATPIF1 report is an independent group (Bergen) linked to the chain only by citation.],
   citations: [@Syed2026WASF3Brain @wang2023wasf3 @Teng2016ATAD3A @Lee2024neuroimaging @VanCampenEtAl2020],

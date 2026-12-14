@@ -343,7 +343,8 @@ never merged with it.
 
 The harm base is the strongest evidence here and is not about cognition: Cochrane's
 long-term hormone therapy risks (stroke 1.39, VTE 2.03, breast cancer 1.27 over 24 RCTs,
-45,660 participants), carried at 0.60 with the population weight stated. Clinical guidance
+45,660 participants), carried at 0.60 = min(0.64, 0.60), with the two source scores and a transfer sentence; no
+population weight is printed. Clinical guidance
 for perimenopausal ADHD is consensus only (0.38), by authors in one body of work with the
 cohort and the conference notes.
 
