@@ -316,11 +316,11 @@ Seventeen containers across six files, and seventeen registry rows mirroring the
 | same | same | `#limitation` no detected long-term cognitive benefit | 0.60 = min over KEEPS/Andy |
 | `ch20/…/sec-08-family-8-autonomic-peripheral-nervous-system.typ` | family 8 | `#clinical-finding` peripheral adrenergic excess | 0.65 corpus value |
 | `ch07/…/sec-28-prefrontal-executive-energy-adhd.typ` | `<sec:prefrontal-executive-adhd>` | `#limitation` ascertainment (moved here) | 0.60 = min(0.90, 0.60) |
-| same | same | `#open-question` dopaminergic substrate vs the ME/CFS null | 0.27 = raw 0.60 × weight 0.45 |
+| same | same | `#open-question` dopaminergic substrate vs the ME/CFS null | 0.27 = raw 0.45 × weight 0.60 |
 | same | same | `#limitation` stimulant lowers DAT/NET | 0.33 |
 | `ch23/…/adhd-screening-and-nonstimulant.typ` | `<subsec:adhd-comorbidity-screening>` | `#limitation` screening, do not treat from it | 0.38 |
 | same | same | `#speculation` stimulant response after surgical menopause | 0.53 = raw 0.70 × weight 0.75 |
-| same | same | `#limitation` late-manifestation ADHD in the dementia differential | 0.38 |
+| same | same | `#limitation` late-manifestation ADHD in the dementia differential (ch23) | 0.38 |
 | `ch10/…/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ` | — | probing paragraph only | — |
 | `ch14d-cross-disease.typ` | `<sec:adhd-late-life-dementia>` | `#open-question` ADHD-to-dementia ascertainment | 0.38 |
 | `part4-research/hypothesis-registry.typ` | the cycle block (entries added 2026-12-09) | 17 rows, `class:` present | mirrors the containers |

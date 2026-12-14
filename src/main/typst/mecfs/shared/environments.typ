@@ -775,6 +775,12 @@
     (color.openq-frame, color.openq-bg, "Open Question")
   } else if type == "P" {
     (color.prediction-frame, color.prediction-bg, "Prediction")
+  } else if type == "L" {
+    (color.limitation-frame, color.limitation-bg, "Limitation")
+  } else if type == "W" {
+    (color.warning-frame, color.warning-bg, "Warning")
+  } else if type == "CF" {
+    (color.clinfind-frame, color.clinfind-bg, "Clinical Finding")
   } else {
     (color.note-frame, color.note-bg, type)
   }

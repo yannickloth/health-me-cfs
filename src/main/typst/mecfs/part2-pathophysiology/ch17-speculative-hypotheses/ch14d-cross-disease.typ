@@ -2809,6 +2809,23 @@ Three confounders persist across the ADHD-to-dementia literature and are only pa
 *Consequence:* The ADHD–dementia association is strong enough to warrant clinical awareness and further study, but not yet clean enough to justify treating every ADHD adult as a dementia-risk patient — the confounders leave room for the true effect to be smaller than the headline hazard ratios.
 ] <lim:adhd-dementia-confounding>
 
+#open-question(title: [Does Late-Life ADHD Diagnosis Predict Dementia, or Only Reflect Ascertainment?])[
+A late-life ADHD diagnosis and a subsequent dementia diagnosis are associated in register
+data, but the association is ascertainment-sensitive: diagnosis timing, access to care and
+competing explanations all move it, and the register families it draws on overlap the midlife cohorts this document cites
+(the overlap is not itemised here; it is stated as a reason the association is not a causal chain,
+not as a measured quantity).
+
+*Certainty:* 0.38 = min(0.38, 0.45) over the two named sources. *(Severity applicability:
+unknown — registers do not grade severity.)*
+
+*Falsifiable prediction:* an incidence-density design with diagnosis-date sensitivity
+analysis showing the association disappears when prevalent cases are excluded refutes the
+temporal reading.
+
+*Consequence:* the association is a differential to consider, not a causal chain.
+] <oq:ch14d-adhd-dementia-ascertainment>
+
 #speculation(title: [Sustained Resting — Not Exertion-Triggered — Energy Deficit Is the Dementia-Relevant State])[
 *Certainty: 0.30. Origin: brainstorm.* The Alzheimer-side of the energy-deficit bridge is a *resting* hypometabolism — a decades-early, sustained reduction in cerebral glucose metabolism present continuously in at-risk individuals @Mosconi2013GlucoseAD @Cunnane2011BrainFuelAD. ADHD is likewise a *resting* inefficiency (reduced global cerebral glucose metabolism, @sec:brain-energy-cross-disease). ME/CFS's signature energy failure is different in kind: post-exertional malaise is *episodic and exertion-triggered* — energy delivery collapses transiently after load and partially restores at rest. A system that intermittently undershoots demand but returns toward baseline between events does not accumulate the same continuous oxidative stress that a mitochondrial cascade requires to drive neurodegeneration @Swerdlow2014MitoCascadeAD. "Energy deficit" is a label covering two mechanistically distinct states, and only the sustained-resting form is implicated in dementia risk.
 
@@ -4834,22 +4851,7 @@ Taken together, the environments above converge on a single, tightly bounded cla
 *Consequence:* For patients and clinicians, this means sleep complaints in ME/CFS deserve careful phenotyping, but chronotype-stratified chronotherapy — and especially any use of agomelatine — is not yet an evidence-based treatment strategy. For researchers, the priority is to apply the Tonini classifier to ME/CFS cohorts, measure molecular-clock markers, and replicate the melatonin+zinc finding in a chronotype-stratified sample.
 ] <syn:circadian-subtype-depression-model>
 
-#open-question(title: [Does Late-Life ADHD Diagnosis Predict Dementia, or Only Reflect Ascertainment?])[
-A late-life ADHD diagnosis and a subsequent dementia diagnosis are associated in register
-data, but the association is ascertainment-sensitive: diagnosis timing, access to care and
-competing explanations all move it, and the register families it draws on overlap the midlife cohorts this document cites
-(the overlap is not itemised here; it is stated as a reason the association is not a causal chain,
-not as a measured quantity).
 
-*Certainty:* 0.38 = min(0.38, 0.45) over the two named sources. *(Severity applicability:
-unknown — registers do not grade severity.)*
-
-*Falsifiable prediction:* an incidence-density design with diagnosis-date sensitivity
-analysis showing the association disappears when prevalent cases are excluded refutes the
-temporal reading.
-
-*Consequence:* the association is a differential to consider, not a causal chain.
-] <oq:ch14d-adhd-dementia-ascertainment>
 
 #include "ch14d-brain-clearance-bridges.typ"
 

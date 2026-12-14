@@ -7575,7 +7575,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 #registry-entry(
   [COMT Is the Candidate Hinge Between Estradiol and Catecholamine Clearance],
   type: "S",
-  certainty: "0.47 = min(0.47, 0.47)",
+  certainty: "0.47 = min(0.47, 0.65)",
   evidence: [Exercise-induced COMT change in ME/CFS (SMD 0.42 [0.03-0.81]) and COMT methylation/expression in CFS and fibromyalgia, both in blood, neither an intervention.],
   citations: [@Hendrix2025AdrenergicDysfunction @Polli2022COMTCFSFM],
   mechanism: [Estradiol modulates COMT expression; the hinge would change central catecholamine clearance. Indirect evidence only.],
@@ -7587,7 +7587,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
 
 #registry-entry(
   [Peripheral Adrenergic Excess in ME/CFS Is a Measured Finding at Rest],
-  type: "H",
+  type: "CF",
   certainty: "0.65 (corpus value governs)",
   evidence: [Resting peripheral adrenaline elevated (SMD 0.49 [0.31-0.67]) and beta-1 receptor expression altered, in a 37-study meta-analysis of the ME/CFS population; blood assay sites; fibromyalgia opposite on the exercise response.],
   citations: [@Hendrix2025AdrenergicDysfunction],
@@ -7632,7 +7632,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   citations: [@Sasaki2022LateManifestationADHD @Haavisto2026LateDiagnosedADHD],
   mechanism: [Ascertainment differential: it changes what to ask, not what to conclude.],
   class: [observation (ascertainment)],
-  chapter-ref: [ch14d: ADHD late-life dementia],
+  chapter-ref: [ch23: ADHD comorbidity screening],
   prediction: [A cohort in which late-diagnosed ADHD never precedes or accompanies cognitive decline refutes the differential's relevance.],
   treatment: [None; diagnostic differential.],
 )
@@ -7646,7 +7646,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   mechanism: [Open question: the substrate reading does not become a mechanism by adjacency.],
   class: [mechanism (capped)],
   chapter-ref: [ch07: prefrontal energy failure],
-  prediction: [A dopaminergic imaging study in ME/CFS showing a group-level deficit in the accumbens territory moves the claim from open question to candidate.],
+  prediction: [A well-powered dopaminergic imaging study in ME/CFS finding no group-level deficit in the accumbens territory refutes the substrate reading (a deficit would support it and is not its falsifier).],
   treatment: [None; below the publication and cascade bars, so new content only.],
 )
 

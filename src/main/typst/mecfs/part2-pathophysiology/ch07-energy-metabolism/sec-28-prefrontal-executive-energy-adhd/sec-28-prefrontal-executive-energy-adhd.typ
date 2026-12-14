@@ -110,7 +110,7 @@ central dopaminergic deficit has been measured in ME/CFS, and the only CSF biopr
 the base reports the dopaminergic pathway normal (@Itagaki2024DATDrugNaiveADHD;
 @Noppari2026D2AutismPET; @Aregawi2026Noradrenergic).
 
-*Certainty:* 0.27 for the substrate reading = raw 0.60 × population weight 0.45, below the 0.40
+*Certainty:* 0.27 for the substrate reading = raw 0.45 × population weight 0.60, below the 0.40
 publication bar for new content and below the 0.30 cascade gate, so it is `#open-question`
 in new content and goes no further. *(Severity applicability: unknown.)*
 
@@ -128,7 +128,7 @@ Stimulant treatment lowers measured dopamine and noradrenaline transporter avail
 in ADHD patients studied on medication: a longitudinal dual-tracer PET study reports
 reductions in caudate and putamen DAT and in thalamic and pontine NET (@Oya2026MethylphenidateDATNET).
 
-*Certainty:* 0.33 — cap 0.60 × weight 0.55 (small longitudinal sample, 12 restudied).
+*Certainty:* 0.33 — cap 0.75 × raw 0.55 × weight 0.60 (small longitudinal sample, 12 restudied).
 *(Severity applicability: unknown — the sample is ADHD patients, not ME/CFS.)*
 
 *Falsifiable prediction:* a longitudinal design showing no treatment-related change in
