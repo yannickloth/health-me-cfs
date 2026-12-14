@@ -301,16 +301,29 @@ claim lives, what it rests on, how strong it is, and what would falsify it.
 
 ## 1. Where the cycle landed
 
-| Location | Label | Containers | Certainty |
+Seventeen containers across six files, and seventeen registry rows mirroring them.
+
+| Location | Label | Container | Certainty |
 |---|---|---|---|
-| `ch21-female-reproductive-axis/sec-03-perimenopause-and-menopause/subsec-03-perimenopausal-dopaminergic-exacerbation/` | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#open-question` pair (Jakobsdottir/Chapman); `#limitation` oophorectomy; `#limitation` evidence base; `#limitation` peripheral-not-central | 0.45; 0.45; 0.41; n/a |
-| `ch21-…/sec-04-hormone-replacement-therapy/sec-04-hormone-replacement-therapy.typ` | `<sec:fra-hrt>` | `#warning-env` harm base | 0.60 = min(0.64, 0.60) |
-| `ch21-…/subsec-03` (same subsection) | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#speculation` two-axes (energy vs dopaminergic) | 0.42 = raw 0.70 × weight 0.60 |
-| `ch25-…/sec-09/subsec-02-the-noradrenergic-selectivity-node` | `<sec:noradrenergic-node>` | one line bounded: single-cohort finding, no second body retrieved in this cycle's search base | 0.40 |
-| `ch07-energy-metabolism/sec-28-prefrontal-executive-energy-adhd/` | `<sec:prefrontal-executive-adhd>` | appended pointer paragraph + moved `#limitation` ascertainment | 0.60 = min(0.90, 0.60) |
-| `ch10-endocrine/sec-03…/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ` | — | probing paragraph only | — |
-| `ch23-symptom-management/sec-01…/adhd-screening-and-nonstimulant/` | `<subsec:adhd-comorbidity-screening>` | `#limitation` screening | 0.38 |
-| `part4-research/hypothesis-registry.typ` | the cycle block (entries added 2026-12-09) | 8 rows, `class:` present | mirrors the containers |
+| `ch21/…/sec-03/…/subsec-03-perimenopausal-dopaminergic-exacerbation/` | `<sec:fra-perimenopausal-dopaminergic-exacerbation>` | `#open-question` pair (Jakobsdottir/Chapman) | 0.45 = min(0.53, 0.45) |
+| same | same | `#open-question` onset clustering | n/a |
+| same | same | `#speculation` COMT hinge | 0.47 = min(0.47, 0.47) |
+| same | same | `#speculation` energy vs dopaminergic axes | 0.42 = raw 0.70 × weight 0.60 |
+| same | same | `#limitation` oophorectomy not neurodegeneration | 0.45 |
+| same | same | `#limitation` evidence base 4-11 studies | 0.41 = min(0.41, 0.49) |
+| same | same | `#limitation` peripheral not central | n/a |
+| `ch21/…/sec-04-hormone-replacement-therapy.typ` | `<sec:fra-hrt>` | `#warning-env` harm base | 0.60 = min(0.64, 0.60) |
+| same | same | `#limitation` no detected long-term cognitive benefit | 0.60 = min over KEEPS/Andy |
+| `ch20/…/sec-08-family-8-autonomic-peripheral-nervous-system.typ` | family 8 | `#clinical-finding` peripheral adrenergic excess | 0.65 corpus value |
+| `ch07/…/sec-28-prefrontal-executive-energy-adhd.typ` | `<sec:prefrontal-executive-adhd>` | `#limitation` ascertainment (moved here) | 0.60 = min(0.90, 0.60) |
+| same | same | `#open-question` dopaminergic substrate vs the ME/CFS null | 0.27 = raw 0.60 × weight 0.45 |
+| same | same | `#limitation` stimulant lowers DAT/NET | 0.33 |
+| `ch23/…/adhd-screening-and-nonstimulant.typ` | `<subsec:adhd-comorbidity-screening>` | `#limitation` screening, do not treat from it | 0.38 |
+| same | same | `#speculation` stimulant response after surgical menopause | 0.53 = raw 0.70 × weight 0.75 |
+| same | same | `#limitation` late-manifestation ADHD in the dementia differential | 0.38 |
+| `ch10/…/subsec-03-mechanisms-of-sex-hormone-influence-on-me-cfs.typ` | — | probing paragraph only | — |
+| `ch14d-cross-disease.typ` | `<sec:adhd-late-life-dementia>` | `#open-question` ADHD-to-dementia ascertainment | 0.38 |
+| `part4-research/hypothesis-registry.typ` | the cycle block (entries added 2026-12-09) | 17 rows, `class:` present | mirrors the containers |
 
 ## 2. The argument in one page
 

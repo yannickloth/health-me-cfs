@@ -28,9 +28,9 @@ Full discussion: @ch:cardiovascular and @ch:neurological.
 
 #clinical-finding(title: [Peripheral Adrenergic Excess in ME/CFS Is a Measured Finding at Rest])[
 In the ME/CFS population, resting peripheral adrenaline is elevated (SMD 0.49
-[0.31–0.67]) and beta-1 adrenergic receptor expression is altered, in the largest
-meta-analysis of the adrenergic literature in ME/CFS (@Hendrix2025AdrenergicDysfunction,
-37 studies, ME/CFS population). The finding is a blood measurement: the filed text's
+[0.31–0.67]) and beta-1 adrenergic receptor expression is altered, in a 37-study meta-analysis of the adrenergic literature (@Hendrix2025AdrenergicDysfunction:
+543 ME/CFS and 651 fibromyalgia patients; the ME/CFS arm is the one cited here, and the FM arm
+is the exercise-response contrast below). The finding is a blood measurement: the filed text's
 assay-site word is `blood`, and fibromyalgia shows the opposite direction on the
 exercise response, a different compartment and condition.
 

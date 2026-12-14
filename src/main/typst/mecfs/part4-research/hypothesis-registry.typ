@@ -7547,6 +7547,123 @@ This registry collects all hypotheses, speculations, open questions, and predict
 )
 
 #registry-entry(
+  [Does Late-Life ADHD Diagnosis Predict Dementia, or Only Reflect Ascertainment?],
+  type: "OQ",
+  certainty: "0.38 = min(0.38, 0.45)",
+  evidence: [Register association between late-life ADHD diagnosis and subsequent dementia, sensitive to diagnosis timing, access to care and competing explanations.],
+  citations: [@Sasaki2022LateManifestationADHD @Haavisto2026LateDiagnosedADHD],
+  mechanism: [Ascertainment question: the association is a differential, not a causal chain.],
+  class: [observation (ascertainment)],
+  chapter-ref: [ch14d: ADHD late-life dementia],
+  prediction: [An incidence-density design with diagnosis-date sensitivity analysis showing the association disappears when prevalent cases are excluded refutes the temporal reading.],
+  treatment: [None; diagnostic differential.],
+)
+
+#registry-entry(
+  [Do ME/CFS Onset and Worsening Cluster in the Perimenopausal Window?],
+  type: "OQ",
+  certainty: "n/a",
+  evidence: [Clinical reports place onset or worsening around the final menstrual period more often than chance, but no retrieved study in this cycle's search base measures it against an age-matched comparator.],
+  citations: [],
+  mechanism: [Research question: no mechanism is asserted.],
+  class: [research question],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [In an age-matched cohort with menstrual-cessation dates and FSH/estradiol, onset and worsening show no excess in the four years around the final menstrual period compared with the preceding decade.],
+  treatment: [None; research question.],
+)
+
+#registry-entry(
+  [COMT Is the Candidate Hinge Between Estradiol and Catecholamine Clearance],
+  type: "S",
+  certainty: "0.47 = min(0.47, 0.47)",
+  evidence: [Exercise-induced COMT change in ME/CFS (SMD 0.42 [0.03-0.81]) and COMT methylation/expression in CFS and fibromyalgia, both in blood, neither an intervention.],
+  citations: [@Hendrix2025AdrenergicDysfunction @Polli2022COMTCFSFM],
+  mechanism: [Estradiol modulates COMT expression; the hinge would change central catecholamine clearance. Indirect evidence only.],
+  class: [mechanism (measurement request)],
+  chapter-ref: [ch21: perimenopausal dopaminergic exacerbation],
+  prediction: [In a within-woman design, COMT activity tracks estradiol and catecholamine metabolites and a COMT inhibitor shifts them; if COMT activity is stable while estradiol falls, the hinge fails.],
+  treatment: [None; measurement request.],
+)
+
+#registry-entry(
+  [Peripheral Adrenergic Excess in ME/CFS Is a Measured Finding at Rest],
+  type: "H",
+  certainty: "0.65 (corpus value governs)",
+  evidence: [Resting peripheral adrenaline elevated (SMD 0.49 [0.31-0.67]) and beta-1 receptor expression altered, in a 37-study meta-analysis of the ME/CFS population; blood assay sites; fibromyalgia opposite on the exercise response.],
+  citations: [@Hendrix2025AdrenergicDysfunction],
+  mechanism: [Autonomic phenotype with a measured peripheral marker; not a central measurement.],
+  class: [parallel positive finding],
+  chapter-ref: [ch20: family 8 autonomic/peripheral],
+  prediction: [An adequately powered resting peripheral catecholamine measurement in ME/CFS showing no adrenaline excess, same assay and compartment, refutes it.],
+  treatment: [None; observational finding.],
+)
+
+#registry-entry(
+  [No Detected Long-Term Cognitive Benefit of Hormone Therapy],
+  type: "L",
+  certainty: "0.60 = min over KEEPS and Andy",
+  evidence: [Cochrane cognitive outcomes and the KEEPS continuation trial both null; the 34-RCT meta-analysis finds small inconsistent effects that do not survive attention-sensitive measurement. Gu's CV-benefit meta-analysis is not cognitive evidence either way.],
+  citations: [@BofillRodriguez2025CochraneHT @Gleason2024KEEPSContinuation @Andy2024MHTCognitionMeta @Gu2024MHTCV],
+  mechanism: [Inefficacy bound: no detected benefit; attention measured only as composite factor scores.],
+  class: [constraint (inefficacy)],
+  chapter-ref: [ch21: hormone replacement therapy],
+  prediction: [A midlife-window trial with an attention-specific primary endpoint that detects a benefit refutes this bound.],
+  treatment: [Hormone therapy is not indicated for cognitive benefit on this evidence.],
+)
+
+#registry-entry(
+  [A Stimulant Response in Midlife Executive Complaints After Surgical Menopause],
+  type: "S",
+  certainty: "0.53",
+  evidence: [Randomised crossover, n=69, new-onset executive complaints after risk-reducing salpingo-oophorectomy: lisdexamfetamine response on 4 of 5 Brown subdomains, more side effects; ADHD diagnosis an eligibility exclusion.],
+  citations: [@Metcalf2024LisdexamfetamineRSO],
+  mechanism: [Stimulant response in a hormonally-induced executive syndrome, not an ADHD-treatment effect.],
+  class: [observation],
+  chapter-ref: [ch23: ADHD comorbidity screening],
+  prediction: [A trial in the same population showing no benefit over placebo on the same instrument refutes it.],
+  treatment: [A treatment hypothesis for one population; not a recommendation and not transferable to ME/CFS without a trial in ME/CFS.],
+)
+
+#registry-entry(
+  [Late-Manifestation ADHD Enters the Differential of Suspected Dementia],
+  type: "L",
+  certainty: "0.38 = min(0.38, 0.45)",
+  evidence: [Small clinic series (7 of 446) and a register cohort: late diagnoses cluster in women, with fewer adolescent symptoms than the no-ADHD group.],
+  citations: [@Sasaki2022LateManifestationADHD @Haavisto2026LateDiagnosedADHD],
+  mechanism: [Ascertainment differential: it changes what to ask, not what to conclude.],
+  class: [observation (ascertainment)],
+  chapter-ref: [ch14d: ADHD late-life dementia],
+  prediction: [A cohort in which late-diagnosed ADHD never precedes or accompanies cognitive decline refutes the differential's relevance.],
+  treatment: [None; diagnostic differential.],
+)
+
+#registry-entry(
+  [The Dopaminergic Substrate Claim, Set Against the ME/CFS Dopaminergic Null],
+  type: "OQ",
+  certainty: "0.27",
+  evidence: [Presynaptic DAT in drug-naive ADHD and postsynaptic D2R in autism, same accumbens territory; no central dopaminergic deficit measured in ME/CFS, the only CSF bioprofile normal in its dopaminergic pathway.],
+  citations: [@Itagaki2024DATDrugNaiveADHD @Noppari2026D2AutismPET @Aregawi2026Noradrenergic],
+  mechanism: [Open question: the substrate reading does not become a mechanism by adjacency.],
+  class: [mechanism (capped)],
+  chapter-ref: [ch07: prefrontal energy failure],
+  prediction: [A dopaminergic imaging study in ME/CFS showing a group-level deficit in the accumbens territory moves the claim from open question to candidate.],
+  treatment: [None; below the publication and cascade bars, so new content only.],
+)
+
+#registry-entry(
+  [Stimulant Treatment Lowers Measured DAT and NET],
+  type: "L",
+  certainty: "0.33",
+  evidence: [Longitudinal dual-tracer PET: reductions in caudate and putamen DAT and in thalamic and pontine NET in ADHD patients studied on medication (21, 12 restudied).],
+  citations: [@Oya2026MethylphenidateDATNET],
+  mechanism: [Methodological bound: a transporter difference in a treated patient is not a trait marker.],
+  class: [constraint (methodological)],
+  chapter-ref: [ch07: prefrontal energy failure],
+  prediction: [A longitudinal design showing no treatment-related change in transporter availability refutes it.],
+  treatment: [None; methodological bound.],
+)
+
+#registry-entry(
   [Screening for ADHD in a Perimenopausal Woman: Ask the Question, Do Not Treat From It],
   type: "L",
   certainty: "0.38",

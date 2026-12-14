@@ -4834,15 +4834,12 @@ Taken together, the environments above converge on a single, tightly bounded cla
 *Consequence:* For patients and clinicians, this means sleep complaints in ME/CFS deserve careful phenotyping, but chronotype-stratified chronotherapy — and especially any use of agomelatine — is not yet an evidence-based treatment strategy. For researchers, the priority is to apply the Tonini classifier to ME/CFS cohorts, measure molecular-clock markers, and replicate the melatonin+zinc finding in a chronotype-stratified sample.
 ] <syn:circadian-subtype-depression-model>
 
-#include "ch14d-brain-clearance-bridges.typ"
-
-
-
-#limitation(title: [The ADHD-to-Dementia Association Rests on Ascertainment-Sensitive Cohorts])[
+#open-question(title: [Does Late-Life ADHD Diagnosis Predict Dementia, or Only Reflect Ascertainment?])[
 A late-life ADHD diagnosis and a subsequent dementia diagnosis are associated in register
 data, but the association is ascertainment-sensitive: diagnosis timing, access to care and
-competing explanations all move it, and the cohort families are not independent of the
-midlife literature this document cites.
+competing explanations all move it, and the register families it draws on overlap the midlife cohorts this document cites
+(the overlap is not itemised here; it is stated as a reason the association is not a causal chain,
+not as a measured quantity).
 
 *Certainty:* 0.38 = min(0.38, 0.45) over the two named sources. *(Severity applicability:
 unknown — registers do not grade severity.)*
@@ -4852,4 +4849,10 @@ analysis showing the association disappears when prevalent cases are excluded re
 temporal reading.
 
 *Consequence:* the association is a differential to consider, not a causal chain.
-] <lim:ch14d-adhd-dementia-ascertainment>
+] <oq:ch14d-adhd-dementia-ascertainment>
+
+#include "ch14d-brain-clearance-bridges.typ"
+
+
+
+

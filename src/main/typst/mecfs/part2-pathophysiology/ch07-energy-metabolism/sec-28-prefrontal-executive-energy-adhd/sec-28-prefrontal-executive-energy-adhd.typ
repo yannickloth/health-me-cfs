@@ -110,12 +110,14 @@ central dopaminergic deficit has been measured in ME/CFS, and the only CSF biopr
 the base reports the dopaminergic pathway normal (@Itagaki2024DATDrugNaiveADHD;
 @Noppari2026D2AutismPET; @Aregawi2026Noradrenergic).
 
-*Certainty:* 0.27 for the substrate reading — cap 0.60 × weight 0.45, below the 0.40
+*Certainty:* 0.27 for the substrate reading = raw 0.60 × population weight 0.45, below the 0.40
 publication bar for new content and below the 0.30 cascade gate, so it is `#open-question`
 in new content and goes no further. *(Severity applicability: unknown.)*
 
 *Falsifiable prediction:* a dopaminergic imaging study in ME/CFS showing a group-level
-deficit in the accumbens territory would move the claim from open question to candidate.
+deficit in the accumbens territory would *support* the claim and is not its falsifier; the
+falsifier is the opposite result — a well-powered imaging study finding no deficit, which
+refutes the substrate reading (the existing CSF null points that way).
 
 *Consequence:* the substrate reading stays an open question; it does not become a
 mechanism by being placed next to the adrenergic finding.
