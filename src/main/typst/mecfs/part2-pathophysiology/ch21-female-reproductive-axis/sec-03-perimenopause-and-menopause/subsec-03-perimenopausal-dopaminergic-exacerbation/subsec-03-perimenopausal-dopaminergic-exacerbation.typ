@@ -71,7 +71,8 @@ apply. *(Two-sided confirmations of both bodies do not count: the question is wh
 one the next adequately powered test agrees with.)*
 
 *Consequence:* the pair belongs in the clinical picture as an open question, not as
-a finding. It is the reason a perimenopausal worsening in a woman with ADHD should
+a finding. It bears on symptoms, not on mechanism: the cardiovascular-benefit meta-analysis
+(@Gu2024MHTCV, certainty 0.56) reports coronary outcomes and is not evidence on this pair. It is the reason a perimenopausal worsening in a woman with ADHD should
 not be attributed to a single mechanism, and the reason the record cites both
 papers together or not at all.
 ] <oq:fra-perimenopausal-dopamine-pair>

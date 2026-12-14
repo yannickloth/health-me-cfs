@@ -59,7 +59,7 @@ hormone therapy: the Cochrane review's cognitive outcomes and the KEEPS continua
 trial both report nulls, and the review of 34 RCTs finds small, inconsistent effects
 that do not survive attention-sensitive measurement (@BofillRodriguez2025CochraneHT;
 @Gleason2024KEEPSContinuation; @Andy2024MHTCognitionMeta). The cardiovascular-benefit
-meta-analysis (@Gu2024MHTCV) is not cognitive evidence either way: it measures coronary and
+meta-analysis (Gu et al., 2024) is not cognitive evidence either way: it measures coronary and
 stroke outcomes, and its apparent benefits come from the same trials, so it neither supports
 nor refutes a cognitive benefit.
 

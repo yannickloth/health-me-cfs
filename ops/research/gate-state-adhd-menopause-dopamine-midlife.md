@@ -11,7 +11,7 @@ content hash below (the file carries no timestamp, so two runs over one tree agr
 
 | gate | command | exit | last line |
 |---|---|---|---|
-| bans (diff over base) | `python3 ops/scripts/banned_strings.py --plan …` | 0 | banned_strings: 0 hit(s) in 1181 added line(s) |
+| bans (diff over base) | `python3 ops/scripts/banned_strings.py --plan …` | 0 | banned_strings: 0 hit(s) in 1182 added line(s) |
 | bans (cycle appendix section) | `python3 ops/scripts/banned_strings.py --plan …` | 0 | banned_strings: 0 hit(s) in 1 scanned scope(s); 0 path(s) dropped by scope |
 | bans (records) | `python3 ops/scripts/banned_strings.py --plan …` | 0 | banned_strings: 0 hit(s) in 5 scanned scope(s); 0 path(s) dropped by scope |
 | class -> container | `python3 ops/scripts/class_container_audit.py --plan …` | 0 | class_container_audit: 0 finding(s); 16 §8 row(s) checked against 6 mapping line(s) |
@@ -24,6 +24,7 @@ content hash below (the file carries no timestamp, so two runs over one tree agr
 | figure ledger (build) | `python3 ops/scripts/fragment_ledger.py --stream …` | 0 | findings: 959 |
 | figure drift | `java ops/scripts/fragment_drift.java --strict …` | 0 | fragment_drift: 148 fragment row(s), 0 finding(s) (0 drift, 0 incongruence) — mode STRICT |
 | ledger freshness | `python3 ops/scripts/fragment_ledger.py --stream …` | 0 | findings: 959 |
+| authored layer (containers + registry rows) | `python3 ops/scripts/authored_layer_audit.py --stream …` | 0 | authored_layer_audit: 0 finding(s); 17 container(s), 17 row(s) |
 | Typst source audit | `java --source 25 …` | 0 | INFO — 15 pipeline-path reference(s) in Typst source outside comments (baseline 15) in [src/main/typst/mecfs/part2-pathophysiology/ch17-speculative-hypotheses/ch14d-cross-disease.typ x1, src/main/typst/mecfs/part3-treatment/ch25-mechanistic-cascade-tracing/sec-09-cross-hypothesis-convergence-patterns/subsec-02-the-noradrenergic-selectivity-node/subsec-02-the-noradrenergic-selectivity-node.typ x1,  |
 
-content sha256: `b13ab865d13c2e13`
+content sha256: `3dc2ef1e40844838`
