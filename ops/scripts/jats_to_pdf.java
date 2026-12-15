@@ -42,11 +42,11 @@ public class jats_to_pdf {
 
             Usage
             -----
-                python3 ops/scripts/jats_to_pdf.py <input.xml> <output.pdf>
+                java --source 25 ops/scripts/jats_to_pdf.java <input.xml> <output.pdf>
 
             Verify
             ------
-                python3 ops/scripts/jats_to_pdf.py /tmp/x.xml /tmp/x.pdf
+                java --source 25 ops/scripts/jats_to_pdf.java /tmp/x.xml /tmp/x.pdf
                 file /tmp/x.pdf      -> "PDF document"
                 pdfinfo /tmp/x.pdf   -> Pages >= 2
                 pdftotext /tmp/x.pdf - | head -20   -> paper title present
