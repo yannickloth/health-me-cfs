@@ -1,5 +1,5 @@
 # Own-data timeline — yannick
-# generated 2026-10-10 by ops/scripts/own_timeline.py — values only, no interpretation
+# generated 2026-10-10 by ops/scripts/own_timeline.java — values only, no interpretation
 
 ## Medication/supplement intake (per day)
 - 2026-02-18

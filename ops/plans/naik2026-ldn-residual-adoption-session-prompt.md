@@ -48,8 +48,8 @@ naik2026-ldn-postcovid-rct (Phase 11 residuals, 2026-10-27)". Rows:
 ## Gates
 
 typst compile 0/0; `nix build` PASS; `nix flake check` ALL PASSED;
-`python3 ops/scripts/honesty_lint.py <changed files>` adjudicated inline;
-`python3 ops/scripts/rechallenge_entry_audit.py` PASS.
+`java --source 25 ops/scripts/honesty_lint.java <changed files>` adjudicated inline;
+`java --source 25 ops/scripts/rechallenge_entry_audit.java` PASS.
 
 ## Discipline
 

@@ -27,7 +27,7 @@ Translation QA for this repo. Orchestrate gates + auditor agents. Read-only.
 
 | # | Step | Executor | Owns |
 |---|------|----------|------|
-| 1 | Deterministic gates | `python3 ops/scripts/fidelity_audit.py` · `calque_gate.py` · `dose_gate.py` · `acronym_gate.py` | numbers, citations, entities, known calques, doses, acronyms — rule tables are es/pt only; skip for de/fr |
+| 1 | Deterministic gates | `java --source 25 ops/scripts/fidelity_audit.java` · `calque_gate.py` · `dose_gate.py` · `acronym_gate.py` | numbers, citations, entities, known calques, doses, acronyms — rule tables are es/pt only; skip for de/fr |
 | 2 | Terminology | main session | glossary concepts rendered consistently; proper-noun/medication conventions |
 | 3 | Calque + idiom sweep | `translation-auditor` subagent (built-in) | idioms, metaphors, false friends, register — exhaustive sweep; one defect implies a class |
 | 4 | Semantic fidelity | `translation-fidelity-auditor` subagent (global) | completeness, claim strength, negation, quantifiers, causal, conditionals, comparisons, numbers, warnings, fragments |

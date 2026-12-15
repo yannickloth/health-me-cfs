@@ -342,7 +342,7 @@ nothing, so it is defined here, once:
   LMIC-indexed journals; and everything in `Not searched (out of scope this cycle)` below.
 - **What the bound licenses:** a statement that no second body, trial, cohort or replication was
   *retrieved* in this 55-query PubMed set. It does not license `first`, `only`, `no … exists`, `the only
-  randomized test`, or any systematic-coverage claim. `ops/scripts/replication_scope_audit.py` enforces
+  randomized test`, or any systematic-coverage claim. `ops/scripts/replication_scope_audit.java` enforces
   that a coverage universal names a bound, and its `--base-file` option checks that the bound it names is
   defined on this page.
 

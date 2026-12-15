@@ -63,7 +63,7 @@ verbatim:
 - typst compile 0 errors / 0 warnings; `nix build` PASS
 - `nix flake check` → ALL CHECKS PASSED (green today — includes the
   bib-integrity duplicate audit that row 4 touches)
-- `python3 ops/scripts/honesty_lint.py <changed files>` → adjudicate new
+- `java --source 25 ops/scripts/honesty_lint.java <changed files>` → adjudicate new
   findings inline
 
 ## Discipline

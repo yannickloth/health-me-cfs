@@ -1,6 +1,6 @@
 # Fragment ledger — adhd-menopause-dopamine-midlife
 
-Built by `ops/scripts/fragment_ledger.py`; gated by:
+Built by `ops/scripts/fragment_ledger.java`; gated by:
 
     java ops/scripts/fragment_drift.java --strict ops/research/fragments-adhd-menopause-dopamine-midlife-2026-12-09.md
 

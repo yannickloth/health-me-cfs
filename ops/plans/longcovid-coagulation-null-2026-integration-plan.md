@@ -118,7 +118,7 @@ The paper reports a null result for the microclot / hypercoagulability hypothesi
   (both not open access).
 - **Search log:** `ops/research/search-log-longcovid-coagulation-null-2026-2026-10-26.md`.
 - **Scrape registry:** updated with the 11 source URLs.
-- **New tool:** `ops/scripts/jats_to_pdf.py` (JATS full text → Typst → PDF), created when
+- **New tool:** `ops/scripts/jats_to_pdf.java` (JATS full text → Typst → PDF), created when
   the publisher PDF routes were blocked. Retained as the fallback for future cycles.
 
 ## Phase 2 record

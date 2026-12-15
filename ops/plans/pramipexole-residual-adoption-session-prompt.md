@@ -43,7 +43,7 @@ no third state exists.**
 - `nix develop --command typst compile --root . --font-path "$TYPST_FONT_PATHS" src/main/typst/mecfs/loth2026-mecfs.typ` → 0 errors, 0 warnings
 - `nix build` → PASS
 - `nix flake check` → ALL CHECKS PASSED (it is currently green — keep it green)
-- `python3 ops/scripts/rechallenge_entry_audit.py` → PASS
+- `java --source 25 ops/scripts/rechallenge_entry_audit.java` → PASS
 - `bash ops/scripts/rechallenge_detection_battery.sh` → 16/16
 
 ## Discipline
