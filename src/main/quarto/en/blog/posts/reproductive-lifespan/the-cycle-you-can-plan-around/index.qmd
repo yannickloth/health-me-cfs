@@ -1,0 +1,116 @@
+---
+title: "The Cycle You Can Plan Around — Symptom Flares, Luteal Phases, and a Contradiction Nobody Settled"
+description: "Many women with ME/CFS notice that symptoms cluster monthly, worst in the premenstrual week and around bleeding. Here is the physiology that was proposed — luteal-phase blood volume and vascular support — the ten-woman study that found it, the same-lab study that failed to reproduce it, what cycle-aware pacing is worth, and the reverse-causation problem underneath."
+author: "Yannick Loth"
+date: "2026-12-09"
+categories: [Reproductive Lifespan, Menstrual Cycle, Autonomic, Pacing, ME/CFS]
+lang: en
+---
+
+Day twenty-six. You felt fine on Tuesday — you even did the laundry standing up. Now your legs are heavy when you stand, the fog has a weight to it, and the cramp in your lower back is the tell: it's coming. You have lived this enough times that you no longer call it a surprise. You call it the week.
+
+Then a clinician, politely, tells you that your symptoms are unpredictable. You have the dates written down, so you are not sure that is right — and you have also noticed that "it tracks my cycle" has mostly earned a shrug. That reaction is defensible: the measurement that would settle whether it tracks has never been done in the people who report it.
+
+This article is about what the cycle-phase research in ME/CFS and POTS actually contains: a real and repeated patient observation, one small physiological study that offered a mechanism, a second small study from the same group that failed to confirm it, and a practical pacing idea that nobody has tested.
+
+---
+
+## First, a plain warning
+
+*I am not a doctor, and this is an explanation, not a treatment plan. Nothing here is a reason to start, stop, or change a medication, a hormone, or a supplement. The pacing suggestions below change only scheduling, not drug doses. If bleeding is very heavy (soaking through a pad or tampon hourly, passing large clots, feeling faint), that needs medical assessment, not a calendar.*
+
+---
+
+## The short version, if you only read one part
+
+- **Confirmed at the observation level:** in studies of premenopausal women with ME/CFS, fatigue, pain, and orthostatic symptoms are reported as worse in the **late-luteal and menstrual** phases and better around **ovulation**, and lower estradiol and progesterone track higher symptom ratings @Thomas2022sexDifferences. This is observational, mostly retrospective, and comes from a review synthesis, not a large hormonal-confirmed cohort.
+- **Hypothesis, not settled:** one study of **ten** women with POTS found orthostatic tolerance was better in the mid-luteal phase and presyncope more common in the early follicular phase @Fu2010menstrualCyclePOTS. A later study of **ten** women from the same laboratory found **no** cycle effect on presyncope, baroreflex sensitivity, or sympathetic nerve activity @Stickford2015menstrualCyclePOTS. Two small studies, one positive, one null, same outcome, same group: **unresolved**.
+- **A clinician-reported pattern:** POTS symptoms are commonly reported to worsen during menstruation @Blitshteyn2026POTSmenopause. That is a narrative review, not a measurement.
+- **Untested but free:** cycle-aware pacing — scheduling less in the premenstrual week — is a reasonable experiment. It has never been trialled in ME/CFS.
+- **The live alternative:** the cycle pattern may be a *consequence* of being severely ill (chronic illness suppresses the hypothalamic–pituitary–gonadal axis), and women who expect premenstrual worsening report more of it. Both are serious possibilities, not footnotes.
+
+---
+
+## What is observed, and how strongly
+
+Across studies synthesised in the sex-differences literature, premenopausal women with ME/CFS report symptom burden that moves with the cycle: fatigue and pain peak as estradiol and progesterone fall, cognitive symptoms are worst at the hormonal trough and best near ovulation, and luteinizing hormone and follicle-stimulating hormone correlate positively with fatigue and orthostatic severity @Thomas2022sexDifferences.
+
+Name the tier honestly. This is an **observation** assembled from small, largely retrospective studies and review synthesis, with a certainty the primary document puts near the middle of the scale (about 0.45). It is not a large prospective cohort with hormones measured on the same days as symptoms. **No direct prospective study has tracked cycle-phase symptoms in a diagnosed ME/CFS cohort with hormonal confirmation of phase.** That absence is the single most important fact in this article, because it means the pattern patients describe has never been measured in the population that reports it.
+
+---
+
+## The physiology that was proposed
+
+The mechanistic attempt comes from POTS research, and it is a volume-and-vessels story, not a brain story.
+
+The luteal phase is high progesterone with sustained estradiol. Progesterone is a mild mineralocorticoid antagonist and a vasodilator; estradiol enhances nitric-oxide-mediated vasodilation and modulates the renin–angiotensin–aldosterone system. Those are exactly the systems that fail in orthostatic intolerance @Fu2010menstrualCyclePOTS.
+
+In the study: ten women with POTS and eleven healthy controls did two-hour standing tests in the early follicular phase and in the mid-luteal phase. In the early follicular phase, cardiac output and stroke volume were lower and peripheral resistance higher; plasma renin and aldosterone were lower in the POTS group; and **presyncope was more common in both groups**. The reading: high estrogen and progesterone in the luteal phase support renin-angiotensin-aldosterone activity and volume retention, which improves tolerance of prolonged upright posture @Fu2010menstrualCyclePOTS.
+
+If that is right, a woman whose dizziness is worst around her period is not experiencing a new phase of disease. She is standing inside a trough of hormonal vascular support.
+
+## The study that did not agree
+
+A later study from the same laboratory, again ten women with POTS, measured presyncope incidence, baroreflex sensitivity, and muscle sympathetic nerve activity across cycle phases and found **no cycle-phase effect** on any of them — the same outcome on which the earlier study had reported a luteal benefit @Stickford2015menstrualCyclePOTS. Blood pressure and vasoconstriction during tilt did shift with phase, which is the part that survives.
+
+This is not a complementary result. It is a **same-group non-replication**: one small positive and one small null, from overlapping authorship, on the same endpoint. The primary document's verdict is blunt: cycle-phase modulation of orthostatic tolerance in POTS is *plausible from Fu, contradicted by Stickford, and not a secure basis for phase-specific treatment decisions*.
+
+Two things the null does give you.
+
+**It narrows the claim.** Sympathetic nerve activity and baroreflex gain did not move across the cycle. So "hormones change everything in ME/CFS" is not supported; at most, cycle effects look **vascular and volume-dependent** — which is also where the POTS and blood-volume story lives (see the [blood-volume article](../../autonomic-cardiovascular/blood-volume/index.qmd) and the [POTS overview](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**It tells you which treatment question is conditional.** If the effect were real and volume-mediated, volume-support measures (fluids, salt, compression, fludrocortisone) would interact with cycle phase in ways that sympathetically-acting drugs (midodrine, beta-blockers) would not. That is a *conditional* implication — it waits on a study that has not been done. The decisive study is specified: n ≥ 20, ovulation-confirmed phases, tilt or active stand with symptom scoring, in women with ME/CFS and POTS. It is a modest study. It has not happened.
+
+---
+
+## The monthly withdrawal idea — labelled speculation
+
+There is a second candidate mechanism, and it is a hypothesis with a certainty near the bottom of the scale (about 0.25).
+
+Progesterone is metabolised to **allopregnanolone**, a potent positive modulator of GABA-A receptors — calming, sleep-supporting, autonomic-dampening. It rises through the luteal phase and falls sharply at the luteal-to-menstrual transition. The large version of that crash happens after childbirth, and the postpartum window is a recognised ME/CFS vulnerability period (see [the postpartum window article](../the-postpartum-window/index.qmd)). The **monthly** version is unexamined: each cycle's premenstrual allopregnanolone drop could unmask GABAergic-autonomic vulnerability a little at a time, making the premenstrual window a recurring amplifier of post-exertional malaise.
+
+This is a **hypothesis**, stated as such: no ME/CFS study has measured allopregnanolone across the cycle and linked it to PEM timing. It suggests a specific test (PEM episodes clustering in the three days after the luteal peak, blunted by luteal-phase micronized progesterone) and it carries an explicit safety boundary: micronized progesterone is sedating, its benefit in ME/CFS is untested, and it is not a self-prescribable supplement.
+
+---
+
+## What is actionable now (and what is not)
+
+**Track, and record the phase, not just the symptom.** The minimum useful record is: cycle day (with ovulation awareness, not just bleeding dates), a daily symptom score, PEM episodes, and standing tolerance. Three cycles is the primary document's proposed minimum for seeing whether a pattern exists in *you* — it is not a validated rule and no sample-size calculation stands behind it; nothing shorter distinguishes a rhythm from noise. Recording cycle phase is also the single cheapest improvement available to any trial of ME/CFS treatments in premenopausal women, where unrecorded phase is both a source of masked effects and of phantom ones. **And the diary has a cost**: in moderate-to-severe ME/CFS a daily multi-item record is itself cognitive exertion, so reduced-frequency entries, a one-line score, or caregiver-assisted recording are the honest adaptations, not a lesser effort.
+
+**Try cycle-aware pacing as a scheduling experiment, not a cure.** Standard pacing gives you a flat daily quota @NICE2021mecfs. Cycle-aware pacing shapes the quota to the expected trough: reduce planned exertion in the late-luteal and menstrual window, place demanding commitments in the early-to-mid follicular window, and add no new demanding commitments in the premenstrual week. In the primary document's version of this, the late-luteal reduction is on the order of 20–30 percent of quota. The rationale is that the energy envelope is not constant across the month, so a "bad day" that is a predictable trough should not be read as treatment failure or disease progression.
+
+Two honest caveats attached to that. First, **no trial has tested cycle-aware pacing in ME/CFS**; the certainty sits near 0.30, and the 20–30 percent figure is the primary document's protocol proposal — a stated starting point, not a dose derived from any study. Second, concentrating activity in the perceived-better window is exactly the boom-bust pattern pacing exists to prevent — and in moderate-to-severe ME/CFS a single overload can cost weeks, not one extra bad day, so the harm is not reliably reversible by "stop when PEM rises". The sensible reading: try this only if you are stable and mild-to-moderate, start the reduction **before** the trough rather than chasing it, and treat a flat quota as the default that this experiment has to beat.
+
+**Do not treat premenstrual worsening as receptor biology.** The perimenstrual window comes with non-hormonal explanations that are easier: blood loss and ferritin (see [heavy periods, low iron, and fatigue](../heavy-periods-iron-and-fatigue/index.qmd)), prostaglandin pain that wrecks sleep, and pain-driven sympathetic activation. Sleep disruption alone can produce the entire "week before" symptom profile (see [the sleep-hangover article](../../sleep/sleep-hangover/index.qmd)). The simplest cause may fully explain it.
+
+**Supplements used in premenstrual practice are not ME/CFS treatments.** Magnesium and vitamin B6 in the luteal phase come from premenstrual-syndrome practice; no trial has evaluated them in ME/CFS. Vitamin B6 above 50 mg/day taken continuously carries a documented risk of peripheral sensory neuropathy, which is a poor gift to a disease with neuropathy in its differential. Any supplement discussion belongs with your prescriber.
+
+---
+
+## The counterweights
+
+Three things keep this article from becoming a wellness essay.
+
+**No ME/CFS cohort.** The patient-facing claim rests on review synthesis plus POTS physiology in ten-woman samples. The evidence base for "I get worse before my period" is, in formal terms, preliminary.
+
+**Expectancy is a measured effect.** Women primed to expect premenstrual symptoms report more of them. A framework that tells you what your data should look like, while asking you to generate the data, is not a neutral instrument. Track before you read the interpretation, if you can.
+
+**Reverse causation.** Chronic severe illness, HPA-axis dysregulation, and inflammation suppress gonadal axis function — causing irregular or anovulatory cycles and secondary hormonal changes. Under that account, cycle-linked fluctuation is the illness *declaring itself* through a suppressed axis, not a hormonal engine driving the illness. Treating the axis would then treat a downstream sign.
+
+---
+
+## What would settle it
+
+- **The orthostatic question:** a phase-confirmed study (n ≥ 20, LH-surge-verified) reproducing luteal-phase improvement in orthostatic tolerance in the same women. If it reproduces, the vascular account stands. If it lands flat, the cycle becomes a **symptom-timing** observation without a volume mechanism — and phase-specific volume treatment should be dropped.
+- **The pacing question:** a within-subject crossover (n ≥ 15, phase-confirmed) comparing the same total weekly activity scheduled around hormonal troughs versus distributed evenly, with PEM episode counts as the endpoint. If PEM does not fall, cycle-aware pacing is comfort, not control.
+- **The mechanism question:** allopregnanolone measured across the cycle against PEM timing. If PEM does not cluster at the withdrawal boundary, the monthly-withdrawal idea dies on schedule.
+
+---
+
+## The bottom line
+
+The premenstrual pattern is real as a reported experience and weak as a measured phenomenon. One ten-woman study supplied a plausible volume-vascular mechanism, a second ten-woman study from the same group did not confirm it, and no prospective hormonal-confirmed ME/CFS cohort exists. What survives today is a scheduling idea that costs nothing and a tracking habit that turns "unpredictable" into "partly predictable" — and the discipline to not upgrade either of them into a mechanism.
+
+**Next in this series:** [Your Cycle Is a Drug Trial Your Body Runs for Free](../your-cycle-is-a-drug-trial/index.qmd) — using the same hormonal oscillation to read *how your medication works*, and the traps that make a period look like receptor biology.
+
+For the fully-cited version of this evidence, including the certainty grades and the research gaps, see [@Loth2026website].

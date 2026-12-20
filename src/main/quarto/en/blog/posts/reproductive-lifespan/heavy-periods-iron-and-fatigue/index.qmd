@@ -1,0 +1,86 @@
+---
+title: "Heavy Periods, Low Iron, and Fatigue — The Ferritin Number Your Lab Report Will Not Flag"
+description: "Excessive menstrual bleeding is reported in 74% of women with ME/CFS versus 43% of controls, and monthly blood loss means monthly iron loss. Two randomised trials in non-anaemic menstruating women — intravenous iron and oral iron — both reported fatigue benefit from iron at ferritin levels that produce no anaemia diagnosis. The oral result is a cohort average below ferritin 50; the strongest intravenous signal sat at 15, which is the laboratory flag itself. ME/CFS patients with heavy bleeding also show an iron-sequestration pattern that makes ferritin alone hard to read. What to measure, what the numbers mean, and what never to self-start."
+author: "Yannick Loth"
+date: "2026-12-18"
+categories: [Reproductive Lifespan, Iron, Fatigue, Diagnostics, Treatment]
+lang: en
+---
+
+Your ferritin is 18 and your haemoglobin is normal, so your results come back "normal" and the fatigue stays unexplained. You bleed for seven days a month, you have done since you were fourteen, and nobody has added those two facts together. The trial literature says you may be the exact profile that responds to iron — and the strongest signal in those trials sits at the laboratory flag itself, not safely beneath it.
+
+---
+
+## First, a plain warning
+
+*I am not a doctor, and this is not a supplement recommendation. Iron is not a benign additive: excess iron is toxic, iron overload has a common genetic cause (haemochromatosis) that must be excluded, intravenous iron carries infusion-reaction risk, and unmonitored supplementation in someone who is not deficient is a treatment with real harms. Ferritin also rises with inflammation, so a "normal" ferritin during a flare can hide a true deficiency. Blood tests and a prescriber decide this, not a forum thread.*
+
+---
+
+## The short version, if you only read one part
+
+- **The gynaecological burden in ME/CFS includes bleeding.** In population-based case-control work, excessive menstrual bleeding was reported by **74% of ME/CFS cases versus 43% of controls**, hysterectomy by **55% versus 19%**, pelvic pain by 22% versus 2%, and endometriosis by 36% versus 17% @boneva2015menopause @boneva2011gynecological.
+- **Monthly blood loss is monthly iron loss.** The reproductive axis in ME/CFS is, in iron terms, primarily a **deficiency** problem: heavy menses, and pregnancy demand.
+- **There are randomised trials of the obvious intervention — in a nearby population, not in ME/CFS.** A double-blind RCT of **90 non-anaemic premenopausal women with ferritin ≤ 50 ng/mL** gave intravenous iron sucrose (800 mg) or placebo; the benefit concentrated in the **ferritin ≤ 15 ng/mL** subgroup (fatigue 1.8 versus 0.4 points, p = 0.005; **82% versus 47% improved**, p = 0.03) @Krayenbuehl2011. A larger, independent multicentre RCT — **198 non-anaemic menstruating women with ferritin < 50 µg/L**, oral ferrous sulfate 80 mg/day for 12 weeks — cut fatigue by 47.7% versus 28.8% on placebo (p = 0.02), with no improvement in quality of life, depression, or anxiety @Vaucher2012.
+- **Both signals carry a methods flag, and it is the honest one.** The 82%-versus-47% result is a **subgroup analysis** (the primary document's own limitation list: subgroup analysis for the main effect, single centre, women only), and the infusion arm reported more adverse events than placebo (21% versus 7%) @Krayenbuehl2011. A subgroup boundary is a hypothesis about where benefit concentrates, not a validated cut-point.
+- **The threshold is the point, and there is no agreed threshold.** The WHO defines iron deficiency below **15 µg/L**; most clinical laboratories flag it below **12–15 µg/L**; and the ferritin thresholds used across this literature to define "low" run from below 12 all the way to below 50 — both trials enrolled at 50, and the strongest signal sat at 15 — which is the direct evidence that **no consensus exists** on where normal iron stores end and functional deficiency begins @Vaucher2012 @Krayenbuehl2011. In the oral trial, fatigue improved on iron **as a cohort average** across women enrolled below 50 — a level laboratories report as normal; the trial did not show benefit tiered band by band. In the intravenous trial, the signal concentrated at ≤ 15 ng/mL — at the laboratory flag, not clearly below it. "Your ferritin is normal" is not the same sentence as "your iron is sufficient for you".
+- **The extrapolation to ME/CFS is an inference.** The trial enrolled premenopausal women with fatigue and low ferritin — a population that overlaps the ME/CFS description, and is not ME/CFS.
+- **The reverse transition is speculation, and a warning.** Menstrual cessation stops monthly iron excretion; an iron-accumulation → ferroptosis account of post-menopausal worsening exists at certainty 0.20. It is a study proposal, not a plan.
+
+---
+
+## Why this is the most actionable page in the series
+
+Most of the reproductive-lifespan material ends in "no trial exists". This one ends in "two independent trials exist, in a nearby population, and both report fatigue benefit from iron in women with normal haemoglobin".
+
+The ME/CFS connection is the bleeding history, and it is not subtle in the population data: excessive menstrual bleeding at 74% versus 43%, hysterectomy at 55% versus 19% @boneva2015menopause. Those numbers come from one research group's cohorts, they include surgically-induced menopause inside the menopause-age averages (see [the eleven-year gap](../the-eleven-year-gap/index.qmd)), and they correlate with endometriosis and pelvic pain (see [endometriosis is linked, PCOS is not](../endometriosis-linked-pcos-not/index.qmd)). What they suggest at the bedside, from that one cohort, is simple: a large fraction of the women in it had a bleeding pattern that drains iron every month, for decades — which is a reason to measure iron in this population, not a measurement of how common that pattern is.
+
+The intervention trials then supply the quantitative part. Non-anaemic premenopausal women — normal haemoglobin, so no anaemia diagnosis, so no anaemia flag — with ferritin at or below 50 ng/mL were randomised to intravenous iron or placebo, double-blind. Across the whole group the signal was modest. Inside the subgroup with ferritin at or below **15 ng/mL**, fatigue improved substantially more than placebo, and the proportion who improved was 82% versus 47% @Krayenbuehl2011. The following year a larger, independent, multicentre trial used the oral route — **198 non-anaemic menstruating women with ferritin below 50 µg/L**, ferrous sulfate 80 mg elemental daily for 12 weeks — and reported fatigue falling 47.7% versus 28.8% on placebo (p = 0.02), with **no** significant improvement in quality of life, depression, or anxiety @Vaucher2012. Two trials, two routes, one consistent message: iron helped fatigue in women whose haemoglobin was normal and whose ferritin sat at or below 50 — a band that produces no anaemia diagnosis — and the benefit was confined to a fatigue score, not a life restored.
+
+Two things follow. First, neither trial's entry band produces an anaemia diagnosis — the oral trial's result is a cohort average across women below 50, and the intravenous signal sat at 15: at the laboratory flag, not clearly below it. Second, **neither trial population was selected for ME/CFS**, so extending the result to ME/CFS fatigue is a reasonable, explicitly inferential step: the shared variable is iron deficiency with fatigue, not the ME/CFS diagnosis.
+
+---
+
+## The perimenstrual confound, in its other direction
+
+In [the cycle-probe article](../your-cycle-is-a-drug-trial/index.qmd) the argument ran one way: a drug that stops working on days 1–3 may be failing in a body with a haemoglobin drop and a broken night, not in a body whose receptors lost estrogen potentiation.
+
+It runs the other way too. A woman who concludes her ME/CFS is "worsening" across the month may be watching an iron-mediated fatigue wave, superimposed on pain-driven sleep loss. That is not a hormonal flare, and it will not respond to anything hormonal. It responds to the bleeding being quantified and the iron being repleted, under supervision.
+
+---
+
+## What to ask for, specifically
+
+**Bring the bleeding history as numbers, not adjectives.** Cycles per year, days of bleeding, pads or tampons per hour at the heaviest, clots, flooding, night-time changes, and the effect on daily function. "Heavy" is not a clinical variable; "soaking a pad hourly for three hours" is.
+
+**Ask for the panel, and ask it to be interpreted, not just reported:**
+
+- **Full blood count** — haemoglobin and red-cell indices (mean corpuscular volume, red-cell distribution width).
+- **Serum ferritin**, read together with **C-reactive protein**, because ferritin is an acute-phase reactant and rises with inflammation, infection, and flares — which is exactly when a true deficiency is most likely to be masked.
+- **Transferrin saturation**, which is the second half of the picture and not a duplicate of ferritin. In a ME/CFS-specific way: one study line reports CFS patients with **low serum iron, elevated ferritin, and reduced transferrin saturation** — an iron-sequestration pattern driven by IL-6 and hepcidin, not a true deficiency @Swiatczak2022 @Morceau2010. That combination is the reason a single number cannot decide this: high ferritin with low saturation is not "replete", and low ferritin with low saturation is a different question again. A transferrin saturation above roughly **45%** is the standard prompt to investigate iron overload before anyone supplements.
+- **Haemochromatosis (HFE) testing** where saturation is elevated, there is a family history, or supplementation is being considered long-term.
+- **Coeliac serology and B12/folate** where absorption is plausible as a contributor.
+
+**Ask what the target is, and when the recheck is.** The trial signal sat at ferritin ≤ 15 ng/mL, the WHO deficiency threshold is 15 µg/L, laboratory flags sit at 12–15, and trial entry criteria ran as high as 50 @Krayenbuehl2011 @Vaucher2012 — so the defensible questions are "what number are we treating to, and when do we re-measure to find out whether it worked?" A repletion plan without a recheck date is not a plan.
+
+**Ask about routes.** Oral iron was the intervention in the larger trial (ferrous sulfate 80 mg elemental daily, 12 weeks) @Vaucher2012; intravenous iron was the intervention in the smaller one @Krayenbuehl2011, with more adverse events than placebo (21% versus 7%). Oral absorption depends on gastric acid, so a proton-pump inhibitor — a drug that appears in ME/CFS prescribing and in the bone discussion — blunts it, and oral iron must be separated from levothyroxine by hours. Those are the interactions to name out loud, not to discover later.
+
+**Do not** start iron because you read a number. Two of the ways this goes badly are common: supplementing someone whose ferritin is already normal-and-inflammatory, and supplementing someone with undiagnosed iron-overload disease. And one safety line belongs at the top, not the bottom: **bleeding that soaks through a pad or tampon every hour, passing large clots, or feeling faint is an emergency assessment, not a ferritin conversation.**
+
+---
+
+## The reverse transition — labelled speculation, with the safety paragraph attached
+
+The unexamined mirror image: when menstrual blood loss stops, monthly iron excretion stops with it, and decades of accumulation can leave stores in excess. Chronic iron excess drives Fenton-chemistry oxidative stress and ferroptosis — iron-dependent cell death with a direct line to mitochondrial dysfunction, the central ME/CFS theme. On that account, some women who worsen *after* menopause would be worsening for a non-hormonal reason, and the intervention would be iron **reduction**, not repletion.
+
+Certainty 0.20, and the primary document attaches the warning to the speculation itself: **this must not be acted on without a clinician.** Phlebotomy and iron restriction carry their own risks, including anaemia; iron deficiency remains far more common than iron overload in ME/CFS; and no trial supports the mechanism. Its stated test is a comparison of post-menopausal ME/CFS women with a pre-menopausal history of heavy bleeding against post-menopausal controls, looking at ferritin, transferrin saturation, and markers of lipid peroxidation, tracked against fatigue severity. Read it as a study proposal, and note the elegant nuisance: the same biomarker (ferritin) points to opposite interventions at opposite ends of the reproductive lifespan, which is precisely why one number cannot carry a self-treatment decision.
+
+---
+
+## The bottom line
+
+A heavy-bleeding history is common in ME/CFS, monthly blood loss is monthly iron loss, and **two independent randomised trials in non-anaemic menstruating women — one intravenous, one oral — both reported fatigue benefit from iron at ferritin levels that produce no anaemia diagnosis** @Krayenbuehl2011 @Vaucher2012. Read their shapes honestly: the oral result is a cohort average across women enrolled below 50, and the intravenous signal is a subgroup analysis at or below 15 — the laboratory flag itself. Neither trial enrolled ME/CFS patients. That is a concrete, testable conversation to have: quantify the bleeding, measure ferritin with CRP and transferrin saturation, exclude overload, agree a target and a recheck date, and treat the bleeding itself as a gynaecological problem, not a fatigue footnote. And keep the mirror-image idea in its proper place: a speculation about menopause, iron loading, and ferroptosis, at certainty 0.20, with a harm warning printed on it.
+
+**Next in this series:** [Bones When You Can Barely Move](../bones-when-you-cannot-move/index.qmd) — mechanical unloading, estrogen loss, and a risk documented in every other immobile population and measured in none of the ME/CFS ones.
+
+For the fully-cited iron, bleeding, and gynaecological-history evidence, see [@Loth2026website].

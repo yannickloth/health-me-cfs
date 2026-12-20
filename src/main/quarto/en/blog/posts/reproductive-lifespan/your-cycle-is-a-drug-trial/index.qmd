@@ -1,0 +1,112 @@
+---
+title: "Your Cycle Is a Drug Trial Your Body Runs for Free — Reading Drug Response Across the Menstrual Cycle"
+description: "A medication that works in week two and stops working in week four is not necessarily tolerance. Menstrual hormones modulate NMDA, dopamine, serotonin and GABA-A signalling, so a drug's benefit can track the cycle. Here is the interpretive grid, the ratio that summarises it, and the five confounds — iron, sleep, pain, drug levels, and expectation — that can fake a receptor effect."
+author: "Yannick Loth"
+date: "2026-12-10"
+categories: [Reproductive Lifespan, Pharmacodiagnosis, Menstrual Cycle, Treatment, ME/CFS]
+lang: en
+---
+
+The capsule that helped for nine days. You counted. Week two of the cycle: clearer, warmer hands, the words arriving. Week four: nothing, and then the crash that made you want to stop taking it. Your prescriber calls it tolerance. Your forum calls it placebo. You have a suspicion that fits neither: it's the same calendar window every month, and nobody has ever asked you to write the dates down.
+
+The primary document behind this site treats the menstrual cycle as an **endogenous probe** — a pharmacological challenge your body runs continuously, without a prescription, whose results you can read @Thomas2026neuroendocrinologyFramework. This article explains the reading, and then explains, in detail, why the reading is weak.
+
+---
+
+## First, a plain warning
+
+*This is a research framework that has never been validated in a prospective ME/CFS trial. Its certainty in the primary document is 0.20 — near the bottom of the scale. It is a way of generating hypotheses, not a way of making decisions. Do not change a dose, a timing, or a drug on the basis of a cycle pattern. Cycle-synchronised dosing has never been quantified in humans for any drug class, and some drugs have narrow therapeutic windows where any change is unsafe. Everything that follows is a conversation to have with your prescriber, with a diary attached.*
+
+---
+
+## The short version, if you only read one part
+
+- **The premise:** estradiol and progesterone modulate receptor systems that ME/CFS drugs act on. Estradiol potentiates NMDA signalling via estrogen-receptor transactivation of MAPK/ERK and PI3K/Akt @Sellers2015estrogenSynaptic, and modulates dopamine and serotonin synthesis, release and receptor sensitivity @Shadani2024psychedelicsSex. Progesterone is metabolised to allopregnanolone, a positive allosteric modulator of GABA-A receptors @MeltzerBrodyKanes2020allopregnanolone, and chronic progesterone exposure shifts GABA-A subunit composition in ways that change drug sensitivity @Locci2017neurosteroidGABA.
+- **The grid:** benefit confined to the follicular phase points toward estrogen-potentiated signalling; benefit confined to the luteal phase points toward GABAergic signalling; a flat response is not a clean answer (see below).
+- **The summary number:** the luteal-to-follicular drug response ratio, LFDRR — luteal efficacy divided by follicular efficacy. Below about 0.7 reads as estrogen-coupled, above about 1.3 as progesterone/GABA-coupled, in between as **indeterminate**.
+- **The five confounds:** perimenstrual blood loss and ferritin; prostaglandin pain and the sleep it destroys; pain-driven sympathetic activation; drug blood levels that may themselves vary by phase; and your own expectation, which the framework teaches you before you collect the data.
+- **The null has three meanings:** "no change across my cycle" can mean the drug is hormone-independent, **or** that the target receptor is too impaired for hormones to matter, **or** that your cycle is not cycling enough — the primary document puts anovulatory cycles at 10–30 percent of cycles even in regularly menstruating women (a figure it states without a source; the conservative reading is that occasional anovulatory cycles are normal, and they become common in the perimenopause).
+
+---
+
+## The protocol the framework proposes
+
+Track one drug across **two full cycles**, with a **drug-free baseline cycle** first, on a stable dose, with ovulation confirmed (serum progesterone above 3 ng/mL in the mid-luteal window), and compare the follicular window (roughly days 7–14, anchored to ovulation, not to a calendar) with the luteal window (days 21–28).
+
+The drug-free cycle is not optional pedantry. ME/CFS symptoms move across the cycle with no drug involved. Without a pre-drug baseline to subtract, any phase-locked change you see may be your own endogenous rhythm, not a drug-by-hormone interaction.
+
+Then read the pattern:
+
+| Pattern | Candidate reading | Honest limit on that reading |
+|---|---|---|
+| Works in the follicular phase, not the luteal | Estrogen-potentiated mechanism (NMDA, D2, 5-HT1A) @Sellers2015estrogenSynaptic @Shadani2024psychedelicsSex | Estrogen also regulates immune function, vascular tone, HPA reactivity and pain processing — any of these can produce the same pattern without touching the drug's nominal target |
+| Works in the luteal phase, not the follicular | Progesterone/allopregnanolone, GABA-A-dependent @Locci2017neurosteroidGABA | Allopregnanolone produces *paradoxical* negative mood and fatigue in susceptible people (the premenstrual-dysphoria model of GABA-A subunit dysregulation), so luteal worsening can be the same coupling in a vulnerable subset @AndreenBackstrom2009negMood |
+| Flat (under ~15% variation, ovulation confirmed) | Hormone-independent mechanism | Or the receptor is too impaired to be modulated; or the cycle amplitude is too small. Three opposite explanations, one result |
+| Gray zone (15–30%) | Not classifiable | Weak coupling, anovulatory cycle, luteal deficiency, noisy diary. Needs a third cycle |
+| Perimenstrual dip with the drug still on board | Hormone withdrawal unmasking the pathology | Blood loss, cramps, and three hours of sleep explain the same curve with no receptor biology at all |
+
+Note the asymmetry the grid omits, and say plainly what it costs. Estradiol's NMDA potentiation is framed above as benefit-amplifying, but enhanced glutamatergic tone is itself a candidate pathology in ME/CFS — excitotoxicity, central sensitisation. So the same coupling predicts follicular-phase *benefit* and follicular-phase *worsening*. A rule that predicts both directions is not a test of the coupling; it is a description of a hormone that does many things at once. Read the grid for what it is: a way of sorting a diary observation into hypotheses worth raising, not a way of confirming one. The falsifiable content of this framework is not the grid at all — it lives in the serum-drug-level, ovulation-confirmation, and placebo-control tests below.
+
+## LFDRR — one number instead of a story
+
+The framework compresses the grid into a single dimensionless number: mean drug efficacy on luteal days 21–28 divided by mean efficacy on follicular days 7–14, both anchored to ovulation-confirmed dating. Below 0.7 suggests estrogen coupling. Above 1.3 suggests progesterone/GABA coupling. Between them is *indeterminate* — a word that deliberately does **not** mean "hormone-independent".
+
+Its value is that it is computable from a diary you already keep, and comparable across drugs inside one person: two drugs with a similar ratio may share a coupling mechanism. Where the cut-points come from matters: **0.7, 1.3, and the 15–30% gray zone are the framework's proposed reading rules** — the primary document grades the LFDRR hypothesis at 0.30 and marks it as an author's proposal, not a threshold derived from any dataset. Its weakness is that patient-level factors — cycle amplitude, symptom-reporting style, expectancy — push every drug in the same person the same way, so cross-drug comparisons inside one person are confounded by construction. Test-retest stability has never been measured; the proposal is that it must reach an intraclass correlation above 0.6 to be usable at all, and it currently has no data at all.
+
+---
+
+## Why the reading is weak, item by item
+
+**The human receptor evidence is a null.** The direct mechanistic evidence for cycle-phase receptor change in humans is PET studies that found **no significant change** in 5-HT1A binding potential across the cycle (n = 13) @Jovanovic2009serotoninPET and **no change** in striatal D2 availability (n = 16) @Petersen2021D2estradiol. They are underpowered to detect moderate effects, and they are the closest data we have. If receptor *number* does not change, estrogen and progesterone may still act on downstream intracellular signalling — a plausible biochemistry with, in this context, zero direct human in-vivo evidence. The probe rests on a correlation plus an untested mechanism.
+
+**The pharmacokinetic confound is unresolved.** A cycle-phase difference in response can be a difference in *drug levels* (absorption, metabolism, clearance) rather than in *tissue sensitivity*. Human data on estrogen's modulation of CYP enzymes are mixed @Bosch2025sexPKreview; the animal work suggests CYP expression is stable across the rodent oestrous cycle @Lee2012CYPestrous, which is not the human menstrual cycle. Interpreting a response curve as receptor biology requires measuring serum drug levels in both phases — and most ME/CFS medications (low-dose naltrexone, low-dose aripiprazole) have no validated clinical serum assay with a therapeutic range. For those drugs, the confound is not currently removable.
+
+**Perimenstrual dips are multiply confounded.** Menstrual bleeding loses iron, and iron carries oxygen. Prostaglandins cause cramping, and cramping destroys sleep. Pain raises sympathetic tone, which mimics an autonomic probe signal. A drug that "stops working" on days 1–3 may be failing in a body with a haemoglobin drop and a broken night. The primary document states the blunt version: check your iron and your sleep before concluding anything about receptors (see [heavy periods, low iron, and fatigue](../heavy-periods-iron-and-fatigue/index.qmd)).
+
+**The null is uninterpretable without a blood test.** A flat response after ovulation confirmation has at least three equal explanations: true hormone independence; a target receptor so impaired that hormonal modulation cannot move symptoms; or a cycle whose hormone amplitude is too small to matter (anovulation, luteal-phase deficiency, perimenopausal erratic levels). The primary document states anovulatory cycles at 10–30 percent of cycles even in regularly menstruating women — a figure it gives without a source, so treat it as an upper bound; the conservative reading is that occasional anovulatory cycles are normal, and they become common in the perimenopause. They may be more common in ME/CFS through stress-axis suppression of gonadotropin-releasing hormone. The framework cannot separate the three explanations without serum progesterone confirming ovulation.
+
+**You are the instrument and the audience.** Patients told what the pattern should look like report it. Expectancy effects in symptom reporting are well documented, and cycle-symptom studies show that women primed to expect premenstrual symptoms report more of them. The mitigation is procedural: complete a drug-free tracking cycle *before* reading an interpretive framework, so the data are generated without the hypothesis in the room.
+
+**Applicability.** None of this applies after menopause, with amenorrhoea, on continuous hormonal contraception, in anovulatory cycles, or in prepubertal patients. In severe ME/CFS, a daily diary is itself a cognitive exertion — reduced-frequency or caregiver-assisted recording is the honest adaptation.
+
+---
+
+## Where the method comes from — it is not invented here
+
+Three conditions already manage medication by cycle phase, and their methodology is field-tested.
+
+**Catamenial epilepsy** uses perimenstrual dose adjustment of benzodiazepines, with thirty-plus years of diary methodology, formal phase categorisation (perimenstrual, periovulatory, luteal), and statistical methods for separating genuine cycle-phase variation from background noise in a noisy symptom. **Menstrual migraine** uses guideline-level perimenstrual mini-prophylaxis. **Premenstrual dysphoric disorder** uses intermittent luteal-phase SSRI dosing — arguably the closest analogue to ME/CFS, because it treats a subjective symptom with a serotonergic drug on a schedule.
+
+The diary templates, phase-categorisation logic, and dual-hormone phase verification are directly transferable (certainty around 0.50 for the *methodology*, 0.20 for the mechanism extrapolation). The catch: epilepsy counts seizures, and ME/CFS counts subjective scores, so the signal-to-noise problem is harder and the magnitude thresholds validated on seizure data cannot be borrowed.
+
+## The trap that runs the other way: when you start
+
+The cycle phase at which a drug trial *begins* can bias its result. A drug started in the follicular phase can produce a strong first response that fades as estrogen falls — which looks exactly like tachyphylaxis and is often called that. A drug started in the luteal phase can look flat from day one and be abandoned as ineffective. Certainty 0.20, no prospective data — and a confound of the confound: people start new drugs when they feel worst, which for many is perimenstrual, so regression to the mean covaries with phase. The practical step is the cheap one: **write down where you were in the cycle when you started**, and ask for a phase-by-response analysis in any n-of-1 trial you run (see [dose-finding protocols](../../treatment/dose-finding-protocols/index.qmd) and [your failed treatments are data](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+---
+
+## The exogenous twin: the buspirone prolactin challenge
+
+The cycle is the endogenous probe; the buspirone challenge is the controlled, injected version of the same idea, and it has a longer history.
+
+Prolactin is held down by dopamine at the pituitary lactotroph; lifting that brake lets prolactin rise, so the size of a drug-stimulated prolactin rise is a peripheral read-out of central dopaminergic and serotonergic regulation @BenJonathan2001ProlactinDopamine @QiLytle2023TIDA. Small challenge studies from 1992–2001 found an **exaggerated prolactin response to buspirone** in ME/CFS at normal baseline prolactin @Bakheit1992Buspirone, replicated by an independent group in 1996 @Sharpe1996Buspirone, with a case series reporting normalisation alongside clinical recovery @Sharma2001Buspirone. Two constraints: fenfluramine challenges were **null** in CFS versus controls @Yatham1995Fenfluramine @Bearn1995Fenfluramine, arguing against a global serotonergic mechanism; and the reported CFS-versus-depression contrast was measured with d-fenfluramine, never with buspirone @Cleare1995DepressionCFS. Cortisol modulates the response and must be measured alongside it @Dinan2001Buspirone.
+
+The link to this article: estradiol regulates prolactin both by modulating the dopaminergic brake on the lactotroph and by acting on the lactotroph directly, which makes the response a candidate **sex-hormone-modulated** signal — and the historical challenge studies matched menstrual phase and analysed sexes separately precisely because hormone status is a known modulator. No modern replication has stratified the response by sex, cycle phase, or estradiol. A pre-registered replication that does so is cheap, quick, and would either revive a forty-year-old lead or retire it.
+
+---
+
+## What would settle it
+
+- **A registry, not a hunch.** The decisive design is a prospective n-of-1 registry: premenopausal ME/CFS patients running drug trials contribute daily symptom scores, cycle day, dose and timing, and paired serum drug levels plus estradiol and progesterone at the follicular and luteal peaks. That controls the pharmacokinetic confound in the same blood draw. Around 50 patients and 3 drugs each would produce the first estimate of how often cycle-phase response differences exist at all — the effect size that decides whether this is clinically actionable or merely elegant.
+- **Falsified if:** drug serum levels vary by phase (the PK confound owns the pattern); the same pattern appears on placebo; the pattern disappears once haemoglobin, sleep efficiency, and pain scores are controlled; or the LFDRR proves too unstable to reproduce (ICC below 0.4).
+- **The narrow clinical question, still open:** if cycle-synchronised dosing were validated, the *direction and magnitude* of any adjustment are unquantified, and chronic neurosteroid exposure changes GABA-A subunits in ways that could reverse the predicted direction @Locci2017neurosteroidGABA. Nobody can currently write that protocol.
+
+---
+
+## The bottom line
+
+The cycle is a real, free, predictable pharmacological perturbation, and for a premenopausal woman with regular ovulatory cycles, tracking drug response across it is a reasonable, low-cost way to turn "this pill seems to stop working" into dated data. What it produces is a **hypothesis about mechanism** and a **question for your prescriber** — not a diagnosis, not a subtype, and not a dosing schedule. The framework's own document says the risk of harm is negligible and the risk of over-interpretation is real. Build the diary. Don't build the theory on top of it.
+
+**Next in this series:** [Pregnancy Does Not Behave the Way People Tell You](../pregnancy-does-not-behave/index.qmd) — the largest natural experiment in ME/CFS, and the 30/29/41 split that refutes every simple story.
+
+For the fully-cited framework, including the full confound list and the proposed registry design, see [@Loth2026website].

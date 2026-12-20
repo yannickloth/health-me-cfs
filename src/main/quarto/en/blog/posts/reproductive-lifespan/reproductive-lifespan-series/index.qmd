@@ -1,0 +1,64 @@
+---
+title: "The Reproductive Lifespan — a Series on Hormones and ME/CFS"
+description: "ME/CFS is diagnosed three to four times more often in women. This series follows the female reproductive lifespan — the menstrual cycle, pregnancy, the postpartum window, perimenopause, menopause — and asks what each stage actually changes in ME/CFS, what the evidence is worth, and what the honest answer is when the evidence runs out."
+author: "Yannick Loth"
+date: "2026-12-08"
+categories: [Reproductive Lifespan, Series, ME/CFS, Endocrinology]
+lang: en
+---
+
+You have been sick for years, and you have noticed a pattern nobody in your medical life has asked you about. The bad weeks cluster. They arrive in a rough monthly rhythm, or they arrived all at once when your periods stopped, or they began in the months after you gave birth. When you mention it, a doctor hears *hormones* and the conversation gets smaller, not bigger.
+
+This series takes that pattern seriously and takes it apart. The primary document behind this site devotes a chapter to the female reproductive axis as a determinant of how ME/CFS is expressed @Thomas2022sexDifferences — and it also contains three arguments for why that framing may be an over-reach, which are carried through every article below.
+
+**The series' load-bearing caveat, stated once and enforced everywhere:** this is a *modulatory* axis, not a discovered cause. The early-menopause finding comes from one research group using overlapping cohorts (84 cases, 73 controls) @boneva2015menopause. The cycle-physiology studies enrolled ten women each, and one of them failed to reproduce the other @Stickford2015menstrualCyclePOTS. The estrogen–mast-cell mechanism is established in cells and rodents, not in ME/CFS patients @Zaitsu2007estradiolMastCell. There is no randomised trial of hormone therapy in ME/CFS. And across the reproductive-axis evidence this series relies on, we are aware of **no study that stratifies by illness severity** — which means severe and bedbound patients are, systematically, the population the evidence base describes least. (The rare exception sits outside that evidence base: the 97-person steroid-profiling analysis in the [capstone](../holding-the-model-loosely/index.qmd) does stratify its ME/CFS cohort by sex *and* severity @pipper2024steroid, and its sample size is its own limit.) That absence is a claim about the literature we read, not a measured fact about every paper in the field, and it is the most repeated caveat in this series for a reason.
+
+And the alternative that must be kept on the table: being severely ill for years suppresses the reproductive axis. Early menopause, irregular cycles, and cycle-linked symptom swings may be the *consequence* of the illness, not its engine. And the sharpest counter-fact in this whole area, worked through in full in the final article: ME/CFS has two onset peaks, around 16 and around 37, and the female share is about 80% in **both** @McGrath2026bimodalOnset — two maximally different hormonal contexts, the same sex ratio. Read that precisely: it is a serious problem for a hormonal account of **who gets ill**, and it is not a refutation of the *modulatory* model described in this series, which makes claims about disease expression in women who are already ill. Keeping those two questions apart is the discipline the capstone asks for.
+
+**How to read the numbers in these articles.** The certainty grades you will see (0.20, 0.35, 0.58) come from the primary document's structured assessment of each claim — study quality, sample, replication, limitations — and they are a **bookkeeping device, not a calibrated probability**. They were not inter-rated, and no calibration study shows that a claim graded 0.40 fails 60% of the time. Their only honest use is comparative: 0.20 means "speculation with a stated test", 0.6 means "measured, with named weaknesses". Treat any decision threshold in these articles (a ratio cut-point, a slope, a percentage quota) the same way — most are proposals for what a decisive study should look like, not validated clinical numbers, and the articles say so where they appear.
+
+**One more framing note, in fairness to clinicians.** The openings of these articles put a dismissive doctor in the scene, and that framing is drawn from real patient experience. The corresponding fact: for most of the claims in this series, the evidence *is* thin, and a clinician who declines to order these tests is acting on the same evidence base this series is describing. Note that the refusals are not all equal. Declining a **serial AMH trend** is the strongest position — it is a research proposal with no action threshold. Declining a **cycle-phase diary as a decision tool** is nearly as strong, since no trial has validated it. Declining a **DXA** for a patient who has been non-weight-bearing for months is the weakest of the three, because the unloading mechanism is replicated in other immobilised populations, even though its ME/CFS magnitude is unmeasured. The ask here is measurement where measurement is cheap and decision-relevant, and honesty about the rest — not vindication for the reader's own recollection, which the series asks you to distrust as carefully as it asks you to distrust a ten-woman study.
+
+---
+
+## The shape of the series
+
+Each article covers one stage or one mechanism, in the same format the rest of this site uses: what it feels like, what is confirmed, what is a hypothesis, what is individual experience, what is actionable now, and what would falsify it.
+
+**Part I — The cycle**
+
+1. **[The Cycle You Can Plan Around](../the-cycle-you-can-plan-around/index.qmd)** — why symptoms cluster in the premenstrual week, the luteal-phase blood-volume story, the small study that found it, the same-lab study that didn't, and cycle-aware pacing.
+2. **[Your Cycle Is a Drug Trial Your Body Runs for Free](../your-cycle-is-a-drug-trial/index.qmd)** — using hormone fluctuation to read *which receptor system* a drug is working through, the perimenstrual traps (iron, pain, sleep) that fake a receptor effect, and why "no variation" can mean three opposite things.
+
+**Part II — Pregnancy and the postpartum window**
+
+3. **[Pregnancy Does Not Behave the Way People Tell You](../pregnancy-does-not-behave/index.qmd)** — the split (about three in ten improve, three in ten worsen, and the largest group, four in ten, unchanged), why nobody can predict which, and what a pregnancy response may tell you afterwards.
+4. **[The Postpartum Window](../the-postpartum-window/index.qmd)** — the 3–6 month window for relapse and new onset, the immune-reconstitution account, and how to plan for a risk window without panicking about it.
+
+**Part III — Mid-life**
+
+5. **[The Eleven-Year Gap](../the-eleven-year-gap/index.qmd)** — early menopause in ME/CFS, how strong the evidence really is, the diagnostic test that is standard today, and the monitoring proposal that is not.
+6. **[Perimenopause: Flare, Progression, or Both?](../perimenopause-flare-or-progression/index.qmd)** — telling a hormonal transition from disease progression when you are 48 and worsening.
+7. **[HRT: the Safety Is Known, the Benefit Is Not](../hrt-safety-known-benefit-unknown/index.qmd)** — route-dependent clot risk from nearly a million women, the absence of any ME/CFS efficacy trial, and the questions to take to a prescriber.
+
+**Part IV — Mechanisms**
+
+8. **[Estrogen, Progesterone, and the Mast Cell](../estrogen-progesterone-mast-cells/index.qmd)** — the double-edged lab finding that may link ME/CFS to the MCAS/POTS/hypermobility cluster, and why it predicts *individual* responses, not a protocol.
+9. **[Endometriosis Is Linked. PCOS Is Not.](../endometriosis-linked-pcos-not/index.qmd)** — a 2.8-fold association in a meta-analysis next to a frequently-claimed comorbidity with no evidence at all, and what the contrast teaches.
+
+**Part V — The collateral damage**
+
+10. **[Heavy Periods, Low Iron, and Fatigue](../heavy-periods-iron-and-fatigue/index.qmd)** — the fertility-clinic ferritin threshold, the randomised trial that supported it, and why more iron is not the answer for everyone.
+11. **[Bones When You Can Barely Move](../bones-when-you-cannot-move/index.qmd)** — mechanical unloading, estrogen loss, and a risk that is well documented in other immobile populations and never measured in ME/CFS.
+
+**Capstone**
+
+12. **[Holding the Model Loosely](../holding-the-model-loosely/index.qmd)** — the reproductive-lifespan model assembled, then attacked: reverse causation, the incidental-variation null, and the evidence-quality critique.
+
+---
+
+## What you will not find here
+
+No article in this series will tell you that hormones cause ME/CFS, that hormone therapy will improve your fatigue, that cycle-phase tracking is a validated method, or that a gynaecological comorbidity explains your post-exertional crash. Where the evidence ends, the article says so in the same sentence in which it reports the evidence.
+
+For the full, fully-cited treatment of the reproductive axis among the many candidate mechanisms in ME/CFS, see [@Loth2026website].

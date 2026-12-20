@@ -1,0 +1,95 @@
+---
+title: "Endometriosis Is Linked to ME/CFS. PCOS Is Not. — A Lesson in Evidence Asymmetry"
+description: "A meta-analysis of 13 studies puts endometriosis at a 2.8-fold higher odds of ME/CFS with no heterogeneity, while the most-asked-about comorbidity, PCOS, has no adequately powered study at all. The numbers, their weaknesses, the shared-mechanism hypothesis, and the rule the pair teaches about comorbidity claims."
+author: "Yannick Loth"
+date: "2026-12-17"
+categories: [Reproductive Lifespan, Endometriosis, PCOS, Evidence Quality, Comorbidities]
+lang: en
+---
+
+Two patients, two questions, one doctor. The first has endometriosis and unexplained fatigue, and asks whether they are connected. The second has PCOS and the same fatigue, and asks the same question. The honest answers are different in kind, not in degree: for endometriosis there is a meta-analysis of thirteen studies; for PCOS there is one small fatigue study with no control group, and it found nothing.
+
+This article is about both answers, and about the rule that separates them.
+
+---
+
+## First, a plain warning
+
+*I am not a doctor. Endometriosis is a surgical and medical diagnosis that requires assessment — pelvic pain, painful periods, pain with intercourse, infertility, and cyclical symptoms all deserve a gynaecological workup, and none of them should be attributed to ME/CFS by default. Unexplained fatigue in an endometriosis patient deserves the same seriousness in the other direction. Nothing here is a reason to change treatment for either condition.*
+
+---
+
+## The short version, if you only read one part
+
+- **Endometriosis is associated with ME/CFS at roughly a 2.8-fold elevation.** A systematic review and meta-analysis (13 studies; sample sizes from 84 to 134,805) found endometriosis associated with an odds ratio of **2.79 (95% CI 2.00–3.89)** for developing ME/CFS, with a pooled OR of **2.52 (95% CI 2.45–2.60)** for the association overall @Compton2025endometriosis.
+- **The association is the robust part; the prevalence numbers are not.** Association heterogeneity was minimal (I² = 0.0%); prevalence heterogeneity was extreme (I² > 98%). Estimated prevalence: ME/CFS in about **17%** of endometriosis patients, endometriosis in about **13%** of ME/CFS patients @Compton2025endometriosis — numbers that vary enormously by setting.
+- **Its weaknesses are named.** Cross-sectional designs predominate, and **54% of endometriosis cases were self-reported**. Certainty: 0.58.
+- **An older population-based study points the same way:** endometriosis reported in 36% of CFS cases versus 17% of controls @boneva2011gynecological — a separate sampling frame, but from the **same research group** as the early-menopause and bleeding figures quoted across this series, so it corroborates the pattern rather than independently replicating it.
+- **PCOS has no evidence of association with ME/CFS.** A targeted literature search found no direct, adequately powered study. The only relevant hit — a fatigue study in PCOS with n = 37, no control group, a null fatigue correlation, in a low-tier journal — fails quality-inclusion criteria. The association is **unestablished**, not weakly supported.
+- **The shared-mechanism explanation is a hypothesis** at certainty 0.35: mast-cell and neuroinflammatory overlap, bidirectional, and never demonstrated in a combined cohort.
+
+---
+
+## The endometriosis finding, with its design attached
+
+This is the strongest association in the whole reproductive-lifespan chapter, and it earns that status by being a **PRISMA-2020 meta-analysis with a large combined sample** @Compton2025endometriosis. Two features make it more than a headline.
+
+**The heterogeneity pattern is informative.** Association estimates across the 13 studies agree almost perfectly (I² = 0.0%), while prevalence estimates disagree wildly (I² > 98%). That combination means the *relative* relationship is stable across settings, while the *absolute* numbers depend heavily on who was sampled — a referral centre for endometriosis, a self-selected ME/CFS registry, a population survey. So the 17% and 13% figures should be treated as setting-dependent descriptions, and the odds ratio as the transferable finding.
+
+**What the size of the signal argues, and what it does not.** A pooled sample that large makes *chance* an uncomfortable explanation for a 2.5-to-2.8-fold signal, and the association estimates agree across studies with essentially no heterogeneity. It does **not** make systematic bias an uncomfortable explanation: referral bias, healthcare-contact asymmetry, and self-reported exposure are not diluted by sample size — they scale with it. So the honest position is that the association is unlikely to be random noise and is not yet separable from shared care-seeking and reporting. The direction is corroborated by a separate population-based case-control study reporting 36% versus 17% — a different design and sampling frame, from the same research group @boneva2011gynecological, which is corroboration of the pattern, not an independent replication. The same cohort documents the surrounding gynaecological burden: excessive menstrual bleeding 74% versus 43%, pelvic pain 22% versus 2%, hysterectomy 55% versus 19% @boneva2015menopause @boneva2011gynecological.
+
+What keeps it at 0.58 rather than higher: cross-sectional designs predominate (so the *direction* is not established), and more than half of endometriosis was self-reported rather than surgically confirmed. Self-reported endometriosis in a chronically fatigued, high-symptom-burden population is exactly the measurement most vulnerable to healthcare-contact and reporting asymmetries.
+
+## The shared-axis hypothesis — labelled as a hypothesis
+
+Endometriosis lesions produce IL-1β, TNF-α, and nerve growth factor; the condition features mast-cell hyperactivation, peripheral nerve sensitisation, and estrogen-driven inflammation. Those features are also implicated in ME/CFS @Compton2025endometriosis @Zaitsu2007estradiolMastCell (see [estrogen, progesterone, and the mast cell](../estrogen-progesterone-mast-cells/index.qmd)).
+
+Two directions are plausible and not mutually exclusive @Compton2025endometriosis:
+
+- Endometriosis's systemic low-grade inflammation seeds central sensitisation that contributes to ME/CFS.
+- ME/CFS-associated immune dysregulation permits implants from retrograde menstruation to escape clearance, producing endometriosis.
+
+The falsification tests are stated: women with **both** diagnoses should show higher mast-cell and inflammatory markers (tryptase, IL-1β, NGF) than severity-matched ME/CFS-only patients, and **surgical excision** of endometriotic lesions should reduce ME/CFS symptom severity in a subset of dual-diagnosis patients. Falsified if dual-diagnosis patients show no marker elevation, and excision has no effect on ME/CFS symptoms.
+
+Certainty 0.35. The association is strong; the mechanism is an inference from overlapping features, never demonstrated in a combined cohort. The clinical sentence that is currently licensed is modest and useful: **screen for endometriosis in women with ME/CFS who have pelvic symptoms, consider ME/CFS in endometriosis patients with unexplained fatigue, and treat both conditions as potentially interacting** — not "treating endometriosis will improve your ME/CFS".
+
+---
+
+## PCOS: the comorbidity everyone assumes, with no evidence behind it
+
+Polycystic ovary syndrome is raised constantly as an ME/CFS comorbidity, because both conditions are endocrine-metabolic and both are common in premenopausal women. The primary document's targeted literature search found **no direct, adequately powered study demonstrating a PCOS–ME/CFS co-occurrence association**. The single relevant hit — a small fatigue study in PCOS, n = 37, no control group, no fatigue correlation, low-tier journal — fails the quality criteria for inclusion.
+
+The honest record is therefore an open question — and the correct wording is **"no evidence yet"**, not "shown not to be linked". A targeted search that finds nothing is absence of evidence, not evidence of absence, and this series has said so about other claims. The mechanistic rationale is also stronger than the search result suggests, and it should be stated at full strength: PCOS is an estrogen/androgen-dominant, metabolically active endocrine condition, and fatigue, sleep disturbance, and reduced quality of life are among the most heavily measured outcomes in the PCOS literature in their own right. That is why a co-occurrence study is worth running, not a reason to assume one exists. A rationale is not evidence. The test that settles it is straightforward: a properly powered prevalence study comparing PCOS rates diagnosed **by Rotterdam criteria, not self-report**, in a diagnosed ME/CFS cohort against matched controls.
+
+Two clinical consequences follow immediately:
+
+- A clinician **should not tell you that PCOS and ME/CFS are linked**. Nothing supports it.
+- If you have both, they should be **managed as two distinct conditions**, with the PCOS management (cardiometabolic risk, cycle regulation, androgenic symptoms) running on its own evidence base, not on an imagined connection.
+
+---
+
+## The rule the pair teaches
+
+Endometriosis and PCOS have the same demography, the same endocrine flavour, and the same clinical-plausibility argument. One has a meta-analysis; the other has an uncontrolled n = 37 null. Nothing about the *plausibility* of the two claims differs — only the **studies**.
+
+That is the discipline this series asks you to apply to every comorbidity claim you meet, in either direction. "It makes sense that X travels with ME/CFS" is the beginning of a research question, not the end of a clinical one, and the same sentence has produced a real association (endometriosis), a null (PCOS), and a large literature of contested prevalences (mast-cell activation, see [the MCAS overview](../../mast-cell-mcas/mcas-mecfs-overview/index.qmd)). The Septad-style comorbidity cluster is built on the same evidentiary decisions, study by study (see [the conditions that travel with ME/CFS](../../co-occurring-conditions-series/index.qmd) and [chained together](../../synthesis/chained-together/index.qmd)).
+
+---
+
+## What would settle it
+
+| Question | Decisive study | Falsification |
+|---|---|---|
+| Is the endometriosis association causal in one direction? | Prospective cohort: ME/CFS incidence in surgically-confirmed endometriosis versus matched controls, with ME/CFS severity tracked against endometriosis disease activity | No excess incidence, and no severity correlation, reduces the association to shared care-seeking and reporting |
+| Is the shared axis real? | Mast-cell and inflammatory markers in dual-diagnosis patients versus severity-matched ME/CFS-only patients; ME/CFS severity before and after lesion excision | No marker difference, no post-excision change |
+| Does PCOS co-occur? | Powered prevalence study, Rotterdam criteria, diagnosed ME/CFS cohort versus matched controls | A comparable prevalence closes the question as unassociated |
+
+---
+
+## The bottom line
+
+Endometriosis is a genuine comorbidity of ME/CFS: a 2.5-to-2.8-fold association with essentially no heterogeneity across thirteen studies, pointing the same way as a separate population-based study — from the same research group, so corroboration, not independent replication — with cross-sectional designs, 54% self-reported exposure, and the absence of any independent replication as its stated weaknesses. Its shared-mechanism explanation is a hypothesis at 0.35, with testable predictions about inflammatory markers and excision outcomes. PCOS, the comorbidity people assume hardest, has no supporting evidence at all. The pair is the cleanest teaching case in the literature: plausibility is not evidence, and the difference between "linked" and "assumed" is the existence of a study.
+
+**Next in this series:** [Heavy Periods, Low Iron, and Fatigue](../heavy-periods-iron-and-fatigue/index.qmd) — the one gynaecological pathway in ME/CFS with a randomised trial behind it, and the ferritin threshold that standard laboratories do not flag.
+
+For the fully-cited endometriosis and PCOS evidence, including the meta-analytic details and the open questions, see [@Loth2026website].

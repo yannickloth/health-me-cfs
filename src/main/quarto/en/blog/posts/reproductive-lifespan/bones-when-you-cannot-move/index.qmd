@@ -1,0 +1,108 @@
+---
+title: "Bones When You Can Barely Move — Unloading, Estrogen Loss, and the Risk Nobody Has Measured in ME/CFS"
+description: "Mechanical unloading causes measurable bone loss within weeks in bed-rest, spinal-cord-injury, and immobilisation populations, and severe-illness guidance reports bedbound patients losing 1–2 percent of bone density per month — a rate imported from those populations, never measured in ME/CFS. The mechanism, the estrogen layer, the vitamin-D result that points the other way, the drug caveats, and the screening conversation."
+author: "Yannick Loth"
+date: "2026-12-19"
+categories: [Reproductive Lifespan, Bone Health, Severe ME/CFS, Supplements, Safety]
+lang: en
+---
+
+You have been largely horizontal for eleven months. Nobody has mentioned your bones. In the primary document behind this site, the paediatric severe-ME/CFS guidance lists bed-rest bone loss as a complication to prevent — calcium, vitamin D, standing transfers, monitoring 25(OH)D. The adult chapters carry no equivalent prevention list; what they carry is a rate quoted to carers. The reason for the gap is that nobody has measured bone density in adult ME/CFS. The asymmetry is inside the literature, not inside your body.
+
+There is a reason to talk about bone in ME/CFS, and it is not a study. It is a mechanism that is so well established in other immobile populations that its absence in ME/CFS is a research gap, not a reassurance.
+
+---
+
+## First, a plain warning
+
+*I am not a doctor. Bone-density assessment, vitamin D dosing, calcium intake, and osteoporosis medications are clinical decisions. Bisphosphonates and anabolic agents have administration requirements and side-effect profiles that interact badly with ME/CFS symptoms, and bisphosphonates and teriparatide are not used in pregnancy or lactation. Vitamin D is not benign at high doses, and calcium-only supplements carry a documented cardiac signal. Nothing below is a reason to start, stop, or change anything without your prescriber.*
+
+---
+
+## The short version, if you only read one part
+
+- **The mechanism is established, in other populations.** Sustained mechanical unloading reduces osteocyte mechanosensing, raises sclerostin, and shifts the RANKL/OPG balance toward resorption, producing measurable bone loss within weeks to months of immobilisation and bed rest @Rolvien2022DisuseOsteoporosis. Muscle contraction opposes this through muscle–bone loading coupling @Qin2013MuscleBone, and chronic deconditioning degrades muscle and bone in parallel @Hart2021Deconditioning.
+- **Applied to ME/CFS, this is an inference at certainty 0.40.** Moderate-to-severe ME/CFS involves sustained activity reduction and, at the severe end, prolonged recumbency. **No direct ME/CFS bone-mineral-density study exists.** The primary document's severe-illness management guidance tells carers that bedbound patients lose bone density rapidly, "1–2 percent per month at weight-bearing sites"; that rate is **imported**, not measured in ME/CFS — it is the figure reported for astronauts in microgravity and for near-total-unloading populations, which the same document treats as comparable to a bedbound patient @Rolvien2022DisuseOsteoporosis. Read it as a plausible order of magnitude for the most immobilised patients, and as exactly the transfer this article's own logic says has not been tested.
+- **The estrogen layer sits on top of it.** Early menopause — the mean 37.6 versus 48.6 years finding — carries documented lifelong consequences for bone density, cardiovascular risk, and cognition @boneva2015menopause (see [the eleven-year gap](../the-eleven-year-gap/index.qmd)).
+- **The vitamin-D premise is complicated by the only direct cohort.** Housebound ME/CFS patients are assumed to be vitamin-D deficient; the ME/CFS cohort that measured it found **higher** 25(OH)D than controls (60.2 versus 47.3 nmol/L, p = 0.001), largely attributed to supplement use, with **no association between vitamin D and fatigue severity** @Earl2017VitaminD. That cohort was not severity-stratified, so the most housebound patients may be missing from it — which is why the finding weakens the premise rather than settling it. Measure; don't assume.
+- **Calcium has a documented harm signal.** Calcium-only supplements raised myocardial-infarction risk (relative risk 1.31, 95% CI 1.02–1.67) @Bolland2010CalciumCV. The bone rationale is strongest when deficiency is documented, not assumed.
+- **Treatment exists, and it is not off-the-shelf for this population.** Long-term antiresorptives carry atypical femur fracture risk (roughly 100 per 100,000 person-years) @Shane2014AtypicalFemur, require upright, empty-stomach administration that many bedbound patients cannot manage @Arjunan2023Bisphosphonates, and anabolic therapy causes nausea, insomnia, flushing, myalgias, and hypercalcemia @TaylorSaag2019Anabolics — symptoms that read as ME/CFS.
+
+---
+
+## The argument, built the way the source builds it
+
+Step 1 is not ME/CFS research, and pretending otherwise would be the dishonest version of this article. In immobilisation, bed rest, and spinal-cord injury, bone loss under unloading is a measured, mechanism-characterised phenomenon: the osteocyte stops sensing load, sclerostin rises, the RANKL/OPG balance tips toward resorption, and loss is detectable within weeks to months @Rolvien2022DisuseOsteoporosis. Muscle is not a bystander: contraction-driven loading raises OPG relative to RANKL and favours formation in animal models @Qin2013MuscleBone, and deconditioning erodes muscle and bone together @Hart2021Deconditioning.
+
+Step 2 is the application: moderate-to-severe ME/CFS is defined by sustained reduction in activity, and the severe end by prolonged recumbency. Those patients are exposed to the same unloading stimulus. **That is the whole argument, and its certainty is 0.40 for exactly this reason: the mechanism is well-replicated in other populations and untested in this one.**
+
+Step 3 is the honest gap statement, which the primary document makes in three places at once:
+
+- **Is ME/CFS unloading continuous enough to cross the bone-loss threshold?** Bed-rest and spinal-cord-injury precedents involve near-total unloading, while a moderate ME/CFS patient retains transfers, toileting, and brief ambulation — and bone responds to low, non-zero load. Unresolved. The decisive study is one severity-stratified cross-sectional measurement: DXA at hip and lumbar spine, serum sclerostin, CTX and P1NP, 25(OH)D, calcium intake, plus an objective immobility measure (step count, recumbent hours).
+- **Is the risk concentrated in the severe subset?** The disuse dose–response predicts a severity gradient — little loss in ambulant patients, measurable decline in the bedbound — with turnover markers (sclerostin, CTX, P1NP) moving on a weeks-to-months timescale, well before DXA changes. If true, most patients do not need bone surveillance, and a small subset badly does.
+- **Could ambulant patients lose bone through inflammation?** Inflammatory cytokines (IL-6, TNF-α) promote RANKL and suppress osteoblast activity independently of loading, so an inflammation-driven subset could lose bone at normal activity. This is a competing explanation at certainty 0.20, distinguishable by turnover-marker profile (elevated CTX with suppressed P1NP and high cytokines, normal sclerostin).
+
+Note that the first open question can end the whole topic: if bone density is preserved across severity strata and sclerostin does not track immobility, the disuse mechanism is clinically irrelevant in ME/CFS.
+
+---
+
+## Where the reproductive axis adds to the mechanical one
+
+Two layers, and they are additive in the direction that matters.
+
+**Early menopause.** Estrogen deficiency is a bone-density problem with a long half-life. If the early-menopause signal in ME/CFS is real — with the surgical-menopause caveat attached — women with ME/CFS have spent more years at low estrogen, and premature ovarian insufficiency carries documented lifelong bone, cardiovascular, and cognitive consequences @boneva2015menopause.
+
+**Everyday intake.** Restrictive and avoidant eating is common in ME/CFS — elimination diets, food sensitivities, reduced appetite, and reduced capacity to prepare food. Cutting dairy, leafy greens, soya, tofu, nuts, fortified bread, and tinned fish with bones removes most of the dietary calcium sources (and spinach's oxalate blunts the calcium it does contain). Chronic low calcium intake sits on top of a resorption state. This is an inference at certainty 0.25, from dietary-restriction prevalence rather than measured calcium status in ME/CFS, and it is the cheapest variable on the page to check.
+
+---
+
+## The screening conversation, in plain terms
+
+**Who should raise it?** Anyone who has been largely non-weight-bearing for months, anyone with premature ovarian insufficiency, anyone on long-term corticosteroids or proton-pump inhibitors, anyone whose diet has been restricted for years, and anyone who has fractured with minimal trauma.
+
+**What to ask for:** a **DXA** scan (hip and lumbar spine) as a baseline, serum **25(OH)D**, **calcium intake** assessed as food first, and — where available and where the clinician wants an earlier signal — bone-turnover markers (CTX, P1NP, sclerostin as research-grade). Fall-risk and fracture-history review belongs in the same conversation, because in ME/CFS the fall risk is orthostatic (see [the POTS overview](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**How the result is read, so you can check the answer.** DXA reports a **T-score** against a young-adult reference: the WHO classification is normal at −1.0 and above, low bone mass (osteopenia) between −1.0 and −2.5, osteoporosis at −2.5 or below. Two qualifications matter in this population. In **premenopausal women**, the densitometry convention is a **Z-score** against age-matched controls, with "low bone mass for age" around a Z-score of −2.0 or below — a 34-year-old with premature ovarian insufficiency is not scored on the postmenopausal T-score ladder. And **FRAX**, the 10-year fracture-risk calculator, is validated for postmenopausal women and men aged 50 and over, not for younger adults. These are general reference conventions, not ME/CFS-specific ones — which is precisely the gap: nobody has established what fracture-risk threshold should apply to a patient who cannot stand.
+
+**What is reasonable to say, and what is not.** Reasonable: "reduced mobility is a well-documented cause of bone loss in other immobilising conditions, so a DXA discussion is warranted". Not reasonable: "ME/CFS causes osteoporosis". The first sentence is a screening rationale from a replicated mechanism; the second is a claim the literature has not tested.
+
+---
+
+## Supplements, with the harm column printed
+
+**Vitamin D.** The housebound-deficiency premise is intuitive and the direct ME/CFS evidence points the other way: a cohort of 92 ME/CFS patients and 94 controls, measured by LC-MS/MS, found **higher** 25(OH)D in patients (60.2 versus 47.3 nmol/L, p = 0.001), largely attributed to supplement use, with no association with fatigue severity @Earl2017VitaminD. That cohort was not severity-stratified, so the most housebound patients — the plausible extremes — may be missing from it. The correct stance is: **measure 25(OH)D, supplement a documented deficiency, monitor; do not assume deficiency, and do not treat fatigue with vitamin D.** No ME/CFS vitamin-D supplementation trial for fatigue exists.
+
+**The numbers, so the conversation has a floor.** General clinical definitions: 25(OH)D below **50 nmol/L** is deficiency and 52–72 nmol/L is insufficiency on the Endocrine Society convention; the Institute of Medicine's deficiency threshold is **30 nmol/L**. The primary document's severe-illness guidance targets **50–80 nmol/L** with quarterly monitoring, alongside 1,000–1,200 mg/day calcium and 2,000–4,000 IU/day vitamin D3. Those are the primary document's protocol numbers, not ME/CFS trial results, and vitamin D is not benign at the top of that range — the target, the dose, and the recheck interval are a prescriber's call with your blood result in it.
+
+**Calcium.** Food first. Calcium-only supplements carry a myocardial-infarction signal (relative risk 1.31, 95% CI 1.02–1.67) @Bolland2010CalciumCV, and the bone-health rationale is strongest against a documented intake deficit, not a guess.
+
+**Medication review.** Long-term corticosteroids and proton-pump inhibitors are bone-active, and both appear in ME/CFS prescribing. Ask.
+
+---
+
+## If bone is already lost: the drug caveats that are specific to this disease
+
+- **Antiresorptives (alendronate, risedronate)** reduce bone turnover, with **strict administration requirements** — upright posture, empty stomach, no lying down for the dosing interval — which many bedbound patients cannot meet @Arjunan2023Bisphosphonates. Long-term use is associated with **atypical femur fracture** at roughly 100 per 100,000 person-years @Shane2014AtypicalFemur, and osteonecrosis of the jaw requires dental review.
+- **The route is the answer to the posture problem, and it is worth naming in the consultation.** Intravenous bisphosphonate (zoledronic acid) and subcutaneous denosumab do not require sitting upright after a dose, which is the constraint that rules oral bisphosphonate out for a bedbound patient. They bring their own conditions: vitamin D and calcium must be corrected before starting (hypocalcaemia is the acute risk), kidney function is checked, dental review is arranged, and denosumab must not be stopped abruptly because a missed dose can cause rebound bone loss. Which of these is appropriate, and at what threshold, is a prescriber decision — there are **no ME/CFS-specific dosing, monitoring, or stopping data** for any of them.
+- **Anabolic therapy (teriparatide)** stimulates formation, with adverse effects — nausea, insomnia, flushing, myalgias, hypercalcemia @TaylorSaag2019Anabolics — that are hard to distinguish from, and easy to worsen, ME/CFS symptoms.
+- **Both classes** are not recommended in pregnancy or lactation, and there are **no ME/CFS-specific safety, monitoring, or stopping data** for any of them.
+
+The primary document's conclusion is blunt and should be quoted to patients: osteoporosis treatment in ME/CFS is available and effective in general, but drug selection is likely to require **trial and error under clinical supervision**, because the side-effect profile overlaps the disease and the administration constraints collide with the disability.
+
+---
+
+## What would settle it
+
+- **One severity-stratified cross-sectional study** — DXA plus turnover markers plus objective immobility plus vitamin D and calcium intake — answers the threshold question and fills the documented gap. Falsified for the disuse account if bone density is preserved across strata and sclerostin does not track immobility.
+- **The severity-gradient test:** sclerostin and CTX rising, P1NP falling, monotonically from mild to severe, correlating with recumbent hours independent of age, sex, and vitamin D.
+- **The inflammation-driven competitor:** an ambulatory subgroup with elevated CTX, suppressed P1NP, high IL-6/TNF-α, normal sclerostin, and normal measured activity.
+
+---
+
+## The bottom line
+
+Bone is the clearest example in this series of a risk that is *mechanistically certain in other populations, unmeasured in ME/CFS, and clinically cheap to check*. Severe and bedbound patients are exposed to a stimulus that produces documented bone loss within weeks elsewhere, and they may also carry years of estrogen deficiency and a restricted calcium intake. The response is not a supplement protocol. It is a named request — DXA, 25(OH)D, calcium intake, medication review, fall risk — plus the honesty to say that the magnitude of the risk in ME/CFS is currently unknown, and that vitamin D in this population is a measurement, not a prescription (see [the severe ME/CFS care discussions on this site](../../mechanisms/root-cause-not-treatment-priority/index.qmd)).
+
+**Next in this series:** [Holding the Model Loosely](../holding-the-model-loosely/index.qmd) — the capstone: the reproductive-lifespan model assembled in one place, then attacked by its own three null hypotheses.
+
+For the fully-cited bone-health analysis, including the open questions and the drug caveats, see [@Loth2026website].

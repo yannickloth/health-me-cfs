@@ -1,0 +1,128 @@
+---
+title: "Holding the Model Loosely — The Reproductive-Lifespan Model and the Three Arguments Against It"
+description: "The assembled claim: reproductive hormones are a modulatory axis that changes ME/CFS expression at each life stage. The three attacks: hormones may be a consequence of severe illness, the cycle pattern may be expectancy and noise, and the evidence base is small, indirect, and unreplicated. Plus the bimodal-onset parity that a hormonal account of female predominance cannot explain."
+author: "Yannick Loth"
+date: "2026-12-20"
+categories: [Reproductive Lifespan, Mechanisms, Evidence Quality, Epidemiology, ME/CFS]
+lang: en
+---
+
+You have read the whole series, and now you have the thing nobody hands you: a picture. The cycle, the pregnancy, the postpartum crash, the perimenopausal step down, the endometriosis, the low ferritin, the bones. It fits together so well that you can feel the shape of it — and that feeling is exactly the moment at which this series has to do its actual job.
+
+A model that explains a lot is not the same as a model that is right. Here is the model, and here are the three arguments against it, at full strength.
+
+---
+
+## First, a plain warning
+
+*I am not a doctor, and a capstone is the most dangerous place for over-reading. Nothing here changes any individual decision: not hormone therapy, not iron, not vitamin D, not pacing, not pregnancy planning. Every decision in this series belongs with a prescriber who has your measurements.*
+
+---
+
+## The model, in the shortest honest form
+
+**Reproductive hormones act as a modulatory axis in ME/CFS, changing disease expression at each reproductive stage, rather than sitting as an incidental comorbidity.** Overlaid on the immune, metabolic, and autonomic accounts — not replacing them. Its components, each with its own weight:
+
+- **Menstrual cycle:** symptom burden fluctuates with phase (observation, ~0.45); luteal-phase orthostatic protection is an **unresolved small-sample contradiction** — one ten-woman positive, one same-lab ten-woman null @Fu2010menstrualCyclePOTS @Stickford2015menstrualCyclePOTS.
+- **Pregnancy:** a tripartite outcome reported in one unreplicated retrospective study — about 30% improve, 29% worsen, and the largest group, 41%, unchanged @Schacterle2004pregnancy @Slack2023pregnancyReview.
+- **Postpartum:** a recognised 3–6 month onset/relapse window; the immune-reconstitution mechanism is extrapolated, not measured.
+- **Early menopause:** mean 37.6 versus 48.6 years @boneva2015menopause — with 55% versus 19% hysterectomy inside that average, from one research group's cohort.
+- **Menopause transition:** plausible acceleration, supported by post-COVID clinic prevalence @Stewart2024menopausePostCOVID and fibromyalgia precedent @Gkouvi2026fibromyalgiaMenopause, with **no direct ME/CFS cohort**.
+- **HRT:** route-dependent safety quantified in 919,614 women @Johansson2024HRTCardiovascular @Goldstajn2023transdermalOralHRT; efficacy in ME/CFS **untested**.
+- **Comorbidity:** endometriosis at a 2.5–2.8-fold association @Compton2025endometriosis; the mast-cell bridge to the MCAS/POTS/hypermobility cluster established **in cells and animals only** @Zaitsu2007estradiolMastCell.
+
+What the evidence supports is the **modulatory, descriptive** claim. What remains open is the causal corollary and the therapeutic implication.
+
+---
+
+## Attack one: reverse causation (certainty that this is serious: 0.50)
+
+The reproductive-axis framing assumes hormones *drive* ME/CFS expression. The reverse is at least as plausible and largely untested: chronic severe illness, hypothalamic–pituitary–adrenal dysregulation, and systemic inflammation suppress the hypothalamic–pituitary–gonadal axis, causing anovulation, irregular cycles, and **secondary** early menopause and hypogonadism.
+
+On that account, the early-menopause finding and the cycle-phase symptom associations largely describe **a sicker, more dysregulated cohort**, not a hormonal mechanism — and hormone-targeted interventions treat a symptom, not a cause. The strong female predominance would then arise from non-hormonal causes: sex differences in immune response, exposure, healthcare-seeking, and diagnostic ascertainment.
+
+**Its test:** in a prospective ME/CFS cohort controlling for severity, disability, HPA markers, and body composition, the menopause-age difference and the cycle-phase symptom-amplitude associations attenuate to non-significance. If they do, hormones track illness severity. The hormonal-driver account is only preferred if the associations **survive severity adjustment** — and that adjustment has not been done.
+
+## Attack two: the incidental-variation null (0.45)
+
+Three null-compatible explanations have to be excluded before the model counts as a coherent mechanism:
+
+- **Regression to the mean and expectancy.** Women told that hormones matter report more hormone–symptom correlation; pregnancy outcomes at small n cluster near chance. The cycle-probe literature measures this effect directly: priming increases reported premenstrual symptoms.
+- **Amplitude below the clinical threshold.** Once phase is hormonally confirmed and outcomes are objective (actigraphy, PEM counts), cycle phase may explain under 5% of symptom variance in most women — echoing the sympathetic null in POTS @Stickford2015menstrualCyclePOTS and the absence of any prospective ME/CFS cohort.
+- **A composite of weak links.** The axis is assembled from discounted certainties between roughly **0.20 and 0.64**, mostly cross-sectional or model-system. A chain of weak links is not a mechanism.
+
+**Its test:** a hormonal-confirmed prospective cohort (phase verified by LH surge and serum estradiol/progesterone, objective PEM and actigraphy outcomes) finding cycle phase explains under 5% of variance, and pregnancy trajectory predicted by baseline severity rather than by any subtype marker. The axis claim survives only if cycle-phase variance and subtype-predicted pregnancy trajectories beat those thresholds.
+
+**The consequence, said plainly:** it is possible that for most women, periods and menopause change ME/CFS symptoms only a little — and that a strong prior belief that hormones matter has shaped what doctors ask and what patients report.
+
+## Attack three: the evidence base itself (0.55)
+
+Every link has a named weakness, in one list: the estrogen–mast-cell bridge is in-vitro and animal only; there is no direct prospective ME/CFS menstrual-cyclicity cohort and no perimenopause-transition ME/CFS cohort; the early-menopause finding is a single CDC research group using likely-overlapping cohorts, never independently replicated; the endometriosis meta-analysis is dominated by cross-sectional designs with 54% self-reported exposure; the pregnancy tripartite split is one unreplicated n = 86 retrospective study; the physiology studies are n = 10; and, in the reproductive-axis evidence assembled above, we are aware of **no study that stratifies by severity**. The population with the greatest stakes is the population with no data. The one ME/CFS study in this series that *does* stratify by severity is the 97-person steroid analysis below — which is why it is listed separately, and why its sample size is its own limit.
+
+This is the same failure pattern this site documents elsewhere — the single small study that carries a large claim, and the places where the evidence is thin (see [one study, big claims](../../self-correction/single-study-big-claims/index.qmd) and [where the evidence is thin](../../self-correction/where-the-evidence-is-thin/index.qmd)).
+
+---
+
+## The human data that keep the model alive
+
+Two recent lines are the strongest evidence that sex hormones modulate illness biology in patients — not in dishes.
+
+**Innate immunity is amplified at low estradiol.** A multi-omics study found exaggerated innate immune responses to microbial stimulation in ME/CFS, with IL-6 and other proinflammatory cytokines elevated before exercise and markedly increased after it, and **hyperinflammatory responses amplified in women over 45 with diminished estradiol levels** @Che2025. That is a sex-hormone–immune interaction measured in patients, with its stated limitation attached: the hormone mechanism needs validation.
+
+**Immune dysregulation is sex-specific.** Integrated immune, hormonal, and transcriptomic profiling in Long-COVID patients with ME/CFS found females with decreased lymphocytes, increased neutrophils and monocytes, elevated pro-inflammatory cytokines and upregulated type-2 interferon signalling, while males showed more balanced profiles with elevated anti-inflammatory IL-10 and IL-1 signalling dominance @Shahbaz2025sexSpecific. The hormonal interpretation is **inferred, not measured**, and the cohort is Long COVID, not idiopathic ME/CFS.
+
+**Steroid profiles stratify by sex and severity.** The first sex-stratified, high-precision (UHPLC-MS/MS) steroid analysis in ME/CFS (n = 97) found elevated 11-deoxycortisol and 17α-hydroxyprogesterone in **severe female** patients — pointing at the final enzymatic steps of cortisol biosynthesis — increased progesterone in mild-to-moderate females, and reduced cortisol and corticosterone with paradoxically elevated progesterone in mild-to-moderate males; a machine-learning classifier reached 71.2% accuracy for females and 84.6% for males on steroid profiles alone @pipper2024steroid. Read that accuracy with its caveat attached: in a cohort of 97 with no independent validation dataset reported, high classifier accuracy is the canonical overfitting scenario, so it shows the steroid profiles are separable *in that sample*, not that a steroid panel classifies ME/CFS. Sex-specific hormonal biomarkers are a plausible next step, in a single cohort.
+
+Population-scale context: sex and sex-hormone physiology shape Long COVID presentation, clusters, and prevalence @Shah2025sexDifferencesLongCOVID.
+
+## The fact a hormonal account of *female predominance* cannot explain
+
+ME/CFS has **two onset peaks** — approximately age **16** and approximately age **37** — first seen in Norwegian registry data @Bakken2014bimodalOnset, confirmed in a ten-country survey (n = 9,380) and replicated in the UK DecodeME dataset (n = 6,455) @McGrath2026bimodalOnset. The peaks differ in biology: the early peak has more infectious triggers (57% versus 47%; glandular fever odds ratio 2.32), is more than twice as likely to be severe or very severe (odds ratio 2.15), and shows more familial clustering (22.5% versus 14.9%).
+
+And the female ratio is **the same in both peaks — approximately 80%** @McGrath2026bimodalOnset.
+
+That parity is a problem for a hormonal account of **who gets ill**. Puberty and perimenopause are about as different as hormonal contexts get, and the sex ratio does not move. It points toward female-susceptibility mechanisms that are not reproductive-stage-dependent — X-chromosome immune-gene dosage being the standard candidate.
+
+Be exact about what that does and does not refute. The modulatory model this series defends makes claims about **disease expression in women who are already ill** — cycle troughs, pregnancy shifts, postpartum windows, menopause transitions. It makes no prediction about the sex ratio at onset, so the parity does not contradict it, and quoting the parity as a refutation of the series would be as sloppy as the reverse move. What the parity does defeat is the stronger, more popular claim this literature keeps sliding into: that female predominance is *explained by* reproductive endocrinology. Those are two questions — why mostly women, and what hormones do in a woman who is already ill — and the literature merges them constantly. Keep them apart, and the honest summary is that the series' model is unrefuted by the onset data and also unsupported by them. The vitiligo precedent shows what stratification buys: bimodal onset there reveals distinct genetic architecture (an MHC class II haplotype with an odds ratio above 8 in early-onset disease) @Jin2019vitiligoBimodal, and **no ME/CFS genome-wide study has stratified by onset age**. The self-report, cross-sectional nature of the onset data is the caveat on this whole paragraph.
+
+---
+
+## Five rules for holding all of this
+
+1. **Treat hormonal stages as modifiers, not verdicts.** A predictable window is worth planning around. It is not a prognosis, and it is not proof of a hormonal driver.
+2. **Measurement beats narrative — in both directions.** Ferritin with CRP, 25(OH)D, FSH/estradiol, AMH as a trend, cycle phase in your diary, drug response with dates. And the measurement cuts the other way: it kills the flattering explanations too.
+3. **Treat the treatable share, and keep the rest of the plan running.** Vasomotor sleep fragmentation, heavy bleeding and iron, documented vitamin D deficiency, endometriosis, dysautonomia: each is a real lever, and none of them is the core disease (see [root cause is not treatment priority](../../mechanisms/root-cause-not-treatment-priority/index.qmd)).
+4. **Keep the axis causal-agnostic.** "Hormones change my symptoms" is true as experience and unsettled as mechanism. Both readings support the same actions and neither supports a hormone-only treatment theory.
+5. **Say "unknown" where the literature says unknown.** Severe and bedbound applicability, HRT efficacy in ME/CFS, postpartum risk magnitude, bone loss in ME/CFS: unknown is the answer, and it is a useful answer, because it names the study to demand (see [the multi-hit model](../../mechanisms/multi-hit-model/index.qmd) and [the arousal-system series](../../arousal-system/arousal-system-series/index.qmd) for how a promising single-study axis should be read).
+
+---
+
+## The studies that would move the needle
+
+| Question | Study | Population |
+|---|---|---|
+| Menopause age, real or artefact | Independent replication, surgical menopause analysed separately, adjusted for severity | Non-CDC population cohort |
+| Ovarian aging in real time | Serial AMH with FSH/estradiol, 24 months, n ≥ 60 | ME/CFS women 25–40 |
+| Cycle phase and symptoms, measured | Hormonally-confirmed phase + objective PEM/actigraphy outcomes | Diagnosed ME/CFS cohort |
+| Orthostatic luteal effect | Phase-confirmed tilt/active-stand, n ≥ 20 | ME/CFS with POTS |
+| Does HRT help ME/CFS | Route-stratified, placebo-controlled transdermal estradiol trial, fatigue/PEM/orthostatic endpoints | Perimenopausal ME/CFS |
+| Mast-cell heterogeneity | Stabiliser trials with cycle phase, menopausal status, E2:P4 ratio as covariates | Existing + new trials |
+| Postpartum onset | ~150 at-risk primiparous women, biobanked through 12 months postpartum | At-risk cohorts |
+| Bone | Severity-stratified DXA + turnover markers + objective immobility | Moderate–severe ME/CFS |
+| Female predominance | GWAS stratified by onset age (~16 vs ~37) | Large genetic cohorts |
+
+---
+
+## The bottom line
+
+The reproductive-lifespan model is the best-organised description of how ME/CFS expression changes across a woman's life, and it is a **modulatory hypothesis, not an established driver**. Its strongest elements are human rather than experimental: a 2.5–2.8-fold endometriosis association, the tripartite pregnancy outcome as reported in one unreplicated cohort, the postpartum window as a clinical observation, an estradiol-cytokine amplification measured in women over 45 with low estradiol @Che2025 (association measured, hormone mechanism still unvalidated), and sex-stratified immune profiling in Long COVID with ME/CFS @Shahbaz2025sexSpecific (sex differences measured, the **hormonal reading of them inferred**). Its weakest elements are the ones that carry the most therapeutic hope: HRT efficacy, mast-cell hormonal stratification, and menopause-transition acceleration in ME/CFS. The three nulls — severity-driven reverse causation, expectancy and noise, and a thin unreplicated base — are not footnotes; they are the reasons the model is held loosely.
+
+And the honest use of the whole series sorts into three tiers, in decreasing order of how well it is supported:
+
+1. **Standard care, cheap, decision-relevant — do these.** Quantify the bleeding in numbers. Measure ferritin with CRP and transferrin saturation, 25(OH)D, TSH, B12. Review the medications that affect bone and iron. Screen for endometriosis if there are pelvic symptoms. Treat vasomotor sleep disruption. Arrange postpartum support before the baby arrives. None of this depends on the reproductive-axis model being true.
+2. **Reasonable to raise, not standard of care — ask, and ask what the result changes.** A DXA if you have been non-weight-bearing for months. A premature-ovarian-insufficiency workup (the FSH criteria, not a single sample) if periods stop under 40. A route-specific hormone-therapy conversation with a prescriber who knows your clot-risk profile.
+3. **Research proposals, not patient tasks — do not self-prescribe these.** The serial AMH slope, the cycle-as-drug-probe grid, bone-turnover markers, cycle-synchronised dosing. Each has a design and no validation; each belongs in a study, and a diary is the only part you can run at home, at a cost in exertion that is real.
+
+And demand the trials that nobody has run. Everything the model adds on top of that list is a hypothesis, beautifully organised, on a thin base.
+
+**Start the series here:** [The Reproductive Lifespan — landing page](../reproductive-lifespan-series/index.qmd). For the fully-cited model, its certainty grades, and its stated limitations, see [@Loth2026website].
