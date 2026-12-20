@@ -145,6 +145,7 @@ Three review pipelines were run on all 13 English drafts: adversarial personas, 
 | R9 | 1 agent (clinical), that one file, confirmation read | 0 | 0 |
 | R10 | new lenses, not used in R1–R9: `patient-safety-auditor` (all 13) + `pharmacology-auditor` (the 6 drug-bearing posts) | 24 (1 critical, 11 high, 12 moderate) | 24 |
 | R11 | `terminology-harmonizer` (all 13) + `style-auditor` (4 heaviest) + prose analyzer (all 13) | 23 (11 normalisations, 2 acronym expansions, 8 style) | 23 |
+| R12 | `pharmacology-auditor` + `patient-safety-auditor`, confirmation of the added text only | 10 (0 critical, 2 high, 5 moderate, 3 low) | 12 (incl. a nested-bold syntax bug from R10) |
 
 R10 found the two defects the adversarial rounds structurally could not see: an *inverted* pharmacological
 direction (progesterone is a mineralocorticoid-receptor **antagonist**, not an agonist) and an *instruction*
@@ -163,7 +164,18 @@ of them:
 | paragraphs with ≥4 bold runs | **5** (was 13) | 10 across 128 posts | stacked emphasis removed from the 8 worst paragraphs |
 
 Prose analyzer after R11: 0–3 findings per file, all domain-appropriate (scientific passive, cross-clause
-hedge spans). Deterministic scan: 13 posts, 28,082 words, 64 citation keys resolving, dates unique, 0 issues.
+hedge spans). Deterministic scan after R12: 13 posts, 27,111 body words, 64 citation keys resolving, dates
+unique, 0 issues; final device density em-dash 10.7/1k, bold 16.3/1k, `", not "` 5.0/1k.
+
+**Third recurring defect class (found in R12, and the most dangerous of the three):** a *fix* overstates. The
+pharmacology and safety findings in R10 were all written as additions, and the confirmation round found three of
+the added sentences claimed more than their evidence: migraine with aura promoted from a combined-contraception
+contraindication to a blanket estrogen contraindication (contradicting the same post's vaginal-estrogen
+recommendation); smoking said to *multiply* VTE risk at menopause doses, where the interaction is arterial only;
+hypercalcaemia listed with reduced urine output when it causes polyuria — a red flag written in the wrong
+direction is worse than no red flag. Rule for the next series: **text added by a review round is new claim
+text, and gets its own confirmation pass by the same lens.** R1–R9 converged the original prose; the added
+safety text needed R12 to converge.
 
 **Converged: 9 rounds, 153 findings collected, 68 edits applied, 13 of 13 posts with 2 consecutive clean rounds (per-file dropout), prose pipeline converged after R1.** Convergence rule: 2 consecutive clean rounds per file per pipeline; files drop out of later rounds once clean, so the rounds got progressively cheaper (R1 = 8 agents over 13 files; R7–R9 = 1 agent over 1 file).
 
@@ -186,10 +198,30 @@ These are standard clinical reference values, written as prose (not `@`cited), a
 | POI criteria: disordered/absent periods ≥4 months under 40 + FSH >25 IU/L on two readings ≥4 weeks apart; estradiol alone not diagnostic; contraception masks | `the-eleven-year-gap`, `perimenopause-flare-or-progression` |
 | TSAT >45% prompts an iron-overload workup | `heavy-periods-iron-and-fatigue` |
 | PPIs impair oral-iron absorption; separate iron from levothyroxine | `heavy-periods-iron-and-fatigue` |
-| IV zoledronic acid / subcutaneous denosumab as the route when upright bisphosphonate dosing is impossible; vitamin D + calcium repletion, renal check, dental review, denosumab rebound on a missed dose | `bones-when-you-cannot-move` |
+| IV zoledronic acid / subcutaneous denosumab as the route when upright bisphosphonate dosing is impossible; vitamin D + calcium repletion, renal check, dental review | `bones-when-you-cannot-move` |
 | Unopposed estrogen → endometrial hyperplasia/carcinoma (also anchored in `ch26-urgent-action-severe`) | `hrt-safety-known-benefit-unknown` |
 | Enzyme inducers (certain antiepileptics, rifampicin, St John's wort) lower estrogen exposure; oral estrogen raises lamotrigine clearance | `hrt-safety-known-benefit-unknown` |
 | Bolland 2010 calcium/MI effect is a **relative** risk (1.31, 95% CI 1.02–1.67), not a hazard ratio | `bones-when-you-cannot-move` |
+
+Added in R10 (pharmacology and patient-safety round), same status — prose-attributed, no citation key in this repo's bibliography, needs clinical sign-off:
+
+| Value | Post |
+|---|---|
+| Progesterone is a **mineralocorticoid-receptor antagonist** (natriuretic) and a vasodilator; its withdrawal shifts sodium/water handling toward retention | `perimenopause-flare-or-progression`, `the-cycle-you-can-plan-around` |
+| Low-dose vaginal estrogen: minimal systemic absorption, and standard guidance does **not** require a progestogen for endometrial protection at labelled low doses; higher dose, long-term use, and any bleeding are prescriber decisions | `hrt-safety-known-benefit-unknown` |
+| Migraine with aura as a standard contraindication to estrogen-containing therapy (ischaemic-stroke grounds); smoking as a VTE/MI risk multiplier on oral estrogen | `hrt-safety-known-benefit-unknown` |
+| Oral iron is hepcidin-limited (one dose suppresses the next for ~24–48 h), so once-daily / every-other-day dosing is standard practice; GI intolerance is the usual failure mode; the 80 mg daily regimen is a trial protocol, not a dose instruction | `heavy-periods-iron-and-fatigue` |
+| Iron is chelated by calcium, antacids, magnesium, zinc, and multimineral supplements (separate by hours), in addition to levothyroxine and PPIs | `heavy-periods-iron-and-fatigue` |
+| Ferric carboxymaltose / ferric derisomaltose cause FGF23-mediated hypophosphataemia (fatigue, weakness, bone pain; osteomalacia in severe cases); iron sucrose is lower risk | `heavy-periods-iron-and-fatigue` |
+| Zoledronic acid acute-phase reaction after the first infusion (fever, myalgia, arthralgia, 1–3 days, cytokine-mediated); hydration, antipyretic pre-medication, scheduling as mitigation | `bones-when-you-cannot-move` |
+| Denosumab discontinuation causes rapid turnover rebound with **multiple vertebral fractures**, peak risk ~7–12 months after the last injection; a follow-on antiresorptive is the standard exit, agreed before the first dose | `bones-when-you-cannot-move` |
+| Oral bisphosphonate: erosive oesophagitis / gastric injury is dose-limiting; plain water only (no coffee or alcohol); divalent cations separated by hours | `bones-when-you-cannot-move` |
+| Teriparatide: transient orthostatic hypotension with first-dose dizziness (supervised first dose); daily refrigerated subcutaneous self-injection as a feasibility barrier | `bones-when-you-cannot-move` |
+| Sustained unloading plus 1,000–1,200 mg/day calcium and 2,000–4,000 IU/day vitamin D3 is the setting for immobilisation hypercalcaemia → serum calcium in the baseline panel | `bones-when-you-cannot-move` |
+| Smoking and alcohol as independent fracture-risk factors | `bones-when-you-cannot-move` |
+| Ketotifen is also an H1 antagonist, sedating and weight-gaining (contaminates a fatigue endpoint); oral sodium cromoglicate is ~1% bioavailable (largely gut-local); mast-cell therapy is layered H1 + H2 + leucotriene-receptor agent + stabiliser | `estrogen-progesterone-mast-cells` |
+| Mast-cell sampling: plasma histamine t½ is minutes (draw within ~5–15 min of a reaction); serum tryptase is a burden marker read against personal baseline; 24-hour urine N-methylhistamine / 11β-PGF₂α / leucotriene E₄ are the cycle-sensitive measures | `estrogen-progesterone-mast-cells` |
+| Emergency-recognition lines, written as standard first aid, not research claims: anaphylaxis; one-sided leg swelling / chest pain / sudden breathlessness as VTE; thirst with vomiting, confusion, low urine as hypercalcaemia; pressure-skin breakdown; loss of infant-care capacity and perinatal mental-health symptoms as same-day contacts; stepped gynaecological workup when attendance costs days | `estrogen-progesterone-mast-cells`, `bones-when-you-cannot-move`, `the-postpartum-window`, `endometriosis-linked-pcos-not` |
 
 ### Judgement calls left as they are (not defects)
 
