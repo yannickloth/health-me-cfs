@@ -17,7 +17,7 @@ There is a reason to talk about bone in ME/CFS, and it is not a study. It is a m
 
 *I am not a doctor. Bone-density assessment, vitamin D dosing, calcium intake, and osteoporosis medications are clinical decisions. Bisphosphonates and anabolic agents have administration requirements and side-effect profiles that interact badly with ME/CFS symptoms, and bisphosphonates and teriparatide are not used in pregnancy or lactation. Vitamin D is not benign at high doses, and calcium-only supplements carry a documented cardiac signal. Nothing below is a reason to start, stop, or change anything without your prescriber.*
 
-*Two emergency lines, because this article is written for people who barely move. **One-sided leg swelling, calf pain, chest pain, or sudden breathlessness is an emergency assessment now** — immobility is itself a venous-thromboembolism risk factor (see [the HRT article](../hrt-safety-known-benefit-unknown/index.qmd)). **Thirst with nausea, vomiting, confusion, or reduced urine output while taking high-dose vitamin D or calcium is possible hypercalcaemia — urgent assessment, and stop the supplement pending it.** Skin breakdown over pressure points in a non-weight-bearing patient is also a clinical problem to report, not a cosmetic one.*
+*Two emergency lines, because this article is written for people who barely move. **One-sided leg swelling, calf pain, chest pain, or sudden breathlessness is an emergency assessment now** — immobility is itself a venous-thromboembolism risk factor (see [the HRT article](../hrt-safety-known-benefit-unknown/index.qmd)). **Thirst with passing more urine than usual, plus nausea, vomiting, confusion, drowsiness, or dizziness while taking high-dose vitamin D or calcium, is possible hypercalcaemia — urgent assessment, and stop the supplement pending it.** Skin breakdown over pressure points in a non-weight-bearing patient is also a clinical problem to report, not a cosmetic one.*
 
 ---
 
@@ -78,7 +78,7 @@ Two layers, and they are additive in the direction that matters.
 
 **Calcium.** Food first. Calcium-only supplements carry a myocardial-infarction signal (relative risk 1.31, 95% CI 1.02–1.67) @Bolland2010CalciumCV, and the bone-health rationale is strongest against a documented intake deficit.
 
-**Medication review.** Long-term corticosteroids and proton-pump inhibitors are bone-active, and both appear in ME/CFS prescribing. Ask. And the two standard risk factors that are not drugs: **smoking and alcohol** both raise fracture risk directly, and smoking multiplies the venous-thromboembolism and heart-attack risk of oral estrogen (see [the HRT article](../hrt-safety-known-benefit-unknown/index.qmd)).
+**Medication review.** Long-term corticosteroids and proton-pump inhibitors are bone-active, and both appear in ME/CFS prescribing. Ask. And the two standard risk factors that are not drugs: **smoking and alcohol** both raise fracture risk directly, and smoking adds to clot risk and multiplies the heart-attack and stroke risk of oral estrogen, especially above age 35 (see [the HRT article](../hrt-safety-known-benefit-unknown/index.qmd)).
 
 ---
 
