@@ -59,14 +59,14 @@ Perimenopause is diagnosed clinically, and mid-life bleeding patterns are errati
 
 **Tier 1 — cheap, treatable, and the explanations most often missed.** Order these before anything hormonal:
 
-- **Full blood count, ferritin, and C-reactive protein** — the bleeding history makes this a first-order variable, not an afterthought, and ferritin must be read against CRP because ferritin rises with inflammation.
+- **Full blood count, ferritin, and C-reactive protein** — the bleeding history makes this a first-order variable, and ferritin must be read against CRP because ferritin rises with inflammation.
 - **Thyroid-stimulating hormone** — thyroid disease presents as "my chronic illness got worse" and is common at this age.
 - **Vitamin B12, folate, HbA1c, coeliac serology where indicated**, and **25(OH)D** (deficiency is defined as below 50 nmol/L on the Endocrine Society convention, below 30 nmol/L on the Institute of Medicine's — ask which one your laboratory reports).
 
 **Tier 2 — characterising the transition.**
 
 - **Follicle-stimulating hormone and estradiol**, understood as variable across perimenopause: one normal result does not exclude it. If you are under 40, the diagnostic criteria for premature ovarian insufficiency are disordered or absent periods for at least four months **plus** FSH above 25 IU/L on **two readings at least four weeks apart** (usually 4–6) — a single sample is not a diagnosis. Anti-Müllerian hormone is not useful for diagnosing the transition (it measures reserve, not cycle status; see [the eleven-year gap](../the-eleven-year-gap/index.qmd)).
-- **Sleep assessment**, including vasomotor symptom burden, and screening for sleep-disordered breathing. This tier is not optional: in ME/CFS, unrefreshing sleep is a driver of the daily symptom curve, not a bystander.
+- **Sleep assessment**, including vasomotor symptom burden, and screening for sleep-disordered breathing. This tier is not optional: in ME/CFS, unrefreshing sleep is a driver of the daily symptom curve.
 - **Orthostatic assessment** — lying and standing heart rate and blood pressure, ideally the same measurements you would use for POTS. In moderate-to-severe ME/CFS a full 10-minute active stand can cost you the next two days, so arrange it for a day you can recover, and ask for a lying measure first.
 - **Medication review**, including everything started in the last year, and the interaction list your prescriber keeps.
 - **A severity-and-activity record**, so a change in function can be separated from a change in what you were attempting — recorded at whatever frequency your capacity allows.
@@ -79,7 +79,7 @@ The converse framing is equally important: **a menopausal explanation is not a t
 
 ## The honest ceiling on all of this
 
-The claim "the menopause transition accelerates ME/CFS" rests on three things: menopause-symptom prevalence in a **post-COVID clinic** cohort of 122 (not a diagnosed ME/CFS cohort) @Stewart2024menopausePostCOVID; **fibromyalgia**–menopause overlap studies @Gkouvi2026fibromyalgiaMenopause @Ozcivit2023fibromyalgiaClimacterium; and the **early-menopause association**, which is itself single-cohort and partly surgical @boneva2015menopause. None of these directly demonstrates transition-related acceleration in ME/CFS. **Severity stratification is absent from all of it.**
+The claim "the menopause transition accelerates ME/CFS" rests on three things: menopause-symptom prevalence in a post-COVID clinic cohort of 122 (not a diagnosed ME/CFS cohort) @Stewart2024menopausePostCOVID; fibromyalgia–menopause overlap studies @Gkouvi2026fibromyalgiaMenopause @Ozcivit2023fibromyalgiaClimacterium; and the early-menopause association, which is itself single-cohort and partly surgical @boneva2015menopause. None of these directly demonstrates transition-related acceleration in ME/CFS. **Severity stratification is absent from all of it.**
 
 **The decisive study is specified:** a longitudinal cohort of women with ME/CFS aged 40–55, tracking symptom severity against menopause status confirmed by FSH/estradiol and menstrual-cessation dates, adjusted for disease duration, and compared with age-matched ME/CFS women who remain premenopausal. It should show a disproportionate symptom increase across the transition. Falsified if transition status does not predict acceleration after those adjustments.
 

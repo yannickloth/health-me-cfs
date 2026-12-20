@@ -143,6 +143,27 @@ Three review pipelines were run on all 13 English drafts: adversarial personas, 
 | R7 | 1 agent (clinical), that one file, statistics verification | 1 | 2 |
 | R8 | 1 agent (clinical), that one file | 0 | 0 |
 | R9 | 1 agent (clinical), that one file, confirmation read | 0 | 0 |
+| R10 | new lenses, not used in R1–R9: `patient-safety-auditor` (all 13) + `pharmacology-auditor` (the 6 drug-bearing posts) | 24 (1 critical, 11 high, 12 moderate) | 24 |
+| R11 | `terminology-harmonizer` (all 13) + `style-auditor` (4 heaviest) + prose analyzer (all 13) | 23 (11 normalisations, 2 acronym expansions, 8 style) | 23 |
+
+R10 found the two defects the adversarial rounds structurally could not see: an *inverted* pharmacological
+direction (progesterone is a mineralocorticoid-receptor **antagonist**, not an agonist) and an *instruction*
+(the drug-probe protocol's drug-free cycle = an unsupervised month-long withdrawal). Adversarial rounds check
+claims; neither of those is a claim. Lesson for the next series: run the safety and pharmacology lenses
+**before** convergence, not after it.
+
+R11 style findings were checked against this repo's measured house baseline before acting, which reversed one
+of them:
+
+| Device | New series | Existing 128 posts | Action |
+|---|---|---|---|
+| em-dash / 1k words | 10.8 (was 11.2) | **18.3** median, max 35.7 | series is *below* house style → no series-wide strip; fixed only sentence-level nested chains |
+| `", not "` antithesis / 1k | 5.6 (was 5.7) | 2.7 median, max 10.0 | 2.1× house → cut 9 decorative tails; the rest carry the certainty boundary, kept as a declared deviation |
+| bold runs / 1k words | 16.4 | 10.0 median, max 38.3 (`self-correction` series: 20.9) | inside house range → left |
+| paragraphs with ≥4 bold runs | **5** (was 13) | 10 across 128 posts | stacked emphasis removed from the 8 worst paragraphs |
+
+Prose analyzer after R11: 0–3 findings per file, all domain-appropriate (scientific passive, cross-clause
+hedge spans). Deterministic scan: 13 posts, 28,082 words, 64 citation keys resolving, dates unique, 0 issues.
 
 **Converged: 9 rounds, 153 findings collected, 68 edits applied, 13 of 13 posts with 2 consecutive clean rounds (per-file dropout), prose pipeline converged after R1.** Convergence rule: 2 consecutive clean rounds per file per pipeline; files drop out of later rounds once clean, so the rounds got progressively cheaper (R1 = 8 agents over 13 files; R7–R9 = 1 agent over 1 file).
 

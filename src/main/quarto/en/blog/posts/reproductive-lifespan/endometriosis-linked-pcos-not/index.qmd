@@ -7,7 +7,7 @@ categories: [Reproductive Lifespan, Endometriosis, PCOS, Evidence Quality, Comor
 lang: en
 ---
 
-Two patients, two questions, one doctor. The first has endometriosis and unexplained fatigue, and asks whether they are connected. The second has PCOS and the same fatigue, and asks the same question. The honest answers are different in kind, not in degree: for endometriosis there is a meta-analysis of thirteen studies; for PCOS there is one small fatigue study with no control group, and it found nothing.
+Two patients, two questions, one doctor. The first has endometriosis and unexplained fatigue, and asks whether they are connected. The second has PCOS and the same fatigue, and asks the same question. The two answers are different in kind, not in degree: for endometriosis there is a meta-analysis of thirteen studies; for PCOS there is one small fatigue study with no control group, and it found nothing.
 
 This article is about both answers, and about the rule that separates them.
 
@@ -72,7 +72,7 @@ Two clinical consequences follow immediately:
 
 Endometriosis and PCOS have the same demography, the same endocrine flavour, and the same clinical-plausibility argument. One has a meta-analysis; the other has an uncontrolled n = 37 null. Nothing about the *plausibility* of the two claims differs — only the **studies**.
 
-That is the discipline this series asks you to apply to every comorbidity claim you meet, in either direction. "It makes sense that X travels with ME/CFS" is the beginning of a research question, not the end of a clinical one, and the same sentence has produced a real association (endometriosis), a null (PCOS), and a large literature of contested prevalences (mast-cell activation, see [the MCAS overview](../../mast-cell-mcas/mcas-mecfs-overview/index.qmd)). The Septad-style comorbidity cluster is built on the same evidentiary decisions, study by study (see [the conditions that travel with ME/CFS](../../co-occurring-conditions-series/index.qmd) and [chained together](../../synthesis/chained-together/index.qmd)).
+That is the discipline this series asks you to apply to every comorbidity claim you meet, in either direction. "It makes sense that X travels with ME/CFS" is the beginning of a research question, not the end of a clinical one, and that same sentence has produced three different outcomes. For endometriosis it produced a real association. For PCOS it produced a null. For mast-cell activation it produced a large literature of contested prevalences (see [the MCAS overview](../../mast-cell-mcas/mcas-mecfs-overview/index.qmd)). The Septad-style comorbidity cluster is built on the same evidentiary decisions, study by study (see [the conditions that travel with ME/CFS](../../co-occurring-conditions-series/index.qmd) and [chained together](../../synthesis/chained-together/index.qmd)).
 
 ---
 

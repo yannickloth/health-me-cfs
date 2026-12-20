@@ -79,7 +79,7 @@ Population-scale context: sex and sex-hormone physiology shape Long COVID presen
 
 ME/CFS has **two onset peaks** — approximately age **16** and approximately age **37** — first seen in Norwegian registry data @Bakken2014bimodalOnset, confirmed in a ten-country survey (n = 9,380) and replicated in the UK DecodeME dataset (n = 6,455) @McGrath2026bimodalOnset. The peaks differ in biology: the early peak has more infectious triggers (57% versus 47%; glandular fever odds ratio 2.32), is more than twice as likely to be severe or very severe (odds ratio 2.15), and shows more familial clustering (22.5% versus 14.9%).
 
-And the female ratio is **the same in both peaks — approximately 80%** @McGrath2026bimodalOnset.
+And the female ratio is the same in both peaks — approximately 80% @McGrath2026bimodalOnset.
 
 That parity is a problem for a hormonal account of **who gets ill**. Puberty and perimenopause are about as different as hormonal contexts get, and the sex ratio does not move. It points toward female-susceptibility mechanisms that are not reproductive-stage-dependent — X-chromosome immune-gene dosage being the standard candidate.
 
