@@ -29,7 +29,7 @@ A model that explains a lot is not the same as a model that is right. Here is th
 - **Early menopause:** mean 37.6 versus 48.6 years @boneva2015menopause — with 55% versus 19% hysterectomy inside that average, from one research group's cohort.
 - **Menopause transition:** plausible acceleration, supported by post-COVID clinic prevalence @Stewart2024menopausePostCOVID and fibromyalgia precedent @Gkouvi2026fibromyalgiaMenopause, with **no direct ME/CFS cohort**.
 - **HRT:** route-dependent safety quantified in 919,614 women @Johansson2024HRTCardiovascular @Goldstajn2023transdermalOralHRT; efficacy in ME/CFS **untested**.
-- **Comorbidity:** endometriosis at a 2.5–2.8-fold association @Compton2025endometriosis; the mast-cell bridge to the MCAS/POTS/hypermobility cluster established **in cells and animals only** @Zaitsu2007estradiolMastCell.
+- **Comorbidity:** endometriosis at a 2.5–2.8-fold association @Compton2025endometriosis; the mast-cell bridge to the MCAS (mast-cell activation syndrome), POTS, and hypermobility cluster established **in cells and animals only** @Zaitsu2007estradiolMastCell.
 
 What the evidence supports is the **modulatory, descriptive** claim. What remains open is the causal corollary and the therapeutic implication.
 
@@ -48,7 +48,7 @@ On that account, the early-menopause finding and the cycle-phase symptom associa
 Three null-compatible explanations have to be excluded before the model counts as a coherent mechanism:
 
 - **Regression to the mean and expectancy.** Women told that hormones matter report more hormone–symptom correlation; pregnancy outcomes at small n cluster near chance. The cycle-probe literature measures this effect directly: priming increases reported premenstrual symptoms.
-- **Amplitude below the clinical threshold.** Once phase is hormonally confirmed and outcomes are objective (actigraphy, PEM counts), cycle phase may explain under 5% of symptom variance in most women — echoing the sympathetic null in POTS @Stickford2015menstrualCyclePOTS and the absence of any prospective ME/CFS cohort.
+- **Amplitude below the clinical threshold.** Once phase is hormonally confirmed and outcomes are objective (actigraphy, post-exertional malaise [PEM] counts), cycle phase may explain under 5% of symptom variance in most women — echoing the sympathetic null in POTS @Stickford2015menstrualCyclePOTS and the absence of any prospective ME/CFS cohort.
 - **A composite of weak links.** The axis is assembled from discounted certainties between roughly **0.20 and 0.64**, mostly cross-sectional or model-system. A chain of weak links is not a mechanism.
 
 **Its test:** a hormonal-confirmed prospective cohort (phase verified by LH surge and serum estradiol/progesterone, objective PEM and actigraphy outcomes) finding cycle phase explains under 5% of variance, and pregnancy trajectory predicted by baseline severity rather than by any subtype marker. The axis claim survives only if cycle-phase variance and subtype-predicted pregnancy trajectories beat those thresholds.
@@ -119,7 +119,7 @@ The reproductive-lifespan model is the best-organised description of how ME/CFS 
 
 And the honest use of the whole series sorts into three tiers, in decreasing order of how well it is supported:
 
-1. **Standard care, cheap, decision-relevant — do these.** Quantify the bleeding in numbers. Measure ferritin with CRP and transferrin saturation, 25(OH)D, TSH, B12. Review the medications that affect bone and iron. Screen for endometriosis if there are pelvic symptoms. Treat vasomotor sleep disruption. Arrange postpartum support before the baby arrives. None of this depends on the reproductive-axis model being true.
+1. **Standard care — cheap in money, not in energy, and worth it because it is decision-relevant.** Quantify the bleeding in numbers. Measure ferritin with CRP and transferrin saturation, 25(OH)D, TSH, B12 — and ask for them as **one panel in one blood draw**, not as five visits. Review the medications that affect bone and iron. Screen for endometriosis if there are pelvic symptoms, by a pathway you can physically tolerate. Treat vasomotor sleep disruption. Arrange postpartum support before the baby arrives. None of this depends on the reproductive-axis model being true. For a housebound patient the binding constraint is the appointment, not the lab fee, and deferring part of a panel is a valid clinical choice, not a failure to advocate.
 2. **Reasonable to raise, not standard of care — ask, and ask what the result changes.** A DXA if you have been non-weight-bearing for months. A premature-ovarian-insufficiency workup (the FSH criteria, not a single sample) if periods stop under 40. A route-specific hormone-therapy conversation with a prescriber who knows your clot-risk profile.
 3. **Research proposals, not patient tasks — do not self-prescribe these.** The serial AMH slope, the cycle-as-drug-probe grid, bone-turnover markers, cycle-synchronised dosing. Each has a design and no validation; each belongs in a study, and a diary is the only part you can run at home, at a cost in exertion that is real.
 

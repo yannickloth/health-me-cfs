@@ -43,7 +43,7 @@ Name the tier honestly. This is an **observation** assembled from small, largely
 
 The mechanistic attempt comes from POTS research, and it is a volume-and-vessels story, not a brain story.
 
-The luteal phase is high progesterone with sustained estradiol. Progesterone is a mild mineralocorticoid antagonist and a vasodilator; estradiol enhances nitric-oxide-mediated vasodilation and modulates the renin–angiotensin–aldosterone system. Those are exactly the systems that fail in orthostatic intolerance @Fu2010menstrualCyclePOTS.
+The luteal phase is high progesterone with sustained estradiol. Progesterone is a mild mineralocorticoid-receptor antagonist and a vasodilator; estradiol enhances nitric-oxide-mediated vasodilation and modulates the renin–angiotensin–aldosterone system. Those are exactly the systems that fail in orthostatic intolerance @Fu2010menstrualCyclePOTS.
 
 In the study: ten women with POTS and eleven healthy controls did two-hour standing tests in the early follicular phase and in the mid-luteal phase. In the early follicular phase, cardiac output and stroke volume were lower and peripheral resistance higher; plasma renin and aldosterone were lower in the POTS group; and **presyncope was more common in both groups**. The reading: high estrogen and progesterone in the luteal phase support renin-angiotensin-aldosterone activity and volume retention, which improves tolerance of prolonged upright posture @Fu2010menstrualCyclePOTS.
 
@@ -69,7 +69,7 @@ There is a second candidate mechanism, and it is a hypothesis with a certainty n
 
 Progesterone is metabolised to **allopregnanolone**, a potent positive modulator of GABA-A receptors — calming, sleep-supporting, autonomic-dampening. It rises through the luteal phase and falls sharply at the luteal-to-menstrual transition. The large version of that crash happens after childbirth, and the postpartum window is a recognised ME/CFS vulnerability period (see [the postpartum window article](../the-postpartum-window/index.qmd)). The **monthly** version is unexamined: each cycle's premenstrual allopregnanolone drop could unmask GABAergic-autonomic vulnerability a little at a time, making the premenstrual window a recurring amplifier of post-exertional malaise.
 
-This is a **hypothesis**, stated as such: no ME/CFS study has measured allopregnanolone across the cycle and linked it to PEM timing. It suggests a specific test (PEM episodes clustering in the three days after the luteal peak, blunted by luteal-phase micronized progesterone) and it carries an explicit safety boundary: micronized progesterone is sedating, its benefit in ME/CFS is untested, and it is not a self-prescribable supplement.
+This is a **hypothesis**, stated as such: no ME/CFS study has measured allopregnanolone across the cycle and linked it to PEM timing. It suggests a specific test (PEM episodes clustering in the three days after the luteal peak, blunted by luteal-phase micronised progesterone) and it carries an explicit safety boundary: micronised progesterone is sedating, its benefit in ME/CFS is untested, and it is not a self-prescribable supplement.
 
 ---
 

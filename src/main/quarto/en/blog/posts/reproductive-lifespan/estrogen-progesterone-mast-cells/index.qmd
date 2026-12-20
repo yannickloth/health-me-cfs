@@ -13,7 +13,9 @@ The flush arrives the week before your period. So does the hive pattern on your 
 
 ## First, a plain warning
 
-*I am not a doctor. Mast-cell activation syndrome is a diagnosis with contested criteria, and hormone therapy is prescription medicine with quantified risks (see [the HRT article](../hrt-safety-known-benefit-unknown/index.qmd)). Nothing in this article is a reason to start, stop, or change a hormone, an antihistamine, or a mast-cell stabiliser. The mechanism here is a laboratory finding with an explicit translation gap — it is a research lead, not a treatment plan.*
+*I am not a doctor. Mast-cell activation syndrome (MCAS) is a diagnosis with contested criteria, and hormone therapy is prescription medicine with quantified risks (see [the HRT article](../hrt-safety-known-benefit-unknown/index.qmd)). Nothing in this article is a reason to start, stop, or change a hormone, an antihistamine, or a mast-cell stabiliser. The mechanism here is a laboratory finding with an explicit translation gap — it is a research lead, not a treatment plan.*
+
+*One emergency line, because this article opens with mast-cell symptoms. **Swelling of the lips, tongue, or throat; difficulty breathing or swallowing; a reaction with faintness, dizziness, or collapse; or widespread symptoms with a feeling of impending doom is anaphylaxis — call emergency services now.** Do not drive yourself, and do not treat it as a histamine pattern to record.*
 
 ---
 
@@ -39,7 +41,7 @@ ME/CFS is diagnosed roughly three to four times more often in women @Thomas2022s
 
 A mechanism that lets the hormonal state modulate mast-cell reactivity supplies a single route to several observations at once: why the comorbidity cluster is female-skewed, why mast-cell-type symptoms can track the cycle, why the menopause transition changes flushing and histamine symptoms in some women, and why the same hormone state helps one patient and aggravates another.
 
-That is an *explanatory* fit. It is not a measurement of the mechanism in patients. The stated falsification test: in women with ME/CFS and mast-cell symptoms, hormone-state-dependent mediator release (serum tryptase, histamine, and related markers) should **vary across the menstrual cycle** and **change across menopause or with hormone therapy**, in the direction the model systems predict. Falsified if mediator levels do not track hormonal state. Nobody has run it.
+That is an *explanatory* fit. It is not a measurement of the mechanism in patients. The stated falsification test, with the sampling stated properly, because the naive version of it does not work: **plasma histamine has a half-life of minutes**, so it is only informative drawn within about 5–15 minutes of a reaction; **serum tryptase** is a mast-cell-burden marker, interpretable as a reaction value against that person's baseline, not as a smooth cycle variable; the cycle-sensitive measurements are **24-hour urine metabolites** — N-methylhistamine, prostaglandin D₂ metabolite 11β-PGF₂α, leucotriene E₄. So the test is: in women with ME/CFS and mast-cell symptoms, **reaction-anchored** mediator values plus **24-hour urine metabolites sampled in the follicular and luteal windows** should differ in the direction the model systems predict, and should shift across menopause or with hormone therapy. Falsified if mediator excretion does not track hormonal state. Nobody has run it.
 
 ---
 
@@ -58,7 +60,9 @@ Name the formal weakness of that claim, because it is the axis's biggest one. A 
 
 ## The idea worth money: stratify the stabiliser trials
 
-Mast-cell stabilisers (ketotifen, cromolyn) have produced mixed results in ME/CFS-adjacent research, and the trials are analysed **without any hormonal covariate**. The primary document's proposal at certainty 0.40: stratify existing and future stabiliser data by (a) cycle phase, (b) menopausal status, and (c) the **estradiol:progesterone ratio** — with high estradiol and low progesterone reading as unopposed priming, and high progesterone as suppression.
+Mast-cell stabilisers (ketotifen, sodium cromoglicate) have produced mixed results in ME/CFS-adjacent research, and the trials are analysed **without any hormonal covariate**. Name the pharmacology before the trial design, because it constrains what a fatigue endpoint can mean: **ketotifen is also an H1 antagonist, and it is sedating and weight-gaining** — two effects that contaminate a fatigue endpoint in a disease whose primary endpoint is fatigue; **oral sodium cromoglicate is only about 1% bioavailable**, so its action is largely gut-local, which makes systemic-symptom claims from it a separate question and meal timing a variable; and mast-cell treatment in practice is **layered** — H1 plus H2 blockade, a leucotriene-receptor agent, and a stabiliser — so a trial of a single agent tests one layer, not the strategy (see [antihistamines for ME/CFS and MCAS](../../mast-cell-mcas/antihistamines-mcas-mecfs-treatment/index.qmd)).
+
+The primary document's proposal at certainty 0.40: stratify existing and future stabiliser data by (a) cycle phase, (b) menopausal status, and (c) the **estradiol:progesterone ratio** — with high estradiol and low progesterone reading as unopposed priming, and high progesterone as suppression.
 
 The prediction is specific: re-analysis of an existing stabiliser dataset, or a prospective stabiliser trial in premenopausal women with ME/CFS (n ≥ 30, phase-confirmed, estradiol and progesterone measured), should show **at least 30% greater stabiliser benefit in the high-estradiol/low-progesterone window** than in the high-progesterone luteal window or in post-menopausal women. Falsified if stabiliser efficacy is uniform across hormonal states. The "30%" and the sample size are the primary document's proposed bar for a study that has never been designed, not an effect size estimated from data — the point of the number is that it is decisive if met, not that it is likely.
 

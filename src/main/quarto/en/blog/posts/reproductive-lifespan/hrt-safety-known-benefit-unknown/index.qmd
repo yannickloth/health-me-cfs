@@ -1,6 +1,6 @@
 ---
 title: "HRT in ME/CFS — the Safety Is Known, the Benefit Is Not"
-description: "Nearly a million women give precise, route-dependent hormone-therapy risk numbers: oral estrogen-progestin raises clot risk, transdermal does not carry the same first-pass clot penalty. No randomised trial has ever tested whether hormone therapy improves ME/CFS. The asymmetry, the POTS-menopause clinical guidance, the mast-cell double edge, and the questions to take to a prescriber."
+description: "Nearly a million women give precise, route-dependent hormone-therapy risk numbers: oral estrogen-progestogen raises clot risk, transdermal does not carry the same first-pass clot penalty. No randomised trial has ever tested whether hormone therapy improves ME/CFS. The asymmetry, the POTS-menopause clinical guidance, the mast-cell double edge, and the questions to take to a prescriber."
 author: "Yannick Loth"
 date: "2026-12-15"
 categories: [Reproductive Lifespan, HRT, Treatment, Safety, Pharmacology]
@@ -15,17 +15,17 @@ That gap — enormous safety data, zero efficacy data in this disease — is the
 
 ## First, a plain warning
 
-*I am not a doctor. Hormone replacement therapy is prescription medicine with real, quantified risks and real contraindications — including a personal history of venous thromboembolism, stroke, myocardial infarction, hormone-sensitive cancer, and unexplained vaginal bleeding. Sudden breathlessness, chest pain, one-sided leg swelling, or focal neurological symptoms are emergencies. Nothing here is a recommendation for or against hormone therapy, and no dosing, route, or regimen choice should be made outside a prescriber who has your full history.*
+*I am not a doctor. Hormone replacement therapy is prescription medicine with real, quantified risks and real contraindications — including a personal history of venous thromboembolism, stroke, myocardial infarction, hormone-sensitive cancer, and unexplained vaginal bleeding. Two more belong on the list because they are common in the population this series addresses: **migraine with aura** is a standard contraindication to estrogen-containing therapy on ischaemic-stroke grounds, and **smoking** multiplies the venous-thromboembolism and heart-attack risk of oral estrogen, so it belongs in the arithmetic, not in a footnote. Sudden breathlessness, chest pain, one-sided leg swelling, or focal neurological symptoms are emergencies. Nothing here is a recommendation for or against hormone therapy, and no dosing, route, or regimen choice should be made outside a prescriber who has your full history.*
 
 ---
 
 ## The short version, if you only read one part
 
-- **Safety is well characterised and route-dependent.** In a Swedish register-based emulated target trial of **919,614 women** aged 50–58 (77,512 hormone-therapy initiators), **oral** estrogen–progestin therapy was associated with elevated venous thromboembolism risk (hazard ratio 1.61 continuous, 2.00 sequential), oral estrogen-only with VTE risk (HR 1.57), and **tibolone** with increased ischaemic heart disease, cerebral infarction, and myocardial infarction risk (though not VTE) @Johansson2024HRTCardiovascular.
+- **Safety is well characterised and route-dependent.** In a Swedish register-based emulated target trial of **919,614 women** aged 50–58 (77,512 hormone-therapy initiators), **oral** estrogen–progestogen therapy was associated with elevated venous thromboembolism risk (hazard ratio 1.61 continuous, 2.00 sequential), oral estrogen-only with VTE risk (HR 1.57), and **tibolone** with increased ischaemic heart disease, cerebral infarction, and myocardial infarction risk (though not VTE) @Johansson2024HRTCardiovascular.
 - **Route is the central safety variable.** Systematic-review evidence supports **transdermal** estrogen carrying a lower VTE risk than oral, because it avoids first-pass hepatic metabolism and the associated pro-coagulant effect @Goldstajn2023transdermalOralHRT.
-- **The uterus changes the regimen, and the reason is cancer risk.** If you have a uterus, estrogen must be opposed by a progestogen: **unopposed estrogen causes endometrial hyperplasia and raises endometrial cancer risk**, which is the entire reason progesterone is part of the regimen. The primary document states it as a hard boundary, not a preference. Vaginal (local) estrogen for genitourinary symptoms is the exception on systemic exposure, not on this rule.
+- **The uterus changes the regimen, and the reason is cancer risk.** If you have a uterus, estrogen must be opposed by a progestogen: **unopposed estrogen causes endometrial hyperplasia and raises endometrial cancer risk**, which is the entire reason progesterone is part of the regimen. The primary document states it as a hard boundary, not a preference. **Vaginal (local) estrogen for genitourinary symptoms is the exception on systemic exposure.** At labelled low doses its absorption is minimal, and mainstream guidance does not require a progestogen for endometrial protection at those doses — which is part of why it is the safest option in the dysautonomia guidance below. Higher doses, long-term use, and any bleeding are prescriber decisions, and the opposition rule is not the thing to argue about at low dose.
 - **Efficacy for ME/CFS is untested.** There is **no randomised controlled trial of hormone therapy in ME/CFS**, and no prospective cohort quantifying whether it changes ME/CFS symptom severity. Rationale is not evidence.
-- **In dysautonomia the clinical guidance is cautious, not prohibitive.** For women with significant menopausal symptoms and/or POTS exacerbation around the menopause transition, hormone therapy may be considered; **vaginal estrogen appears the safest option**, and transdermal estrogen with micronized progesterone may address menopausal symptoms — with long-term outcomes in POTS explicitly unknown @Blitshteyn2026POTSmenopause.
+- **In dysautonomia the clinical guidance is cautious, not prohibitive.** For women with significant menopausal symptoms and/or POTS exacerbation around the menopause transition, hormone therapy may be considered; **vaginal estrogen appears the safest option**, and transdermal estrogen with micronised progesterone may address menopausal symptoms — with long-term outcomes in POTS explicitly unknown @Blitshteyn2026POTSmenopause.
 - **The mast-cell axis makes the direction of effect individual.** Estradiol can prime mast cells toward activation in model systems, so raising estrogen can worsen flushing and histamine-type symptoms in one woman and help another @Zaitsu2007estradiolMastCell.
 - **Immobility changes the arithmetic.** Bedbound patients carry immobility as an independent VTE risk factor, which shifts the route calculus toward the lowest-VTE option and makes this a prescriber decision with more weight on it — a graded caution, not a blanket contraindication.
 
@@ -37,8 +37,8 @@ The largest and most current harm data for contemporary regimens is a **nationwi
 
 | Regimen | Main signal reported |
 |---|---|
-| Oral estrogen + progestin, continuous | VTE HR **1.61** |
-| Oral estrogen + progestin, sequential | VTE HR **2.00** |
+| Oral estrogen + progestogen, continuous | VTE HR **1.61** |
+| Oral estrogen + progestogen, sequential | VTE HR **2.00** |
 | Oral estrogen only | VTE HR **1.57** |
 | Tibolone | Increased ischaemic heart disease, cerebral infarction, myocardial infarction (not VTE) |
 
@@ -54,7 +54,7 @@ The physiological rationale for hormone therapy helping ME/CFS is genuinely attr
 
 And then the data stop. **No randomised controlled trial. No prospective cohort measuring ME/CFS symptom severity on hormone therapy versus off it.** The RECOVER-consortium-style evidence tells you the axis is biologically meaningful; it does not tell you the drug improves your fatigue @Shah2025sexDifferencesLongCOVID. A clinician should not tell a patient that hormone therapy "will help her ME/CFS". A patient who notices her ME/CFS improves when she starts it has a real personal observation and no population-level evidence — which is exactly the situation where a documented n-of-1 record is worth keeping (see [your failed treatments are data](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
 
-**The decisive experiment already exists on paper:** a route-stratified, randomised, placebo-controlled trial of **transdermal** estradiol, with progesterone where a uterus is present, in perimenopausal women with ME/CFS, powered for fatigue, PEM, and orthostatic outcomes, with mast-cell-dependent symptoms and VTE markers as safety endpoints. The pre-specified success bar is a clinically meaningful separation from placebo (a standardised effect of at least 0.4 on a fatigue or PEM instrument, or a 30% responder-rate difference on a composite endpoint). The primary document is explicit that this is a **research design, not a treatment claim**, and it is falsified if the active arm shows no superiority, or if the benefit sits only in placebo-responder subgroups.
+**The decisive experiment already exists on paper:** a route-stratified, randomised, placebo-controlled trial of **transdermal** estradiol, with progesterone where a uterus is present, in perimenopausal women with ME/CFS, powered for fatigue, post-exertional malaise (PEM), and orthostatic outcomes, with mast-cell-dependent symptoms and VTE markers as safety endpoints. The pre-specified success bar is a clinically meaningful separation from placebo (a standardised effect of at least 0.4 on a fatigue or PEM instrument, or a 30% responder-rate difference on a composite endpoint). The primary document is explicit that this is a **research design, not a treatment claim**, and it is falsified if the active arm shows no superiority, or if the benefit sits only in placebo-responder subgroups.
 
 ---
 
@@ -65,7 +65,7 @@ A 2026 clinical review of POTS, menopause, and hormone therapy is the closest th
 - POTS predominantly affects women of reproductive age; symptoms are commonly **exacerbated during menstruation**, and pregnancy is a recognised trigger.
 - For women with significant menopausal symptoms, and/or POTS that worsens in peri- or postmenopause, hormone therapy **may be considered**.
 - **Vaginal estrogen appears to be the safest option** (relevant to genitourinary symptoms; it is not a treatment for fatigue or orthostatic intolerance).
-- **Transdermal estrogen plus micronized progesterone** may address menopausal symptoms.
+- **Transdermal estrogen plus micronised progesterone** may address menopausal symptoms.
 - **Long-term outcomes of hormone therapy in POTS are unknown** — stated as a gap, by the author, who is a guest editor of the special issue on infection-associated chronic conditions.
 
 Note what this is and is not. It is a clinician saying: *the risk profile is route-dependent, the symptom burden is real, and I would consider treatment while acknowledging that I do not know the long-term answer in this population.* It is not a protocol, and it is not ME/CFS-specific (see [the POTS treatment article](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd) for what is established in dysautonomia).
@@ -76,7 +76,7 @@ Note what this is and is not. It is a clinician saying: *the risk profile is rou
 
 Estradiol can sensitise or prime mast cells toward activation and degranulation, while progesterone has a more complex, often suppressive, modulatory role — established in cell and animal systems, replicated across independent groups, and **not confirmed in ME/CFS patients** @Zaitsu2007estradiolMastCell (see [estrogen, progesterone, and the mast cell](../estrogen-progesterone-mast-cells/index.qmd)).
 
-The consequence for a hormone-therapy decision is not "avoid estrogen if you have mast-cell symptoms". It is that the axis predicts **individual variation in direction**: in a woman whose mast-cell activation is estrogen-sensitive, raising estrogen may worsen flushing and histamine-type symptoms; in a woman whose dominant problem is post-menopausal hormonal withdrawal, the same prescription may help. The practical instruction that follows is a monitoring rule, not a contraindication: **track mast-cell-dependent symptoms (flushing, histamine-type reactions, pain flares) as an explicit benefit-and-harm signal** alongside the standard clot and cardiovascular monitoring for the chosen route, and bring your MCAS status into the risk/benefit conversation as a factor, not as a veto.
+The consequence for a hormone-therapy decision is not "avoid estrogen if you have mast-cell symptoms". It is that the axis predicts **individual variation in direction**: in a woman whose mast-cell activation is estrogen-sensitive, raising estrogen may worsen flushing and histamine-type symptoms; in a woman whose dominant problem is post-menopausal hormonal withdrawal, the same prescription may help. The practical instruction that follows is a monitoring rule, not a contraindication: **track mast-cell-dependent symptoms (flushing, histamine-type reactions, pain flares) as an explicit benefit-and-harm signal** alongside the standard clot and cardiovascular monitoring for the chosen route, and bring your mast-cell activation syndrome (MCAS) status into the risk/benefit conversation as a factor, not as a veto.
 
 ---
 

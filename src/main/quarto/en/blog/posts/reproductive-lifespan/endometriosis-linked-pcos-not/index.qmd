@@ -15,7 +15,7 @@ This article is about both answers, and about the rule that separates them.
 
 ## First, a plain warning
 
-*I am not a doctor. Endometriosis is a surgical and medical diagnosis that requires assessment — pelvic pain, painful periods, pain with intercourse, infertility, and cyclical symptoms all deserve a gynaecological workup, and none of them should be attributed to ME/CFS by default. Unexplained fatigue in an endometriosis patient deserves the same seriousness in the other direction. Nothing here is a reason to change treatment for either condition.*
+*I am not a doctor. Endometriosis is a surgical and medical diagnosis that requires assessment — pelvic pain, painful periods, pain with intercourse, infertility, and cyclical symptoms all deserve a gynaecological workup, and none of them should be attributed to ME/CFS by default. Unexplained fatigue in an endometriosis patient deserves the same seriousness in the other direction. Nothing here is a reason to change treatment for either condition. And price the workup honestly: the studies here are of ambulant women, and pelvic examination, transvaginal ultrasound, and laparoscopy are physically demanding, PEM-provoking, and not always accessible to someone who is housebound. A stepped pathway is a legitimate request — history-based assessment first, imaging before examination where possible, telehealth or home visits where attendance costs days.*
 
 ---
 
@@ -51,7 +51,7 @@ Two directions are plausible and not mutually exclusive @Compton2025endometriosi
 
 The falsification tests are stated: women with **both** diagnoses should show higher mast-cell and inflammatory markers (tryptase, IL-1β, NGF) than severity-matched ME/CFS-only patients, and **surgical excision** of endometriotic lesions should reduce ME/CFS symptom severity in a subset of dual-diagnosis patients. Falsified if dual-diagnosis patients show no marker elevation, and excision has no effect on ME/CFS symptoms.
 
-Certainty 0.35. The association is strong; the mechanism is an inference from overlapping features, never demonstrated in a combined cohort. The clinical sentence that is currently licensed is modest and useful: **screen for endometriosis in women with ME/CFS who have pelvic symptoms, consider ME/CFS in endometriosis patients with unexplained fatigue, and treat both conditions as potentially interacting** — not "treating endometriosis will improve your ME/CFS".
+Certainty 0.35. The association is strong; the mechanism is an inference from overlapping features, never demonstrated in a combined cohort. The clinical sentence that is currently licensed is modest and useful: **screen for endometriosis in women with ME/CFS who have pelvic symptoms, consider ME/CFS in endometriosis patients with unexplained fatigue, and treat both conditions as potentially interacting** — not "treating endometriosis will improve your ME/CFS". One qualification on the word *screen*: the screening tests in this literature are examination and imaging, and for a patient with touch allodynia, PEM, or a housebound baseline, the first step is a history taken in a way the patient can attend — a phone or home consultation, and imaging before an internal examination where that is available. A screen you cannot tolerate is not a screen.
 
 ---
 
