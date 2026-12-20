@@ -1,7 +1,7 @@
 # Blog Series Plan: "The Reproductive Lifespan" (female reproductive axis + ME/CFS)
 
 **Status:** ✅ English drafts written (13 posts) · ✅ review CONVERGED (9 rounds; 6 adversarial personas, prose-style analyzer, internal-consistency + clinical verification; 153 findings, 68 edits; 13/13 posts with 2 consecutive clean rounds) · ⏳ translations deferred, review pending · **Translations deferred** (fr / de / es / pt only after the English is reviewed for accuracy) · See §11 for the sign-off list of added clinical reference values.
-**Language scope:** English only in this pass. `ops/scripts/translate_blog.java` runs later, per post glob.
+**Language scope:** English only in this pass. `ops/scripts/translate_blog.java` runs later, per post glob. Note: that script now accepts `--langs es pt` only; fr and de are not machine-translated by it (the 134 existing fr/de posts come from the agent-translation path, audited by `/review-translation`).
 **Output discipline:** drafts in the repo only. Nothing is published outward.
 **Source integration plan:** `ops/plans/female-reproductive-lifespan-integration-plan.md` (chapter), `ops/plans/menstrual-cycle-endogenous-probe-integration-plan.md` (ch25 probe), `ops/plans/osteoporosis-integration-plan.md`, `ops/plans/prolactin-buspirone-integration-plan.md`, `ops/plans/bimodal-onset-integration-plan.md`, `ops/plans/neuroimmune-blitshteyn-2026-integration-plan.md`.
 
@@ -119,7 +119,7 @@ English series plans live beside the posts. Pointer file: `src/main/quarto/en/bl
 1. `java --source 25 src/test/java/web/BlogAuditTest.java src/main/quarto/en/blog` → **0 findings from these 13 posts**. (The 29 reported errors are pre-existing, in `posts/news/weekly-update-july-27-2026`.)
 2. `nix build .#web` → citations resolve (no `undefined citation` for the keys in §5). Key-resolution pre-check done outside Quarto: all 64 keys present in `src/main/typst/mecfs/bib/*.bib` and all 28 bib files on the Quarto bibliography list.
 3. `nix flake check` → blog-audit + label audits green.
-4. Translation pass (deferred): `java ops/scripts/translate_blog.java --langs fr de es pt --only '*reproductive-lifespan*'` (verify with `--dry-run` first).
+4. Translation pass (deferred): `java ops/scripts/translate_blog.java --langs es pt --only '*reproductive-lifespan*'` (verify with `--dry-run` first; the script starts a local llama.cpp server for Hy-MT2). fr/de: agent translation, then `/review-translation`.
 5. Own deterministic pass (python, per post): front matter complete; dates `2026-12-01`…`2026-12-13` unique and non-future; every relative link resolves; every `@key` resolves; repeated-word and punctuation-spacing scan clean (the one hit, "had had", is correct past perfect).
 
 ## 10. Explicitly out of scope (this pass)
