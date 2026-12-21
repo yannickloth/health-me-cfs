@@ -1,0 +1,106 @@
+---
+title: "Parte 1: Lo que dice realmente el artículo de DecodeME — ocho loci, odds ratios pequeños y la letra pequeña"
+description: "Releímos el preprint de DecodeME en sus propias 45 páginas y corregimos nuestro resumen anterior. Las cifras reales: 15.579 casos, ocho loci, odds ratios 0,93–1,10, heredabilidad 9,5 % — y todavía ninguna replicación externa corregida."
+author: "Yannick Loth"
+date: "2026-12-21"
+categories: [Genetics, ME/CFS, Evidence, Self-Correction]
+lang: es
+---
+
+Has leído los titulares: el mayor estudio genético de EM/SFC de la historia, ocho loci en todo el genoma, el debate inmunológico frente a neurológico resuelto. La serie de julio en este blog contó esa historia en cuatro partes.
+
+Esta semana volvimos a la fuente misma — a las 45 páginas del preprint de DecodeME — y contrastamos nuestros propios resúmenes con el artículo. Parte de lo que escribimos resistió. Parte no. Esta es la primera de tres entradas sobre lo que cambia una lectura atenta del texto primario.
+
+---
+
+## El artículo, en sus propias cifras
+
+El consorcio DecodeME reclutó personas en el Reino Unido entre septiembre de 2022 y enero de 2024 a través de redes sociales, pódcasts y divulgación liderada por pacientes — incluyendo deliberadamente a personas confinadas en casa o encamadas mediante un kit de ADN de “escupir y enviar” @DecodeME2025.
+
+**21.620 personas cumplieron los criterios del estudio**: diagnóstico de EM/SFC por un profesional sanitario, malestar post-esfuerzo (MPE) obligatorio y criterios del Consenso de Canadá y/o del Instituto de Medicina. De ellas, **15.579 casos de ascendencia europea** pasaron el control de calidad y entraron en el estudio de asociación genómica primario, comparados con **259.909 controles de población del UK Biobank** en 8.835.520 variantes @DecodeME2025.
+
+El artículo realizó seis GWAS: todos los casos, solo mujeres, solo hombres, casos con inicio infeccioso, casos sin inicio infeccioso y un GWAS de comparación para el diseño de replicación con el UK Biobank. El GWAS primario encontró seis loci significativos a nivel genómico; dos más alcanzaron significación en el GWAS de comparación, elevando el total a **ocho** @DecodeME2025:
+
+| Locus | Gen(es) priorizado(s) | Efecto (odds ratio, variante líder del GWAS-1) |
+|---|---|---|
+| chr1q25.1 | *RABGAP1L* | 0,927 (0,903–0,952) |
+| chr6p22.2 | *BTN2A2* | 1,086 (1,057–1,116) |
+| chr6q16.1 | *FBXL4* | 0,934 (0,911–0,957) |
+| chr12q24.23 | *SUDS3* | 1,100 (1,061–1,140) |
+| chr13q14.3 | *OLFM4* | 1,077 (1,048–1,107) |
+| chr15q21.3 | *CCPG1* | 1,082 (1,053–1,111) |
+| chr17q22 | *CA10* | 1,084 (1,056–1,113) |
+| chr20q13.13 | *ARFGEF2/CSE1L* | 1,095 (1,067–1,124) |
+
+*Fuente: Tabla 3 del preprint @DecodeME2025. Tres de las ocho etiquetas (**FBXL4**, **OLFM4**, **CCPG1**) son asignaciones de nivel 2 al gen más cercano sin colocalización eQTL; las otras cinco son genes de nivel 1 con colocalización eQTL.*
+
+Mira esa columna central de cifras. **Los odds ratios van de 0,93 a 1,10.** No son “genes del EM/SFC” en el sentido mendeliano. Son pequeños desplazamientos del riesgo poblacional — exactamente lo que la genética de rasgos complejos suele encontrar. El resumen para legos de los propios autores lo dice con claridad: las variantes “no pueden separar limpiamente quién está en riesgo y quién no, y por tanto no ofrecen una prueba definitiva” @DecodeME2025.
+
+Otras dos cifras anclan el artículo:
+
+- **Heredabilidad basada en SNP: 0,095 (DE 0,006)** en la escala de propensión — las variantes comunes explican aproximadamente el 9,5 % de la propensión al EM/SFC @DecodeME2025.
+- **Inflación genómica: λ = 1,003–1,066** en los seis GWAS — el control de los autores para la estratificación poblacional residual es limpio @DecodeME2025.
+
+---
+
+## Lo que el artículo muestra realmente sobre el mecanismo
+
+Tres hallazgos suelen deformarse en los relatos.
+
+**Enriquecimiento en tejido cerebral — a nivel de tejido, no de tipo celular.** El análisis gen-tejido MAGMA encontró enriquecimiento significativo de expresión en 13 de 54 tejidos — y los 13 eran regiones cerebrales @DecodeME2025. Es un resultado estadísticamente robusto. Pero el texto principal de DecodeME **no contiene ningún análisis de tipo celular**. Las afirmaciones de tipo celular (neuronas espinosas medianas, interneuronas corticales) provienen de análisis separados de atlas de referencia posteriores al GWAS, y el documento primario los califica por separado y más bajo @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
+
+**La señal inmunitaria.** El resumen del artículo concluye que “tanto procesos inmunológicos como neurológicos están implicados en el riesgo genético del EM/SFC” @DecodeME2025. Tres de los ocho loci se sitúan cerca de genes de respuesta a infecciones — *BTN2A2*, *OLFM4* y *RABGAP1L* — y el locus *CA10* colocaliza con dolor crónico multisitio (probabilidad posterior 92,8 %) @DecodeME2025. Lo que DecodeME *no* probó es el enriquecimiento en tipos celulares inmunitarios: el “nulo inmunitario” de nuestra serie de julio se apoya en una única prueba de referencia en ratón, con poca potencia, de un análisis separado no publicado, no en DecodeME. Las entradas de julio exageraron ese nulo. Hemos corregido los pasajes correspondientes en el documento primario.
+
+**El panorama del sexo.** Ninguno de los ocho loci mostró sesgo de sexo, y dos de los tres loci significativos en mujeres se replicaron en hombres (*ARFGEF2*, *CA10*) @DecodeME2025. Pero los análisis se restringieron a los cromosomas 1–22 — **los cromosomas X e Y no se probaron en absoluto**. La predominancia femenina del EM/SFC sigue sin explicación genética en este estudio @DecodeME2025.
+
+---
+
+## Replicación: la parte que el resumen vende de menos
+
+El resumen dice que cuatro de los ocho loci estaban “asociados a p < 0,05” en los biobancos UK Biobank y Lifelines. El texto completo añade la frase que importa: **ninguna asociación sobrevivió a la corrección por pruebas múltiples** en ninguno de los dos análisis de replicación externos, y el segundo (definido por registros sanitarios electrónicos, 15.251 casos / 1.878.066 controles) no replicó nada ni siquiera a significación nominal @DecodeME2025. Nueve de 22 asociaciones fueron nominalmente significativas en el primer análisis (más que el azar), y la replicación dirigida al UK Biobank del propio DecodeME se describe como pendiente en el preprint.
+
+Ahora tenemos una prueba de si los loci de DecodeME replican en otras cohortes — y la respuesta desde el lado del biobanco es que no. Ese es el tema de la Parte 2.
+
+---
+
+## Correcciones a nuestro propio registro anterior
+
+Leer el texto primario reveló errores en la integración existente (ya corregidos en el documento primario):
+
+| Afirmación anterior | Lo que el artículo dice realmente |
+|---|---|
+| Odds ratios por alelo 1,1–1,3 | 0,93–1,10 (Tabla 3) |
+| Criterios de caso: CCC, ICC o IOM | CCC y/o IOM; ICC no fue un brazo de criterios |
+| Se informaron análisis de sensibilidad por subtipo diagnóstico | No se informó ningún análisis de ese tipo |
+| Desarrollo de puntuaciones de riesgo poligénico | No se informa en el preprint |
+| Genes *SHISA6*, *UNC13C* como hallazgos de DecodeME | No están en el texto principal; los genes priorizados reales se listan arriba |
+| Un GWAS de DecodeME “que compara la arquitectura genética entre criterios diagnósticos” | **Ese estudio no existe** — el registro citado no devolvió coincidencia y se eliminó |
+
+La última fila es la incómoda: una cita en nuestros capítulos de métodos de investigación apuntaba a un DOI que no resuelve. Una comprobación de citas la marcó; se ha eliminado, y las dos secciones que se apoyaban en ella exponen ahora la pregunta abierta con honestidad.
+
+---
+
+## Qué significa esto para usted
+
+- **Sigue sin existir una prueba genética para el EM/SFC.** Las propias cifras del artículo — odds ratios cerca de 1, heredabilidad en torno al 9,5 % — dicen por qué.
+- **Desconfíe de quien venda una puntuación de riesgo poligénico.** Su techo es una pregunta que ya podemos responder con las estadísticas resumidas públicas — y la aritmética no está del lado del vendedor.
+- **El hallazgo cerebral es real, y los genes inmunitarios también.** El resumen honesto en una frase es el de los propios autores: ambos procesos participan en el riesgo genético.
+- **La evidencia es de calidad preprint.** Todo esto queda bajo un techo de certeza de 0,50 hasta la revisión por pares y la replicación.
+
+---
+
+## Estimación de certeza
+
+| Afirmación | Certeza |
+|---|---|
+| Ocho loci significativos a nivel genómico; h² ≈ 9,5 %; odds ratios 0,93–1,10 | Moderada-alta según lo informado — limitada a 0,50 (nivel preprint) |
+| Enriquecimiento de expresión en tejido cerebral (13/13 tejidos significativos) | Moderada-alta (solo nivel de tejido) |
+| Genes de respuesta a infecciones entre los loci líderes | Moderada — nivel de anotación, sin validación funcional |
+| Ningún enriquecimiento en tipos celulares inmunitarios (atribuido a DecodeME) | No establecido — DecodeME no realizó prueba de tipo celular |
+| Replicación externa, corregida por pruebas múltiples | Nula (ninguno replicó); replicación dirigida al UKB pendiente |
+| Contribución de los cromosomas X/Y a la predominancia femenina | No probada — pregunta abierta |
+| Los hallazgos genéticos cambian la práctica clínica | No — de momento solo investigación |
+
+*Entrada 1 de 3 de la serie sobre el texto primario de DecodeME. Siguiente: [Dos arquitecturas genéticas del EM/SFC que no se replican entre sí](../decodeme-two-genetic-architectures/)*
+
+*Serie anterior de julio (ahora matizada por esta): [La genética lo resolvió](../genetics-ends-debate/) · [El estriado es el cuello de botella](../striatum-bottleneck/) · [¿Fármacos dopaminérgicos?](../dopamine-rational-mechanism/) · [El estriado no es solo nuestro](../msn-specificity-caveat/)*

@@ -1,0 +1,106 @@
+---
+title: "Partie 1 : Ce que dit vraiment l'article DecodeME — huit loci, de petits odds ratios et les petits caractères"
+description: "Nous avons relu le preprint DecodeME dans ses propres 45 pages et corrigé notre résumé antérieur. Les vrais chiffres : 15 579 cas, huit loci, odds ratios 0,93–1,10, héritabilité 9,5 % — et encore aucune réplication externe corrigée."
+author: "Yannick Loth"
+date: "2026-12-21"
+categories: [Genetics, ME/CFS, Evidence, Self-Correction]
+lang: fr
+---
+
+Vous avez lu les titres : la plus grande étude génétique de l'EM/SFC jamais réalisée, huit loci à l'échelle du génome, le débat immunitaire contre neurologique tranché. La série de juillet sur ce blog a raconté cette histoire en quatre parties.
+
+Cette semaine, nous sommes retournés à la source elle-même — les 45 pages du preprint DecodeME — et avons vérifié nos propres résumés face à l'article. Une partie de ce que nous avions écrit a tenu. Une autre non. C'est le premier de trois billets sur ce que change une lecture attentive du texte primaire.
+
+---
+
+## L'article, dans ses propres chiffres
+
+Le consortium DecodeME a recruté des personnes au Royaume-Uni entre septembre 2022 et janvier 2024 par les réseaux sociaux, des podcasts et une communication menée par les patients — incluant délibérément des personnes confinées chez elles ou alitées au moyen d'un kit d'ADN « cracher et poster » @DecodeME2025.
+
+**21 620 personnes répondaient aux critères de l'étude** : un diagnostic d'EM/SFC posé par un professionnel de santé, un malaise post-effort (PEM) obligatoire, et les critères du Consensus canadien et/ou de l'Institute of Medicine. Parmi elles, **15 579 cas d'ascendance européenne** ont passé le contrôle qualité et sont entrés dans l'étude d'association pangénomique primaire, comparés à **259 909 témoins de population de l'UK Biobank** sur 8 835 520 variantes @DecodeME2025.
+
+L'article a réalisé six GWAS : tous les cas, femmes seules, hommes seuls, cas à début infectieux, cas sans début infectieux, et un GWAS de comparaison pour le dispositif de réplication avec l'UK Biobank. Le GWAS primaire a trouvé six loci significatifs à l'échelle du génome ; deux autres ont atteint la signification dans le GWAS de comparaison, portant le total à **huit** @DecodeME2025 :
+
+| Locus | Gène(s) priorisé(s) | Effet (odds ratio, variante directrice du GWAS-1) |
+|---|---|---|
+| chr1q25.1 | *RABGAP1L* | 0,927 (0,903–0,952) |
+| chr6p22.2 | *BTN2A2* | 1,086 (1,057–1,116) |
+| chr6q16.1 | *FBXL4* | 0,934 (0,911–0,957) |
+| chr12q24.23 | *SUDS3* | 1,100 (1,061–1,140) |
+| chr13q14.3 | *OLFM4* | 1,077 (1,048–1,107) |
+| chr15q21.3 | *CCPG1* | 1,082 (1,053–1,111) |
+| chr17q22 | *CA10* | 1,084 (1,056–1,113) |
+| chr20q13.13 | *ARFGEF2/CSE1L* | 1,095 (1,067–1,124) |
+
+*Source : tableau 3 du preprint @DecodeME2025. Trois des huit étiquettes (**FBXL4**, **OLFM4**, **CCPG1**) sont des attributions de niveau 2 au gène le plus proche sans colocalisation eQTL ; les cinq autres sont des gènes de niveau 1 colocalisés avec des eQTL.*
+
+Regardez cette colonne centrale de chiffres. **Les odds ratios vont de 0,93 à 1,10.** Ce ne sont pas des « gènes de l'EM/SFC » au sens mendélien. Ce sont de petits déplacements du risque populationnel — exactement ce que la génétique des traits complexes trouve d'ordinaire. Le résumé grand public des auteurs le dit simplement : les variantes « ne peuvent pas séparer proprement qui est à risque et qui ne l'est pas, et ne fournissent donc pas de test définitif » @DecodeME2025.
+
+Deux autres chiffres ancrent l'article :
+
+- **Héritabilité basée sur les SNP : 0,095 (ET 0,006)** sur l'échelle de prédisposition — les variantes communes expliquent environ 9,5 % de la prédisposition à l'EM/SFC @DecodeME2025.
+- **Inflation génomique : λ = 1,003–1,066** sur les six GWAS — le contrôle des auteurs contre la stratification de population résiduelle est propre @DecodeME2025.
+
+---
+
+## Ce que l'article montre réellement sur le mécanisme
+
+Trois résultats sont souvent déformés dans les reprises.
+
+**Enrichissement dans le tissu cérébral — au niveau du tissu, pas du type cellulaire.** L'analyse gène-tissu MAGMA a trouvé un enrichissement significatif de l'expression dans 13 tissus sur 54 — et les 13 étaient des régions cérébrales @DecodeME2025. C'est un résultat statistiquement robuste. Mais le texte principal de DecodeME **ne contient aucune analyse de type cellulaire**. Les affirmations sur les types cellulaires (neurones épineux moyens, interneurones corticaux) viennent d'analyses distinctes d'atlas de référence post-GWAS, et le document primaire les évalue séparément et plus bas @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
+
+**Le signal immunitaire.** Le résumé de l'article conclut que « des processus immunologiques et neurologiques sont tous deux impliqués dans le risque génétique de l'EM/SFC » @DecodeME2025. Trois des huit loci se situent près de gènes de réponse aux infections — *BTN2A2*, *OLFM4* et *RABGAP1L* — et le locus *CA10* colocalise avec la douleur chronique multisite (probabilité postérieure 92,8 %) @DecodeME2025. Ce que DecodeME n'a *pas* testé, c'est l'enrichissement en types cellulaires immunitaires : le « nul immunitaire » de notre série de juillet repose sur un seul test de référence murin, de faible puissance, issu d'une analyse distincte non publiée, pas sur DecodeME. Les billets de juillet ont surinterprété ce nul. Nous avons corrigé les passages correspondants dans le document primaire.
+
+**Le tableau du sexe.** Aucun des huit loci ne montrait de biais de sexe, et deux des trois loci significatifs chez les femmes se répliquaient chez les hommes (*ARFGEF2*, *CA10*) @DecodeME2025. Mais les analyses étaient limitées aux chromosomes 1–22 — **les chromosomes X et Y n'ont pas été testés du tout**. La prédominance féminine de l'EM/SFC reste génétiquement inexpliquée dans cette étude @DecodeME2025.
+
+---
+
+## Réplication : la partie que le résumé sous-estime
+
+Le résumé indique que quatre des huit loci étaient « associés à p < 0,05 » dans les biobanques UK Biobank et Lifelines. Le texte intégral ajoute la phrase qui compte : **aucune association n'a survécu à la correction pour tests multiples** dans l'une ou l'autre des analyses de réplication externes, et la seconde (définie par dossier de santé électronique, 15 251 cas / 1 878 066 témoins) n'a rien répliqué même à la signification nominale @DecodeME2025. Neuf associations sur 22 étaient nominalement significatives dans la première analyse (davantage que le hasard), et la réplication ciblée sur l'UK Biobank du DecodeME lui-même est décrite comme en attente dans le preprint.
+
+Nous avons maintenant un test de la réplication des loci DecodeME dans d'autres cohortes — et la réponse du côté biobanque est non. C'est le sujet de la partie 2.
+
+---
+
+## Corrections à notre propre compte rendu antérieur
+
+La lecture du texte primaire a mis au jour des erreurs dans l'intégration existante (corrigées dans le document primaire) :
+
+| Affirmation antérieure | Ce que dit réellement l'article |
+|---|---|
+| Odds ratios par allèle 1,1–1,3 | 0,93–1,10 (tableau 3) |
+| Critères de cas : CCC, ICC ou IOM | CCC et/ou IOM ; l'ICC n'était pas un bras de critères |
+| Analyses de sensibilité par sous-type diagnostique rapportées | Aucune analyse de ce type n'a été rapportée |
+| Développement de scores de risque polygéniques | Non rapporté dans le preprint |
+| Gènes *SHISA6*, *UNC13C* comme résultats DecodeME | Absents du texte principal ; les vrais gènes priorisés figurent ci-dessus |
+| Un GWAS DecodeME « comparant l'architecture génétique entre critères diagnostiques » | **Une telle étude n'existe pas** — l'enregistrement cité ne renvoie à aucune correspondance et a été retiré |
+
+La dernière ligne est la désagréable : une référence dans nos chapitres de méthodes de recherche pointait vers un DOI qui ne se résout pas. Une vérification des références l'a signalée ; elle a disparu, et les deux sections qui s'appuyaient sur elle posent désormais honnêtement la question ouverte.
+
+---
+
+## Ce que cela signifie pour vous
+
+- **Il n'existe toujours pas de test génétique de l'EM/SFC.** Les chiffres mêmes de l'article — odds ratios proches de 1, héritabilité d'environ 9,5 % — disent pourquoi.
+- **Méfiez-vous de quiconque vend un score de risque polygénique.** Son plafond est une question à laquelle nous pouvons désormais répondre avec les statistiques résumées publiques — et l'arithmétique ne joue pas en faveur du vendeur.
+- **Le résultat cérébral est réel, et les gènes immunitaires aussi.** Le résumé honnête en une phrase est celui des auteurs : les deux processus participent au risque génétique.
+- **Les preuves sont de qualité preprint.** Tout cela reste sous un plafond de certitude de 0,50 jusqu'à la relecture par les pairs et la réplication.
+
+---
+
+## Estimation du degré de certitude
+
+| Affirmation | Certitude |
+|---|---|
+| Huit loci significatifs à l'échelle du génome ; h² ≈ 9,5 % ; odds ratios 0,93–1,10 | Modérée-élevée selon le rapport — plafonnée à 0,50 (niveau preprint) |
+| Enrichissement de l'expression dans le tissu cérébral (13/13 tissus significatifs) | Modérée-élevée (niveau tissu seulement) |
+| Gènes de réponse aux infections parmi les loci directeurs | Modérée — niveau d'annotation, sans validation fonctionnelle |
+| Aucun enrichissement en types cellulaires immunitaires (attribué à DecodeME) | Non établi — DecodeME n'a réalisé aucun test de type cellulaire |
+| Réplication externe, corrigée pour tests multiples | Nulle (aucun répliqué) ; réplication ciblée UKB en attente |
+| Contribution des chromosomes X/Y à la prédominance féminine | Non testée — question ouverte |
+| Les résultats génétiques changent la pratique clinique | Non — recherche seule pour l'instant |
+
+*Billet 1 sur 3 de la série sur le texte primaire de DecodeME. Suivant : [Deux architectures génétiques de l'EM/SFC qui ne se répliquent pas l'une l'autre](../decodeme-two-genetic-architectures/)*
+
+*Série précédente de juillet (qualifiée par celle-ci) : [La génétique a tranché](../genetics-ends-debate/) · [Le striatum est le goulot d'étranglement](../striatum-bottleneck/) · [Des médicaments dopaminergiques ?](../dopamine-rational-mechanism/) · [Le striatum n'est pas qu'à nous](../msn-specificity-caveat/)*

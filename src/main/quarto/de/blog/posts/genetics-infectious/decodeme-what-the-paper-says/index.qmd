@@ -1,0 +1,106 @@
+---
+title: "Teil 1: Was das DecodeME-Paper tatsächlich sagt — acht Loci, kleine Odds Ratios und das Kleingedruckte"
+description: "Wir haben den DecodeME-Preprint auf seinen eigenen 45 Seiten nachgelesen und unsere frühere Zusammenfassung korrigiert. Die echten Zahlen: 15.579 Fälle, acht Loci, Odds Ratios 0,93–1,10, Heritabilität 9,5 % — und noch keine korrigierte externe Replikation."
+author: "Yannick Loth"
+date: "2026-12-21"
+categories: [Genetics, ME/CFS, Evidence, Self-Correction]
+lang: de
+---
+
+Sie haben die Schlagzeilen gelesen: die größte ME/CFS-Genetikstudie aller Zeiten, acht genomweite Loci, die Debatte zwischen Immunsystem und Nervensystem geklärt. Die Juli-Serie auf diesem Blog hat diese Geschichte in vier Teilen erzählt.
+
+Diese Woche sind wir zur Quelle selbst zurückgegangen — auf allen 45 Seiten des DecodeME-Preprints — und haben unsere eigenen Zusammenfassungen am Paper geprüft. Einiges von dem, was wir schrieben, hielt stand. Einiges nicht. Dies ist der erste von drei Beiträgen darüber, was eine genaue Lektüre des Primärtexts ändert.
+
+---
+
+## Das Paper, in seinen eigenen Zahlen
+
+Das DecodeME-Konsortium rekrutierte zwischen September 2022 und Januar 2024 Menschen in Großbritannien über soziale Medien, Podcasts und patientengeführte Öffentlichkeitsarbeit — bewusst auch ans Haus gefesselte oder bettlägerige Menschen über ein „Spucken und Einschicken“-DNA-Set @DecodeME2025.
+
+**21.620 Personen erfüllten die Studienkriterien**: eine ME/CFS-Diagnose von medizinischem Fachpersonal, Post-Exertional Malaise (PEM) als Pflichtkriterium und Kriterien des Canadian Consensus und/oder des Institute of Medicine. Davon passierten **15.579 Fälle europäischer Abstammung** die Qualitätskontrolle und gingen in die primäre genomweite Assoziationsstudie ein, verglichen mit **259.909 Populationskontrollen aus der UK Biobank** an 8.835.520 Varianten @DecodeME2025.
+
+Das Paper führte sechs GWAS durch: alle Fälle, nur Frauen, nur Männer, Fälle mit Infektionsbeginn, Fälle ohne Infektionsbeginn und ein Vergleichs-GWAS für das Replikationsdesign mit der UK Biobank. Das primäre GWAS fand sechs genomweit signifikante Loci; zwei weitere erreichten Signifikanz im Vergleichs-GWAS, womit die Gesamtzahl bei **acht** lag @DecodeME2025:
+
+| Locus | Priorisierte(s) Gen(e) | Effekt (Odds Ratio, Leitvariante GWAS-1) |
+|---|---|---|
+| chr1q25.1 | *RABGAP1L* | 0,927 (0,903–0,952) |
+| chr6p22.2 | *BTN2A2* | 1,086 (1,057–1,116) |
+| chr6q16.1 | *FBXL4* | 0,934 (0,911–0,957) |
+| chr12q24.23 | *SUDS3* | 1,100 (1,061–1,140) |
+| chr13q14.3 | *OLFM4* | 1,077 (1,048–1,107) |
+| chr15q21.3 | *CCPG1* | 1,082 (1,053–1,111) |
+| chr17q22 | *CA10* | 1,084 (1,056–1,113) |
+| chr20q13.13 | *ARFGEF2/CSE1L* | 1,095 (1,067–1,124) |
+
+*Quelle: Tabelle 3 des Preprints @DecodeME2025. Drei der acht Bezeichnungen (**FBXL4**, **OLFM4**, **CCPG1**) sind Tier-2-Zuordnungen zum nächstgelegenen Gen ohne eQTL-Kolokalisation; die anderen fünf sind Tier-1-Gene mit eQTL-Kolokalisation.*
+
+Sehen Sie sich die mittlere Spalte mit den Zahlen an. **Die Odds Ratios reichen von 0,93 bis 1,10.** Das sind keine „ME/CFS-Gene“ im Mendel'schen Sinn. Es sind kleine Verschiebungen des Populationsrisikos — genau das, was die Genetik komplexer Merkmale üblicherweise findet. Die Laiensummary der Autor:innen sagt es selbst: Die Varianten „können nicht sauber trennen, wer gefährdet ist und wer nicht, und liefern daher keinen definitiven Test“ @DecodeME2025.
+
+Zwei weitere Zahlen verankern das Paper:
+
+- **SNP-basierte Heritabilität: 0,095 (SD 0,006)** auf der Liability-Skala — häufige Varianten erklären etwa 9,5 % der ME/CFS-Liability @DecodeME2025.
+- **Genomische Inflation: λ = 1,003–1,066** über die sechs GWAS — die Kontrolle der Autor:innen für residuale Populationsstratifikation ist sauber @DecodeME2025.
+
+---
+
+## Was das Paper tatsächlich zum Mechanismus zeigt
+
+Drei Befunde werden in den Nacherzählungen oft verfälscht.
+
+**Hirngewebs-Anreicherung — auf Gewebe-, nicht auf Zellebene.** Die MAGMA-Gen-Gewebe-Analyse fand eine signifikante Expressions-Anreicherung in 13 von 54 Geweben — und alle 13 waren Hirnregionen @DecodeME2025. Das ist ein statistisch robustes Ergebnis. Aber der Haupttext von DecodeME enthält **keine Zelltyp-Analyse**. Die Zelltyp-Aussagen (medium spiny neurons, kortikale Interneurone) stammen aus separaten Post-GWAS-Referenzatlas-Analysen, und das Primärdokument bewertet sie getrennt und niedriger @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
+
+**Das Immunsignal.** Das Abstract des Papers zieht das Fazit, dass „sowohl immunologische als auch neurologische Prozesse am genetischen Risiko von ME/CFS beteiligt sind“ @DecodeME2025. Drei der acht Loci liegen nahe Genen der Infektionsantwort — *BTN2A2*, *OLFM4* und *RABGAP1L* — und der *CA10*-Locus kolokalisiert mit multisite chronic pain (Posterior-Wahrscheinlichkeit 92,8 %) @DecodeME2025. Was DecodeME *nicht* testete, ist eine Anreicherung in Immunzelltypen: Das „Immun-Null“ in unserer Juli-Serie beruht auf einem einzelnen unterpowerten Maus-Referenz-Test aus einer separaten unveröffentlichten Analyse, nicht auf DecodeME. Die Juli-Beiträge haben dieses Null überzeichnet. Wir haben die entsprechenden Passagen im Primärdokument korrigiert.
+
+**Das Geschlechterbild.** Keiner der acht Loci zeigte einen Geschlechts-Bias, und zwei der drei bei Frauen signifikanten Loci replizierten sich bei Männern (*ARFGEF2*, *CA10*) @DecodeME2025. Aber die Analysen waren auf die Chromosomen 1–22 beschränkt — **die X- und Y-Chromosomen wurden gar nicht getestet**. Die weibliche Prädominanz von ME/CFS bleibt in dieser Studie genetisch unerklärt @DecodeME2025.
+
+---
+
+## Replikation: der Teil, den das Abstract untertreibt
+
+Das Abstract sagt, vier der acht Loci seien in den Biobanken UK Biobank und Lifelines „assoziiert bei p < 0,05“. Der Volltext ergänzt den Satz, der zählt: **keine Assoziation überstand die Korrektur für multiples Testen** in einer der beiden externen Replikationsanalysen, und die zweite (über elektronische Gesundheitsdaten definiert, 15.251 Fälle / 1.878.066 Kontrollen) replizierte auch bei nominaler Signifikanz nichts @DecodeME2025. Neun von 22 Assoziationen waren in der ersten Analyse nominal signifikant (mehr als der Zufall), und die eigene UK-Biobank-Replikation von DecodeME wird im Preprint als ausstehend beschrieben.
+
+Wir haben jetzt einen Test, ob die DecodeME-Loci in anderen Kohorten replizieren — und die Antwort von der Biobank-Seite lautet: nein. Darum geht es in Teil 2.
+
+---
+
+## Korrekturen an unserem eigenen früheren Stand
+
+Die Lektüre des Primärtexts brachte Fehler in der bestehenden Integration zutage (im Primärdokument jetzt behoben):
+
+| Frühere Angabe | Was im Paper tatsächlich steht |
+|---|---|
+| Allel-Odds-Ratios 1,1–1,3 | 0,93–1,10 (Tabelle 3) |
+| Fallkriterien: CCC, ICC oder IOM | CCC und/oder IOM; ICC war kein Kriterienarm |
+| Sensitivitätsanalysen nach Diagnose-Subtyp berichtet | Keine solche Analyse wurde berichtet |
+| Entwicklung polygener Risikoscores | Nicht im Preprint berichtet |
+| Gene *SHISA6*, *UNC13C* als DecodeME-Treffer | Nicht im Haupttext; die echten priorisierten Gene stehen oben |
+| Ein DecodeME-GWAS „das die genetische Architektur über diagnostische Kriterien hinweg vergleicht“ | **Eine solche Studie existiert nicht** — der zitierte Datensatz lieferte keinen Registry-Treffer und wurde entfernt |
+
+Die letzte Zeile ist die unangenehme: Ein Zitat in unseren Forschungsmethoden-Kapiteln verwies auf eine DOI, die nicht auflöst. Eine Zitierprüfung hat sie markiert; sie ist weg, und die beiden Abschnitte, die sich darauf stützten, nennen jetzt die offene Frage ehrlich.
+
+---
+
+## Was das für Sie bedeutet
+
+- **Es gibt weiterhin keinen Gentest für ME/CFS.** Die eigenen Zahlen des Papers — Odds Ratios nahe 1, Heritabilität etwa 9,5 % — sagen warum.
+- **Vorsicht bei allen, die einen polygenen Risikoscore verkaufen.** Seine Obergrenze ist eine Frage, die wir jetzt mit den öffentlichen Summenstatistiken beantworten können — und die Arithmetik spricht nicht für die Verkäufer.
+- **Der Hirnbefund ist real, und die Immungene sind es auch.** Die ehrliche Ein-Satz-Zusammenfassung ist die des Papers selbst: Beide Prozesse sind am genetischen Risiko beteiligt.
+- **Die Evidenz ist Preprint-Qualität.** All das steht unter einer Gewissheits-Obergrenze von 0,50 bis Peer Review und Replikation.
+
+---
+
+## Gewissheitseinschätzung
+
+| Behauptung | Gewissheit |
+|---|---|
+| Acht genomweit signifikante Loci; h² ≈ 9,5 %; Odds Ratios 0,93–1,10 | Mittel-hoch wie berichtet — gedeckelt bei 0,50 (Preprint-Stufe) |
+| Hirngewebs-Expressionsanreicherung (13/13 signifikante Gewebe) | Mittel-hoch (nur Gewebeebene) |
+| Infektionsantwort-Gene unter den Leit-Loci | Mittel — Annotierungsebene, keine funktionale Validierung |
+| Keine Anreicherung in Immunzelltypen (DecodeME zugeschrieben) | Nicht etabliert — DecodeME führte keinen Zelltyp-Test durch |
+| Externe Replikation, korrigiert für multiples Testen | Null (keine repliziert); UKB-gerichtete Replikation ausstehend |
+| X/Y-Chromosomen-Beitrag zur weiblichen Prädominanz | Ungetestet — offene Frage |
+| Die genetischen Befunde ändern die klinische Praxis | Nein — bislang reine Forschung |
+
+*Beitrag 1 von 3 in der DecodeME-Primärtext-Serie. Weiter: [Zwei ME/CFS-Genarchitekturen, die sich nicht wechselseitig replizieren](../decodeme-two-genetic-architectures/)*
+
+*Frühere Juli-Serie (durch diese hier qualifiziert): [Die Genetik hat es geklärt](../genetics-ends-debate/) · [Das Striatum ist der Engpass](../striatum-bottleneck/) · [Dopamin-Medikamente?](../dopamine-rational-mechanism/) · [Das Striatum gehört nicht uns allein](../msn-specificity-caveat/)*
