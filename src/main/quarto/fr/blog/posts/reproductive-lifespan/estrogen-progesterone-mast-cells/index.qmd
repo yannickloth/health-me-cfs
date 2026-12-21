@@ -45,14 +45,14 @@ C'est un ajustement *explicatif*. Ce n'est pas une mesure du mécanisme chez les
 
 ---
 
-## La double tranche, énoncée
+## Le double tranchant, énoncé
 
-Une lecture mécaniste de « l'estradiol amorce les mastocytes » **ne** licencie pas « donc évitez l'œstrogène ». Elle licencie l'opposé d'une règle :
+Une lecture mécaniste de « l'estradiol amorce les mastocytes » **n'**autorise pas « donc évitez l'œstrogène ». Elle autorise l'opposé d'une règle :
 
 - Chez une femme dont l'activation mastocytaire est œstrogéno-sensible, un traitement hormonal qui élève l'œstrogène peut aggraver les bouffées et les symptômes de type histamine.
 - Chez une femme dont l'activation mastocytaire est supprimée par la progestérone, ou dont le problème dominant est le retrait du soutien hormonal, la même ordonnance peut aider.
 
-L'instruction pratique est une règle de surveillance : **quand l'état hormonal change — cycle, contraception, ménopause, traitement hormonal — suivez les symptômes dépendants des mastocytes comme un signal explicite bénéfice-et-dommage**, à côté de la surveillance standard des caillots et cardiovasculaire pour toute voie prescrite. Le statut MCAS appartient à la conversation risque/bénéfice comme un facteur, pas comme un veto, et pas comme un chèque en blanc.
+L'instruction pratique est une règle de surveillance : **quand l'état hormonal change — cycle, contraception, ménopause, traitement hormonal — suivez les symptômes dépendants des mastocytes comme un signal explicite bénéfice-et-dommage**, à côté de la surveillance standard des caillots et cardiovasculaire pour toute voie prescrite. Le statut MCAS entre dans la discussion risque/bénéfice comme un facteur, pas comme un veto, et pas comme un chèque en blanc.
 
 Nommez la faiblesse formelle de cette affirmation, car c'est la plus grande de l'axe. Une prédiction selon laquelle l'œstrogène peut aider une femme et en aggraver une autre est compatible avec chaque résultat, ce qui signifie que la version clinique de l'affirmation à double tranchant **n'est pas falsifiable au niveau individuel** — aucun résultat dans votre propre journal ne peut la réfuter. Son contenu falsifiable n'est pas clinique du tout : il vit dans le test biomarqueur (libération de médiateurs suivant l'état hormonal) et dans le test de stratification d'essai ci-dessous. C'est pourquoi cet axe produit une habitude de surveillance et un design d'étude, et ne produit aucune règle.
 

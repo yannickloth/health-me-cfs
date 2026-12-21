@@ -40,7 +40,7 @@ Das ist die stärkste Assoziation im ganzen Kapitel zur reproduktiven Lebensspan
 
 Was sie bei 0.58 statt höher hält: Querschnittsdesigns überwiegen (also ist die *Richtung* nicht festgestellt), und mehr als die Hälfte der Endometriose war selbstberichtet statt chirurgisch bestätigt. Selbstberichtete Endometriose in einer chronisch müden Population mit hoher Symptomlast ist genau die Messung, die für Asymmetrien des Gesundheitskontakts und der Berichterstattung am empfindlichsten ist.
 
-## Die Hypothese der gemeinsamen Achse — als Hypothese etikettiert
+## Die Hypothese der gemeinsamen Achse — als Hypothese gekennzeichnet
 
 Endometriose-Läsionen produzieren IL-1β, TNF-α und Nervenwachstumsfaktor; die Erkrankung weist Mastzell-Hyperaktivierung, periphere Nervensensitisierung und östrogengesteuerte Entzündung auf. Diese Merkmale sind auch bei ME/CFS impliziert @Compton2025endometriosis @Zaitsu2007estradiolMastCell (siehe [Östrogen, Progesteron und die Mastzelle](../estrogen-progesterone-mast-cells/index.qmd)).
 
@@ -63,7 +63,7 @@ Die ehrliche Akte ist daher eine offene Frage — und die korrekte Formulierung 
 
 Zwei klinische Konsequenzen folgen unmittelbar:
 
-- Eine Klinik **sollte Ihnen nicht sagen, dass PCOS und ME/CFS verbunden sind**. Nichts stützt es.
+- Eine Ärztin oder ein Arzt **sollte Ihnen nicht sagen, dass PCOS und ME/CFS verbunden sind**. Nichts stützt es.
 - Wenn Sie beides haben, sollten sie **als zwei getrennte Erkrankungen behandelt werden**, mit der PCOS-Behandlung (kardiometabolisches Risiko, Zyklusregulation, androgene Symptome), die auf ihrer eigenen Evidenzbasis läuft, nicht auf einer eingebildeten Verbindung.
 
 ---

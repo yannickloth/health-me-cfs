@@ -37,7 +37,7 @@ Trois qualifications séparées, et chacune retire une part du choc.
 
 **Une cohorte, un groupe.** Les deux études de Boneva viennent du même groupe de recherche des CDC, avec la même cohorte de Géorgie et des participantes qui se chevauchent. Elles doivent être lues comme des preuves apparentées, pas comme deux confirmations indépendantes @boneva2015menopause @boneva2011gynecological. Le test de falsification énoncé par le document primaire est exactement celui-ci : une **étude populationnelle indépendante, hors CDC** devrait reproduire un âge de ménopause au moins cinq ans plus précoce chez les femmes avec EM/SFC. Si elle ne le fait pas, le résultat n'est pas robuste. Personne n'a mené cette étude.
 
-**La causalité inverse est le quatrième mécanisme.** Maladie chronique sévère, dysrégulation hypothalamo-hypophyso-surrénalienne et inflammation systémique suppriment toutes l'axe hypothalamo-hypophyso-gonadique. Selon ce compte rendu, la ménopause précoce dans l'EM/SFC est une *conséquence* d'être gravement malade pendant des années, pas un moteur de la maladie, et un traitement ciblé sur les hormones adresserait un signe en aval.
+**La causalité inverse est le quatrième mécanisme.** Maladie chronique sévère, dysrégulation hypothalamo-hypophyso-surrénalienne et inflammation systémique suppriment toutes l'axe hypothalamo-hypophyso-gonadique. Selon cette explication, la ménopause précoce dans l'EM/SFC est une *conséquence* d'être gravement malade pendant des années, pas un moteur de la maladie, et un traitement ciblé sur les hormones adresserait un signe en aval.
 
 ---
 
@@ -48,7 +48,7 @@ Si un vieillissement ovarien *naturel* accéléré est réel dans l'EM/SFC, quat
 1. **Inflammation chronique accélérant l'atrésie folliculaire** — le schéma vu dans l'insuffisance ovarienne prématurée auto-immune.
 2. **Autoanticorps anti-ovariens** — cohérent avec les pistes d'autoanticorps explorées ailleurs dans l'EM/SFC (voir [l'article sur l'auto-immunité](../../autoimmune/autoimmunity/index.qmd)).
 3. **Dysfonction mitochondriale dans les ovocytes** — les ovocytes dépendent densément des mitochondries, et l'atteinte mitochondriale est un thème central de l'EM/SFC (voir [l'article sur la centrale cellulaire](../../energy-metabolism/cell-power-plant/index.qmd)). C'est le mécanisme avec la plus grande symétrie interne à la maladie.
-4. **Suppression de l'axe HPG par dysrégulation chronique du HPA** — c'est le compte rendu de causalité inverse, énoncé comme mécanisme.
+4. **Suppression de l'axe HPG par dysrégulation chronique du HPA** — c'est l'explication de causalité inverse, énoncé comme mécanisme.
 
 Les quatre prédisent le même signal précoce et mesurable : une **réserve ovarienne qui chute** chez des femmes qui cyclent encore. Aucun n'a été testé.
 
