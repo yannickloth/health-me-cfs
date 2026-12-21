@@ -79,3 +79,93 @@ Citation battery Stage 1 (existing content): `DecodeME2025` DOI resolves via Cro
 - Related but distinct plans: `decodeme-verifiable-hypotheses-integration-plan.md` (DecodeME as verification instrument — 25 ideas, Phase 3 complete); `gwas-meta-maccallini-2026-integration-plan.md` (Maccallini meta-analysis).
 - Bib file for additions: `src/main/typst/mecfs/bib/genetics-epigenetics.bib` (existing keys are ground truth).
 - Existing keys NOT to duplicate: DecodeME2025, Sardell2026combinatorial, Polli2022COMTCFSFM, Steen2026sharedgenetic, Hirsch2025comparativeGWAS, Huang2026mGWAS, Birch2025rare.
+
+## Phase 5 — Triage & Integration (inline, 2026-12-21)
+- Reassessed certainties: 1.1→0.40 (spec), 1.4→0.40 (spec), 8.3→0.35 (spec), 1.6→0.25 (spec), 7.1+7.2 merged→0.30 (spec), 3.1→0.15 (tree-only), 9.2 usefulness dx 3→2. Tier assignment: T1 = 1.1, 1.2*, 1.4, 1.5*, 2.1*, 2.2*, 2.3, 2.4, 2.5*, 7.1, 8.1*, 8.3, 9.1*, 9.2* (* = dedup-covered → cite insertion or covered-by prediction). T2 = 1.3, 1.6, 3.1(→T3 after reassess), 7.2, 8.2. T3 = 3.1.
+- New environments (7): spec:suds3-microglial-brake (0.40), spec:rabgap1l-infection-gate (0.40), spec:biobank-loci-mechanistic-bridge (0.35), spec:hla-dqa1-protective-provisional (0.25), spec:genotype-stratified-model-terms (0.30), oq:xy-chromosome-untested (OQ), lim-decodeme-genetic-evidence-quality (0.60, critical categories 10-12 bypass). All carry (Origin: brainstorm), falsifiable predictions (except limitation — methodological bound), consequences, severity applicability, certainty with tier-cap note.
+- Ch30 relevance triage: citation cross-ref only (no new cascade files; no drug-indexed ideas reach T1).
+- Phase 5d: LEGIT-SKIP — no new ≥3-step biochemical cascade with existing sec-12 drug interception point (genetic-architecture topic; specs are single-node).
+- Phase 5c: LEGIT-SKIP — non-pharmacological topic; no medication with human ME/CFS evidence.
+- Phase 5z: 4 glossary entries added (LDSC, eQTL, OSF, UKB); 10 false positives filtered; 1 duplicate check (GWAS/MAGMA/HLA/SNP/CCC/IOM/NICE/EHR already present).
+- Phase 5a (inline): 10 claim environments audited; 9 carry explicit falsifiable predictions (limitation exempt); 0 unfalsifiable; Stage-1: 3/3 new DOIs resolve; Stage-2 fragment ledger 58 rows strict-clean (0 drift, 0 incongruence).
+
+## Phase 7 — Cross-Hypothesis Compatibility (inline, 2026-12-21)
+tmp/compat-audit-decodeme-gwas-primary-text-2026-12-21.md written. Pairs examined: infection-onset-specificity ↔ two-hit model (feed-into, link cert 0.45); SUDS3-microglia ↔ neuroinflammation/microglial entries (reinforcement, both speculative); RABGAP1L ↔ viral-trigger/persistence entries (reinforcement, speculative); biobank-bridge ↔ Maccallini glutamatergic (feed-in, 0.35); hlA-QA1 ↔ adaptive-immune entries (feed-in, provisional); ascertainment-OQ ↔ all single-cohort genetic envs (constraint, not conflict). 0 conflict pairs, 0 certainty adjustments (Active Caps: no bumps this cycle — floor band 0.50 and cooperative caps), 0 tensions flagging needed. Certainty Bump Log: unchanged (0 entries).
+
+## Phase 9 — Quality Assessment (inline, 2026-12-21)
+- honesty_lint on changed .typ files: see report line below (run post-build).
+- fragment_drift --strict: 58 rows, 0 findings.
+- Paper length delta: +~4,600 words added (10 env files + registry rows + appendix-h + framing sentences), 10 new claim environments + 1 synthesis → BLOAT check: gross >2000 words BUT ≥3 new hypotheses/speculations (8) → NOT BLOAT.
+- Quality flags: NONE (WEAK-EVIDENCE: PROCEED + 0% <0.40 → no; CLINICAL-RISK: no treatment content → no; G-UNSUSTAINED-CERTAINTY: 0 bumps → no; HONESTY-LINT: see G3; SLOW-CONVERGENCE: computed post-11).
+- Net certainty change: 0 bumps; −0.30 (0.80→0.50) in two pre-existing brain-enrichment anchors (correction, not reduction — tier-cap enforcement).
+- Reinforcement:contradiction: 12 corrections / 0 reductions (corrections predominate — successful correction cycle).
+- Clinical relevance: LOW (research-only). Healing relevance: none — knowledge only.
+
+## Phase 9b (G3) — Adaptation & Certainty Review (inline, 2026-12-21)
+- Deletion integrity: fabricated `DecodeME2025Criteria` removed from bib + appendix-h; both citing passages (ch35a/ch35b) rewritten; grep across src/ confirms no remaining @DecodeME2025Criteria citation (tombstones only). ✓
+- Bump/reduction legality: 0 certainty bumps applied; floor band 0.40-0.59 → insertions+caveats only — compliant. Tier-cap corrections (0.80→0.50) are cap enforcement, documented in env text + registry. ✓
+- Reclassification completeness: none crossed 0.45. ✓
+- Visibility symmetry: contradicting/nulling evidence surfaced with supporting citations (R-1/R-2 null, Slaughter validation null, error caveats); no suppressing citation. ✓
+- Adversarial: fabricated-record discovery is itself the strongest cynic finding; reductions/removals anchored. Flags adjudicated: none fired. ✓
+- Gate verdict: CLEAN (inline mode; user-approved). Ledger updated below.
+
+## Phase 10 — Cross-Chapter Coherence (inline, 2026-12-21)
+tmp/coherence-audit-decodeme-gwas-primary-text-2026-12-21.md. Findings: 0 hard inconsistencies across certainty (0.50 cap consistent across env/syn/framing), terminology ("ascertainment-dependent" used consistently; "no immune signal" framing corrected in abstract/digest/ch19/sec-02), xref labels resolve (8 new labels defined once), consequence present on all new envs. 1 legacy item flagged: pre-existing subsec-22 OQ line claims "DecodeME computed rg with 3,167 traits" — NOT verified against primary main text (supplementary-level claim; left unchanged — flagged for future verification, supplementary S-tables unverified).
+- Phase 10a: synthesis @syn:decodeme-genetic-architecture added (subsec-23/syntheses/syn-decodeme-genetic-architecture.typ; include wired in sec-01 parent). Cross-refs 8 envs (@oq, @hyp, @ach, @spec ×3, @lim; 2 envs minimum met), Consequence present, open questions stated, no new citations.
+- Phase 10b: framing layers updated — abstract.typ (1 sentence + @syn ref), reader-digest.typ (immune-null + ascertainment qualification), ch19 intro (1 sentence), ch19/sec-02 CNS energy crisis + GPCR sections (2 sentences each + @syn ref). All carry @syn:decodeme-genetic-architecture; no new citations beyond synthesis; concision respected. Build: PENDING (consolidated build in flight).
+
+## Phase 12 — Integration Record (2026-12-21)
+
+- **Topic / decision:** decodeme-gwas-primary-text — **PROCEED** (re-integration with primary full text).
+- **Environments added (10 claim envs + 1 synthesis):**
+  - Phase 3: @oq:ascertainment-dependent-genetic-architecture; @hyp:infection-onset-genetic-specificity; @ach:decodeme-symptom-burden-clusters
+  - Phase 5: @spec:suds3-microglial-brake; @spec:rabgap1l-infection-gate; @spec:biobank-loci-mechanistic-bridge; @spec:hla-dqa1-protective-provisional; @spec:genotype-stratified-model-terms; @oq:xy-chromosome-untested; @lim:decodeme-genetic-evidence-quality
+  - Synthesis: @syn:decodeme-genetic-architecture
+- **Chapters/files touched (source):** ch14 sec-01 parent + subsec-13 (2 ach + 1 warn), subsec-15 (PRS OQ), subsec-17 (mitophagy hyp), subsec-18 (convergence synthesis), subsec-22 (FM OQ), **subsec-23 new (11 files)**; ch01 risk-factors; ch14d (line 465); ch19 intro + sec-02 ×2; ch35 ×2; ch39; ch47 limitations; hypothesis-registry (+9 entries incl. Phase 3+5 + 4 corrections); appendix-h (2 new + DecodeME2025 corrected + fabricated entry removed); bib (genetics-epigenetics: 2 new + DecodeME2025 corrected + tier/criteria; diagnosis-assessment: fabricated entry removed); shared/abstract.typ; shared/reader-digest.typ; glossary-en.json (+4).
+- **Bib count:** 2 new keys (Slaughter2026BiobankGWAS, StJean2026SymptomClusters); 1 corrected (DecodeME2025: certainty 0.80→0.50, gene list, note); 1 fabricated entry removed (DecodeME2025Criteria).
+- **PDFs filed:** 2 new (Slaughter2026BiobankGWAS 50pp, StJean2026SymptomClusters 30pp) + primary DecodeME2025 (filed earlier this day, commit 24ff32c1).
+- **Key finding:** primary-text grounding corrected a partly wrong existing integration and found a fabricated citation; new evidence (biobank GWAS reciprocal non-replication; infection-stratum specificity; symptom clusters) integrated as preprints (tier cap 0.50) with immune-gene nuance propagated to framing layers.
+- **Quality flags:** NONE.
+- **Clinical relevance:** LOW (research-only); healing relevance: none — knowledge only.
+- **Gate summary / convergence telemetry:** G0 inline R1 (3 findings fixed); G1 inline R2 (4 findings fixed; mechanical: 2 spellings; citation battery: 3 DOIs checked, 0 fabricated among NEW keys, 1 fabricated EXISTING entry discovered+removed; falsifiability 0 issues); G2 LEGIT-SKIP (no cascade/medication content); G3 inline clean (deletion integrity verified); G4 inline clean (propagation discipline, @syn refs present in all 4 framing files, build PASS); Phase 11 inline seal: 11a/11b/11c converged (final honesty_lint 0 findings across 11 direct files + swept corpus; fragment_drift strict 58 rows 0 findings; build PASS). Inline mode at all gates due to proxy/lieutenant inference outage — user-approved 2026-12-21.
+
+## Phase 12.5 — Phase Ledger (completion gate)
+
+| Phase | State | Evidence |
+|-------|-------|----------|
+| 0 | RAN | plan file created+validated; rank_check PASS (server-nike); deferred-topics checked |
+| 1 | RAN | inline (user-approved); search log + primary-text summary + 2 new PDFs filed + bib entries |
+| 2 | RAN | tmp/synthesis-...md; PROCEED; Active Caps in plan |
+| 2.5 (G0) | RAN | inline (user-approved); ledger R1 3 findings fixed; decision confirmed |
+| 3 | RAN | 3 Phase-3 envs (subsec-23) + registry rows; Phase 3a/3b/3.5 follow |
+| 3a | RAN | build-3a3.log exit 0 |
+| 3b | RAN | tmp/safety-gate-decodeme-gwas-primary-text.md (3 passed; non-treatment bypass) |
+| 3.5 | RAN | consequence verification table (3/3) in safety-gate file |
+| 3c (G1) | RAN | inline (user-approved); R2 4 findings fixed; battery counts recorded; ledger rows |
+| 4 | RAN | ops/brainstorms/brainstorm-decodeme-gwas-primary-text-2026-12-21.md (30 ideas, cats 1-12 incl. 10-12) |
+| 4a | RAN | subtree file + root index row |
+| 5 | RAN | 7 new envs + registry; triage table in plan; ch30 tier = citation cross-ref only |
+| 5b | RAN | consolidated build (build-final3.log exit 0) — covers 5+6+10a+10b |
+| 5g (G2) | LEGIT-SKIP | "Phases 5/5c/5d wrote no cascade and no medication content" — verified: no ch30 files touched |
+| 5d | LEGIT-SKIP | no ≥3-step biochemical cascade with existing sec-12 drug interception |
+| 5c | LEGIT-SKIP | non-pharmacological topic; no medication evidence |
+| 5a | RAN | inline falsifiability audit (10/10 envs; 9 predictions + 1 limitation exempt); stage-1/2 verified |
+| 5z | RAN | 4 glossary entries added (LDSC, eQTL, OSF, UKB) |
+| 6 | RAN | fidelity sweep: 14 rows adapted + fabricated entry removed (3 files); 0 bumps; inserts 3 |
+| 7 | RAN | tmp/compat-audit-...md; 0 conflicts/0 adjustments (caps) |
+| 8 | RAN | consolidated build PASS (same tree as HEAD) |
+| 9 | RAN | metrics appended; honesty_lint 0; fragment_drift strict 0; flags NONE |
+| 9b (G3) | RAN | inline (user-approved); deletion integrity verified; visibility symmetry verified; clean |
+| 10 | RAN | tmp/coherence-audit-...md; 0 hard inconsistencies; 1 legacy flag |
+| 10a | RAN | @syn:decodeme-genetic-architecture (11th subsec-23 file) |
+| 10b | RAN | abstract + reader-digest + ch19 intro + sec-02 ×2 updated with @syn refs; build PASS |
+| 10c (G4) | RAN | inline (user-approved); propagation discipline verified; 0 findings; build PASS |
+| 11 | RAN | inline seal (11a/11b/11c): converged; final lint/drift clean; build PASS |
+| 12 | RAN | this section (no changelog.typ) |
+| 13 | RAN | commit hash below |
+
+**Completion gate verdict:** all phases RAN or LEGIT-SKIP with quoted conditions; 0 OMISSION; build PASS.
+
+## Phase 13 — Commit note
+- All source changes (typ/bib/glossary/appendix/registry/Literature/ops artifacts staged 2026-12-21) were **swept into parallel-stream commit `90e9f3fe`** ("feat(blog): translate the HRT post…", index-sweep concurrency) — verified present in HEAD (all 11 subsec-23 files, bib keys, registry edits, appendix-h, framing edits, glossary, PDFs).
+- This cycle's own Phase 13 commit carries the remaining ops tracking files (this plan + subtree/root index + Phase 12/12.5 records).
