@@ -1,0 +1,96 @@
+---
+title: "Perimenopausia: ¿brote, progresión o ambos? — El empeoramiento a los 48 en la EM/SFC"
+description: "El empeoramiento a mediados de vida en la EM/SFC tiene al menos cuatro explicaciones candidatas — progresión de la enfermedad, transición hormonal, fragmentación del sueño por síntomas vasomotores, y una idea no hormonal de carga de hierro — y la evidencia específica de la EM/SFC para la hormonal es indirecta. Cómo distinguirlas en la práctica, qué pedir que te midan, y cuál es el techo honesto de la evidencia."
+author: "Yannick Loth"
+date: "2026-12-14"
+categories: [Reproductive Lifespan, Perimenopause, Diagnostics, ME/CFS, Immunology]
+lang: es
+---
+
+Tienes 48 años y estás peor. No una mala semana — una nueva línea base. Los sofocos empezaron en marzo, y también el mareo que no estaba el año pasado. Dos médicos te ofrecieron dos historias. Una dijo: la EM/SFC progresa, esto es la enfermedad. La otra dijo: estás en la perimenopausia, es normal, aguantarlo. Ninguna historia exigía un análisis de sangre, y llevas dos años viviendo de historias.
+
+La posición honesta es que las dos historias están incompletas, y la lista de candidatos es más larga que dos.
+
+---
+
+## Primero, una advertencia clara
+
+*No soy médico. Un empeoramiento nuevo y sostenido a mediados de vida merece medición, no interpretación. La enfermedad tiroidea, la carencia de hierro y la anemia, la carencia de vitamina B12 y folato, la carencia de vitamina D, la diabetes, la celiaquía, la respiración alterada del sueño, la infección, los cambios de medicación y la perimenopausia misma se presentan todos como «mi enfermedad crónica empeoró» — y varios son baratos de descartar y tratables. Este artículo no es una herramienta de autodiagnóstico y no es una razón para empezar o suspender la terapia hormonal. La falta de aliento súbita, la hinchazón de una sola pierna, el dolor en el pecho, o los signos de ictus — cara caída, debilidad o entumecimiento de un lado, dificultad para hablar, pérdida de visión súbita — son emergencias.*
+
+---
+
+## La versión corta, si solo lees una parte
+
+- **La observación clínica es común; la medición específica de la EM/SFC falta.** Las mujeres con EM/SFC informan frecuentemente de empeoramiento en la transición menopáusica, y los síntomas relacionados con la menopausia son muy prevalentes en clínicas post-COVID (n = 122) @Stewart2024menopausePostCOVID. **Ninguna cohorte longitudinal directa de EM/SFC ha demostrado aceleración de síntomas en la transición menopáusica.** Certeza de la afirmación de aceleración: alrededor de 0.35.
+- **El precedente de otras condiciones existe.** La fibromialgia, una condición que comparte rasgos con la EM/SFC, muestra empeoramiento de síntomas asociado a la menopausia @Gkouvi2026fibromyalgiaMenopause, y el solapamiento de síntomas climatéricos y fibromialgia está descrito @Ozcivit2023fibromyalgiaClimacterium.
+- **El mecanismo es plausible y vascular primero.** La pérdida de las acciones vasculares y metabólicas del estradiol, más la fragmentación del sueño por síntomas vasomotores y la inestabilidad autonómica, agrava plausiblemente la carga energética, ortostática y de sueño en un subgrupo.
+- **Existe una hipótesis no hormonal de carga de hierro, y es una etiqueta de advertencia, no un plan.** Detener la pérdida de sangre menstrual termina la excreción mensual de hierro; un relato acumulación-de-hierro → ferroptosis → fallo mitocondrial existe con certeza 0.20 en el documento primario, completamente inexplorado en la EM/SFC. No actúes sobre él.
+- **La conclusión práctica es un diagnóstico diferencial, no un veredicto.** El empeoramiento nuevo a mediados de vida es una *pregunta con estudio*. Algunos de sus contribuyentes son tratables, y uno puede ser el componente menopáusico.
+
+---
+
+## Por qué la transición podría importar en absoluto
+
+Cuatro mecanismos candidatos, en orden descendente de cuánta literatura ocupan.
+
+**1. El apoyo de volumen y vasos se retira.** El estradiol potencia la vasodilatación mediada por óxido nítrico y modula el eje renina-angiotensina-aldosterona; **la progesterona es un antagonista del receptor mineralocorticoide** — natriurético, a la manera de la espironolactona — y un vasodilatador, lo que es la misma afirmación hecha en [el ciclo alrededor del cual puedes planificar](../the-cycle-you-can-plan-around/index.qmd). Estos son los sistemas que fallan en la intolerancia ortostática, y los datos de POTS por fase del ciclo son la vista previa desde la ventana reproductiva de lo que su pérdida puede hacer. Fíjate en la dirección del cambio: perder el freno natriurético de la progesterona tiende a desplazar el manejo de sodio y agua hacia la **retención**, así que el efecto de volumen de la transición no es simplemente «menos hormona, menos volumen» — es un cambio en la dirección hacia la que se empuja el riñón (ver [la visión general del POTS](../../autonomic-cardiovascular/pots-mecfs/index.qmd)). El cese menstrual también elimina las pérdidas mensuales de volumen y hierro que muchas mujeres con disautonomía han compensado durante décadas — lo que corta en ambas direcciones y es una razón por la que la respuesta a la menopausia no es uniforme.
+
+**2. El sueño se fragmenta por síntomas vasomotores.** Los sofocos y los sudores nocturnos fragmentan el sueño, y el sueño no reparador no es un espectador en la EM/SFC — es uno de los motores de toda la curva diaria de síntomas (ver [el artículo de la resaca de sueño](../../sleep/sleep-hangover/index.qmd) y [cansada pero activada](../../sleep/sleep-tired-but-wired/index.qmd)). Una mujer cuya EM/SFC empeoró cuando empezaron los sofocos puede tener un problema de *sueño* con causa menopáusica — y esa es una cadena tratable.
+
+**3. El comportamiento de los mastocitos se desplaza — en una dirección impredecible.** El estradiol y la progesterona modulan los mastocitos en sistemas modelo, y la dirección de esa modulación depende de la célula y del contexto (ver [Estrógeno, progesterona y el mastocito](../estrogen-progesterone-mast-cells/index.qmd)). La transición puede plausiblemente cambiar los sofocos, los síntomas de tipo histamina y el dolor — y el mismo cambio puede ayudar a una mujer y agravar a otra.
+
+**4. La inmunidad Th1 se desreprime — una especulación etiquetada.** El estrógeno suprime el interferón gamma y la IL-15, apoya las células T reguladoras Foxp3+, y mantiene el tono de IL-10. Hay un precedente limpio de otra condición sobre lo que hace la retirada: **el liquen escleroso alcanza su pico tras la menopausia**, cuando el epitelio vulvar pierde la señalización mediada por estradiol y desenmascara una dominancia Th1 subyacente. La versión de EM/SFC propuesta, con certeza 0.35 en el documento primario, es que la retirada de estradiol elimina un freno inmunomodulador endógeno y deja que un terreno Th1 preexistente se exprese clínicamente — prediciendo un subgrupo estratificable hormonalmente con empeoramiento perimenopáusico, IL-15 alto, frecuencia baja de células T reguladoras, y coocurrencia frecuente de liquen escleroso, y prediciendo que las mujeres cuyo liquen escleroso responde al estradiol tópico mostrarían mejora concurrente de fatiga y PEM. **Esto nunca se ha probado**, y sus limitaciones declaradas son severas: el empeoramiento perimenopáusico tiene múltiples confusores (sueño, cambios del HPA, carga social y laboral) que deben excluirse primero, y una respuesta tópica local no es evidencia de modulación inmunitaria sistémica.
+
+---
+
+## El candidato no hormonal que nadie ha examinado: la carga de hierro
+
+El eje reproductivo suele discutirse como un problema de *carencia* de hierro — reglas abundantes, demanda del embarazo (ver [Reglas abundantes, hierro bajo y fatiga](../heavy-periods-iron-and-fatigue/index.qmd)). La transición inversa está sin examinar: cuando cesa la pérdida de sangre menstrual, cesa con ella la excreción mensual de hierro, y las reservas acumuladas durante décadas pueden volverse exceso. El exceso crónico de hierro impulsa el estrés oxidativo de la química de Fenton y la **ferroptosis**, una modalidad de muerte celular dependiente de hierro que conecta directamente con la disfunción mitocondrial — el tema central de la EM/SFC.
+
+Según ese relato, un subgrupo de mujeres que empeoran *después* de que se detienen sus reglas estaría empeorando por una razón no hormonal, no de mastocitos, y la intervención sería la opuesta de la intuitiva: reducir hierro, no añadirlo.
+
+**Esto es especulación solo de investigación con certeza 0.20, y el párrafo de seguridad es el punto.** La flebotomía y la restricción de hierro por cuenta propia llevan riesgos reales, incluida la anemia; la carencia de hierro sigue siendo mucho más común que la sobrecarga en la EM/SFC; ningún ensayo apoya este mecanismo; y la base de evidencia de la transición menopáusica es en sí indirecta. La prueba de falsación está publicada en el documento primario (mujeres posmenopáusicas con EM/SFC e historia de sangrado abundante deberían mostrar ferritina y saturación de transferrina elevadas con marcadores de peroxidación lipídica, siguiendo la gravedad de la fatiga). Léelo como una propuesta de estudio. No actúes sobre nada.
+
+---
+
+## El estudio, como lista para llevar a un clínico
+
+La perimenopausia se diagnostica clínicamente, y los patrones de sangrado a mediados de vida son erráticos — así que el punto de medir es *excluir las otras explicaciones* y caracterizar la transición, no obtener un único número confirmatorio. Las consultas de quince minutos necesitan un orden, así que la lista está escalonada.
+
+**Nivel 1 — barato, tratable, y las explicaciones más a menudo pasadas por alto.** Pídelas antes de nada hormonal:
+
+- **Hemograma completo, ferritina y proteína C reactiva** — la historia de sangrado hace de esto una variable de primer orden, y la ferritina debe leerse contra la PCR porque la ferritina sube con la inflamación.
+- **Hormona estimulante de la tiroides** — la enfermedad tiroidea se presenta como «mi enfermedad crónica empeoró» y es común a esta edad.
+- **Vitamina B12, folatos, HbA1c, serología de celiaquía donde esté indicada**, y **25(OH)D** (la carencia se define como por debajo de 50 nmol/L según la convención de la Endocrine Society, por debajo de 30 nmol/L según la del Institute of Medicine — pregunta cuál informa tu laboratorio).
+
+**Nivel 2 — caracterizar la transición.**
+
+- **Hormona foliculoestimulante y estradiol**, entendidas como variables durante la perimenopausia: un resultado normal no la excluye. Si tienes menos de 40 años, los criterios diagnósticos de la insuficiencia ovárica prematura son reglas desordenadas o ausentes durante al menos cuatro meses **más** FSH por encima de 25 UI/L en **dos mediciones separadas al menos cuatro semanas** (normalmente 4–6) — una sola muestra no es un diagnóstico. La hormona antimülleriana no sirve para diagnosticar la transición (mide reserva, no estado del ciclo; ver [la brecha de once años](../the-eleven-year-gap/index.qmd)).
+- **Evaluación del sueño**, incluida la carga de síntomas vasomotores, y cribado de respiración alterada del sueño. Este nivel no es opcional: en la EM/SFC, el sueño no reparador es un motor de la curva diaria de síntomas.
+- **Evaluación ortostática** — frecuencia cardíaca y tensión tumbada y de pie, idealmente las mismas mediciones que usarías para el POTS. En EM/SFC moderada a grave una prueba activa de pie completa de 10 minutos puede costarte los dos días siguientes, así que organízala para un día en que puedas recuperarte, y pide primero una medida tumbada.
+- **Revisión de medicación**, incluyendo todo lo iniciado en el último año, y la lista de interacciones que lleva tu prescriptor.
+- **Un registro de gravedad y actividad**, para que un cambio de función pueda separarse de un cambio en lo que intentabas — registrado a la frecuencia que tu capacidad permita.
+
+El encuadre que aporta el material fuente es el que debes entregar a tu clínico: un cuadro de enfermedad crónica recién empeorada en la transición menopáusica **no debe asumirse como una enfermedad nueva separada** — la menopausia es un contribuyente plausible que merece evaluación, porque tratar el componente menopáusico puede aliviar una parte de la carga incluso en enfermedad post-infecciosa @Stewart2024menopausePostCOVID. Sé exacta sobre el objetivo de esa frase. Lo que se trata y a menudo se alivia es la **capa vasomotora y de fragmentación del sueño** — sofocos, sudores nocturnos, el sueño que rompen. El malestar post-esfuerzo no está en esa lista, no tiene ningún ensayo de terapia hormonal detrás, y no lo arregla el primer punto (ver [el artículo de la TH](../hrt-safety-known-benefit-unknown/index.qmd)).
+
+El encuadre inverso es igual de importante: **una explicación menopáusica no es un plan de tratamiento.** Los síntomas vasomotores son una cosa; el malestar post-esfuerzo es otra, y el segundo no lo arregla el primero.
+
+---
+
+## El techo honesto de todo esto
+
+La afirmación «la transición menopáusica acelera la EM/SFC» descansa en tres cosas: la prevalencia de síntomas de menopausia en una cohorte de clínica post-COVID de 122 (no una cohorte de EM/SFC diagnosticada) @Stewart2024menopausePostCOVID; estudios de solapamiento fibromialgia-menopausia @Gkouvi2026fibromyalgiaMenopause @Ozcivit2023fibromyalgiaClimacterium; y la asociación de menopausia precoz, que es en sí de una sola cohorte y en parte quirúrgica @boneva2015menopause. Ninguna demuestra directamente una aceleración relacionada con la transición en la EM/SFC. **La estratificación por gravedad está ausente en todo ello.**
+
+**El estudio decisivo está especificado:** una cohorte longitudinal de mujeres con EM/SFC de 40–55 años, siguiendo la gravedad de síntomas contra el estado menopáusico confirmado por FSH/estradiol y fechas de cese menstrual, ajustada por duración de enfermedad, y comparada con mujeres con EM/SFC emparejadas por edad que siguen premenopáusicas. Debería mostrar un aumento desproporcionado de síntomas a través de la transición. Falsada si el estado de transición no predice aceleración tras esos ajustes.
+
+**Dos nulos se quedan en la sala.** Estar gravemente enferma suprime el eje gonadal, así que una firma hormonal de la gravedad se espera en cualquier cohorte grave. Y una gran parte de los informes de fluctuación de síntomas sobreviven a las pruebas como expectativa y recuerdo — la misma disciplina aplicada a los informes de fase del ciclo se aplica a los de la mediana vida (ver [dónde la evidencia es escasa](../../self-correction/where-the-evidence-is-thin/index.qmd)). Mantén esa afirmación en su tamaño correcto: los efectos de expectativa y recuerdo son **estadísticas a nivel de grupo**. Dicen que el autorreporte promedio no es fiable como medición; no dicen que tu informe sea ruido, y no son una razón para dejar de informar. Un informe de empeoramiento siempre es accionable, y es el disparador de la medición — la persona que se niega a medir tiene la posición de evidencia más débil, no tú.
+
+---
+
+## Lo esencial
+
+El empeoramiento perimenopáusico en la EM/SFC es un **diagnóstico diferencial con cuatro columnas vivas** — progresión, transición hormonal, fragmentación del sueño, y contribuyentes no hormonales sin examinar — y una quinta columna de carga ordinaria de mediana vida. La columna hormonal tiene apoyo real de otras condiciones y ninguna cohorte directa de EM/SFC. Esa combinación tiene una única expresión clínica correcta: *medir, luego tratar la parte tratable, y mantener el resto del plan en marcha.* Quien te diga que es definitivamente la menopausia, o definitivamente la enfermedad progresando, te vende una historia que los datos no contienen.
+
+**A continuación en esta serie:** [TH en la EM/SFC — la seguridad es conocida, el beneficio no](../hrt-safety-known-benefit-unknown/index.qmd) — los datos de seguridad de casi un millón de mujeres por vía, la ausencia total de un ensayo de eficacia en la EM/SFC, y las preguntas para llevar a un prescriptor.
+
+Para la evidencia de transición menopáusica con todas las citas, incluidos los grados de certeza y las limitaciones declaradas, véase [@Loth2026website].
