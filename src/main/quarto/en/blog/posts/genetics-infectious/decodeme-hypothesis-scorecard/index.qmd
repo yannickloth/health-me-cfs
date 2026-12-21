@@ -15,7 +15,7 @@ This article asks the next question: **what did that evidence do to the hypothes
 
 ---
 
-## Strengthened
+## Strengthened claims
 
 **Brain-first genetic architecture.** DecodeME's MAGMA analysis found expression enrichment in 13 of 54 tissues — all 13 were brain regions @DecodeME2025. The catch: this is tissue-level evidence; the preprint contains no cell-type analysis. The cell-type claims (medium spiny neurons) come from separate reference-atlas studies.
 
@@ -31,7 +31,7 @@ This article asks the next question: **what did that evidence do to the hypothes
 
 **Microglial regulation (new, speculative).** *SUDS3* — a negative regulator of microglial inflammation, colocalised in 22 tissues — is the first genome-wide locus pointing at microglial control @DecodeME2025. This is annotation-level, with no functional test.
 
-## Weakened or constrained
+## Weakened or constrained claims
 
 **"Non-infectious onset = higher genetic loading subtype."** The first stratified data run the other way: infection-onset cases carried all three significant loci and the stronger *OLFM4* signal. Weakened directionally — not falsified, because the no-infection stratum is about 40% smaller, has no power analysis, and the predicted PRS comparison is unperformed.
 
