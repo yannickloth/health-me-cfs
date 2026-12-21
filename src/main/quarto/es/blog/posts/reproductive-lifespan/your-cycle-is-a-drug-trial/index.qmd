@@ -1,0 +1,114 @@
+---
+title: "Tu ciclo es un ensayo de medicamentos que tu cuerpo hace gratis — leer la respuesta a los fármacos a lo largo del ciclo menstrual"
+description: "Un medicamento que funciona en la semana dos y deja de funcionar en la semana cuatro no es necesariamente tolerancia. Las hormonas menstruales modulan la señalización de NMDA, dopamina, serotonina y GABA-A, así que el beneficio de un fármaco puede seguir el ciclo. Aquí está la cuadrícula interpretativa, la relación que la resume, y los cinco factores de confusión — hierro, sueño, dolor, niveles del fármaco y expectativa — que pueden simular un efecto sobre receptores."
+author: "Yannick Loth"
+date: "2026-12-10"
+categories: [Reproductive Lifespan, Pharmacodiagnosis, Menstrual Cycle, Treatment, ME/CFS]
+lang: es
+---
+
+La cápsula que ayudó durante nueve días. Lo contaste. Semana dos del ciclo: más claridad, manos más cálidas, las palabras llegando. Semana cuatro: nada, y luego el desplome que te hizo querer dejar de tomarla. Tu prescriptor lo llama tolerancia. Tu foro lo llama placebo. Tienes una sospecha que no encaja con ninguno: es la misma ventana del calendario cada mes, y nadie te ha pedido nunca que anotes las fechas.
+
+El documento primario detrás de este sitio trata el ciclo menstrual como una **sonda endógena** — un desafío farmacológico que tu cuerpo ejecuta de forma continua, sin receta, cuyos resultados puedes leer @Thomas2026neuroendocrinologyFramework. Este artículo explica la lectura, y luego explica, en detalle, por qué la lectura es débil.
+
+---
+
+## Primero, una advertencia clara
+
+*Este es un marco de investigación que nunca se ha validado en un ensayo prospectivo de EM/SFC. Su certeza en el documento primario es 0.20 — cerca del fondo de la escala. Es una forma de generar hipótesis, no una forma de tomar decisiones. No cambies una dosis, un momento de toma, ni un fármaco por un patrón del ciclo, y **no hagas el ciclo basal sin fármaco del protocolo como una interrupción por tu cuenta**: es una reducción supervisada por el prescriptor, y para varias clases de fármacos un lavado es inseguro. La dosificación sincronizada con el ciclo nunca se ha cuantificado en humanos para ninguna clase de fármaco, y algunos fármacos tienen márgenes terapéuticos estrechos donde cualquier cambio es inseguro. Todo lo que sigue es una conversación para tener con tu prescriptor, con un diario adjunto.*
+
+---
+
+## La versión corta, si solo lee una parte
+
+- **La premisa:** el estradiol y la progesterona modulan sistemas de receptores sobre los que actúan los fármacos de la EM/SFC. El estradiol potencia la señalización NMDA mediante la transactivación del receptor de estrógeno de MAPK/ERK y PI3K/Akt @Sellers2015estrogenSynaptic, y modula la síntesis, la liberación y la sensibilidad del receptor de la dopamina y la serotonina @Shadani2024psychedelicsSex. La progesterona se metaboliza a alopregnanolona, un modulador alostérico positivo de los receptores GABA-A @MeltzerBrodyKanes2020allopregnanolone, y la exposición crónica a la progesterona cambia la composición de las subunidades GABA-A de formas que alteran la sensibilidad a los fármacos @Locci2017neurosteroidGABA.
+- **La cuadrícula:** un beneficio limitado a la fase folicular apunta hacia una señalización potenciada por estrógeno; un beneficio limitado a la fase lútea apunta hacia una señalización GABAérgica; una respuesta plana no es una respuesta limpia (ver abajo).
+- **El número resumen:** la relación de respuesta a fármacos lútea a folicular, LFDRR — eficacia lútea dividida por eficacia folicular. Por debajo de unos 0.7 se lee como acoplada al estrógeno, por encima de unos 1.3 como acoplada a progesterona/GABA, y en el medio como **indeterminada**.
+- **Los cinco factores de confusión:** la pérdida de sangre perimenstrual y la ferritina; el dolor por prostaglandinas y el sueño que destruye; la activación simpática impulsada por el dolor; los niveles en sangre del fármaco, que pueden variar ellos mismos por fase; y tu propia expectativa, que el marco te enseña antes de que recojas los datos.
+- **El resultado nulo tiene tres significados:** "ningún cambio a lo largo de mi ciclo" puede significar que el fármaco es independiente de hormonas, **o** que el receptor diana está demasiado dañado para que las hormonas importen, **o** que tu ciclo no cicla lo suficiente — el documento primario sitúa los ciclos anovulatorios en el 10–30 por ciento de los ciclos incluso en mujeres con menstruación regular (una cifra que declara sin fuente; la lectura conservadora es que los ciclos anovulatorios ocasionales son normales, y se vuelven comunes en la perimenopausia).
+
+---
+
+## El protocolo que el marco propone
+
+Sigue un fármaco a lo largo de **dos ciclos completos**, con un **ciclo basal sin fármaco** primero — y el ciclo sin fármaco es un **paso supervisado por el prescriptor, no uno por tu cuenta** (ver la advertencia de arriba). Con una dosis estable, con la ovulación confirmada (progesterona en suero por encima de 3 ng/mL en la ventana media lútea), compara la ventana folicular (aproximadamente los días 7–14, anclada a la ovulación, no a un calendario) con la ventana lútea (días 21–28).
+
+El ciclo sin fármaco no es una pedantería opcional. Los síntomas de la EM/SFC se mueven a lo largo del ciclo sin ningún fármaco de por medio. Sin una basal previa al fármaco que restar, cualquier cambio sincronizado con la fase que veas puede ser tu propio ritmo endógeno, no una interacción fármaco-por-hormona.
+
+**Di con franqueza lo que cuesta ese paso, y quién puede darlo.** Un mes sin un fármaco es una discontinuación, y la prescripción en la EM/SFC está llena de agentes con síndromes de rebote y de abstinencia — **betabloqueantes (taquicardia de rebote y subida de la presión arterial), ivabradina (taquicardia de rebote), clonidina, gabapentinoides, benzodiacepinas, ISRS e IRSN, corticosteroides**. Para esos, un lavado es una reducción supervisada por el prescriptor o no es una opción en absoluto, y para varios de ellos es simplemente inseguro. Hazle al prescriptor dos preguntas: *¿es este un fármaco que puedo dejar y volver a empezar con seguridad, y vale la información la abstinencia?* Y anota la versión del protocolo que no cuesta nada y está disponible para todos: **mantén el diario continuando con el fármaco**. Pierdes la resta limpia, y conservas el patrón por fases de los síntomas, que es la observación que genera la hipótesis en primer lugar. La versión solo-diario es la predeterminada; la versión de lavado es un estudio que haces con tu prescriptor, y rara vez es el intercambio correcto.
+
+Luego lee el patrón:
+
+| Patrón | Lectura candidata | Límite honesto de esa lectura |
+|---|---|---|
+| Funciona en la fase folicular, no en la lútea | Mecanismo potenciado por estrógeno (NMDA, D2, 5-HT1A) @Sellers2015estrogenSynaptic @Shadani2024psychedelicsSex | El estrógeno también regula la función inmunitaria, el tono vascular, la reactividad del eje HPA (hipotálamo-hipófisis-suprarrenal) y el procesamiento del dolor — cualquiera de estos puede producir el mismo patrón sin tocar la diana nominal del fármaco |
+| Funciona en la fase lútea, no en la folicular | Progesterona/alopregnanolona, dependiente de GABA-A @Locci2017neurosteroidGABA | La alopregnanolona produce un estado de ánimo negativo y fatiga *paradójicos* en personas susceptibles (el modelo de disforia premenstrual de desregulación de subunidades GABA-A), así que un empeoramiento lúteo puede ser el mismo acoplamiento en un subconjunto vulnerable @AndreenBackstrom2009negMood |
+| Plano (variación por debajo de ~15%, ovulación confirmada) | Mecanismo independiente de hormonas | O el receptor está demasiado dañado para modularse; o la amplitud del ciclo es demasiado pequeña. Tres explicaciones opuestas, un resultado |
+| Zona gris (15–30%) | No clasificable | Acoplamiento débil, ciclo anovulatorio, deficiencia lútea, diario ruidoso. Necesita un tercer ciclo |
+| Caída perimenstrual con el fármaco aún a bordo | La abstinencia de hormonas destapa la patología | La pérdida de sangre, los calambres y tres horas de sueño explican la misma curva sin ninguna biología de receptores |
+
+Observa la asimetría que la cuadrícula omite, y di con franqueza lo que cuesta. La potenciación de NMDA por el estradiol se plantea arriba como amplificadora del beneficio, pero un tono glutamatérgico aumentado es en sí una patología candidata en la EM/SFC — excitotoxicidad, sensibilización central. Así que el mismo acoplamiento predice *beneficio* en la fase folicular y *empeoramiento* en la fase folicular. Una regla que predice ambas direcciones no es una prueba del acoplamiento; es la descripción de una hormona que hace muchas cosas a la vez. Lee la cuadrícula por lo que es: una forma de clasificar una observación del diario en hipótesis que valen la pena plantear, no una forma de confirmar una. El contenido falsable de este marco no es la cuadrícula en absoluto — vive en las pruebas de nivel sérico del fármaco, confirmación de la ovulación y control con placebo, más abajo.
+
+## LFDRR — un número en lugar de una historia
+
+El marco comprime la cuadrícula en un solo número adimensional: la eficacia media del fármaco en los días lúteos 21–28 dividida por la eficacia media en los días foliculares 7–14, ambas ancladas a una datación con ovulación confirmada. Por debajo de 0.7 sugiere acoplamiento al estrógeno. Por encima de 1.3 sugiere acoplamiento a progesterona/GABA. Entre ambas es *indeterminada* — una palabra que deliberadamente **no** significa "independiente de hormonas".
+
+Su valor es que es computable desde un diario que ya llevas, y comparable entre fármacos dentro de una misma persona: dos fármacos con una relación parecida pueden compartir un mecanismo de acoplamiento. Importa de dónde vienen los puntos de corte: **0.7, 1.3 y la zona gris de 15–30% son las reglas de lectura que el marco propone** — el documento primario califica la hipótesis LFDRR en 0.30 y la marca como una propuesta del autor, no un umbral derivado de ningún conjunto de datos. Su debilidad es que factores a nivel del paciente — la amplitud del ciclo, el estilo de reporte de síntomas, la expectativa — empujan a todos los fármacos de la misma persona de la misma manera, así que las comparaciones entre fármacos dentro de una persona están confundidas por diseño. La estabilidad test-retest nunca se ha medido; la propuesta es que debe alcanzar una correlación intraclase por encima de 0.6 para poder usarse, y actualmente no tiene ningún dato.
+
+---
+
+## Por qué la lectura es débil, punto por punto
+
+**La evidencia de receptores en humanos es un nulo.** La evidencia mecánica directa del cambio de receptores por fase del ciclo son los estudios PET que no hallaron **cambio significativo** en el potencial de unión 5-HT1A a lo largo del ciclo (n = 13) @Jovanovic2009serotoninPET y **ningún cambio** en la disponibilidad de D2 estriatal (n = 16) @Petersen2021D2estradiol. Tienen poco poder para detectar efectos moderados, y son los datos más cercanos que tenemos. Si el *número* de receptores no cambia, el estrógeno y la progesterona aún pueden actuar sobre la señalización intracelular aguas abajo — una bioquímica plausible con, en este contexto, cero evidencia humana directa in vivo. El sondeo descansa en una correlación más un mecanismo no probado.
+
+**El factor de confusión farmacocinético no está resuelto.** Una diferencia de respuesta por fase del ciclo puede ser una diferencia en los *niveles del fármaco* (absorción, metabolismo, aclaramiento) y no en la *sensibilidad del tejido*. Los datos humanos sobre la modulación de las enzimas CYP por el estrógeno son mixtos @Bosch2025sexPKreview; el trabajo en animales sugiere que la expresión de CYP es estable a lo largo del ciclo estral del roedor @Lee2012CYPestrous, que no es el ciclo menstrual humano. Interpretar una curva de respuesta como biología de receptores exige medir los niveles séricos del fármaco en ambas fases — y la mayoría de los medicamentos para el EM/SFC (naltrexona a dosis baja, aripiprazol a dosis baja) no tienen un ensayo sérico clínico validado con un rango terapéutico. Para esos fármacos, el factor de confusión no se puede eliminar por ahora.
+
+**Las caídas perimenstruales tienen múltiples factores de confusión.** El sangrado menstrual pierde hierro, y el hierro transporta oxígeno. Las prostaglandinas causan calambres, y los calambres destruyen el sueño. El dolor eleva el tono simpático, que imita una señal de sondeo autonómico. Un fármaco que "deja de funcionar" los días 1 a 3 puede estar fallando en un cuerpo con una caída de hemoglobina y una noche rota. El documento primario enuncia la versión sin rodeos: revisa tu hierro y tu sueño antes de concluir algo sobre receptores (ver [Reglas abundantes, hierro bajo y fatiga](../heavy-periods-iron-and-fatigue/index.qmd)).
+
+**El nulo es ininterpretable sin un análisis de sangre.** Una respuesta plana tras confirmar la ovulación tiene al menos tres explicaciones por igual: independencia real de las hormonas; un receptor diana tan dañado que la modulación hormonal no puede mover los síntomas; o un ciclo cuya amplitud hormonal es demasiado pequeña para importar (anovulación, deficiencia de la fase lútea, niveles erráticos de la perimenopausia). El documento primario indica ciclos anovulatorios en el 10–30 por ciento de los ciclos incluso en mujeres con menstruación regular — una cifra que da sin fuente, así que trátala como un límite superior; la lectura conservadora es que los ciclos anovulatorios ocasionales son normales, y se vuelven comunes en la perimenopausia. Pueden ser más comunes en el EM/SFC por la supresión del eje del estrés de la hormona liberadora de gonadotrofinas. El marco no puede separar las tres explicaciones sin una progesterona sérica que confirme la ovulación.
+
+**Tú eres el instrumento y el público.** Las pacientes a quienes se les dice cómo debería verse el patrón lo reportan. Los efectos de expectativa en el reporte de síntomas están bien documentados, y los estudios de ciclo-síntoma muestran que las mujeres predispuestas a esperar síntomas premenstruales reportan más de ellos. La mitigación es procedimental: completa un ciclo de seguimiento sin medicamentos *antes* de leer un marco interpretativo, para que los datos se generen sin la hipótesis en la habitación.
+
+**Aplicabilidad.** Nada de esto se aplica después de la menopausia, con amenorrea, con anticoncepción hormonal continua, en ciclos anovulatorios, o en pacientes prepuberales. En el EM/SFC grave, un diario diario es en sí un esfuerzo cognitivo — el registro de frecuencia reducida o asistido por un cuidador es la adaptación honesta.
+
+---
+
+## De dónde viene el método — no se inventa aquí
+
+Tres afecciones ya manejan la medicación por fase del ciclo, y su metodología está probada en el terreno.
+
+**La epilepsia catamenial** usa el ajuste de dosis perimenstrual de benzodiacepinas, con más de treinta años de metodología de diario, categorización formal de fases (perimenstrual, periovulatoria, lútea) y métodos estadísticos para separar la variación genuina por fase del ciclo del ruido de fondo en un síntoma ruidoso. **La migraña menstrual** usa una mini-perfilaxis perimenstrual a nivel de guía. **El trastorno disfórico premenstrual** usa una dosificación intermitente de ISRS en la fase lútea — quizá el análogo más cercano al EM/SFC, porque trata un síntoma subjetivo con un fármaco serotoninérgico según un horario.
+
+Las plantillas de diario, la lógica de categorización de fases y la verificación de fase con doble hormona son directamente transferibles (certeza de alrededor de 0.50 para la *metodología*, 0.20 para la extrapolación del mecanismo). El detalle: la epilepsia cuenta convulsiones, y el EM/SFC cuenta puntajes subjetivos, así que el problema de relación señal-ruido es más difícil y los umbrales de magnitud validados en datos de convulsiones no se pueden tomar prestados.
+
+## La trampa que corre en sentido contrario: cuándo empiezas
+
+La fase del ciclo en la que *comienza* un ensayo de un fármaco puede sesgar su resultado. Un fármaco iniciado en la fase folicular puede producir una primera respuesta fuerte que se desvanece cuando el estradiol cae — lo que se ve exactamente como taquifilaxis y a menudo se llama así. Un fármaco iniciado en la fase lútea puede verse plano desde el día uno y abandonarse como ineficaz. Certeza 0.20, sin datos prospectivos — y un factor de confusión del factor de confusión: la gente inicia nuevos fármacos cuando se siente peor, lo que para muchas es perimenstrual, así que la regresión a la media covaría con la fase. El paso práctico es el barato: **anota en qué punto del ciclo estabas cuando empezaste**, y pide un análisis de fase por respuesta en cualquier ensayo n-de-1 que realices (ver [protocolos de búsqueda de dosis](../../treatment/dose-finding-protocols/index.qmd) y [tus tratamientos fallidos son datos](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+---
+
+## El mellizo exógeno: el challenge de prolactina con buspirona
+
+El ciclo es el sondeo endógeno; el challenge de buspirona es la versión controlada e inyectada de la misma idea, y tiene una historia más larga.
+
+La prolactina está mantenida a raya por la dopamina en el lactotrofo hipofisario; liberar ese freno deja que la prolactina suba, así que el tamaño de un aumento de prolactina estimulado por un fármaco es una lectura periférica de la regulación dopaminérgica y serotoninérgica central @BenJonathan2001ProlactinDopamine @QiLytle2023TIDA. Estudios pequeños de challenge de 1992–2001 hallaron una **respuesta exagerada de prolactina a la buspirona** en el EM/SFC con prolactina basal normal @Bakheit1992Buspirone, replicada por un grupo independiente en 1996 @Sharpe1996Buspirone, con una serie de casos que reportó normalización junto con recuperación clínica @Sharma2001Buspirone. Dos restricciones: los challenges con fenfluramina fueron **nulos** en SFC frente a controles @Yatham1995Fenfluramine @Bearn1995Fenfluramine, lo que argumenta en contra de un mecanismo serotoninérgico global; y el contraste reportado entre SFC y depresión se midió con d-fenfluramina, nunca con buspirona @Cleare1995DepressionCFS. El cortisol modula la respuesta y debe medirse junto con ella @Dinan2001Buspirone.
+
+El vínculo con este artículo: el estradiol regula la prolactina tanto modulando el freno dopaminérgico sobre el lactotrofo como actuando sobre el lactotrofo directamente, lo que convierte la respuesta en una señal candidata **modulada por hormonas sexuales** — y los estudios de challenge históricos emparejaron la fase menstrual y analizaron los sexos por separado precisamente porque el estado hormonal es un modulador conocido. Ninguna replicación moderna ha estratificado la respuesta por sexo, fase del ciclo o estradiol. Una replicación pre-registrada que lo haga es barata, rápida, y reviviría una pista de cuarenta años o la jubilaría.
+
+---
+
+## Qué lo resolvería
+
+- **Un registro, no un presentimiento.** El diseño decisivo es un registro n-de-1 prospectivo: pacientes con EM/SFC en edad reproductiva que realicen ensayos de fármacos aportan puntajes diarios de síntomas, día del ciclo, dosis y momento, junto con niveles séricos pareados del fármaco más estradiol y progesterona en los picos folicular y lúteo. Eso controla el factor de confusión farmacocinético en la misma extracción de sangre. Alrededor de 50 pacientes y 3 fármacos cada una producirían la primera estimación de con qué frecuencia existen diferencias de respuesta por fase del ciclo en absoluto — el tamaño del efecto que decide si esto es clínicamente accionable o meramente elegante.
+- **Se falsifica si:** los niveles séricos del fármaco varían por fase (el factor de confusión de PK se apropia del patrón); el mismo patrón aparece con placebo; el patrón desaparece una vez que se controlan la hemoglobina, la eficiencia del sueño y los puntajes de dolor; o el LFDRR resulta demasiado inestable para reproducirse (CCI por debajo de 0.4).
+- **La pregunta clínica estrecha, todavía abierta:** si la dosificación sincronizada con el ciclo se validara, la *dirección y la magnitud* de cualquier ajuste no están cuantificadas, y la exposición crónica a neuroesteroides cambia las subunidades GABA-A de formas que podrían revertir la dirección predicha @Locci2017neurosteroidGABA. Nadie puede escribir ese protocolo por ahora.
+
+---
+
+## Lo esencial
+
+El ciclo es una perturbación farmacológica real, gratuita y predecible, y para una mujer en edad reproductiva con ciclos ovulatorios regulares, seguir la respuesta a los fármacos a lo largo de él es una forma razonable y de bajo costo de convertir "esta pastilla parece dejar de funcionar" en datos fechados. Lo que produce es una **hipótesis sobre el mecanismo** y una **pregunta para tu prescriptor** — no un diagnóstico, no un subtipo, y no un esquema de dosificación. El documento del propio marco dice que el riesgo de daño es insignificante y que el riesgo de sobreinterpretación es real. Construye el diario. No construyas la teoría encima de él.
+
+**A continuación en esta serie:** [El embarazo no se comporta como te cuentan](../pregnancy-does-not-behave/index.qmd) — el mayor experimento natural del EM/SFC, y la división 30/29/41 que refuta todas las historias simples.
+
+Para el marco completamente citado, incluida la lista completa de factores de confusión y el diseño de registro propuesto, ver [@Loth2026website].

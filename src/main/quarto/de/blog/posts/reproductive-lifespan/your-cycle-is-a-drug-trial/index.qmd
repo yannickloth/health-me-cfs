@@ -1,0 +1,113 @@
+---
+title: "Ihr Zyklus ist eine Medikamentenstudie, die Ihr Körper kostenlos durchführt — die Wirkung von Arzneimitteln über den Menstruationszyklus lesen"
+description: "Ein Medikament, das in Woche zwei wirkt und in Woche vier nicht mehr wirkt, ist nicht unbedingt Toleranz. Menstruelle Hormone modulieren NMDA-, Dopamin-, Serotonin- und GABA-A-Signalwege, sodass der Nutzen eines Medikaments dem Zyklus folgen kann. Hier ist das Deutungsraster, die Kennzahl, die es zusammenfasst, und die fünf Störfaktoren — Eisen, Schlaf, Schmerz, Medikamentenspiegel und Erwartung —, die einen Rezeptoreffekt vortäuschen können."
+author: "Yannick Loth"
+date: "2026-12-10"
+categories: [Reproductive Lifespan, Pharmacodiagnosis, Menstrual Cycle, Treatment, ME/CFS]
+lang: de
+---
+
+Die Kapsel, die neun Tage lang geholfen hat. Sie haben mitgezählt. Woche zwei des Zyklus: klarer, wärmere Hände, die Worte kommen. Woche vier: nichts, und dann der Crash, der Sie das Absetzen wollen ließ. Ihre verschreibende Person nennt es Toleranz. Ihr Forum nennt es Placebo. Sie haben einen Verdacht, der zu keinem von beiden passt: Es ist jedes Monat dasselbe Kalenderfenster, und niemand hat Sie je gebeten, die Daten aufzuschreiben.
+
+Das Primärdokument hinter dieser Website behandelt den Menstruationszyklus als **endogene Sonde** — eine pharmakologische Testung, die Ihr Körper dauerhaft ohne Verschreibung durchführt und deren Ergebnisse Sie lesen können @Thomas2026neuroendocrinologyFramework. Dieser Artikel erklärt die Lesart und erklärt dann im Detail, warum die Lesart schwach ist.
+
+---
+
+## Zuerst eine klare Warnung
+
+*Dies ist ein Forschungsrahmen, der nie in einer prospektiven ME/CFS-Studie validiert wurde. Seine Sicherheit im Primärdokument beträgt 0.20 — nahe dem unteren Ende der Skala. Er ist eine Art, Hypothesen zu erzeugen, keine Art, Entscheidungen zu treffen. Ändern Sie keine Dosis, kein Timing und kein Medikament auf Grundlage eines Zyklusmusters, und **führen Sie den medikamentenfreien Baseline-Zyklus des Protokolls nicht als eigenmächtiges Absetzen durch**: Es ist ein von der verschreibenden Person überwachtes Ausschleichen, und für mehrere Medikamentenklassen ist ein Auslassungsversuch unsicher. Zyklussynchronisierte Dosierung wurde beim Menschen für keine Medikamentenklasse jemals quantifiziert, und manche Medikamente haben enge therapeutische Fenster, in denen jede Veränderung unsicher ist. Alles Folgende ist ein Gespräch mit Ihrer verschreibenden Person — mit einem Tagebuch dabei.*
+
+---
+
+## Die Kurzfassung, falls Sie nur einen Teil lesen
+
+- **Die Prämisse:** Östradiol und Progesteron modulieren Rezeptorsysteme, auf die ME/CFS-Medikamente wirken. Östradiol verstärkt NMDA-Signalwege über Östrogenrezeptor-Transaktivierung von MAPK/ERK und PI3K/Akt @Sellers2015estrogenSynaptic und moduliert Dopamin- und Serotoninsynthese, -freisetzung und Rezeptorsensitivität @Shadani2024psychedelicsSex. Progesteron wird zu Allopregnanolon metabolisiert, einem positiven allosterischen Modulator von GABA-A-Rezeptoren @MeltzerBrodyKanes2020allopregnanolone, und chronische Progesteronexposition verschiebt die GABA-A-Untereinheiten-Zusammensetzung in einer Weise, die die Arzneimittelsensitivität verändert @Locci2017neurosteroidGABA.
+- **Das Raster:** Nutzen, der auf die Follikelphase beschränkt ist, deutet auf östrogenverstärkte Signalwege; Nutzen, der auf die Lutealphase beschränkt ist, deutet auf GABAerge Signalwege; ein flacher Verlauf ist keine saubere Antwort (siehe unten).
+- **Die Kennzahl:** das Luteal-zu-Follikel-Arzneimittelantwort-Verhältnis, LFDRR — luteale Wirksamkeit geteilt durch follikuläre Wirksamkeit. Unter etwa 0.7 liest sich als östrogengekoppelt, über etwa 1.3 als Progesteron/GABA-gekoppelt, dazwischen als **unbestimmt**.
+- **Die fünf Störfaktoren:** perimenstrueller Blutverlust und Ferritin; Prostaglandinschmerz und der Schlaf, den er zerstört; schmerzgetriebene sympathische Aktivierung; Arzneimittelblutspiegel, die selbst je nach Phase variieren können; und Ihre eigene Erwartung, die der Rahmen Ihnen beibringt, bevor Sie die Daten erheben.
+- **Der Nullbefund hat drei Bedeutungen:** „keine Veränderung über meinen Zyklus“ kann bedeuten, dass das Medikament hormonunabhängig ist, **oder** dass der Zielrezeptor zu geschädigt ist, als dass Hormone etwas ausmachen, **oder** dass Ihr Zyklus nicht genug zykliert — das Primärdokument setzt anovulatorische Zyklen bei 10–30 Prozent der Zyklen an, selbst bei regelmäßig menstruierenden Frauen (eine Angabe ohne Quellenangabe; die konservative Lesart ist, dass gelegentliche anovulatorische Zyklen normal sind und in der Perimenopause häufig werden).
+
+---
+
+## Das Protokoll, das der Rahmen vorschlägt
+
+Verfolgen Sie ein Medikament über **zwei volle Zyklen**, mit einem **medikamentenfreien Baseline-Zyklus** zuerst — und der medikamentenfreie Zyklus ist ein **von der verschreibenden Person überwachter Schritt, kein eigenständiger** (siehe die Warnung oben). Bei stabiler Dosis und bestätigter Ovulation (Serumprogesteron über 3 ng/mL im mittleren Lutealfenster) vergleichen Sie das Follikelfenster (ungefähr Tage 7–14, verankert an der Ovulation, nicht am Kalender) mit dem Lutealfenster (Tage 21–28).
+
+Der medikamentenfreie Zyklus ist keine optionale Pedanterie. ME/CFS-Symptome bewegen sich über den Zyklus, ganz ohne Medikament. Ohne eine Baseline vor dem Medikament, die man abziehen kann, kann jede phasengekoppelte Veränderung, die Sie sehen, Ihr eigener endogener Rhythmus sein, keine Arzneimittel-Hormon-Interaktion.
+
+**Sagen Sie ganz offen, was dieser Schritt kostet und wer ihn vornehmen darf.** Ein Monat ohne ein Medikament ist ein Absetzvorgang, und die ME/CFS-Verschreibungspraxis ist voller Substanzen mit Rebound- und Entzugssyndromen — **Betablocker (Rebound-Tachykardie und Blutdruckanstieg), Ivabradin (Rebound-Tachykardie), Clonidin, Gabapentinoide, Benzodiazepine, SSRI und SNRI, Kortikosteroide**. Für diese ist ein Auslassungsversuch ein von der verschreibenden Person überwachtes Ausschleichen, oder er ist gar keine Option, und bei mehreren von ihnen ist er schlicht unsicher. Stellen Sie der verschreibenden Person zwei Fragen: *Ist das ein Medikament, das ich sicher absetzen und wieder anfangen kann, und ist die Information den Entzug wert?* Und beachten Sie die Variante des Protokolls, die nichts kostet und allen offensteht: **Führen Sie das Tagebuch weiter, mit dem Medikament im Hintergrund.** Sie verlieren die saubere Subtraktion und behalten das Phasenmuster der Symptome — die Beobachtung, die die Hypothese überhaupt erst erzeugt. Die Tagebuch-Variante ist die Voreinstellung; die Auslassungs-Variante ist eine Studie, die Sie mit Ihrer verschreibenden Person durchführen, und sie ist selten der richtige Tausch.
+
+Dann lesen Sie das Muster:
+
+| Muster | Mögliche Lesart | Ehrliche Grenze dieser Lesart |
+|---|---|---|
+| Wirkt in der Follikelphase, nicht in der lutealen | Östrogenverstärkter Mechanismus (NMDA, D2, 5-HT1A) @Sellers2015estrogenSynaptic @Shadani2024psychedelicsSex | Östrogen reguliert auch Immunfunktion, Gefäßtonus, HPA-Reaktivität und Schmerzverarbeitung — jedes davon kann dasselbe Muster erzeugen, ohne das nominelle Ziel des Medikaments zu berühren |
+| Wirkt in der Lutealphase, nicht in der follikulären | Progesteron/Allopregnanolon, GABA-A-abhängig @Locci2017neurosteroidGABA | Allopregnanolon erzeugt bei empfänglichen Menschen *paradoxe* negative Stimmung und Müdigkeit (das prämenstruelle-Dysphorie-Modell der GABA-A-Untereinheiten-Dysregulation), sodass eine luteale Verschlechterung dieselbe Kopplung in einer verwundbaren Untergruppe sein kann @AndreenBackstrom2009negMood |
+| Flach (unter ~15 % Variation, Ovulation bestätigt) | Hormonunabhängiger Mechanismus | Oder der Rezeptor ist zu geschädigt, um moduliert zu werden; oder die Zyklusamplitude ist zu klein. Drei gegenteilige Erklärungen, ein Ergebnis |
+| Grauzone (15–30 %) | Nicht klassifizierbar | Schwache Kopplung, anovulatorischer Zyklus, Lutealphasen-Insuffizienz, verrauschtes Tagebuch. Braucht einen dritten Zyklus |
+| Perimenstrueller Einbruch, während das Medikament weiter eingenommen wird | Hormonentzug deckt die Pathologie auf | Blutverlust, Krämpfe und drei Stunden Schlaf erklären dieselbe Kurve ganz ohne Rezeptorbiologie |
+
+Beachten Sie die Asymmetrie, die das Raster auslässt, und sagen Sie ganz offen, was sie kostet. Die NMDA-Verstärkung durch Östradiol wird oben als nutzverstärkend gerahmt, aber ein erhöhter glutamaterger Tonus ist selbst ein Kandidat für die Pathologie bei ME/CFS — Exzitotoxizität, zentrale Sensitisierung. Dieselbe Kopplung sagt also in der Follikelphase einen *Nutzen* und in der Follikelphase eine *Verschlechterung* voraus. Eine Regel, die beide Richtungen vorhersagt, ist kein Test der Kopplung; sie ist eine Beschreibung eines Hormons, das viele Dinge gleichzeitig tut. Lesen Sie das Raster als das, was es ist: eine Art, eine Tagebuchbeobachtung in Hypothesen zu sortieren, die man prüfen sollte, keine Art, eine zu bestätigen. Der falsifizierbare Gehalt dieses Rahmens ist überhaupt nicht das Raster — er liegt in den Tests mit Serum-Medikamentenspiegel, Ovulationsbestätigung und Plazebokontrolle unten.
+
+## LFDRR — eine Zahl statt einer Geschichte
+
+Der Rahmen verdichtet das Raster zu einer einzigen dimensionslosen Zahl: mittlere Arzneimittelwirksamkeit an lutealen Tagen 21–28 geteilt durch die mittlere Wirksamkeit an follikulären Tagen 7–14, beide verankert an einer ovulationsbestätigten Datierung. Unter 0.7 deutet auf Östrogenkopplung. Über 1.3 deutet auf Progesteron/GABA-Kopplung. Dazwischen liegt *unbestimmt* — ein Wort, das bewusst **nicht** „hormonunabhängig“ bedeutet.
+
+Sein Wert liegt darin, dass es aus einem Tagebuch berechenbar ist, das Sie ohnehin führen, und innerhalb einer Person über Medikamente vergleichbar ist: Zwei Medikamente mit einem ähnlichen Verhältnis können einen ähnlichen Kopplungsmechanismus teilen. Woher die Schwellenwerte kommen, ist entscheidend: **0.7, 1.3 und die 15–30 % -Grauzone sind die als Vorschlag formulierten Leseregeln des Rahmens** — das Primärdokument stuft die LFDRR-Hypothese mit 0.30 ein und markiert sie als Vorschlag der Autorin oder des Autors, nicht als Schwellenwert aus einem Datensatz. Seine Schwäche: Faktoren auf Patientenebene — Zyklusamplitude, Stil der Symptomberichterstattung, Erwartung — schieben jedes Medikament in derselben Person in dieselbe Richtung, sodass Vergleiche zwischen Medikamenten innerhalb einer Person konstruktionsbedingt verunreinigt sind. Test-Retest-Stabilität wurde nie gemessen; der Vorschlag verlangt, dass sie eine Intraklassen-Korrelation über 0.6 erreichen muss, um überhaupt brauchbar zu sein, und derzeit gibt es dafür keinerlei Daten.
+
+---
+## Warum die Lesart schwach ist — Punkt für Punkt
+
+**Die humane Rezeptorevidenz ist ein Nullbefund.** Die direkte mechanistische Evidenz für eine zyklusphasenabhängige Rezeptorveränderung beim Menschen sind PET-Studien, die **keine signifikante Veränderung** des 5-HT1A-Bindungspotenzials über den Zyklus fanden (n = 13) @Jovanovic2009serotoninPET und **keine Veränderung** der striatalen D2-Verfügbarkeit (n = 16) @Petersen2021D2estradiol. Sie sind unterpowert, um mittlere Effekte zu erkennen, und sie sind die nächsten Daten, die wir haben. Wenn sich die Rezeptor*zahl* nicht ändert, können Östradiol und Progesteron weiterhin auf nachgelagerte intrazelluläre Signalwege wirken — eine plausible Biochemie mit, in diesem Kontext, null direkter humaner In-vivo-Evidenz. Die Sonde ruht auf einer Korrelation plus einem ungetesteten Mechanismus.
+
+**Der pharmakokinetische Störfaktor ist ungelöst.** Ein zyklusphasenabhängiger Unterschied in der Antwort kann ein Unterschied in den *Arzneimittelspiegeln* (Resorption, Metabolismus, Clearance) sein, nicht in der *Gewebesensitivität*. Humane Daten zur Östrogenmodulation der CYP-Enzyme sind gemischt @Bosch2025sexPKreview; die Tierarbeit deutet darauf hin, dass die CYP-Expression über den öströsen Zyklus der Nagetiere stabil bleibt @Lee2012CYPestrous — was nicht der menschliche Menstruationszyklus ist. Eine Antwortkurve als Rezeptorbiologie zu interpretieren, verlangt die Messung der Serumspiegel in beiden Phasen — und die meisten ME/CFS-Medikamente (Naltrexon in niedriger Dosis, Aripiprazol in niedriger Dosis) haben keinen validierten klinischen Serumassay mit therapeutischem Bereich. Für diese Medikamente ist der Störfaktor derzeit nicht eliminierbar.
+
+**Perimenstruelle Einbrüche sind mehrfach konfundiert.** Menstruelle Blutung verliert Eisen, und Eisen trägt Sauerstoff. Prostaglandine verursachen Krämpfe, und Krämpfe zerstören den Schlaf. Schmerz hebt den sympathischen Tonus, was ein autonomes Sondensignal imitiert. Ein Medikament, das an den Tagen 1–3 „nicht mehr wirkt“, kann in einem Körper versagen, der einen Hämoglobinabfall und eine gebrochene Nacht hinter sich hat. Das Primärdokument sagt die blanke Version: Prüfen Sie Ihr Eisen und Ihren Schlaf, bevor Sie irgendetwas über Rezeptoren schlussfolgern (siehe [Starke Blutungen, niedriger Eisenwert und Müdigkeit](../heavy-periods-iron-and-fatigue/index.qmd)).
+
+**Der Nullbefund ist ohne Bluttest nicht interpretierbar.** Eine flache Antwort nach bestätigter Ovulation hat mindestens drei gleichwertige Erklärungen: echte Hormonunabhängigkeit; ein Zielrezeptor, der so geschädigt ist, dass hormonelle Modulation die Symptome nicht bewegen kann; oder ein Zyklus, dessen Hormonamplitude zu klein ist, um etwas zu bewirken (Anovulation, Lutealphasen-Insuffizienz, unregelmäßige perimenopausale Spiegel). Das Primärdokument nennt anovulatorische Zyklen bei 10–30 Prozent der Zyklen, selbst bei regelmäßig menstruierenden Frauen — eine Angabe ohne Quellenbeleg, also als Obergrenze behandeln; die konservative Lesart ist, dass gelegentliche anovulatorische Zyklen normal sind und in der Perimenopause häufig werden. Bei ME/CFS könnten sie durch Stressachsen-Suppression des Gonadotropin-Releasing-Hormons häufiger sein. Der Rahmen kann die drei Erklärungen nicht trennen, ohne dass Serumprogesteron die Ovulation bestätigt.
+
+**Sie sind das Messinstrument und das Publikum.** Patienten, denen gesagt wird, wie das Muster aussehen soll, berichten genau das. Erwartungseffekte in der Symptomberichterstattung sind gut belegt, und Zyklus-Symptom-Studien zeigen, dass Frauen, die auf prämenstruelle Symptome eingestimmt wurden, mehr davon berichten. Die Milderung ist prozedural: Führen Sie einen medikamentenfreien Erfassungszyklus *bevor* Sie einen Deutungsrahmen lesen, damit die Daten ohne die Hypothese im Raum entstehen.
+
+**Anwendbarkeit.** Nichts davon gilt nach der Menopause, bei Amenorrhoe, unter kontinuierlicher hormoneller Verhütung, bei anovulatorischen Zyklen oder bei präpubertären Patienten. Bei schwerem ME/CFS ist ein tägliches Tagebuch selbst kognitive Anstrengung — Einträge in geringerer Frequenz oder Aufzeichnung mit Unterstützung durch eine betreuende Person sind die ehrliche Anpassung.
+
+---
+
+## Woher die Methode kommt — sie wird hier nicht erfunden
+
+Drei Erkrankungen verwalten Medikamente bereits nach Zyklusphase, und ihre Methodik ist im Feld erprobt.
+
+**Die katameniale Epilepsie** nutzt perimenstruelle Dosisanpassung von Benzodiazepinen, mit über dreißig Jahren Tagebuch-Methodik, formaler Phasenkategorisierung (perimenstruell, periovulatorisch, luteal) und statistischen Methoden, um echte zyklusphasenabhängige Variation von Hintergrundrauschen in einem verrauschten Symptom zu trennen. **Die menstruelle Migräne** nutzt Leitlinien-Niveau für perimenstruelle Mini-Prophylaxe. **Die prämenstruelle dysphorische Störung** nutzt intermittierende SSRI-Dosierung in der Lutealphase — wohl das nächste Analogon zu ME/CFS, weil sie ein subjektives Symptom mit einem serotonergen Medikament nach einem Zeitplan behandelt.
+
+Die Tagebuchvorlagen, die Logik der Phasenkategorisierung und die Verifikation der Phase über zwei Hormone sind direkt übertragbar (Sicherheit etwa 0.50 für die *Methodik*, 0.20 für die Mechanismus-Extrapolation). Der Haken: Die Epilepsie zählt Anfälle, und ME/CFS zählt subjektive Scores, also ist das Signal-Rausch-Problem härter, und die auf Anfalldaten validierten Größenschwellen lassen sich nicht ausleihen.
+
+## Die Falle, die in die andere Richtung läuft: der Beginn
+
+Die Zyklusphase, in der eine Arzneimittelprüfung *beginnt*, kann ihr Ergebnis verzerren. Ein in der Follikelphase begonnenes Medikament kann eine starke erste Antwort erzeugen, die absinkt, wenn Östrogen fällt — was genau wie Tachyphylaxie aussieht und oft so genannt wird. Ein in der Lutealphase begonnenes Medikament kann von Tag eins an flach aussehen und als wirkungslos aufgegeben werden. Sicherheit 0.20, keine prospektiven Daten — und ein Störfaktor des Störfaktors: Menschen beginnen neue Medikamente, wenn sie sich am schlechtesten fühlen, was für viele perimenstruell ist, also kovariiert die Regression zur Mitte mit der Phase. Der praktische Schritt ist der billige: **Schreiben Sie auf, wo Sie im Zyklus waren, als Sie begannen**, und bitten Sie in jedem n-of-1-Versuch, den Sie führen, um eine Phasen-für-Antwort-Analyse (siehe [Dosisfindungsprotokolle](../../treatment/dose-finding-protocols/index.qmd) und [Ihre gescheiterten Behandlungen sind Daten](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+---
+
+## Das exogene Zwillingsverfahren: die Buspiron-Prolaktin-Testung
+
+Der Zyklus ist die endogene Sonde; die Buspiron-Testung ist die kontrollierte, injizierte Version derselben Idee, und sie hat eine längere Geschichte.
+
+Prolaktin wird im Hypophysenvorderlappen durch Dopamin niedergehalten; hebt man diese Bremse, steigt Prolaktin, also ist die Größe eines medikamentenstimulierten Prolaktinanstiegs eine periphere Ableitung der zentralen dopaminergen und serotonergen Regulation @BenJonathan2001ProlactinDopamine @QiLytle2023TIDA. Kleine Testungen von 1992–2001 fanden eine **übertriebene Prolaktinantwort auf Buspiron** bei ME/CFS bei normalem Basalprolaktin @Bakheit1992Buspirone, repliziert durch eine unabhängige Gruppe 1996 @Sharpe1996Buspirone, mit einer Fallserie, die eine Normalisierung neben klinischer Erholung berichtete @Sharma2001Buspirone. Zwei Einschränkungen: Fenfluramin-Testungen waren bei CFS gegenüber Kontrollen **null** @Yatham1995Fenfluramine @Bearn1995Fenfluramine, was gegen einen globalen serotonergen Mechanismus spricht; und der berichtete CFS-gegen-Depression-Vergleich wurde mit d-Fenfluramin gemessen, nie mit Buspiron @Cleare1995DepressionCFS. Cortisol moduliert die Antwort und muss gemeinsam mit ihr gemessen werden @Dinan2001Buspirone.
+
+Der Bezug zu diesem Artikel: Östradiol reguliert Prolaktin sowohl durch Modulation der dopaminergen Bremse am Laktotroph als auch durch direkte Wirkung auf den Laktotroph, was die Antwort zu einem Kandidaten für ein **geschlechtshormonmoduliertes** Signal macht — und die historischen Testungen passten die Menstruationsphase an und analysierten die Geschlechter getrennt, gerade weil der Hormonstatus ein bekannter Modulator ist. Keine moderne Replikation hat die Antwort nach Geschlecht, Zyklusphase oder Östradiol stratifiziert. Eine vorab registrierte Replikation, die das tut, ist billig, schnell, und würde entweder einen vierzig Jahre alten Lead wiederbeleben oder ihn zur Ruhe setzen.
+
+---
+
+## Was die Frage entscheiden würde
+
+- **Ein Register, kein Bauchgefühl.** Das entscheidende Design ist ein prospektives n-of-1-Register: prämenopausale ME/CFS-Patienten, die Arzneimittelversuche durchführen, liefern tägliche Symptomscores, Zyklustage, Dosis und Timing sowie gepaarte Serum-Medikamentenspiegel plus Östradiol und Progesteron an den follikulären und lutealen Peaktagen. Das kontrolliert den pharmakokinetischen Störfaktor in derselben Blutentnahme. Etwa 50 Patienten und je 3 Medikamente würden die erste Schätzung liefern, wie oft zyklusphasenabhängige Antwortunterschiede überhaupt existieren — die Effektgröße, die entscheidet, ob das klinisch handhabbar oder bloß elegant ist.
+- **Falsifiziert, wenn:** die Serumspiegel je nach Phase variieren (der PK-Störfaktor besitzt das Muster); dasselbe Muster unter Placebo auftritt; das Muster verschwindet, sobald Hämoglobin, Schlafeffizienz und Schmerzscores kontrolliert sind; oder sich der LFDRR als zu instabil erweist, um zu reproduzieren (ICC unter 0.4).
+- **Die enge klinische Frage, weiterhin offen:** Wenn zyklussynchronisierte Dosierung validiert wäre, sind *Richtung und Größe* jeder Anpassung unquantifiziert, und chronische Neurosteroid-Exposition verändert GABA-A-Untereinheiten in einer Weise, die die vorhergesagte Richtung umkehren könnte @Locci2017neurosteroidGABA. Niemand kann dieses Protokoll derzeit schreiben.
+
+---
+
+## Die Kernaussage
+
+Der Zyklus ist eine echte, kostenlose, vorhersagbare pharmakologische Störung, und für eine prämenopausale Frau mit regelmäßigen ovulatorischen Zyklen ist das Verfolgen der Arzneimittelantwort über den Zyklus ein vernünftiger, kostengünstiger Weg, aus „diese Pille scheint nicht mehr zu wirken“ datierte Daten zu machen. Was dabei herauskommt, ist eine **Hypothese über den Mechanismus** und eine **Frage an Ihre verschreibende Person** — keine Diagnose, kein Subtyp und kein Dosierungsschema. Das eigene Dokument des Rahmens sagt, das Risiko von Schaden ist vernachlässigbar und das Risiko von Überinterpretation ist real. Bauen Sie das Tagebuch. Bauen Sie die Theorie nicht darauf.
+
+**Nächster Teil dieser Serie:** [Die Schwangerschaft verhält sich nicht so, wie man Ihnen erzählt](../pregnancy-does-not-behave/index.qmd) — das größte Naturexperiment bei ME/CFS, und die 30/29/41-Aufteilung, die jede einfache Geschichte widerlegt.
+
+Für die vollständig zitierte Fassung dieses Rahmens, einschließlich der vollständigen Störfaktorliste und des vorgeschlagenen Registerdesigns, siehe [@Loth2026website].

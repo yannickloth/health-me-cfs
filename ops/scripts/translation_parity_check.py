@@ -139,7 +139,9 @@ def check(slug):
             f.append(f"citations {sum(miss.values())} lost {sum(extra.values())} added "
                      f"{list(miss)[:4]}{list(extra)[:4]}")
         if links(tbody) != slk:
-            f.append(f"links differ: lost {list((slk-links(tbody))[:4])} added {list((links(tbody)-slk)[:4])}")
+            lost = sorted((slk - links(tbody)).elements())[:4]
+            added = sorted((links(tbody) - slk).elements())[:4]
+            f.append(f"links differ: lost {lost} added {added}")
         if structure(tbody) != sstr:
             f.append(f"headings {dict(sstr)} -> {dict(structure(tbody))}")
         tb, tn, tp = items(tbody)

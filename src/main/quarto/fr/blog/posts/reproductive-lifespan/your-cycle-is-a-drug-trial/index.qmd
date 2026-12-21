@@ -1,0 +1,60 @@
+---
+title: "Votre cycle est un essai de médicament que votre corps mène gratuitement — lire la réponse aux médicaments au fil du cycle menstruel"
+description: "Un médicament qui fonctionne en deuxième semaine et cesse de fonctionner en quatrième semaine n'est pas forcément une tolérance. Les hormones menstruelles modulent la signalisation NMDA, dopaminergique, sérotoninergique et GABA-A, si bien que le bénéfice d'un médicament peut suivre le cycle. Voici la grille d'interprétation, le ratio qui la résume, et les cinq facteurs de confusion — le fer, le sommeil, la douleur, les taux du médicament dans le sang, et l'attente — qui peuvent simuler un effet sur les récepteurs."
+author: "Yannick Loth"
+date: "2026-12-10"
+categories: [Reproductive Lifespan, Pharmacodiagnosis, Menstrual Cycle, Treatment, ME/CFS]
+lang: fr
+---
+
+La gélule qui a aidé pendant neuf jours. Vous l'avez compté. Deuxième semaine du cycle : plus clair, les mains plus chaudes, les mots qui viennent. Quatrième semaine : rien, puis le krach qui vous a donné envie d'arrêter. Votre prescripteur appelle ça une tolérance. Votre forum appelle ça un placebo. Vous avez un soupçon qui ne colle à aucun des deux : c'est la même fenêtre du calendrier chaque mois, et personne ne vous a jamais demandé de noter les dates.
+
+Le document primaire derrière ce site traite le cycle menstruel comme une **sonde endogène** — un défi pharmacologique que votre corps mène en continu, sans ordonnance, dont vous pouvez lire les résultats @Thomas2026neuroendocrinologyFramework. Cet article explique la lecture, puis explique, en détail, pourquoi la lecture est faible.
+
+---
+
+## D'abord, un avertissement clair
+
+*Ceci est un cadre de recherche qui n'a jamais été validé dans un essai prospectif sur l'EM/SFC. Sa certitude dans le document primaire est de 0.20 — près du bas de l'échelle. C'est une façon de générer des hypothèses, pas une façon de prendre des décisions. Ne modifiez ni une dose, ni un horaire, ni un médicament sur la base d'un schéma cyclique, et **ne faites pas le cycle de référence sans médicament du protocole comme un arrêt que vous dirigez vous-même** : c'est un sevrage supervisé par le prescripteur, et pour plusieurs classes de médicaments un washout est dangereux. La posologie synchronisée sur le cycle n'a jamais été quantifiée chez l'humain pour aucune classe de médicaments, et certains médicaments ont des fenêtres thérapeutiques étroites où tout changement est dangereux. Tout ce qui suit est une conversation à avoir avec votre prescripteur, avec un journal à l'appui.*
+
+---
+
+## La version courte, si vous ne lisez qu'une partie
+
+- **La prémisse :** l'estradiol et la progestérone modulent des systèmes de récepteurs sur lesquels agissent les médicaments de l'EM/SFC. L'estradiol potentialise la signalisation NMDA via la transactivation du récepteur des œstrogènes de MAPK/ERK et PI3K/Akt @Sellers2015estrogenSynaptic, et module la synthèse, la libération et la sensibilité des récepteurs de la dopamine et de la sérotonine @Shadani2024psychedelicsSex. La progestérone est métabolisée en allopregnanolone, un modulateur allostérique positif des récepteurs GABA-A @MeltzerBrodyKanes2020allopregnanolone, et une exposition chronique à la progestérone déplace la composition des sous-unités GABA-A de façons qui changent la sensibilité aux médicaments @Locci2017neurosteroidGABA.
+- **La grille :** un bénéfice limité à la phase folliculaire oriente vers une signalisation potentialisée par les œstrogènes ; un bénéfice limité à la phase lutéale oriente vers une signalisation GABAergique ; une réponse plate n'est pas une réponse nette (voir ci-dessous).
+- **Le nombre de synthèse :** le ratio de réponse aux médicaments lutéale sur folliculaire, LFDRR — l'efficacité lutéale divisée par l'efficacité folliculaire. En dessous d'environ 0.7, cela se lit comme couplé aux œstrogènes, au-dessus d'environ 1.3 comme couplé à la progestérone/GABA, entre les deux comme **indéterminé**.
+- **Les cinq facteurs de confusion :** la perte de sang périménstruelle et la ferritine ; la douleur des prostaglandines et le sommeil qu'elle détruit ; l'activation sympathique pilotée par la douleur ; les taux du médicament dans le sang qui peuvent eux-mêmes varier selon la phase ; et votre propre attente, que le cadre vous apprend avant que vous collectiez les données.
+- **Le résultat nul a trois sens :** « aucun changement au fil de mon cycle » peut vouloir dire que le médicament est indépendant des hormones, **ou** que le récepteur cible est trop altéré pour que les hormones comptent, **ou** que votre cycle ne cycle pas assez — le document primaire situe les cycles anovulatoires à 10–30 pour cent des cycles même chez les femmes réglées régulièrement (un chiffre qu'il énonce sans source ; la lecture conservatrice est que des cycles anovulatoires occasionnels sont normaux, et ils deviennent fréquents à la périménopause).
+
+---
+
+## Le protocole que le cadre propose
+
+Suivez un médicament sur **deux cycles complets**, avec d'abord un **cycle de référence sans médicament** — et le cycle sans médicament est une **étape supervisée par le prescripteur, pas une étape que vous dirigez vous-même** (voir l'avertissement ci-dessus). À dose stable, avec une ovulation confirmée (progestérone sérique au-dessus de 3 ng/mL dans la fenêtre lutéale médiane), comparez la fenêtre folliculaire (environ les jours 7–14, calés sur l'ovulation, pas sur un calendrier) avec la fenêtre lutéale (jours 21–28).
+
+Le cycle sans médicament n'est pas un pédantisme facultatif. Les symptômes de l'EM/SFC bougent au fil du cycle sans médicament en cause. Sans référence pré-médicament à soustraire, tout changement calé sur une phase que vous voyez peut être votre propre rythme endogène, pas une interaction médicament-hormone.
+
+**Dites clairement ce que cette étape coûte, et qui peut la franchir.** Un mois sans un médicament est un arrêt, et la prescription dans l'EM/SFC regorge d'agents avec des syndromes de rebond et de sevrage — **bêtabloquants (tachycardie et hausse de la tension artérielle en rebond), ivabradine (tachycardie en rebond), clonidine, gabapentinoïdes, benzodiazépines, ISRS et IRSNA, corticostéroïdes**. Pour ceux-là, un washout est un sevrage supervisé par le prescripteur, sinon ce n'est pas du tout une option, et pour plusieurs d'entre eux c'est tout simplement dangereux. Posez au prescripteur deux questions : *ce médicament est-il un médicament que je peux arrêter et reprendre sans danger, et l'information vaut-elle le sevrage ?* Et notez la version du protocole qui ne coûte rien et est accessible à tous : **tenez le journal en continuant le médicament**. Vous perdez la soustraction nette, et vous gardez le schéma par phases des symptômes, qui est l'observation qui génère l'hypothèse en premier lieu. La version journal seul est le comportement par défaut ; la version washout est une étude que vous menez avec votre prescripteur, et c'est rarement le bon compromis.
+
+Puis lisez le schéma :
+
+| Schéma | Lecture candidate | Limite honnête de cette lecture |
+|---|---|---|
+| Fonctionne en phase folliculaire, pas en phase lutéale | Mécanisme potentialisé par les œstrogènes (NMDA, D2, 5-HT1A) @Sellers2015estrogenSynaptic @Shadani2024psychedelicsSex | Les œstrogènes régulent aussi la fonction immunitaire, le tonus vasculaire, la réactivité de l'axe HPA et le traitement de la douleur — chacun de ceux-ci peut produire le même schéma sans toucher la cible nominale du médicament |
+| Fonctionne en phase lutéale, pas en phase folliculaire | Progestérone/allopregnanolone, dépendante de GABA-A @Locci2017neurosteroidGABA | L'allopregnanolone produit une humeur négative et une fatigue *paradoxales* chez les personnes sensibles (le modèle de la dysphorie prémenstruelle de dérégulation des sous-unités GABA-A), si bien qu'un aggravement lutéal peut être le même couplage dans un sous-groupe vulnérable @AndreenBackstrom2009negMood |
+| Plat (moins d'environ 15% de variation, ovulation confirmée) | Mécanisme indépendant des hormones | Ou le récepteur est trop altéré pour être modulé ; ou l'amplitude du cycle est trop faible. Trois explications opposées, un seul résultat |
+| Zone grise (15–30%) | Non classifiable | Couplage faible, cycle anovulatoire, déficit lutéal, journal bruyant. Il faut un troisième cycle |
+| Creux périménstruel avec le médicament toujours pris | Sevrage hormonal qui dévoile la pathologie | Perte de sang, crampes, et trois heures de sommeil expliquent la même courbe sans aucune biologie des récepteurs |
+
+Remarquez l'asymétrie que la grille omet, et dites clairement ce qu'elle coûte. La potentialisation NMDA de l'estradiol est présentée ci-dessus comme amplifiant le bénéfice, mais un tonus glutamatergique renforcé est lui-même une pathologie candidate dans l'EM/SFC — excitotoxicité, sensibilisation centrale. Donc le même couplage prédit un *bénéfice* en phase folliculaire et un *aggravement* en phase folliculaire. Une règle qui prédit les deux directions n'est pas un test du couplage ; c'est une description d'une hormone qui fait beaucoup de choses à la fois. Lisez la grille pour ce qu'elle est : une façon de trier une observation de journal en hypothèses qu'il vaut la peine de soulever, pas une façon d'en confirmer une. Le contenu falsifiable de ce cadre n'est pas du tout la grille — il vit dans les tests de taux sérique du médicament, de confirmation de l'ovulation, et de contrôle placebo ci-dessous.
+
+## LFDRR — un nombre au lieu d'une histoire
+
+Le cadre compresse la grille en un seul nombre sans dimension : l'efficacité moyenne du médicament les jours lutéaux 21–28 divisée par l'efficacité moyenne les jours folliculaires 7–14, les deux calés sur un datage avec ovulation confirmée. En dessous de 0.7, cela suggère un couplage aux œstrogènes. Au-dessus de 1.3, cela suggère un couplage à la progestérone/GABA. Entre les deux, c'est *indéterminé* — un mot qui, délibérément, ne veut **pas** dire « indépendant des hormones ».
+
+Sa valeur est qu'il est calculable à partir d'un journal que vous tenez déjà, et comparable entre médicaments chez une même personne : deux médicaments avec un ratio similaire peuvent partager un mécanisme de couplage. D'où viennent les seuils est important : **0.7, 1.3, et la zone grise 15–30% sont les règles de lecture proposées par le cadre** — le document primaire note l'hypothèse LFDRR à 0.30 et la marque comme une proposition de l'auteur, pas un seuil dérivé d'un jeu de données. Sa faiblesse est que des facteurs au niveau du patient — amplitude du cycle, style de déclaration des symptômes, attente — poussent tous les médicaments chez la même personne dans le même sens, si bien que les comparaisons entre médicaments chez une même personne sont entachées de confusion par construction. La stabilité test-retest n'a jamais été mesurée ; la proposition est qu'elle doit atteindre une corrélation intraclasse au-dessus de 0.6 pour être utilisable du tout, et elle n'a actuellement aucune donnée du tout.
+
+---
+
+<!--PART2-->
