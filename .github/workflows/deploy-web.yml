@@ -7,7 +7,11 @@ on:
 
 concurrency:
   group: deploy-web
-  cancel-in-progress: true
+  # Do not cancel a running deploy: rapid pushes (a translation batch lands in
+  # minutes) would otherwise cancel every ~15 min web build before it finishes
+  # and the site would never publish. One run stays in progress and only the
+  # newest queued run is kept pending.
+  cancel-in-progress: false
 
 jobs:
   web:

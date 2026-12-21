@@ -25269,7 +25269,7 @@ This section reviews biomechanical literature on rowing ergometer physics, speci
     *Key Findings:*:
         - 8 genome-wide significant loci in up to 15,579 cases, 259,909 controls
         - Three loci near infection-response genes (BTN2A2, OLFM4, RABGAP1L)
-        - Four of eight associated at nominal p<0.05 in UK Biobank/Lifelines; none survived multiple-testing correction
+        - Four of eight associated at nominal p\<0.05 in UK Biobank/Lifelines; none survived multiple-testing correction
         - CA10 colocalises with multisite chronic pain
         - No shared causal variants with depression or anxiety
     *Conclusion:*: Both immunological and neurological processes involved in ME/CFS genetic risk.
