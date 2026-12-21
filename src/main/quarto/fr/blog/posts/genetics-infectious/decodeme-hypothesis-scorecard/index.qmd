@@ -1,0 +1,98 @@
+---
+title: "Ce que DecodeME a changé dans nos propres hypothèses — une carte de notation"
+description: "Un regard de l'intérieur sur le preprint DecodeME : lesquelles des hypothèses de l'article ont été renforcées, lesquelles affaiblies, lesquelles intactes — et ce qui nous ferait changer d'avis."
+author: "Yannick Loth"
+date: "2026-12-24"
+categories: [Genetics, ME/CFS, Evidence, Self-Correction]
+lang: fr
+---
+
+Les trois parties de la série sur le texte primaire de DecodeME rapportaient ce que dit le preprint, comment ses loci ne se répliquent pas dans un GWAS de biobanques, et ce que montrent les analyses de début infectieux et de groupes de symptômes. Elles décrivaient les preuves.
+
+Cet article pose la question suivante : **qu'est-ce que ces preuves ont fait aux hypothèses de notre propre article ?** Le document long tient un registre de ses affirmations, notées selon leur certitude. Lorsque nous avons relu le preprint DecodeME dans ses propres 45 pages, nous avons confronté les hypothèses génétiques à ce texte. Voici la carte de notation.
+
+*Note de méthode.* Les trois articles sources sont des preprints, ce qui plafonne leur certitude à 0,50 selon les règles de notation du projet. Des preuves entrantes à ce niveau permettent des citations, des réserves et des corrections — pas des hausses numériques de certitude. « Renforcé » et « affaibli » désignent ici la direction des preuves, pas un nouveau chiffre.
+
+---
+
+## Affirmations renforcées
+
+**Architecture génétique brain-first.** L'analyse MAGMA de DecodeME a trouvé un enrichissement de l'expression dans 13 des 54 tissus — les 13 étaient des régions cérébrales @DecodeME2025. Le bémol : c'est une preuve au niveau du tissu ; le preprint ne contient aucune analyse de type cellulaire. Les affirmations sur les types cellulaires (neurones épineux moyens) viennent d'études d'atlas de référence distinctes.
+
+**Dysfonction synaptique glutamatergique.** Le soutien vient maintenant de la méta-analyse Maccallini 2026 (enrichissement de jeux de gènes) et du locus répliqué du GWAS de biobanques *GRIN2A*, qui code une sous-unité du récepteur NMDA @Maccallini2026metaGWAS @Slaughter2026BiobankGWAS — et des gènes synaptiques de DecodeME (*CA10*, *ARFGEF2*/*CSE1L*). (L'attribution antérieure à DecodeME de SHISA6 et UNC13C est corrigée dans *Affirmations invalidées* ci-dessous.)
+
+**Modèle à deux coups et interaction génotype–déclencheur.** Dans la strate à début infectieux de DecodeME (9 738 cas), l'association *OLFM4* était presque trois fois plus forte que dans la strate sans début infectieux et n'atteignait la signification pangénomique que là ; la strate sans infection (5 841 cas) n'a trouvé aucun locus pangénomique @DecodeME2025. Aucun test formel d'interaction n'est publié, et la strate plus petite n'a pas d'analyse de puissance — c'est donc suggestif, non établi.
+
+**Vulnérabilité génétique à la mitophagie.** *FBXL4* (chr6q16.1) est un locus significatif à l'échelle du génome ; ses mutations mendéliennes causent une augmentation de la mitophagie et une déplétion de l'ADN mitochondrial @DecodeME2025. C'est une attribution de niveau 2 au gène le plus proche, pas un gène colocalisé avec des eQTL — mais l'hypothèse de la mitophagie a maintenant sa première ancre pangénomique.
+
+**L'axe douleur chronique CA10.** Le locus *CA10* colocalise avec la douleur chronique multisite (probabilité postérieure 92,8 %) @DecodeME2025. Une corrélation génétique directe fibromyalgie × EM/SFC reste non mesurée.
+
+**La dépression comme phénocopie indépendante.** Aucune variante causale partagée avec la dépression aux trois loci testés ; les signaux d'anxiété sont distincts @DecodeME2025.
+
+**Régulation microgliale (nouveau, spéculatif).** *SUDS3* — un régulateur négatif de l'inflammation microgliale, colocalisé dans 22 tissus — est le premier locus pangénomique de l'EM/SFC pointant vers une régulation microgliale @DecodeME2025. C'est du niveau annotation, sans test fonctionnel.
+
+## Affirmations affaiblies ou limitées
+
+**« Début non infectieux = sous-type à charge génétique plus élevée. »** Les premières données stratifiées vont dans l'autre sens : les cas à début infectieux portaient les trois loci significatifs et le signal *OLFM4* plus fort. Affaiblie directionnellement — non falsifiée, car la strate sans infection est environ 40 % plus petite, n'a pas d'analyse de puissance et la comparaison de PRS prédite n'a pas été faite.
+
+**Architecture autosomique différentielle selon le sexe.** Aucun des huit loci ne montrait de biais de sexe, et deux des trois loci significatifs chez les femmes se répliquaient chez les hommes. L'hypothèse est resserrée : la partie autosomique « loci distincts » n'est pas soutenue ; les chromosomes X et Y non testés, et les modificateurs de seuil non génétiques, restent les candidats vivants @DecodeME2025.
+
+**« Aucun signal immunitaire » / pathologie immunitaire purement acquise.** Exagéré. Trois des huit gènes directeurs sont des gènes de réponse aux infections (*BTN2A2*, *OLFM4*, *RABGAP1L*), et la conclusion même du preprint est que des processus immunologiques et neurologiques sont tous deux impliqués. DecodeME n'a par ailleurs jamais réalisé le test de types cellulaires immunitaires auquel l'ancien nul était attribué. L'hypothèse de cause racine auto-immune (autoanticorps GPCR) est limitée, non réfutée : l'auto-immunité acquise reste viable ; une prédisposition génétique constitutionnelle des cellules immunitaires n'est pas détectée.
+
+**Utilité des scores de risque polygéniques.** Bornée bas : héritabilité 9,5 % (ET 0,6 point de pourcentage), odds ratios 0,93–1,10 ; le résumé grand public des auteurs dit que les variantes « ne peuvent pas séparer proprement qui est à risque et qui ne l'est pas » @DecodeME2025. Les tailles d'effet rapportées ne soutiennent pas de gradients de sévérité par PRS à la manière de la schizophrénie.
+
+**Toute affirmation d'architecture génétique fondée sur une seule cohorte.** Les loci de DecodeME et les loci répliqués en biobanque sont disjoints, et chaque ensemble est nul dans l'autre cohorte. L'architecture génétique dépend de la sélection des cas — une question ouverte à égalité, pas un résultat — et toute hypothèse fondée sur une cohorte porte désormais cette réserve.
+
+## Affirmations invalidées (pas des hypothèses)
+
+Aucune hypothèse formelle du registre n'a été invalidée de plein droit. Les affirmations qui avaient été consignées comme soutien étaient :
+
+- **Le « GWAS de comparaison de critères DecodeME »** — une citation dont le DOI n'a renvoyé aucune entrée de registre ; supprimée, et les deux passages qui s'appuyaient sur elle réécrits. DecodeME n'a pas comparé l'architecture génétique entre critères diagnostiques.
+- **Les attributions de gènes uniques de DecodeME à SHISA6 et UNC13C** — absentes du texte primaire ; supprimées et remplacées par les vrais loci priorisés.
+- **Des odds ratios par allèle de 1,1–1,3** — plage réelle 0,93–1,10 ; **l'ICC comme bras de critères** — CCC et/ou IOM seulement ; les prétendues **analyses de sensibilité par sous-type diagnostique** et le **développement de PRS** — non rapportés dans le preprint.
+- **La lecture « répliquée » des quatre loci du résumé à p < 0,05** — aucun n'a survécu à la correction pour tests multiples.
+
+## Intactes — et hypothèses qu'un GWAS ne peut tester
+
+- **Spécificité de type cellulaire MSN/eMSN** — DecodeME n'a réalisé aucune analyse de type cellulaire.
+- **Frontières génétiques des critères diagnostiques (CCC vs IOM)** — aucune comparaison génétique entre critères diagnostiques n'a été publiée.
+- **Partition de l'héritabilité, corrélation génétique partitionnée avec l'IBS, modificateurs de PRS, pharmacogénomique de l'amitriptyline, épistasie inter-groupes** — non testées par ce preprint.
+- **Canalopathie TRPM3** — aucun locus *TRPM3* dans le GWAS, compatible avec un mécanisme acquis plutôt que germinal ; ni renforcée ni réfutée.
+- **L'hypothèse HSAT2 de Fourel** — DecodeME ne peut pas la tester. Les répétitions satellites péricentromériques ne sont pas couvertes par les puces SNP, et le preprint a mesuré le génotype, pas l'ARN ni la méthylation. Aucun de ses composants (HSAT2, DNMT3B, CTCF, HSF1, machinerie des EV) n'apparaît parmi les loci. Indirectement, les résultats sont compatibles : l'héritabilité modeste des variants communs laisse de la place à des mécanismes épigénétiques acquis, et la spécificité du début infectieux correspond à sa prédiction post-virale. C'est de la compatibilité, pas une preuve. Il faut des dosages d'ARN HSAT2, de méthylation et de nombre de copies centromériques — pas un autre GWAS.
+
+## Ce qui nous ferait changer d'avis
+
+| Observation | Verdict qui change |
+|---|---|
+| Un test formel d'interaction ne montre aucune hétérogénéité OLFM4 × début | La spécificité du début infectieux s'affaiblit |
+| Un sous-échantillonnage à effectif apparié (5 841 vs 5 841) efface la différence entre strates | Le nul sans infection était une puissance, pas de la biologie |
+| La réplication ciblée UK Biobank de DecodeME réplique <4/8 loci | Le déterminisme de la sélection des cas s'affaiblit |
+| La phénotypisation double dans un sous-échantillon montre des loci qui se recouvrent | L'histoire des deux architectures s'affaiblit |
+| Un GWAS du chromosome X trouve des signaux | La prédominance féminine gagne une ancre génétique |
+| Une cohorte indépendante ne reproduit pas les groupes de charge symptomatique | Le résultat clinique à deux groupes s'affaiblit |
+
+## Ce que cela signifie pour vous
+
+- **Aucun changement de traitement ou de test ne sort de ces analyses.** Ce sont des preprints, les tailles d'effet sont petites, et aucune analyse locus × gravité n'existe.
+- **Ce qui change, c'est où la recherche devrait regarder ensuite** — et quelles affirmations devraient désormais porter des réserves.
+- **La carte de notation est le point.** Un domaine qui ne liste que ses forces ne fait pas de la science. Chaque hypothèse ici a un falsificateur écrit ; les prochains articles pourront nous noter de la même façon.
+
+---
+
+## Estimation du degré de certitude
+
+| Affirmation | Direction après DecodeME |
+|---|---|
+| Architecture brain-first (niveau tissu) | Renforcée — certitude plafonnée à 0,50 (preprint) |
+| Dysfonction synaptique glutamatergique | Renforcée via méta-analyse + GRIN2A ; anciennes citations de gènes DecodeME supprimées |
+| Interaction deux coups / déclencheur infectieux | Renforcée suggestivement ; confondue avec la puissance |
+| Vulnérabilité génétique à la mitophagie | Renforcée (FBXL4, attribution de gène de niveau 2) |
+| Axe douleur chronique CA10 | Renforcée pour la douleur chronique ; corrélation génétique fibromyalgie encore non testée |
+| La dépression est une phénocopie indépendante | Renforcée |
+| Architecture autosomique différentielle selon le sexe | Affaiblie ; X/Y non testés |
+| Début non infectieux = charge génétique plus élevée | Affaiblie directionnellement ; non falsifiée |
+| « Aucun signal immunitaire » | Corrigée — bornée / non établie |
+| Utilité clinique du PRS | Bornée bas |
+| MSN/eMSN, génétique des critères, HSAT2, TRPM3 | Intactes face à DecodeME |
+
+*Complément de la série sur le texte primaire de DecodeME : [Partie 1 — Ce que dit vraiment l'article](../decodeme-what-the-paper-says/) · [Partie 2 — Deux architectures qui ne se répliquent pas](../decodeme-two-genetic-architectures/) · [Partie 3 — Début infectieux, groupes et limites](../decodeme-infection-onset-and-clusters/).*
