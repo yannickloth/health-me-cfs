@@ -26,7 +26,7 @@ Os dois campos estão a relatar algo real, e cada um generaliza a partir do ter�
 - **«A gravidez piora sempre a EM/SFC» está refutado. «A gravidez cura-a» também.** Os resultados são verdadeiramente mistos e, com as ferramentas atuais, imprevisíveis antecipadamente.
 - **O sinal de aborto espontâneo não está replicado e não deve ser apresentado como um risco.** O mesmo estudo relatou 30 % de aborto espontâneo após o início da SFC contra 8 % antes do início nas mesmas mulheres @Schacterle2004pregnancy; não foi replicado de forma independente em duas décadas, e a revisão sistemática concluiu que as participantes não percebiam um risco de aborto elevado @Slack2023pregnancyReview.
 - **A explicação por subtipos é uma hipótese.** Porque é que algumas mulheres melhoram está por testar. Ninguém estratificou trajetórias de gravidez pela fisiopatologia de base.
-- **O manejo obstétrico da EM/SFC assenta em quase nada,** e a lacuna deve ser dita de forma clara em vez de ser preenchida com orientação que soa a confiança.
+- **A gestão obstétrica da EM/SFC assenta em quase nada,** e a lacuna deve ser dita de forma clara em vez de ser preenchida com orientação que soa a confiança.
 
 ---
 
@@ -60,14 +60,14 @@ O que isso significa para si hoje: a versão útil e de baixo risco é descritiv
 
 ## A lacuna de evidência obstétrica, dita de forma clara
 
-Não existe **nenhum estudo prospetivo controlado de resultados obstétricos ou de estratégias de manejo específicas da EM/SFC** @Slack2023pregnancyReview @Allen2008childbearing. A orientação disponível assenta numa única revisão clínica anterior a 2011 e numa síntese qualitativa. Os domínios não estudados incluem:
+Não existe **nenhum estudo prospetivo controlado de resultados obstétricos ou de estratégias de gestão específicas da EM/SFC** @Slack2023pregnancyReview @Allen2008childbearing. A orientação disponível assenta numa única revisão clínica anterior a 2011 e numa síntese qualitativa. Os domínios não estudados incluem:
 
 - **Decisões sobre o modo de parto** sob fadiga grave e mal-estar pós-esforço.
 - **Manejo da dor** compatível com a poupança de energia.
 - **Segurança de co-prescrição** na gravidez e na amamentação — vários medicamentos comuns da EM/SFC não têm quaisquer dados na gravidez (uma referência fármaco a fármaco das gamas de dose e do seu significado está [no artigo da farmacopeia](../../treatment/pharmacopoeia-dose-meaning/index.qmd)).
 - **Considerações anestésicas** em doentes com intolerância ortostática e disautonomia (ver [o artigo de tratamento da POTS](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd)).
 
-A consequência prática é uma instrução à equipa de cuidados, não um protocolo: reúna clínicos que conhecem a doença (obstetra, anestesionista, médico de família), planeie o parto e o manejo da dor à volta da preservação de energia, e reveja cada medicação atual quanto à segurança na gravidez e na amamentação *antes* da conceção. Onde a literatura não tem nada, a frase honesta é «não há evidência para isto», não um padrão por defeito seguro.
+A consequência prática é uma instrução à equipa de cuidados, não um protocolo: reúna clínicos que conhecem a doença (obstetra, anestesionista, médico de família), planeie o parto e o controlo da dor à volta da preservação de energia, e reveja cada medicação atual quanto à segurança na gravidez e na amamentação *antes* da conceção. Onde a literatura não tem nada, a frase honesta é «não há evidência para isto», não um padrão por defeito seguro.
 
 **O ponto de referência contemporâneo mais próximo é pós-infeccioso, não a EM/SFC.** Uma coorte retrospetiva de 150 gravidezes com infeção aguda por SARS-CoV-2 na gravidez encontrou que cerca de 27 % teve pelo menos um sintoma de COVID longa — fadiga, dor e sintomas de saúde mental em destaque — com desfechos adversos diferentes entre subcoortes @Adeyemi2025SARSCoV2Pregnancy. A COVID longa partilha sobreposição mecanística com a EM/SFC e é uma entidade distinta: isto apoia a vigilância numa gravidez pós-infecciosa; não substitui dados de EM/SFC.
 
@@ -75,7 +75,7 @@ A consequência prática é uma instrução à equipa de cuidados, não um proto
 
 ## A gravidade, e quem falta em tudo isto
 
-Todos os estudos de gravidez citados aqui recrutaram doentes ambulantes, leves a moderadas. A coorte de Schacterle é anterior à estratificação moderna por gravidade @Schacterle2004pregnancy. As doentes graves e muito graves estão sub-representadas em toda a literatura da gravidez, o que significa que o grupo com mais em jogo é o que tem menos evidência. Se está gravemente doente, a resposta honesta a «o que fará a gravidez à minha EM/SFC» é: **ninguém o mediu em pessoas no seu caso.**
+Todos os estudos de gravidez citados aqui recrutaram doentes ambulantes, com formas ligeiras a moderadas. A coorte de Schacterle é anterior à estratificação moderna por gravidade @Schacterle2004pregnancy. As doentes graves e muito graves estão sub-representadas em toda a literatura da gravidez, o que significa que o grupo com mais em jogo é o que tem menos evidência. Se está gravemente doente, a resposta honesta a «o que fará a gravidez à minha EM/SFC» é: **ninguém o mediu em pessoas no seu caso.**
 
 ---
 

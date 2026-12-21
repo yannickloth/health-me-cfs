@@ -7,7 +7,7 @@ categories: [Reproductive Lifespan, MCAS, Immunology, Mechanisms, ME/CFS]
 lang: pt
 ---
 
-A afronta chega na semana antes da menstruação. Também chega o padrão de urticária no peito, o inchaço dos seios nasais, o alimento que na semana passada estava bem. O seu especialista em mastócitos diz que a histamina faz isso. O seu ginecologista diz que as oscilações hormonais fazem isso. Ninguém disse as duas frases na mesma respiração, e a investigação que as uniria está numa placa de Petri, num rato, e num pequeno número de laboratórios muito bons.
+O afrontamento chega na semana antes da menstruação. Também chega o padrão de urticária no peito, o inchaço dos seios nasais, o alimento que na semana passada estava bem. O seu especialista em mastócitos diz que a histamina faz isso. O seu ginecologista diz que as oscilações hormonais fazem isso. Ninguém disse as duas frases na mesma respiração, e a investigação que as uniria está numa placa de Petri, num rato, e num pequeno número de laboratórios muito bons.
 
 ---
 
@@ -39,7 +39,7 @@ Essa é toda a base de evidência, e é legítima. Estabelece **um mecanismo que
 
 A EM/SFC é diagnosticada cerca de três a quatro vezes mais frequentemente em mulheres @Thomas2022sexDifferences, e o conjunto comórbido está enviesado para mulheres na mesma direção: num grande estudo de EM/SFC com duas coortes, cerca de **uma em cada seis** doentes cumpria critérios de MCAS e cerca de uma em cada quatro cumpria critérios mais amplos de ativação de mastócitos, e o MCAS coocorria com intolerância ortostática @Rohrhofer2025mecfsmast. Essas frações dependem dos critérios — a mesma população dá números diferentes sob definições diferentes de MCAS — e a POTS e a hipermobilidade agrupam-se do mesmo modo (ver [a visão geral da POTS](../../autonomic-cardiovascular/pots-mecfs/index.qmd) e [o artigo da hipermobilidade](../../connective-tissue/hypermobility-heds/index.qmd)).
 
-Um mecanismo que deixa o estado hormonal modular a reatividade dos mastócitos fornece uma única rota para várias observações ao mesmo tempo: porque é que o conjunto de comorbilidades está enviesado para mulheres, porque é que os sintomas de tipo mastócito podem seguir o ciclo, porque é que a transição da menopausa muda as afrontas e os sintomas de histamina em algumas mulheres, e porque é que o mesmo estado hormonal ajuda uma doente e agrava outra.
+Um mecanismo que deixa o estado hormonal modular a reatividade dos mastócitos fornece uma única rota para várias observações ao mesmo tempo: porque é que o conjunto de comorbilidades está enviesado para mulheres, porque é que os sintomas de tipo mastócito podem seguir o ciclo, porque é que a transição da menopausa muda os afrontamentos e os sintomas de histamina em algumas mulheres, e porque é que o mesmo estado hormonal ajuda uma doente e agrava outra.
 
 Isso é um ajuste *explicativo*. Não é uma medição do mecanismo em doentes. O teste de falsificação declarado, com a amostragem declarada corretamente, porque a versão ingénua não funciona: **a histamina plasmática tem uma meia-vida de minutos**, por isso só é informativa se colhida dentro de cerca de 5–15 minutos de uma reação; **a triptase sérica** é um marcador de carga de mastócitos, interpretável como um valor de reação contra a linha de base dessa pessoa, não como uma variável de ciclo suave; as medições sensíveis ao ciclo são **metabolitos urinários de 24 horas**: N-metilhistamina, metabolito da prostaglandina D₂ 11β-PGF₂α, leucotrieno E₄. A N-metilhistamina urinária é sensível à dieta, por isso uma comparação de ciclo tem de manter a dieta constante. Assim, o teste é: em mulheres com EM/SFC e sintomas de mastócitos, os valores de mediadores ancorados à reação mais os metabolitos urinários de 24 h colhidos nas janelas folicular e lútea devem diferir na direção que os sistemas modelo preveem, e devem deslocar-se ao longo da menopausa ou com terapia hormonal. Falsificado se a excreção de mediadores não seguir o estado hormonal. Ninguém o fez.
 
@@ -49,7 +49,7 @@ Isso é um ajuste *explicativo*. Não é uma medição do mecanismo em doentes. 
 
 Uma leitura mecanística de «o estradiol prepara os mastócitos» **não** autoriza «por isso evite o estrogénio». Autoriza o contrário de uma regra:
 
-- Numa mulher cuja ativação de mastócitos é sensível ao estrogénio, a terapia hormonal que sobe o estrogénio pode piorar as afrontas e os sintomas de tipo histamina.
+- Numa mulher cuja ativação de mastócitos é sensível ao estrogénio, a terapia hormonal que sobe o estrogénio pode piorar os afrontamentos e os sintomas de tipo histamina.
 - Numa mulher cuja ativação de mastócitos é suprimida pela progesterona, ou cujo problema dominante é a retirada do apoio hormonal, a mesma prescrição pode ajudar.
 
 A instrução prática é uma regra de monitorização: **quando o estado hormonal muda — ciclo, contraceção, menopausa, terapia hormonal — siga os sintomas dependentes de mastócitos como um sinal explícito de benefício e dano**, ao lado da monitorização padrão de coágulos e cardiovascular para qualquer via prescrita. O estado de MCAS pertence à conversa de risco/benefício como um fator, não como um veto, e não como um cheque em branco.
