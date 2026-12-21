@@ -7,7 +7,7 @@ categories: [Reproductive Lifespan, Postpartum, Immunology, ME/CFS, Patient Care
 lang: es
 ---
 
-Diez semanas después del parto, la fatiga que se levantó en el segundo trimestre vuelve — y no vuelve a donde estabas. Estás más abajo que antes del embarazo. Además eres madre de un recién nacido, con privación de sueño, y te dicen que así son los primeros meses.
+Diez semanas después del parto, la fatiga que remitió en el segundo trimestre vuelve — y no vuelve a donde estabas. Estás más abajo que antes del embarazo. Además eres madre de un recién nacido, con privación de sueño, y te dicen que así son los primeros meses.
 
 No te lo imaginas, y no son solo «los primeros meses». El posparto es una ventana de vulnerabilidad reconocida en la EM/SFC: para la recaída en mujeres que estuvieron mal durante el embarazo, y para el **inicio nuevo** en mujeres que estaban bien antes.
 
@@ -21,7 +21,7 @@ No te lo imaginas, y no son solo «los primeros meses». El posparto es una vent
 
 ## La versión corta, si solo lees una parte
 
-- **La ventana es real como observación clínica.** La recaída y el inicio se concentran aproximadamente en los **primeros 3–6 meses** tras el parto — un momento informado en la evidencia de revisión sistemática @Slack2023pregnancyReview y descrito en la literatura clínica @Thomas2022sexDifferences @Schacterle2004pregnancy.
+- **La ventana es real como observación clínica.** La recaída y el inicio se concentran aproximadamente en los **primeros 3–6 meses** tras el parto — un momento descrito en la evidencia de revisión sistemática @Slack2023pregnancyReview y descrito en la literatura clínica @Thomas2022sexDifferences @Schacterle2004pregnancy.
 - **El mecanismo es una hipótesis, no una medición.** El relato dominante es la **reconstitución inmunitaria**: el embarazo es un estado tolerogénico, la tolerancia se derrumba tras el parto, y en una mujer susceptible ese rebote puede permitir una reactivación patológica contra antígenos persistentes. El documento primario gradúa esta hipótesis con una certeza de alrededor de 0.40, extrapolada de la inmunología establecida del embarazo y los síndromes de reconstitución inmunitaria descritos en el VIH.
 - **Un segundo relato paralelo es la retirada de neuroesteroides.** La alopregnanolona, un metabolito de la progesterona que potencia los receptores GABA-A, está elevada 10–100 veces en el embarazo y cae tras el nacimiento. Su retirada puede desenmascarar inestabilidad autonómica y de sueño en la misma ventana.
 - **Esto es una *ventana* de inicio, no una causa raíz.** En la jerarquía causal del documento primario, el eje reproductivo es una capa moduladora: la retirada hormonal es el *escenario* que expone una vulnerabilidad. El proceso capaz de desencadenar, según el relato dominante, es el rebote inmunitario — no las hormonas en sí.
@@ -68,7 +68,7 @@ El encuadre que te protege es el que usa el material fuente: un brote posparto e
 
 La mayoría de la EM/SFC se estudia años después de su inicio, desde la memoria. La ventana posparto es un **evento delimitado en el tiempo, definido, con un estado desencadenante identificable** — el derrumbe del medio hormonal e inmunitario del embarazo. Es el experimento natural más limpio disponible para observar en tiempo real la transición de bien a enferma @Slack2023pregnancyReview.
 
-El estudio decisivo está especificado y es factible en principio: reclutar mujeres primíparas en riesgo (EM/SFC previa leve o en remisión, historia familiar, infección reciente por Epstein-Barr) antes o durante el embarazo, y seguir unas 150 de ellas durante 12 meses posparto con biobanco programado — células T reguladoras, función de células NK, títulos de EBV/HHV-6, alopregnanolona, estradiol y progesterona. La predicción declarada es que al menos el 2 % desarrolla EM/SFC de inicio nuevo o recaída dentro de la ventana de 3–6 meses, y que esas mujeres muestran un descenso de células T reguladoras más pronunciado y una señal de reactivación más alta entre el tercer trimestre y el mes tres que mujeres posparto sanas emparejadas. Certeza 0.45 como diseño de investigación — el patrón está informado, el mecanismo no está probado, y la cifra del 2 % es la meta de la propuesta, no una tasa medida.
+El estudio decisivo está especificado y es factible en principio: reclutar mujeres primíparas en riesgo (EM/SFC previa leve o en remisión, historia familiar, infección reciente por Epstein-Barr) antes o durante el embarazo, y seguir unas 150 de ellas durante 12 meses posparto con biobanco programado — células T reguladoras, función de células NK, títulos de EBV/HHV-6, alopregnanolona, estradiol y progesterona. La predicción declarada es que al menos el 2 % desarrolla EM/SFC de inicio nuevo o recaída dentro de la ventana de 3–6 meses, y que esas mujeres muestran un descenso de células T reguladoras más pronunciado y una señal de reactivación más alta entre el tercer trimestre y el mes tres que mujeres posparto sanas emparejadas. Certeza 0.45 como diseño de investigación — el patrón está descrito, el mecanismo no está probado, y la cifra del 2 % es la meta de la propuesta, no una tasa medida.
 
 **Falsado si** la incidencia dentro de la ventana no es mayor que en controles posparto emparejados, o si los marcadores de reconstitución inmunitaria no separan a las que desarrollan la enfermedad de las que no.
 

@@ -40,7 +40,7 @@ Nueve meses son un gran experimento forzado en fisiología inmunitaria, hormonal
 
 **Enfermedad de dominio metabólico → empeoramiento.** La gestación es una demanda metabólica y mitocondrial enorme e innegociable. Si el cuello de botella de la enfermedad es la producción de energía, la demanda puede desbordar la reserva. No se sale del crecimiento de un feto gestionando el ritmo.
 
-El resumen honesto: la división es coherente con una EM/SFC biológicamente heterogénea, y *sugiere* subtipos. No los demuestra. La afirmación más fuerte — que una prueba basal podría decirte en qué grupo estás — nunca se ha probado, y la lectura compatible con el nulo es que la división es en gran parte regresión a la media más expectativa: las mujeres que se sienten fatal en su peor momento se embarcan cerca de una subida natural.
+El resumen honesto: la división es coherente con una EM/SFC biológicamente heterogénea, y *sugiere* subtipos. No los demuestra. La afirmación más fuerte — que una prueba basal podría decirte en qué grupo estás — nunca se ha probado, y la lectura compatible con el nulo es que la división es en gran parte regresión a la media más expectativa: las mujeres que se sienten fatal en su peor momento se quedan embarazadas cerca de una subida natural.
 
 ---
 
@@ -67,7 +67,7 @@ No hay **ningún estudio prospectivo controlado de resultados obstétricos ni de
 - **La seguridad de la co-prescripción** en embarazo y lactancia — varios medicamentos comunes de la EM/SFC no tienen ningún dato de embarazo (una referencia fármaco a fármaco de los rangos de dosis y su significado está en [el artículo de la farmacopea](../../treatment/pharmacopoeia-dose-meaning/index.qmd)).
 - **Las consideraciones anestésicas** en pacientes con intolerancia ortostática y disautonomía (ver [el artículo de tratamiento del POTS](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd)).
 
-La consecuencia práctica es una instrucción al equipo de atención, no un protocolo: reúne a clínicos que conozcan la enfermedad (obstetra, anestesiista, médico de cabecera), planifica el parto y el manejo del dolor en torno a la preservación de energía, y revisa cada medicación actual para su seguridad en embarazo y lactancia *antes* de la concepción. Donde la literatura no tiene nada, la frase honesta es «no hay evidencia para esto», no un valor por defecto seguro.
+La consecuencia práctica es una instrucción al equipo de atención, no un protocolo: reúne a clínicos que conozcan la enfermedad (obstetra, anestesiista, médico de cabecera), planifica el parto y el manejo del dolor en torno a la preservación de energía, y revisa cada medicación actual para su seguridad en embarazo y lactancia *antes* de la concepción. Donde la literatura no tiene nada, la frase honesta es «no hay evidencia para esto», no un valor por defecto afirmado con seguridad.
 
 **El punto de referencia contemporáneo más cercano es post-infeccioso, no la EM/SFC.** Una cohorte retrospectiva de 150 embarazos con infección aguda por SARS-CoV-2 durante la gestación encontró que alrededor del 27 % experimentó al menos un síntoma de COVID larga — fatiga, dolor y síntomas de salud mental al frente — con desenlaces adversos distintos entre subcohortes @Adeyemi2025SARSCoV2Pregnancy. La COVID larga comparte solapamiento mecanístico con la EM/SFC y es una entidad distinta: esto apoya la vigilancia en un embarazo post-infeccioso; no sustituye a los datos de la EM/SFC.
 
