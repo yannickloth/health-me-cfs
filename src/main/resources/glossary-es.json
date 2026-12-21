@@ -13325,5 +13325,25 @@
     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Pramipexole"
    }
   ]
+ },
+ "LDSC": {
+  "label": "Regresión de Puntuación de LD (LDSC)",
+  "category": "method",
+  "definition": "Regresión de puntuación de LD (LDSC, LD Score Regression): un método estadístico que estima cuánto riesgo de enfermedad explican las variantes genéticas comunes (heredabilidad) y cuán fuertemente dos rasgos comparten efectos genéticos, usando solo datos resumen de asociación del genoma completo."
+ },
+ "eQTL": {
+  "label": "eQTL",
+  "category": "method",
+  "definition": "Locus de expresión de rasgo cuantitativo (eQTL): una variante de ADN cuya presencia altera el nivel de expresión de un gen. La colocalización de eQTL con señales de enfermedad puede implicar genes concretos."
+ },
+ "OSF": {
+  "label": "OSF",
+  "category": "method",
+  "definition": "Open Science Framework: un repositorio público donde los estudios depositan protocolos, datos suplementarios y estadísticas resumidas, como las estadísticas resumidas del GWAS de DecodeME."
+ },
+ "UKB": {
+  "label": "UKB",
+  "category": "method",
+  "definition": "UK Biobank: una gran cohorte poblacional británica con datos genéticos y de salud, que se usa habitualmente como controles poblacionales o cohortes de replicación en estudios genéticos."
  }
 }

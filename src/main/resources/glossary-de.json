@@ -14955,5 +14955,25 @@
     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Pramipexole"
    }
   ]
+ },
+ "LDSC": {
+  "label": "LDSC",
+  "category": "method",
+  "definition": "LD Score Regression: ein statistisches Verfahren, das schätzt, wie viel Krankheitsrisiko durch häufige genetische Varianten erklärt wird (Heritabilität) und wie stark zwei Merkmale genetische Effekte teilen — allein mit genomweiten Assoziations-Summenstatistiken."
+ },
+ "eQTL": {
+  "label": "eQTL",
+  "category": "method",
+  "definition": "Expression Quantitative Trait Locus (eQTL): eine DNA-Variante, deren Vorhandensein das Expressionsniveau eines Gens verändert. Die Kolokalisierung von eQTLs mit Krankheitssignalen kann bestimmte Gene implizieren."
+ },
+ "OSF": {
+  "label": "OSF",
+  "category": "method",
+  "definition": "Open Science Framework: ein öffentliches Repositorium, in dem Studien Protokolle, ergänzende Daten und Summenstatistiken ablegen — etwa die GWAS-Summenstatistiken von DecodeME."
+ },
+ "UKB": {
+  "label": "UKB",
+  "category": "method",
+  "definition": "UK Biobank: eine große britische Bevölkerungskohorte mit genetischen und Gesundheitsdaten, die in genetischen Studien häufig als Populationskontrollen oder Replikationskohorten verwendet wird."
  }
 }
