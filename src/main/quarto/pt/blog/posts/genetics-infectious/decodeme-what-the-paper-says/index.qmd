@@ -34,7 +34,7 @@ O artigo realizou seis GWAS: todos os casos, só mulheres, só homens, casos com
 
 *Fonte: Tabela 3 do preprint @DecodeME2025. Três dos oito rótulos (**FBXL4**, **OLFM4**, **CCPG1**) são atribuições de nível 2 ao gene mais próximo, sem colocalização de eQTL; os outros cinco são genes de nível 1 colocalizados com eQTL.*
 
-Olhe para aquela coluna central de números. **Os odds ratios vão de 0,93 a 1,10.** Não são «genes do EM/SFC» no sentido mendeliano. São pequenos desvios do risco populacional — exatamente o que a genética de traços complexos costuma encontrar. O resumo para leigos dos próprios autores diz-o com clareza: as variantes «não conseguem separar limpidamente quem está em risco e quem não está, e por isso não fornecem um teste definitivo» @DecodeME2025.
+Olhe para aquela coluna central de números. **Os odds ratios vão de 0,93 a 1,10.** Não são «genes do EM/SFC» no sentido mendeliano. São pequenos desvios do risco populacional — exatamente o que a genética de traços complexos costuma encontrar. O resumo para leigos dos próprios autores diz-o com clareza: as variantes «não conseguem distinguir claramente quem está em risco e quem não está, e por isso não fornecem um teste definitivo» @DecodeME2025.
 
 Mais dois números ancoram o artigo:
 
@@ -45,7 +45,7 @@ Mais dois números ancoram o artigo:
 
 ## O que o artigo mostra realmente sobre o mecanismo
 
-Três resultados são frequentemente deturpados nas reprises.
+Três resultados são frequentemente deturpados nas recontagens.
 
 **Enriquecimento em tecido cerebral — ao nível do tecido, não do tipo celular.** A análise gene-tecido MAGMA encontrou enriquecimento significativo da expressão em 13 de 54 tecidos — e os 13 eram regiões cerebrais @DecodeME2025. É um resultado estatisticamente robusto. Mas o texto principal da DecodeME **não contém qualquer análise de tipo celular**. As afirmações sobre tipos celulares (neurónios espinhosos médios, interneurónios corticais) vêm de análises separadas de atlas de referência pós-GWAS, e o documento primário avalia-as separadamente e em nível mais baixo @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
 

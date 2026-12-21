@@ -23,7 +23,7 @@ El mismo artículo enumera otros genes de respuesta a infecciones dentro de los 
 
 ---
 
-## La salvedad que debe viajar con ella
+## La salvedad que debe acompañarla
 
 El estrato sin infección tiene aproximadamente un **40 % menos de casos** que el estrato con infección, y el artículo no publica ningún análisis de potencia específico por estrato @DecodeME2025. Con odds ratios tan pequeños (0,93–1,10 en los ocho loci), el nulo de ese estrato está confundido con menor potencia.
 
@@ -72,7 +72,7 @@ Cada afirmación anterior hereda las mismas condiciones de contorno. No son nota
 | Si esto es verdad | Entonces esta afirmación falla |
 |---|---|
 | Un test formal de interacción no muestra heterogeneidad OLFM4 × inicio | La especificidad del inicio infeccioso se derrumba |
-| El submuestreo con n emparejado (5.841 vs. 5.841) elimina la diferencia entre estratos | El nulo sin infección era pura potencia |
+| El submuestreo con n emparejado (5.841 vs. 5.841) elimina la diferencia entre estratos | El nulo sin infección se debía solo a la falta de potencia |
 | La replicación pendiente dirigida al UKB de DecodeME replica <4/8 loci | El determinismo de la selección de casos se debilita |
 | La fenotipificación dual en una submuestra muestra loci solapados | La historia de dos arquitecturas se derrumba |
 | Un GWAS del cromosoma X encuentra señales | La predominancia femenina gana un anclaje genético |

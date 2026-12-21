@@ -23,7 +23,7 @@ O mesmo artigo enumera outros genes de resposta a infeções dentro dos oito int
 
 ---
 
-## A ressalva que tem de viajar com ela
+## A ressalva que a deve acompanhar
 
 O estrato sem infeção tem cerca de **40 % menos casos** do que o estrato com infeção, e o artigo não publica qualquer análise de potência específica por estrato @DecodeME2025. Com odds ratios tão pequenos (0,93–1,10 nos oito loci), o nulo desse estrato está confundido com menor potência.
 
@@ -72,7 +72,7 @@ Cada afirmação acima herda as mesmas condições-limite. Não são notas de ro
 | Se isto for verdade | Então esta afirmação falha |
 |---|---|
 | Um teste formal de interação não mostra heterogeneidade OLFM4 × início | A especificidade do início infecioso colapsa |
-| A subamostragem com n emparelhado (5.841 vs 5.841) elimina a diferença entre estratos | O nulo sem infeção era pura potência |
+| A subamostragem com n emparelhado (5.841 vs 5.841) elimina a diferença entre estratos | O nulo sem infeção devia-se apenas à falta de potência |
 | A replicação pendente da DecodeME dirigida ao UKB replica <4/8 loci | O determinismo da seleção de casos enfraquece |
 | A fenotipagem dupla numa subamostra mostra loci sobrepostos | A história das duas arquiteturas colapsa |
 | Um GWAS do cromossoma X encontra sinais | A predominância feminina ganha uma âncora genética |

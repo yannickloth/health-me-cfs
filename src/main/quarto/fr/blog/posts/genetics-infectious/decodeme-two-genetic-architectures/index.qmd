@@ -62,7 +62,7 @@ La structure réciproque — chaque étude annule l'autre — rend le pur hasard
 Malgré des loci disjoints, les gènes du biobanque ne sont pas mécanistiquement étrangers :
 
 - **GRIN2A** code une sous-unité du récepteur NMDA — en plein dans le thème de la synapse glutamatergique de la méta-analyse Maccallini 2026 @Maccallini2026metaGWAS @Slaughter2026BiobankGWAS.
-- **CLYBL** code la citramalyl-CoA lyase, et son signal directeur colocalise avec une **expression réduite de CLYBL dans le putamen** (probabilité postérieure 99,4 %) — un signal métabolique des ganglions de la base @Slaughter2026BiobankGWAS. (La variante stop-gain *Arg259* elle-même, tronquante, n'était *pas* associée.)
+- **CLYBL** code la citramalyl-CoA lyase, et son signal directeur colocalise avec une **expression réduite de CLYBL dans le putamen** (probabilité postérieure 99,4 %) — un signal métabolique des ganglions de la base @Slaughter2026BiobankGWAS. (La variante stop-gain *Arg259* elle-même — une variante tronquante — n'était *pas* associée.)
 - **RORA** est un récepteur nucléaire lié à la régulation circadienne et neuro-inflammatoire.
 
 Une possibilité testable est donc que les deux ensembles de loci convergent au niveau de la **voie** là où ils divergent au niveau de la variante : deux architectures pointant vers une biologie synaptique/neuronale avec des modificateurs métaboliques et neuro-immuns. C'est une hypothèse, pas un résultat — aucun test d'enrichissement n'a été rapporté pour les loci du biobanque dans le texte principal du preprint.

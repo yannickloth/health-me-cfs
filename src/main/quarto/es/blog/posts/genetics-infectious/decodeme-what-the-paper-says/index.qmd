@@ -34,7 +34,7 @@ El artículo realizó seis GWAS: todos los casos, solo mujeres, solo hombres, ca
 
 *Fuente: Tabla 3 del preprint @DecodeME2025. Tres de las ocho etiquetas (**FBXL4**, **OLFM4**, **CCPG1**) son asignaciones de nivel 2 al gen más cercano sin colocalización eQTL; las otras cinco son genes de nivel 1 con colocalización eQTL.*
 
-Mira esa columna central de cifras. **Los odds ratios van de 0,93 a 1,10.** No son “genes del EM/SFC” en el sentido mendeliano. Son pequeños desplazamientos del riesgo poblacional — exactamente lo que la genética de rasgos complejos suele encontrar. El resumen para legos de los propios autores lo dice con claridad: las variantes “no pueden separar limpiamente quién está en riesgo y quién no, y por tanto no ofrecen una prueba definitiva” @DecodeME2025.
+Mira esa columna central de cifras. **Los odds ratios van de 0,93 a 1,10.** No son “genes del EM/SFC” en el sentido mendeliano. Son pequeños desplazamientos del riesgo poblacional — exactamente lo que la genética de rasgos complejos suele encontrar. El resumen para legos de los propios autores lo dice con claridad: las variantes “no pueden distinguir con claridad quién está en riesgo y quién no, y por tanto no ofrecen una prueba definitiva” @DecodeME2025.
 
 Otras dos cifras anclan el artículo:
 
@@ -47,7 +47,7 @@ Otras dos cifras anclan el artículo:
 
 Tres hallazgos suelen deformarse en los relatos.
 
-**Enriquecimiento en tejido cerebral — a nivel de tejido, no de tipo celular.** El análisis gen-tejido MAGMA encontró enriquecimiento significativo de expresión en 13 de 54 tejidos — y los 13 eran regiones cerebrales @DecodeME2025. Es un resultado estadísticamente robusto. Pero el texto principal de DecodeME **no contiene ningún análisis de tipo celular**. Las afirmaciones de tipo celular (neuronas espinosas medianas, interneuronas corticales) provienen de análisis separados de atlas de referencia posteriores al GWAS, y el documento primario los califica por separado y más bajo @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
+**Enriquecimiento en tejido cerebral — a nivel de tejido, no de tipo celular.** El análisis gen-tejido MAGMA encontró enriquecimiento significativo de expresión en 13 de 54 tejidos — y los 13 eran regiones cerebrales @DecodeME2025. Es un resultado estadísticamente robusto. Pero el texto principal de DecodeME **no contiene ningún análisis de tipo celular**. Las afirmaciones de tipo celular (neuronas espinosas medianas, interneuronas corticales) provienen de análisis separados de atlas de referencia posteriores al GWAS, y el documento primario los evalúa por separado y con una calificación más baja @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
 
 **La señal inmunitaria.** El resumen del artículo concluye que “tanto procesos inmunológicos como neurológicos están implicados en el riesgo genético del EM/SFC” @DecodeME2025. Tres de los ocho loci se sitúan cerca de genes de respuesta a infecciones — *BTN2A2*, *OLFM4* y *RABGAP1L* — y el locus *CA10* colocaliza con dolor crónico multisitio (probabilidad posterior 92,8 %) @DecodeME2025. Lo que DecodeME *no* probó es el enriquecimiento en tipos celulares inmunitarios: el “nulo inmunitario” de nuestra serie de julio se apoya en una única prueba de referencia en ratón, con poca potencia, de un análisis separado no publicado, no en DecodeME. Las entradas de julio exageraron ese nulo. Hemos corregido los pasajes correspondientes en el documento primario.
 

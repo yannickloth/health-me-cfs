@@ -41,7 +41,7 @@ Portanto, a não replicação corre nos dois sentidos:
 - Os oito loci da DecodeME **não** sobreviveram à correção para testes múltiplos na replicação externa com biobancos (R-1 apenas nominal em 9/22; R-2 nulo) @DecodeME2025.
 - Os sete loci replicados do biobanco **não se associam** na DecodeME @Slaughter2026BiobankGWAS.
 
-Nenhum dos dois conjuntos são «os genes do EM/SFC». Talvez nenhum o seja.
+Nenhum dos dois conjuntos é «os genes do EM/SFC». Talvez nenhum o seja.
 
 ---
 

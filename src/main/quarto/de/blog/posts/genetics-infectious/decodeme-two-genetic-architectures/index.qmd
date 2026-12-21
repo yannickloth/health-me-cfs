@@ -21,7 +21,7 @@ Das ist kein Skandal. Es ist das interessanteste Ergebnis im Feld.
 
 | | DecodeME | Biobank-GWAS (Slaughter 2026) |
 |---|---|---|
-| Entdeckungsfälle | 15.579 (Community, CCC/IOM + PEM) | 1.268 (UK Biobank, multipel belegt) |
+| Entdeckungsfälle | 15.579 (Community-Rekrutierung, CCC/IOM + PEM) | 1.268 (UK Biobank, mit mehreren Belegen) |
 | Replikation | Externe Biobanken: Null nach Korrektur | Disjunkte UKB + All of Us: 7 Loci repliziert |
 | Loci | RABGAP1L, BTN2A2, FBXL4, SUDS3, OLFM4, CCPG1, CA10, ARFGEF2/CSE1L | ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1 |
 | Überlappung | **Null** | **Null** |
@@ -30,7 +30,7 @@ Sieben Loci replizierten sich über unabhängige Kohorten — laut ihren Autor:i
 
 ---
 
-## Das wechselseitige Null
+## Das wechselseitige Nullresultat
 
 Das Biobank-Team machte den ehrlichen Test. Es schaute seine sieben replizierten Varianten in 2.143 DecodeME-Fällen gegen 191.336 Kontrollen britischer weißer Abstammung nach. Nur vier der sieben Varianten waren in den qualitätskontrollierten Genotypdaten von DecodeME vorhanden — und **keine der vier war mit ME/CFS assoziiert**, trotz 83–100 % Power, die Biobank-Effektstärken zu entdecken @Slaughter2026BiobankGWAS.
 
@@ -38,10 +38,10 @@ Die Allelfrequenzen selbst unterschieden sich zwischen DecodeME-Fällen und den 
 
 Die Nicht-Replikation läuft also in beide Richtungen:
 
-- Die acht DecodeME-Loci **überstanden** die Korrektur für multiples Testen in der externen Biobank-Replikation **nicht** (R-1 nur nominal bei 9/22; R-2 null) @DecodeME2025.
+- Die acht DecodeME-Loci überstanden die Korrektur für multiples Testen in der externen Biobank-Replikation **nicht** (R-1 nur nominal bei 9/22; R-2 null) @DecodeME2025.
 - Die sieben replizierten Biobank-Loci **assoziieren nicht** in DecodeME @Slaughter2026BiobankGWAS.
 
-Keiner der beiden Sätze sind „die ME/CFS-Gene“. Vielleicht ist es keiner.
+Keiner der beiden Sätze ist „die ME/CFS-Gene“. Vielleicht ist es keiner.
 
 ---
 

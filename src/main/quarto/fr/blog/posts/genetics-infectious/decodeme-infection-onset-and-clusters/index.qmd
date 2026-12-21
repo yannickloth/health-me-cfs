@@ -17,13 +17,13 @@ DecodeME a réalisé des analyses pangénomiques séparées pour les cas ayant r
 
 L'analyse avec début infectieux a trouvé trois loci significatifs à l'échelle du génome. L'analyse sans début infectieux en a trouvé **zéro** @DecodeME2025.
 
-Un signal porte la différence : **OLFM4**. Son estimation d'effet était presque trois fois plus grande dans les cas à début infectieux (β = 0,095 ± 0,017, −log₁₀p = 7,59) que dans la strate sans infection (β = 0,034 ± 0,022, −log₁₀p = 0,93), et il n'a atteint la signification pangénomique que dans le GWAS à début infectieux @DecodeME2025. OLFM4 — une attribution de niveau 2 au gène le plus proche, non un gène causal colocalisé avec des eQTL — code l'olfactomédine-4, une protéine des granules neutrophiles qui supprime les réponses antibactériennes et inflammatoires : un pont plausible entre la biologie de la réponse aux infections et le début de la maladie @DecodeME2025.
+Un seul signal fait la différence : **OLFM4**. Son estimation d'effet était presque trois fois plus grande dans les cas à début infectieux (β = 0,095 ± 0,017, −log₁₀p = 7,59) que dans la strate sans infection (β = 0,034 ± 0,022, −log₁₀p = 0,93), et il n'a atteint la signification pangénomique que dans le GWAS à début infectieux @DecodeME2025. OLFM4 — une attribution de niveau 2 au gène le plus proche, non un gène causal colocalisé avec des eQTL — code l'olfactomédine-4, une protéine des granules neutrophiles qui supprime les réponses antibactériennes et inflammatoires : un pont plausible entre la biologie de la réponse aux infections et le début de la maladie @DecodeME2025.
 
 Le même article énumère d'autres gènes de réponse aux infections au sein des huit intervalles associés : *BTN2A2* (butyrophiline — discrimination des antigènes par les cellules T), *RABGAP1L* (favorise l'expulsion des streptocoques et limite la réplication virale), *ZNFX1* (un senseur d'ARN viral stimulé par l'interféron) et *TRIM38* (freine les réponses excessives aux virus à ADN) @DecodeME2025. Et deux autres loci pointent vers une autre biologie : *SUDS3*, un régulateur négatif de l'inflammation microgliale (colocalisé dans 22 tissus), et *FBXL4*, dont les mutations mendéliennes causent une augmentation de la mitophagie et une déplétion de l'ADN mitochondrial @DecodeME2025.
 
 ---
 
-## La réserve qui doit voyager avec elle
+## La réserve qui doit l'accompagner
 
 La strate sans infection compte environ **40 % de cas de moins** que la strate avec infection, et l'article ne publie aucune analyse de puissance propre à la strate @DecodeME2025. Avec des odds ratios aussi petits (0,93–1,10 sur les huit loci), le nul de cette strate est confondu avec une moindre puissance.
 
@@ -59,7 +59,7 @@ Chaque affirmation ci-dessus hérite des mêmes conditions aux limites. Ce ne so
 
 1. **Les trois articles primaires sont des preprints.** Pas de relecture par les pairs. Ils portent un plafond de certitude de 0,50 selon les règles d'évaluation des preuves du projet.
 2. **Ascendance européenne uniquement.** La cohorte DecodeME est blanche à 96,5 % ; la cohorte de découverte biobanque est britannique blanche. La généralisation à d'autres ascendances est inconnue.
-3. **Biais de recrutement par internet.** 84,5 % de femmes (contre 79,4 % dans la cohorte anglaise G93.3 — G93.3 est le code CIM-10 du syndrome de fatigue post-virale), moins de participants âgés, et les étiquettes de gravité penchent vers léger/modéré selon les définitions NICE — bien que 13,2 % des cas génotypés fussent sévères ou très sévères (12,4 % sévères, 0,8 % très sévères, 28,7 % légers, 58,2 % modérés).
+3. **Biais de recrutement par internet.** 84,5 % de femmes (contre 79,4 % dans la cohorte anglaise G93.3 — G93.3 est le code CIM-10 du syndrome de fatigue post-virale), moins de participants âgés, et les étiquettes de gravité penchent vers léger/modéré selon les définitions NICE — — mais 13,2 % des cas génotypés étaient sévères ou très sévères (12,4 % sévères, 0,8 % très sévères, 28,7 % légers, 58,2 % modérés).
 4. **Aucune analyse locus × gravité** n'est publiée — les résultats génétiques ne sont stratifiés par gravité nulle part dans cette base de preuves.
 5. **Niveau tissu ≠ niveau type cellulaire.** L'enrichissement de DecodeME est au niveau du tissu (13/13 tissus cérébraux par MAGMA) ; il n'inclut aucune analyse de type cellulaire. Les affirmations sur les types cellulaires viennent d'analyses séparées d'atlas de référence du même GWAS @Duncan2025cellTypeBrain @Siletti2023.
 6. **Les chromosomes X et Y ne sont pas testés.** Aucun biais de sexe aux huit loci ; la prévalence féminine d'environ 80 % reste génétiquement inexpliquée.
@@ -72,7 +72,7 @@ Chaque affirmation ci-dessus hérite des mêmes conditions aux limites. Ce ne so
 | Si ceci est vrai | Alors cette affirmation échoue |
 |---|---|
 | Un test formel d'interaction ne montre aucune hétérogénéité OLFM4 × début | La spécificité du début infectieux s'effondre |
-| Un sous-échantillonnage à n apparié (5 841 vs 5 841) supprime la différence entre strates | Le nul sans infection était pure puissance |
+| Un sous-échantillonnage à effectif apparié (5 841 vs 5 841) supprime la différence entre strates | Le nul sans infection n'était dû qu'à un manque de puissance |
 | La réplication ciblée UKB en attente de DecodeME réplique <4/8 loci | Le déterminisme de la sélection des cas s'affaiblit |
 | La phénotypisation double dans un sous-échantillon montre des loci qui se recouvrent | L'histoire des deux architectures s'effondre |
 | Un GWAS du chromosome X trouve des signaux | La prédominance féminine gagne une ancre génétique |

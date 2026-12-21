@@ -7,7 +7,7 @@ categories: [Genetics, ME/CFS, Evidence, Self-Correction]
 lang: fr
 ---
 
-Vous avez lu les titres : la plus grande étude génétique de l'EM/SFC jamais réalisée, huit loci à l'échelle du génome, le débat immunitaire contre neurologique tranché. La série de juillet sur ce blog a raconté cette histoire en quatre parties.
+Vous avez lu les titres : la plus grande étude génétique de l'EM/SFC jamais réalisée, huit loci à l'échelle du génome, le débat entre immunitaire et neurologique tranché. La série de juillet sur ce blog a raconté cette histoire en quatre parties.
 
 Cette semaine, nous sommes retournés à la source elle-même — les 45 pages du preprint DecodeME — et avons vérifié nos propres résumés face à l'article. Une partie de ce que nous avions écrit a tenu. Une autre non. C'est le premier de trois billets sur ce que change une lecture attentive du texte primaire.
 
@@ -15,7 +15,7 @@ Cette semaine, nous sommes retournés à la source elle-même — les 45 pages d
 
 ## L'article, dans ses propres chiffres
 
-Le consortium DecodeME a recruté des personnes au Royaume-Uni entre septembre 2022 et janvier 2024 par les réseaux sociaux, des podcasts et une communication menée par les patients — incluant délibérément des personnes confinées chez elles ou alitées au moyen d'un kit d'ADN « cracher et poster » @DecodeME2025.
+Le consortium DecodeME a recruté des personnes au Royaume-Uni entre septembre 2022 et janvier 2024 par les réseaux sociaux, les podcasts et une communication menée par les patients — incluant délibérément des personnes confinées chez elles ou alitées au moyen d'un kit d'ADN « cracher et poster » @DecodeME2025.
 
 **21 620 personnes répondaient aux critères de l'étude** : un diagnostic d'EM/SFC posé par un professionnel de santé, un malaise post-effort (PEM) obligatoire, et les critères du Consensus canadien et/ou de l'Institute of Medicine. Parmi elles, **15 579 cas d'ascendance européenne** ont passé le contrôle qualité et sont entrés dans l'étude d'association pangénomique primaire, comparés à **259 909 témoins de population de l'UK Biobank** sur 8 835 520 variantes @DecodeME2025.
 
@@ -45,7 +45,7 @@ Deux autres chiffres ancrent l'article :
 
 ## Ce que l'article montre réellement sur le mécanisme
 
-Trois résultats sont souvent déformés dans les reprises.
+Trois résultats sont souvent déformés dans les récits qu'on en fait.
 
 **Enrichissement dans le tissu cérébral — au niveau du tissu, pas du type cellulaire.** L'analyse gène-tissu MAGMA a trouvé un enrichissement significatif de l'expression dans 13 tissus sur 54 — et les 13 étaient des régions cérébrales @DecodeME2025. C'est un résultat statistiquement robuste. Mais le texte principal de DecodeME **ne contient aucune analyse de type cellulaire**. Les affirmations sur les types cellulaires (neurones épineux moyens, interneurones corticaux) viennent d'analyses distinctes d'atlas de référence post-GWAS, et le document primaire les évalue séparément et plus bas @Maccallini2026metaGWAS @Siletti2023 @Lee2026geneticOverlap @Duncan2025cellTypeBrain.
 

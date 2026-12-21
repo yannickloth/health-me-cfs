@@ -17,20 +17,20 @@ DecodeME führte getrennte genomweite Scans für Fälle durch, die eine Infektio
 
 Der Scan mit Infektionsbeginn fand drei genomweit signifikante Loci. Der Scan ohne Infektionsbeginn fand **null** @DecodeME2025.
 
-Ein Signal trägt den Unterschied: **OLFM4**. Sein Effektschätzer war bei Fällen mit Infektionsbeginn fast dreimal so groß (β = 0,095 ± 0,017, −log₁₀p = 7,59) wie im Stratum ohne Infektion (β = 0,034 ± 0,022, −log₁₀p = 0,93), und es erreichte genomweite Signifikanz nur im GWAS mit Infektionsbeginn @DecodeME2025. OLFM4 — eine Tier-2-Zuordnung zum nächstgelegenen Gen statt eines eQTL-kolokalisierten kausalen Gens — kodiert Olfactomedin-4, ein Neutrophilen-Granula-Protein, das antibakterielle und entzündliche Antworten unterdrückt: eine plausible Brücke zwischen Infektionsantwort-Biologie und Krankheitsbeginn @DecodeME2025.
+Ein Signal macht den Unterschied: **OLFM4**. Sein Effektschätzer war bei Fällen mit Infektionsbeginn fast dreimal so groß (β = 0,095 ± 0,017, −log₁₀p = 7,59) wie im Stratum ohne Infektion (β = 0,034 ± 0,022, −log₁₀p = 0,93), und es erreichte genomweite Signifikanz nur im GWAS mit Infektionsbeginn @DecodeME2025. OLFM4 — eine Tier-2-Zuordnung zum nächstgelegenen Gen statt eines eQTL-kolokalisierten kausalen Gens — kodiert Olfactomedin-4, ein Neutrophilen-Granula-Protein, das antibakterielle und entzündliche Antworten unterdrückt: eine plausible Brücke zwischen Infektionsantwort-Biologie und Krankheitsbeginn @DecodeME2025.
 
 Das Paper nennt weitere Infektionsantwort-Gene innerhalb der acht assoziierten Intervalle: *BTN2A2* (Butyrophilin — T-Zell-Antigendiskriminierung), *RABGAP1L* (fördert die Ausstoßung von Streptokokken und begrenzt die Virusreplikation), *ZNFX1* (ein interferon-stimulierter RNA-Virus-Sensor) und *TRIM38* (dämpft übermäßige DNA-Virus-Antworten) @DecodeME2025. Und zwei weitere Loci deuten auf andere Biologie: *SUDS3*, ein negativer Regulator der Mikroglia-Entzündung (in 22 Geweben kolokalisiert), und *FBXL4*, dessen Mendel-Mutationen gesteigerte Mitophagie und mitochondriale DNA-Depletion verursachen @DecodeME2025.
 
 ---
 
-## Der Vorbehalt, der mitreisen muss
+## Der Vorbehalt, der sie begleiten muss
 
-Das Stratum ohne Infektion hat etwa **40 % weniger Fälle** als das Stratum mit Infektion, und das Paper veröffentlicht keine stratumspezifische Power-Analyse @DecodeME2025. Bei so kleinen Odds Ratios (0,93–1,10 über die acht Loci) ist das Null dieses Stratums mit reduzierter Power konfundiert.
+Das Stratum ohne Infektion hat etwa **40 % weniger Fälle** als das Stratum mit Infektion, und das Paper veröffentlicht keine stratumspezifische Power-Analyse @DecodeME2025. Bei so kleinen Odds Ratios (0,93–1,10 über die acht Loci) ist das Nullresultat dieses Stratums mit reduzierter Power konfundiert.
 
 Die zutreffende Aussage lautet also:
 
 - **Gestützt:** Die OLFM4-Assoziation ist bei Fällen mit Infektionsbeginn stärker, und der Scan mit Infektionsbeginn fand drei signifikante Loci, während der Scan ohne Infektion keinen fand.
-- **Griffig, nicht etabliert:** dass ME/CFS mit Infektionsbeginn und ohne Infektionsbeginn genetisch getrennte Populationen sind.
+- **Hinweisend, nicht etabliert:** dass ME/CFS mit Infektionsbeginn und ohne Infektionsbeginn genetisch getrennte Populationen sind.
 - **Jetzt testbar:** ein formaler Infektionsstatus-×-Varianten-Interaktionstest an OLFM4 und ein gepowertes Nachschlagen in der ausstehenden UK-Biobank-Replikation @DecodeME2025.
 
 Das Primärdokument führt dies als Hypothese, mit angehängtem Power-Vorbehalt.
@@ -49,7 +49,7 @@ Eine zweite DecodeME-Analyse (St-Jean et al., Juli 2026) clusterte 19.019 Teilne
 | Geschlecht | Frauen überrepräsentiert; höhere Gesamtsymptomprävalenz | — |
 | Genetik | **Keine Variante mit Cluster-Zugehörigkeit assoziiert** | — |
 
-Lesen Sie die letzte Zeile sorgfältig: Die klinischen Subtypen sind real und mit dem Beginn verknüpft, aber innerhalb der DecodeME-Kohorte **nicht genetisch getrennt**. Das infektionsstratifizierte *OLFM4*-Signal und die Symptomlast-Cluster stimmen überein — infektionsausgelöste Fälle sind symptomatischer und tragen das stärkere OLFM4-Signal —, aber beide Analysen beziehen sich auf die **dieselbe Kohorte**. Sie sind eine Kohorten-interne Konvergenz, keine zwei unabhängigen Replikationen.
+Lesen Sie die letzte Zeile sorgfältig: Die klinischen Subtypen sind real und mit dem Beginn verknüpft, aber innerhalb der DecodeME-Kohorte **nicht genetisch getrennt**. Das infektionsstratifizierte *OLFM4*-Signal und die Symptomlast-Cluster stimmen überein — infektionsausgelöste Fälle sind symptomatischer und tragen das stärkere OLFM4-Signal —, aber beide Analysen beziehen sich auf die **dieselbe Kohorte**. Sie sind eine Konvergenz innerhalb derselben Kohorte, keine zwei unabhängigen Replikationen.
 
 ---
 
@@ -63,7 +63,7 @@ Jede Aussage oben erbt dieselben Randbedingungen. Das sind keine Fußnoten; sie 
 4. **Keine Locus-×-Schweregrad-Analyse** ist veröffentlicht — genetische Ergebnisse sind in dieser Evidenzbasis nirgends nach Schweregrad stratifiziert.
 5. **Gewebeebene ≠ Zelltypenebene.** DecodeMEs Anreicherung ist auf Gewebeebene (13/13 Hirngewebe per MAGMA); sie enthält keine Zelltyp-Analyse. Die Zelltyp-Aussagen stammen aus separaten Referenzatlas-Analysen desselben GWAS @Duncan2025cellTypeBrain @Siletti2023.
 6. **X- und Y-Chromosomen sind ungetestet.** Kein Geschlechts-Bias an den acht Loci; ~80 % weibliche Prävalenz bleibt genetisch unerklärt.
-7. **Berichts-Eigenheiten.** Das Abstract-„vier Loci assoziiert bei p < 0,05“ lässt aus, dass keiner die Korrektur überstand; die R-2-Replikationsstichprobengröße unterscheidet sich zwischen Tabelle 4 und dem Text des Preprints. Die Supplement-Tabellen S1–S8 wurden nicht unabhängig verifiziert.
+7. **Eigenheiten der Berichterstattung.** Das Abstract-„vier Loci assoziiert bei p < 0,05“ lässt aus, dass keiner die Korrektur überstand; die R-2-Replikationsstichprobengröße unterscheidet sich zwischen Tabelle 4 und dem Text des Preprints. Die Supplement-Tabellen S1–S8 wurden nicht unabhängig verifiziert.
 
 ---
 
@@ -72,7 +72,7 @@ Jede Aussage oben erbt dieselben Randbedingungen. Das sind keine Fußnoten; sie 
 | Wenn das zutrifft | Dann scheitert diese Aussage |
 |---|---|
 | Ein formaler Interaktionstest zeigt keine OLFM4-×-Beginn-Heterogenität | Infektionsbeginn-Spezifität kollabiert |
-| Gematchtes-n-Subsampling (5.841 vs. 5.841) beseitigt den Stratum-Unterschied | Das Null ohne Infektion war reine Power |
+| Subsampling mit angeglichenem n (5.841 vs. 5.841) beseitigt den Stratum-Unterschied | Das Nullresultat ohne Infektion war allein durch zu geringe Power bedingt |
 | DecodeMEs ausstehende UKB-gerichtete Replikation repliziert <4/8 Loci | Fallauswahl-Determinismus schwächt sich ab |
 | Duale Phänotypisierung einer Teilstichprobe zeigt überlappende Loci | Die Zwei-Architekturen-Geschichte kollabiert |
 | Ein X-Chromosom-GWAS findet Signale | Weibliche Prädominanz bekommt einen genetischen Anker |
