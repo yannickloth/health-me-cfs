@@ -56,7 +56,7 @@ deliberate epistemic hedging and patient-safety instructions.
 | ME/CFS | ME/CFS | EM/SFC | EM/SFC | EM/SFC |
 | CFS (bare) | CFS | SFC | SFC | SFC |
 | chronic fatigue syndrome | Chronisches Erschöpfungssyndrom | syndrome de fatigue chronique | síndrome de fatiga crónica | síndrome de fadiga crónica |
-| post-exertional malaise (PEM) | Post-Exertional Malaise (PEM) | malaise post-effort (PEM) | malaise post-esfuerzo (PEM) | malaise pós-esforço (PEM) |
+| post-exertional malaise (PEM) | Post-Exertional Malaise (PEM) | malaise post-effort (PEM) | malestar post-esfuerzo (PEM) | mal-estar pós-esforço (PEM) |
 | POTS / MCAS / AMH / FSH / DXA / CRP / TSH / VTE / RCT / HPA / 25(OH)D / H1 / H2 / FGF23 / IL-6 | keep the acronym; expand once at first use in target language | same | same | same |
 | PCOS | PCOS (polyzystisches Ovarsyndrom) | SOPK (syndrome des ovaires polykystiques) | SOP (síndrome de ovario poliquístico) | SOP (síndrome dos ovários policísticos) |
 | HRT | Hormontherapie (HT) | traitement hormonal (TH) | terapia hormonal (TH) | terapia hormonal (TH) |

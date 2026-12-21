@@ -1,0 +1,117 @@
+---
+title: "Der Zyklus, um den Sie Ihren Alltag planen können — Symptomschübe, Lutealphase und ein Widerspruch, den niemand geklärt hat"
+description: "Viele Frauen mit ME/CFS bemerken, dass sich die Symptome monatlich bündeln, am schlimmsten in der Woche vor der Menstruation und um die Blutung herum. Hier ist die Physiologie, die vorgeschlagen wurde — Blutvolumen und Gefäßstütze in der Lutealphase — die Studie mit zehn Frauen, die sie fand, die Studie desselben Labors, die sie nicht reproduzieren konnte, was zyklusbewusstes Pacing wert ist, und das Problem der umgekehrten Kausalität darunter."
+author: "Yannick Loth"
+date: "2026-12-09"
+categories: [Reproductive Lifespan, Menstrual Cycle, Autonomic, Pacing, ME/CFS]
+lang: de
+---
+
+Tag sechsundzwanzig. Am Dienstag haben Sie sich gut gefühlt — Sie haben die Wäsche sogar im Stehen gemacht. Jetzt sind Ihre Beine schwer beim Stehen, der Nebel hat ein Gewicht, und der Krampf im unteren Rücken ist das Warnzeichen: Er kommt. Sie haben das oft genug erlebt, dass Sie es nicht mehr Überraschung nennen. Sie nennen es die Woche.
+
+Dann sagt Ihnen eine Ärztin oder ein Arzt höflich, dass Ihre Symptome unvorhersehbar sind. Sie haben die Daten aufgeschrieben, also sind Sie nicht sicher, dass das stimmt — und Sie haben auch bemerkt, dass „es folgt meinem Zyklus“ meist nur ein Achselzucken eingebracht hat. Diese Reaktion ist verteidigbar: Die Messung, die klären würde, ob er folgt, wurde bei den Menschen, die darüber berichten, nie durchgeführt.
+
+Dieser Artikel handelt davon, was die Forschung zu Zyklusphasen bei ME/CFS und POTS tatsächlich enthält: eine echte und wiederholte Beobachtung von Patientinnen, eine kleine physiologische Studie, die einen Mechanismus anbot, eine zweite kleine Studie derselben Gruppe, die ihn nicht bestätigen konnte, und eine praktische Pacing-Idee, die niemand getestet hat.
+
+---
+
+## Zuerst eine klare Warnung
+
+*Ich bin kein Arzt, und das hier ist eine Erklärung, kein Behandlungsplan. Nichts hier ist ein Grund, ein Medikament, ein Hormon oder ein Nahrungsergänzungsmittel zu beginnen, abzusetzen oder zu ändern. Die Pacing-Vorschläge unten ändern nur die Planung, nicht die Medikamentendosen. Wenn die Blutung sehr stark ist (eine Binde oder einen Tampon stündlich durchweicht, große Gerinnsle, sich ohnmächtig fühlen), braucht das eine ärztliche Abklärung, nicht einen Kalender.*
+
+---
+
+## Die Kurzfassung, falls Sie nur einen Teil lesen
+
+- **Auf der Ebene der Beobachtung bestätigt:** In Studien mit prämenopausalen Frauen mit ME/CFS werden Müdigkeit, Schmerzen und orthostatische Symptome in der **späten Lutealphase und der Menstruationsphase** als schlimmer berichtet und um den **Eisprung** herum als besser, und niedrigere Östradiol- und Progesteronwerte gehen mit höheren Symptomwerten einher @Thomas2022sexDifferences. Das ist beobachtend, meist retrospektiv, und stammt aus einer Review-Synthese, nicht aus einer großen hormonbestätigten Kohorte.
+- **Hypothese, nicht geklärt:** Eine Studie mit zehn Frauen mit POTS fand, dass die orthostatische Toleranz in der mittleren Lutealphase besser war und Präsynkope in der frühen Follikelphase häufiger @Fu2010menstrualCyclePOTS. Eine spätere Studie mit zehn Frauen desselben Labors fand keinen Zykluseffekt auf Präsynkope, Baroreflexsensitivität oder sympathische Nervenaktivität @Stickford2015menstrualCyclePOTS. Zwei kleine Studien, eine positiv, eine null, gleiches Ergebnis, gleiche Gruppe: **ungelöst**.
+- **Ein von Ärztinnen und Ärzten berichtetes Muster:** POTS-Symptome werden häufig so berichtet, dass sie während der Menstruation zunehmen @Blitshteyn2026POTSmenopause. Das ist ein narrative Review, keine Messung.
+- **Getestet nie, aber kostenlos:** zyklusbewusstes Pacing — in der Woche vor der Menstruation weniger einplanen — ist ein vernünftiges Experiment. Es wurde bei ME/CFS nie erprobt.
+- **Die lebende Alternative:** Das Zyklus muster kann eine *Folge* davon sein, schwer krank zu sein (chronische Krankheit unterdrückt die Hypothalamus-Hypophysen-Gonaden-Achse), und Frauen, die eine Verschlechterung vor der Menstruation erwarten, berichten mehr davon. Beides sind ernsthafte Möglichkeiten.
+
+---
+
+## Was beobachtet wird, und wie stark
+
+Über Studien hinweg, die in der Literatur zu Geschlechtsunterschieden synthetisiert wurden, berichten prämenopausale Frauen mit ME/CFS von einer Symptombelastung, die sich mit dem Zyklus bewegt: Müdigkeit und Schmerz erreichen ihren Höhepunkt, wenn Östradiol und Progesteron fallen, kognitive Symptome sind am schlimmsten im Hormonal-tiefstand und am besten nahe dem Eisprung, und das luteinisierende Hormon und das follikelstimulierende Hormon korrelieren positiv mit Müdigkeit und orthostatischer Schwere @Thomas2022sexDifferences.
+
+Nennen Sie die Stufe ehrlich. Dies ist eine **Beobachtung**, zusammengesetzt aus kleinen, weitgehend retrospektiven Studien und Review-Synthese, mit einer Sicherheit, die das Primärdokument nahe der Mitte der Skala ansetzt (etwa 0,45). Es ist keine große prospektive Kohorte, in der die Hormone an denselben Tagen wie die Symptome gemessen wurden. **Keine direkte prospektive Studie hat Zyklusphasen-Symptome in einer diagnostizierten ME/CFS-Kohorte mit hormonaler Bestätigung der Phase verfolgt.** Diese Abwesenheit ist die wichtigste einzelne Tatsache in diesem Artikel, denn sie bedeutet, dass das Muster, das Patientinnen beschreiben, nie in der Population gemessen wurde, die darüber berichtet.
+
+---
+
+## Die Physiologie, die vorgeschlagen wurde
+
+Der mechanistische Versuch kommt aus der POTS-Forschung, und es ist eine Geschichte über Volumen und Gefäße, keine über das Gehirn.
+
+Die Lutealphase ist hohes Progesteron mit anhaltendem Östradiol. Progesteron ist ein milder Mineralocorticoid-Rezeptor-Antagonist und ein Vasodilatator; Östradiol verstärkt die stickstoffmonoxid-vermittelte Vasodilatation und moduliert das Renin-Angiotensin-Aldosteron-System. Genau das sind die Systeme, die bei orthostatischer Intoleranz versagen @Fu2010menstrualCyclePOTS.
+
+In der Studie: zehn Frauen mit POTS und elf gesunde Kontrollpersonen machten zweistündige Stehtests in der frühen Follikelphase und in der mittleren Lutealphase. In der frühen Follikelphase waren Herzzeitvolumen und Schlagvolumen niedriger und der periphere Widerstand höher; Plasma-Renin und Aldosteron waren in der POTS-Gruppe niedriger; und **Präsynkope war in beiden Gruppen häufiger**. Die Deutung: Hohes Östrogen und Progesteron in der Lutealphase stützen die Renin-Angiotensin-Aldosteron-Aktivität und die Volumenrückhaltung, was die Toleranz von längerem aufrechtem Stehen verbessert @Fu2010menstrualCyclePOTS.
+
+Wenn das stimmt, erlebt eine Frau, deren Schwindel um ihre Periode am schlimmsten ist, keine neue Phase der Krankheit. Sie steht in einem Tief der hormonalen Gefäßstütze.
+
+## Die Studie, die nicht zustimmte
+
+Eine spätere Studie desselben Labors, wieder zehn Frauen mit POTS, maß die Häufigkeit von Präsynkope, die Baroreflexsensitivität und die muskuläre sympathische Nervenaktivität über die Zyklusphasen hinweg. Sie fand **keinen Zyklusphaseneffekt** bei einem davon. Das waren die Ergebnisse, bei denen die frühere Studie einen Lutealphase-Vorteil berichtet hatte @Stickford2015menstrualCyclePOTS. Blutdruck und Vasokonstriktion während des Kipptests verschoben sich mit der Phase, und das ist der Teil, der Bestand hat.
+
+Das ist kein ergänzendes Ergebnis. Es ist eine **Nicht-Replikation derselben Gruppe**: eine kleine positive und eine kleine null, von überschneidender Autorschaft, am selben Endpunkt. Das Urteil des Primärdokuments ist offen: Zyklusphasen-Modulation der orthostatischen Toleranz bei POTS ist *plausibel aus Fu, widerlegt durch Stickford, und keine sichere Grundlage für phasenspezifische Behandlungsentscheidungen*.
+
+Zwei Dinge, die Ihnen die null-Studie gibt.
+
+**Sie verengt die Behauptung.** Sympathische Nervenaktivität und Baroreflex-Verstärkung bewegten sich über den Zyklus nicht. Daher wird „Hormone verändern alles bei ME/CFS“ nicht gestützt; bestenfalls sehen Zykluseffekte **vaskulär und volumenabhängig** aus — und genau dort lebt auch die Geschichte über POTS und Blutvolumen (siehe den [Blutvolumen-Artikel](../../autonomic-cardiovascular/blood-volume/index.qmd) und die [POTS-Übersicht](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**Sie sagt Ihnen, welche Behandlungsfrage bedingt ist.** Wenn der Effekt real und volumenvermittelt wäre, würden Maßnahmen zur Volumenstütze (Flüssigkeit, Salz, Kompression, Fludrocortison) mit der Zyklusphase auf Arten interagieren, auf die sympathisch wirkende Medikamente (Midodrin, Beta-Blocker) es nicht tun. Das ist eine *bedingte* Folgerung — sie wartet auf eine Studie, die nicht durchgeführt wurde. Die entscheidende Studie ist festgelegt: n ≥ 20, eisprungbestätigte Phasen, Kipptest oder aktives Stehen mit Symptombewertung, bei Frauen mit ME/CFS und POTS. Es ist eine bescheidene Studie. Sie ist nicht passiert.
+
+---
+
+
+## Die monatliche Entzugsidee — als Spekulation gekennzeichnet
+
+Es gibt einen zweiten Mechanismus-Kandidaten, und es ist eine Hypothese mit einer Sicherheit nahe am unteren Ende der Skala (etwa 0.25).
+
+Progesteron wird zu **Allopregnanolon** verstoffwechselt, einem starken positiven Modulator der GABA-A-Rezeptoren — beruhigend, schlaffördernd, autonom dämpfend. Es steigt während der Lutealphase an und fällt stark beim Übergang von der Lutealphase zur Menstruation. Die große Version dieses Absturzes passiert nach der Geburt, und das Wochenbett ist ein anerkanntes Vulnerabilitätsfenster für ME/CFS (siehe [Das Wochenbett-Fenster](../the-postpartum-window/index.qmd)). Die **monatliche** Version ist unerforscht: Der prämenstruelle Abfall von Allopregnanolon in jedem Zyklus könnte eine GABAerge-autonome Vulnerabilität allmählich freilegen und macht das prämenstruelle Fenster zu einem wiederkehrenden Verstärker der Post-Exertional-Malaise.
+
+Dies ist eine **Hypothese**, so formuliert: Keine ME/CFS-Studie hat Allopregnanolon über den Zyklus gemessen und mit dem PEM-Timing verknüpft. Sie legt einen konkreten Test nahe (PEM-Episoden, die in den drei Tagen nach dem Lutealpeak sich ballen, abgeschwächt durch mikronisiertes Progesteron in der Lutealphase), und hat eine ausdrückliche Sicherheitsgrenze: Mikronisiertes Progesteron ist sedierend, sein Nutzen bei ME/CFS ist ungetestet, und es ist kein selbst verschreibbares Nahrungsergänzungsmittel.
+
+---
+
+## Was jetzt umsetzbar ist (und was nicht)
+
+**Aufzeichnen, und die Phase dokumentieren, nicht nur das Symptom.** Die minimale nützliche Aufzeichnung ist: Zyklustag (mit Ovulationsbewusstsein, nicht nur Blutungsdaten), ein täglicher Symptomwert, PEM-Episoden und Stehtoleranz. Drei Zyklen sind das Minimum, das das Primärdokument vorschlägt, um zu sehen, ob bei *Ihnen* ein Muster existiert — es ist keine validierte Regel und keine Stichprobenumfangsberechnung steht dahinter; nichts Kürzeres unterscheidet einen Rhythmus von Rauschen. Die Zyklusphase zu dokumentieren ist auch die günstigste verfügbare Verbesserung für jede Studie über ME/CFS-Behandlungen bei prämenopausalen Frauen, wo eine nicht dokumentierte Phase sowohl eine Quelle maskierter Effekte als auch von Phantom-Effekten ist. **Und das Tagebuch hat einen Preis**: Bei mittelschwerer bis schwerer ME/CFS ist eine tägliche Mehrfachaufzeichnung selbst kognitive Anstrengung, daher sind seltener dokumentierte Einträge, eine einzeilige Bewertung oder eine unterstützte Dokumentation durch eine Pflegeperson die Anpassungen, die zu einem Niedrigenergie-Niveau passen. Sie sind keine geringere Anstrengung.
+
+**Zyklus-bewusstes Pacing als Planungsexperiment testen, nicht als Heilmittel.** Standard-Pacing gibt Ihnen eine gleichmäßige Tagesquote @NICE2021mecfs. Zyklus-bewusstes Pacing formt die Quote in Richtung des erwarteten Tiefs: Reduzieren Sie geplante Anstrengung im späten Luteal- und Menstruationsfenster, legen Sie anspruchsvolle Verpflichtungen in das frühe bis mittlere Follikelfenster, und nehmen Sie in der prämenstruellen Woche keine neuen anspruchsvollen Verpflichtungen hinzu. In der Version des Primärdokuments liegt die Reduktion im späten Lutealbereich bei etwa 20–30 Prozent der Quote. Die Begründung ist, dass das Energiebudget über den Monat nicht konstant ist, daher sollte ein „schlechter Tag", der ein vorhersagbares Tief ist, nicht als Therapieversagen oder Krankheitsprogression gelesen werden.
+
+Zwei ehrliche Vorbehalte dazu. Erstens hat **keine Studie zyklus-bewusstes Pacing bei ME/CFS getestet**; die Sicherheit liegt nahe bei 0.30, und die Angabe von 20–30 Prozent ist der Protokollvorschlag des Primärdokuments — ein benannter Ausgangspunkt, keine Dosis aus einer Studie. Zweitens ist die Konzentration von Aktivität im wahrgenommen besseren Fenster genau das Boom-Bust-Muster, das Pacing verhindern soll — und bei mittelschwerer bis schwerer ME/CFS kann eine einzelne Überlastung Wochen kosten, nicht einen zusätzlichen schlechten Tag, daher ist der Schaden nicht zuverlässig umkehrbar durch „stoppen, wenn PEM ansteigt". Die vernünftige Lesart: Versuchen Sie dies nur, wenn Sie stabil und leicht bis mittelschwer sind, beginnen Sie die Reduktion **vor** dem Tief, statt es nachzujagen, und betrachten Sie eine gleichmäßige Quote als den Standard, den dieses Experiment übertreffen muss.
+
+**Premenstruelle Verschlechterung nicht als Rezeptorbiologie behandeln.** Das perimenstruelle Fenster hat nicht-hormonelle Erklärungen, die einfacher sind: Blutverlust und Ferritin (siehe [Starke Blutungen, niedriger Eisenwert und Müdigkeit](../heavy-periods-iron-and-fatigue/index.qmd)), Prostaglandin-Schmerzen, die den Schlaf zerstören, und schmerzbedingte sympathische Aktivierung. Schlafstörung allein kann das gesamte „Woche davor"-Symptomprofil erzeugen (siehe [Der Schlaf-Kater-Artikel](../../sleep/sleep-hangover/index.qmd)). Die einfachste Ursache kann es vollständig erklären.
+
+**Ergänzungsmittel aus der prämenstruellen Praxis sind keine ME/CFS-Behandlungen.** Magnesium und Vitamin B6 in der Lutealphase stammen aus der prämenstruellen Syndrom-Praxis; keine Studie hat sie bei ME/CFS evaluiert. Vitamin B6 oberhalb von 50 mg/Tag, kontinuierlich eingenommen, birgt ein dokumentiertes Risiko für eine periphere sensible Neuropathie — ein schlechtes Geschenk an eine Krankheit, die Neuropathie in ihrer Differentialdiagnose hat. Jede Diskussion über Ergänzungsmittel gehört zu Ihrem verschreibenden Arzt.
+
+---
+
+## Die Gegengewichte
+
+Drei Dinge verhindern, dass dieser Artikel zu einem Wellness-Essay wird.
+
+**Keine ME/CFS-Kohorte.** Die patientenseitige Behauptung beruht auf Übersichtssynthese plus POTS-Physiologie in Zehn-Frauen-Stichproben. Die Evidenzbasis für „Mir geht es vor meiner Periode schlechter" ist, in formalen Begriffen, vorläufig.
+
+**Erwartung ist ein gemessener Effekt.** Frauen, die auf prämenstruelle Symptome eingestellt sind, berichten mehr davon. Ein Rahmen, der Ihnen sagt, wie Ihre Daten aussehen sollten, während er Sie auffordert, die Daten zu erzeugen, ist kein neutrales Instrument. Dokumentieren Sie, bevor Sie die Interpretation lesen, wenn Sie können.
+
+**Umgekehrte Kausalität.** Chronische schwere Krankheit, HPA-Achsen-Dysregulation und Entzündung unterdrücken die gonadale Achsenfunktion — und verursachen unregelmäßige oder anovulatorische Zyklen und sekundäre hormonelle Veränderungen. Unter dieser Erklärung ist die zyklusbedingte Fluktuation die Krankheit, die sich *durch eine unterdrückte Achse erklärt*, nicht ein hormoneller Motor, der die Krankheit antreibt. Die Achse zu behandeln, würde dann ein nachgelagertes Zeichen behandeln.
+
+---
+
+## Was die Frage entscheiden würde
+
+- **Die orthostatische Frage:** Eine phasengesicherte Studie (n ≥ 20, LH-Surge-verifiziert), die die Lutealphasen-Verbesserung der orthostatischen Toleranz bei denselben Frauen reproduziert. Wenn sie sich reproduziert, steht die vaskuläre Erklärung. Wenn sie ausbleibt, wird der Zyklus eine **Symptom-Timing**-Beobachtung ohne Volumenmechanismus — und phasenspezifische Volumenbehandlung sollte verworfen werden.
+- **Die Pacing-Frage:** Ein Intra-Individuum-Crossover (n ≥ 15, phasengesichert), das dieselbe wöchentliche Gesamtaktivität vergleicht, geplant um hormonelle Tiefs verteilt versus gleichmäßig verteilt, mit PEM-Episodenzahlen als Endpunkt. Wenn PEM nicht sinkt, ist zyklus-bewusstes Pacing Komfort, nicht Kontrolle.
+- **Die Mechanismus-Frage:** Allopregnanolon über den Zyklus gegen PEM-Timing gemessen. Wenn PEM nicht an der Entzugsgrenze sich ballt, stirbt die monatliche Entzugsidee termingerecht.
+
+---
+
+## Die Kernaussage
+
+Das prämenstruelle Muster ist real als berichtete Erfahrung und schwach als gemessenes Phänomen. Eine Zehn-Frauen-Studie lieferte einen plausiblen volumen-vaskulären Mechanismus, eine zweite Zehn-Frauen-Studie derselben Gruppe bestätigte ihn nicht, und keine prospektive hormonell bestätigte ME/CFS-Kohorte existiert. Was heute überlebt, ist eine Planungsidee, die nichts kostet, und eine Aufzeichnungsgewohnheit, die „unvorhersehbar" in „teilweise vorhersehbar" verwandelt — und die Disziplin, keine von beiden in einen Mechanismus hochzustufen.
+
+**Nächster Teil dieser Serie:** [Ihr Zyklus ist eine Medikamentenstudie, die Ihr Körper kostenlos durchführt](../your-cycle-is-a-drug-trial/index.qmd) — dieselbe hormonelle Oszillation nutzen, um zu lesen, *wie Ihre Medikamente wirken*, und die Fallen, die eine Periode wie Rezeptorbiologie aussehen lassen.
+
+Für die vollständig zitierte Version dieser Evidenz, einschließlich der Sicherheitsgrade und der Forschungslücken, siehe [@Loth2026website].

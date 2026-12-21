@@ -1,0 +1,116 @@
+---
+title: "El ciclo alrededor del cual puedes planificar — brotes de síntomas, fase lútea y una contradicción que nadie resolvió"
+description: "Muchas mujeres con EM/SFC notan que los síntomas se agrupan cada mes, peor en la semana premenstrual y alrededor del sangrado. Aquí está la fisiología que se propuso —volumen sanguíneo y soporte vascular de la fase lútea—, el estudio de diez mujeres que lo encontró, el estudio del mismo laboratorio que no logró reproducirlo, lo que vale el ritmo consciente del ciclo, y el problema de causalidad inversa que está debajo."
+author: "Yannick Loth"
+date: "2026-12-09"
+categories: [Reproductive Lifespan, Menstrual Cycle, Autonomic, Pacing, ME/CFS]
+lang: es
+---
+
+Día veintiséis. El martes te sentiste bien —incluso hiciste la lavadora de pie. Ahora las piernas se te sienten pesadas al ponerte de pie, la niebla tiene un peso, y el calambre en la parte baja de la espalda es la señal: está por llegar. Has vivido esto suficientes veces como para ya no llamarlo una sorpresa. Lo llamas la semana.
+
+Entonces un médico, con cortesía, te dice que tus síntomas son impredecibles. Tú tienes las fechas anotadas, así que no estás segura de que eso sea correcto —y también has notado que "seguimiento mi ciclo" casi siempre ha ganado solo un encogimiento de hombros. Esa reacción es defendible: la medición que resolvería si hay seguimiento nunca se ha hecho en las personas que lo reportan.
+
+Este artículo trata de lo que la investigación de fases del ciclo en EM/SFC y POTS realmente contiene: una observación real y repetida de pacientes, un estudio fisiológico pequeño que ofreció un mecanismo, un segundo estudio pequeño del mismo grupo que no logró confirmarlo, y una idea práctica de ritmo que nadie ha puesto a prueba.
+
+---
+
+## Primero, una advertencia clara
+
+*No soy médico, y esto es una explicación, no un plan de tratamiento. Nada de esto es una razón para empezar, suspender o cambiar un medicamento, una hormona o un suplemento. Las sugerencias de ritmo de abajo cambian solo la programación, no las dosis de medicamentos. Si el sangrado es muy abundante (empapar una toalla o un tampón cada hora, expulsar coágulos grandes, sentir desmayo), eso necesita una valoración médica, no un calendario.*
+
+---
+
+## La versión corta, si solo lees una parte
+
+- **Confirmado a nivel de observación:** en estudios de mujeres premenopáusicas con EM/SFC, la fatiga, el dolor y los síntomas ortostáticos se reportan como peores en las fases **lútea tardía y menstrual** y mejores alrededor de la **ovulación**, y los estradiol y progesterona más bajos acompañan a las puntuaciones de síntomas más altas @Thomas2022sexDifferences. Esto es observacional, en gran parte retrospectivo, y proviene de una síntesis de revisión, no de una cohorte grande confirmada por hormonas.
+- **Hipótesis, no resuelto:** un estudio de diez mujeres con POTS encontró que la tolerancia ortostática era mejor en la fase lútea media y que la presíncope era más común en la fase folicular temprana @Fu2010menstrualCyclePOTS. Un estudio posterior de diez mujeres del mismo laboratorio no encontró efecto del ciclo sobre la presíncope, la sensibilidad barorrefleja ni la actividad nerviosa simpática @Stickford2015menstrualCyclePOTS. Dos estudios pequeños, uno positivo, uno nulo, mismo resultado, mismo grupo: **sin resolver**.
+- **Un patrón reportado por médicos:** los síntomas de POTS se reportan comúnmente como peores durante la menstruación @Blitshteyn2026POTSmenopause. Eso es una revisión narrativa, no una medición.
+- **No probado pero gratis:** el ritmo consciente del ciclo —programar menos en la semana premenstrual— es un experimento razonable. Nunca se ha ensayado en EM/SFC.
+- **La alternativa vigente:** el patrón del ciclo puede ser una *consecuencia* de estar gravemente enferma (la enfermedad crónica suprime el eje hipotálamo-hipófisis-gonadal), y las mujeres que esperan un empeoramiento premenstrual reportan más de él. Ambas son posibilidades serias.
+
+---
+
+## Lo que se observa, y con qué fuerza
+
+En los estudios sintetizados en la literatura de diferencias por sexo, las mujeres premenopáusicas con EM/SFC reportan una carga de síntomas que se mueve con el ciclo: la fatiga y el dolor tienen su pico cuando caen el estradiol y la progesterona, los síntomas cognitivos son peores en el valle hormonal y mejores cerca de la ovulación, y la hormona luteinizante y la hormona folículoestimulante se correlacionan positivamente con la fatiga y la gravedad ortostática @Thomas2022sexDifferences.
+
+Nombra el nivel con honestidad. Esto es una **observación** ensamblada a partir de estudios pequeños, en gran parte retrospectivos, y de síntesis de revisión, con una certeza que el documento primario ubica cerca del medio de la escala (alrededor de 0.45). No es una cohorte prospectiva grande con hormonas medidas en los mismos días que los síntomas. **Ningún estudio prospectivo directo ha seguido los síntomas por fase del ciclo en una cohorte diagnosticada de EM/SFC con confirmación hormonal de la fase.** Esa ausencia es el hecho más importante de este artículo, porque significa que el patrón que las pacientes describen nunca se ha medido en la población que lo reporta.
+
+---
+
+## La fisiología que se propuso
+
+El intento mecanístico proviene de la investigación en POTS, y es una historia de volumen y vasos, no una historia de cerebro.
+
+La fase lútea tiene progesterona alta con estradiol sostenido. La progesterona es un antagonista suave del receptor de mineralocorticoides y un vasodilatador; el estradiol realza la vasodilatación mediada por óxido nítrico y modula el sistema renina-angiotensina-aldosterona. Esos son exactamente los sistemas que fallan en la intolerancia ortostática @Fu2010menstrualCyclePOTS.
+
+En el estudio: diez mujeres con POTS y once controles sanos hicieron pruebas de bipedestación de dos horas en la fase folicular temprana y en la fase lútea media. En la fase folicular temprana, el gasto cardíaco y el volumen sistólico eran más bajos y la resistencia periférica más alta; la renina y la aldosterona plasmáticas eran más bajas en el grupo de POTS; y **la presíncope era más común en ambos grupos**. La lectura: el estrógeno y la progesterona altos en la fase lútea sostienen la actividad de renina-angiotensina-aldosterona y la retención de volumen, lo que mejora la tolerancia de la postura erguida prolongada @Fu2010menstrualCyclePOTS.
+
+Si eso es correcto, una mujer cuyo mareo es peor alrededor de su periodo no está experimentando una nueva fase de la enfermedad. Está de pie dentro de un valle de soporte vascular hormonal.
+
+## El estudio que no estuvo de acuerdo
+
+Un estudio posterior del mismo laboratorio, de nuevo diez mujeres con POTS, midió la incidencia de presíncope, la sensibilidad barorrefleja y la actividad nerviosa simpática muscular a lo largo de las fases del ciclo. No encontró **ningún efecto de la fase del ciclo** sobre ninguna de ellas. Estos eran los resultados sobre los cuales el estudio anterior había reportado un beneficio de la fase lútea @Stickford2015menstrualCyclePOTS. La presión arterial y la vasoconstricción durante la basculación sí cambiaron con la fase, que es la parte que sobrevive.
+
+Este no es un resultado complementario. Es una **no-replicación del mismo grupo**: uno pequeño positivo y uno pequeño nulo, de autoría que se superpone, sobre el mismo punto final. El veredicto del documento primario es franco: la modulación por fase del ciclo de la tolerancia ortostática en POTS es *plausible por Fu, contradicha por Stickford, y no es una base segura para decisiones de tratamiento específicas de fase*.
+
+Dos cosas que el estudio nulo sí te da.
+
+**Estrecha la afirmación.** La actividad nerviosa simpática y la ganancia barorrefleja no se movieron a lo largo del ciclo. Así que "las hormonas lo cambian todo en EM/SFC" no tiene apoyo; como máximo, los efectos del ciclo parecen **vasculares y dependientes de volumen** —que es también donde vive la historia de POTS y del volumen sanguíneo (ver el [artículo del volumen sanguíneo](../../autonomic-cardiovascular/blood-volume/index.qmd) y la [descripción general de POTS](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**Te dice qué pregunta de tratamiento es condicional.** Si el efecto fuera real y mediado por volumen, las medidas de soporte de volumen (líquidos, sal, compresión, fludrocortisona) interactuarían con la fase del ciclo de formas que los medicamentos de acción simpática (midodrina, betabloqueantes) no harían. Eso es una implicación *condicional* —espera a un estudio que no se ha hecho. El estudio decisivo está especificado: n ≥ 20, fases confirmadas por ovulación, basculación o bipedestación activa con puntuación de síntomas, en mujeres con EM/SFC y POTS. Es un estudio modesto. No ha sucedido.
+
+---
+
+## La idea de la retirada mensual — etiquetada como especulación
+
+Hay un segundo mecanismo candidato, y es una hipótesis con una certeza cerca del fondo de la escala (cerca de 0.25).
+
+La progesterona se metaboliza a **alopregnanolona**, un modulador positivo potente de los receptores GABA-A: calmante, que favorece el sueño y atenúa el sistema autónomo. Sube a lo largo de la fase lútea y cae de forma brusca en la transición de la fase lútea a la menstrual. La versión grande de esa caída ocurre después del parto, y la ventana del posparto es un periodo reconocido de vulnerabilidad a la EM/SFC (ver [La ventana del posparto](../the-postpartum-window/index.qmd)). La versión **mensual** no se ha estudiado: la caída premenstrual de alopregnanolona de cada ciclo podría destapar un poco a la vez una vulnerabilidad GABAérgica-autonómica, y hacer de la ventana premenstrual un amplificador recurrente del malestar post-esfuerzo (PEM).
+
+Esta es una **hipótesis**, dicha como tal: ningún estudio de EM/SFC ha medido la alopregnanolona a lo largo del ciclo y la ha relacionado con el momento de los episodios de PEM. Sugiere una prueba específica (episodios de PEM que se agrupan en los tres días posteriores al pico lúteo, atenuados por progesterona micronizada en la fase lútea) y lleva un límite de seguridad explícito: la progesterona micronizada sedanta, su beneficio en la EM/SFC no está probado, y no es un suplemento que puedas recetarte a ti misma.
+
+---
+
+## Qué se puede hacer ahora (y qué no)
+
+**Registra, y anota la fase, no solo el síntoma.** El registro mínimo útil es: día del ciclo (con conciencia de la ovulación, no solo las fechas de sangrado), una puntuación diaria de síntomas, episodios de PEM y tolerancia a estar de pie. Tres ciclos es el mínimo que propone el documento primario para ver si existe un patrón en *ti* — no es una regla validada y ningún cálculo de tamaño de muestra lo respalda; nada más corto distingue un ritmo del ruido. Registrar la fase del ciclo es también la mejora más barata disponible para cualquier ensayo de tratamientos de EM/SFC en mujeres premenopáusicas, donde la fase no registrada es a la vez fuente de efectos enmascarados y de efectos fantasma. **Y el diario tiene un coste**: en la EM/SFC de moderada a grave, un registro diario de varios ítems es en sí un esfuerzo cognitivo, así que las entradas de frecuencia reducida, una puntuación de una línea o el registro asistido por un cuidador son las adaptaciones que encajan con una base de energía baja. No son un esfuerzo menor.
+
+**Prueba el ritmo consciente del ciclo como un experimento de planificación, no como una cura.** El ritmo estándar te da una cuota diaria plana @NICE2021mecfs. El ritmo consciente del ciclo da forma a la cuota según el valle esperado: reduce el esfuerzo planificado en la ventana lútea tardía y menstrual, coloca los compromisos exigentes en la ventana folicular temprana a media, y no añadas nuevos compromisos exigentes en la semana premenstrual. En la versión del documento primario de esto, la reducción lútea tardía es del orden del 20–30 por ciento de la cuota. La razón es que el margen de energía no es constante a lo largo del mes, así que un "mal día" que es un valle predecible no debe leerse como un fracaso del tratamiento o una progresión de la enfermedad.
+
+Dos advertencias honestas unidas a eso. Primero, **ningún ensayo ha probado el ritmo consciente del ciclo en la EM/SFC**; la certeza está cerca de 0.30, y la cifra del 20–30 por ciento es la propuesta de protocolo del documento primario — un punto de partida declarado, no una dosis derivada de ningún estudio. Segundo, concentrar la actividad en la ventana que se percibe mejor es exactamente el patrón de auge y caída que el ritmo existe para prevenir — y en la EM/SFC de moderada a grave una sola sobrecarga puede costar semanas, no un día malo extra, así que el daño no se revierte de forma fiable con "para cuando suba la PEM". La lectura sensata: prueba esto solo si estás estable y de leve a moderada, empieza la reducción **antes** del valle en lugar de perseguirlo, y trata una cuota plana como el predeterminado que este experimento tiene que superar.
+
+**No trates el empeoramiento premenstrual como biología de receptores.** La ventana perimenstrual viene con explicaciones no hormonales más sencillas: pérdida de sangre y ferritina (ver [Reglas abundantes, hierro bajo y fatiga](../heavy-periods-iron-and-fatigue/index.qmd)), dolor por prostaglandinas que arruina el sueño, y activación simpática impulsada por el dolor. La interrupción del sueño por sí sola puede producir todo el perfil de síntomas de la "semana anterior" (ver [la resaca del sueño](../../sleep/sleep-hangover/index.qmd)). La causa más simple puede explicarlo del todo.
+
+**Los suplementos usados en la práctica premenstrual no son tratamientos de la EM/SFC.** El magnesio y la vitamina B6 en la fase lútea vienen de la práctica del síndrome premenstrual; ningún ensayo los ha evaluado en la EM/SFC. La vitamina B6 por encima de 50 mg/día tomada de forma continua conlleva un riesgo documentado de neuropatía sensitiva periférica, que es un mal regalo para una enfermedad que tiene la neuropatía en su diagnóstico diferencial. Cualquier conversación sobre suplementos es con tu prescriptor.
+
+---
+
+## Los contrapesos
+
+Tres cosas evitan que este artículo se convierta en un ensayo de bienestar.
+
+**Sin cohorte de EM/SFC.** La afirmación para pacientes se apoya en la síntesis de revisiones más la fisiología de POTS en muestras de diez mujeres. La base de evidencia para "empeoro antes de mi regla" es, en términos formales, preliminar.
+
+**La expectativa es un efecto medido.** Las mujeres predispuestas a esperar síntomas premenstruales reportan más de ellos. Un marco que te dice cómo deberían verse tus datos, mientras te pide que generes los datos, no es un instrumento neutral. Registra antes de leer la interpretación, si puedes.
+
+**Causalidad inversa.** La enfermedad crónica grave, la desregulación del eje HPA y la inflamación suprimen la función del eje gonadal — causando ciclos irregulares o anovulatorios y cambios hormonales secundarios. Bajo esa explicación, la fluctuación ligada al ciclo es la enfermedad *declarándose* a través de un eje suprimido, no un motor hormonal que impulsa la enfermedad. Tratar el eje trataría entonces un signo aguas abajo.
+
+---
+
+## Qué lo resolvería
+
+- **La cuestión ortostática:** un estudio con fase confirmada (n ≥ 20, verificado por pico de LH) que reproduzca la mejoría de la fase lútea en la tolerancia ortostática en las mismas mujeres. Si se reproduce, la explicación vascular se mantiene. Si sale plana, el ciclo se convierte en una observación de **momento de los síntomas** sin un mecanismo de volumen — y el tratamiento de volumen específico de fase se debe abandonar.
+- **La cuestión del ritmo:** un cruce intra-sujeto (n ≥ 15, fase confirmada) que compare la misma actividad semanal total planificada alrededor de los valles hormonales frente a repartida de forma uniforme, con los recuentos de episodios de PEM como variable de resultado. Si la PEM no baja, el ritmo consciente del ciclo es consuelo, no control.
+- **La cuestión del mecanismo:** alopregnanolona medida a lo largo del ciclo frente al momento de la PEM. Si la PEM no se agrupa en el límite de la retirada, la idea de la retirada mensual muere según lo previsto.
+
+---
+
+## Lo esencial
+
+El patrón premenstrual es real como experiencia reportada y débil como fenómeno medido. Un estudio de diez mujeres aportó un mecanismo de volumen-vascular plausible, un segundo estudio de diez mujeres del mismo grupo no lo confirmó, y no existe ninguna cohorte prospectiva de EM/SFC con confirmación hormonal. Lo que sobrevive hoy es una idea de planificación que no cuesta nada y un hábito de registro que convierte "lo impredecible" en "parcialmente predecible" — y la disciplina de no subir ninguno de los dos a la categoría de mecanismo.
+
+**A continuación en esta serie:** [Tu ciclo es un ensayo de medicamentos que tu cuerpo hace gratis](../your-cycle-is-a-drug-trial/index.qmd) — usar la misma oscilación hormonal para leer *cómo funciona tu medicamento*, y las trampas que hacen que una regla parezca biología de receptores.
+
+Para la versión con todas las citas de esta evidencia, incluidas las notas de certeza y los vacíos de investigación, ver [@Loth2026website].

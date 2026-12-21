@@ -1,0 +1,116 @@
+---
+title: "Le cycle autour duquel vous pouvez organiser votre vie — poussées de symptômes, phase lutéale et une contradiction jamais tranchée"
+description: "De nombreuses femmes atteintes d'EM/SFC constatent que leurs symptômes se concentrent chaque mois, plus sévères la semaine prémenstruelle et autour des saignements. Voici la physiologie qui a été proposée — volume sanguin et soutien vasculaire en phase lutéale — l'étude de dix femmes qui l'a trouvée, l'étude du même laboratoire qui n'a pas pu la reproduire, ce que vaut le pacing adapté au cycle, et le problème de causalité inverse en dessous."
+author: "Yannick Loth"
+date: "2026-12-09"
+categories: [Reproductive Lifespan, Menstrual Cycle, Autonomic, Pacing, ME/CFS]
+lang: fr
+---
+
+Vingt-sixième jour. Vous alliez bien mardi — vous avez même fait le linge debout. Maintenant, vos jambes sont lourdes quand vous vous levez, le brouillard a un poids, et la crampe dans le bas du dos est le signal : ça arrive. Vous avez assez vécu cela pour ne plus appeler cela une surprise. Vous appelez cela la semaine.
+
+Puis un clinicien, poliment, vous dit que vos symptômes sont imprévisibles. Vous avez les dates notées, donc vous n'êtes pas sûre que ce soit exact — et vous avez aussi remarqué que « ça suit mon cycle » a surtout valu un haussement d'épaules. Cette réaction est défendable : la mesure qui permettrait de trancher si oui ou non ça suit le cycle n'a jamais été faite chez les personnes qui le signalent.
+
+Cet article porte sur ce que la recherche sur les phases du cycle dans l'EM/SFC et le POTS contient réellement : une observation patiente réelle et répétée, une petite étude physiologique qui a proposé un mécanisme, une seconde petite étude du même groupe qui n'a pas réussi à le confirmer, et une idée pratique de pacing que personne n'a testée.
+
+---
+
+## D'abord, un avertissement clair
+
+*Je ne suis pas médecin, et ceci est une explication, pas un plan de traitement. Rien ici n'est une raison de commencer, d'arrêter ou de modifier un médicament, une hormone ou un complément. Les suggestions de pacing ci-dessous ne changent que l'organisation du temps, pas les doses de médicaments. Si les saignements sont très abondants (traverser une serviette hygiénique ou un tampon chaque heure, passer de gros caillots, avoir des étourdissements), cela nécessite une évaluation médicale, pas un calendrier.*
+
+---
+
+## La version courte, si vous ne lisez qu'une partie
+
+- **Confirmé au niveau de l'observation :** dans les études sur les femmes pré-ménopausées atteintes d'EM/SFC, la fatigue, la douleur et les symptômes orthostatiques sont signalés comme pires dans les phases **lutéale tardive et menstruelle** et meilleurs autour de l'**ovulation**, et un estradiol et une progestérone plus bas correspondent à des évaluations de symptômes plus élevées @Thomas2022sexDifferences. C'est observationnel, majoritairement rétrospectif, et issu d'une synthèse de revues, pas d'une grande cohorte avec confirmation hormonale.
+- **Hypothèse, non tranchée :** une étude sur dix femmes atteintes de POTS a trouvé que la tolérance orthostatique était meilleure en phase lutéale médiane et que la pré-syncope était plus fréquente en phase folliculaire précoce @Fu2010menstrualCyclePOTS. Une étude ultérieure sur dix femmes du même laboratoire n'a trouvé aucun effet du cycle sur la pré-syncope, la sensibilité baroréflexe ou l'activité nerveuse sympathique @Stickford2015menstrualCyclePOTS. Deux petites études, une positive, une nulle, même critère de jugement, même groupe : **non résolu**.
+- **Un pattern rapporté par des cliniciens :** les symptômes du POTS sont fréquemment rapportés comme s'aggravant pendant les menstruations @Blitshteyn2026POTSmenopause. C'est une revue narrative, pas une mesure.
+- **Non testé mais gratuit :** le pacing adapté au cycle — planifier moins la semaine prémenstruelle — est une expérience raisonnable. Cela n'a jamais été essayé dans l'EM/SFC.
+- **L'alternative sérieuse :** le pattern cyclique peut être une *conséquence* de la sévérité de la maladie (la maladie chronique supprime l'axe hypothalamo-hypophyso-gonadique), et les femmes qui s'attendent à une aggravation prémenstruelle en signalent davantage. Les deux sont des possibilités sérieuses.
+
+---
+
+## Ce qui est observé, et avec quelle force
+
+Dans les études synthétisées dans la littérature sur les différences entre sexes, les femmes pré-ménopausées atteintes d'EM/SFC rapportent une charge symptomatique qui suit le cycle : la fatigue et la douleur culminent quand l'estradiol et la progestérone chutent, les symptômes cognitifs sont pires au creux hormonal et meilleurs près de l'ovulation, et l'hormone lutéinisante et l'hormone folliculo-stimulante sont corrélées positivement à la fatigue et à la sévérité orthostatique @Thomas2022sexDifferences.
+
+Nommons le niveau honnêtement. C'est une **observation** assemblée à partir de petites études majoritairement rétrospectives et de synthèses de revues, avec une certitude que le document primaire situe vers le milieu de l'échelle (environ 0.45). Ce n'est pas une grande cohorte prospective avec des hormones mesurées les mêmes jours que les symptômes. **Aucune étude prospective directe n'a suivi les symptômes par phase du cycle dans une cohorte diagnostiquée EM/SFC avec confirmation hormonale de la phase.** Cette absence est le fait le plus important de cet article, car elle signifie que le pattern que les patientes décrivent n'a jamais été mesuré dans la population qui le rapporte.
+
+---
+
+## La physiologie qui a été proposée
+
+La tentative mécanistique vient de la recherche sur le POTS, et c'est une histoire de volume et de vaisseaux, pas une histoire de cerveau.
+
+La phase lutéale se caractérise par une progestérone élevée avec un estradiol soutenu. La progestérone est un antagoniste léger du récepteur minéralocorticoïde et un vasodilatateur ; l'estradiol potentialise la vasodilatation médiée par l'oxyde nitrique et module le système rénine-angiotensine-aldostérone. Ce sont précisément les systèmes qui défaillent dans l'intolérance orthostatique @Fu2010menstrualCyclePOTS.
+
+Dans l'étude : dix femmes atteintes de POTS et onze témoins en bonne santé ont fait des tests debout de deux heures en phase folliculaire précoce et en phase lutéale médiane. En phase folliculaire précoce, le débit cardiaque et le volume d'éjection systolique étaient plus bas et la résistance périphérique plus élevée ; la rénine plasmatique et l'aldostérone étaient plus basses dans le groupe POTS ; et **la pré-syncope était plus fréquente dans les deux groupes**. L'interprétation : les œstrogènes et la progestérone élevés en phase lutéale soutiennent l'activité du système rénine-angiotensine-aldostérone et la rétention de volume, ce qui améliore la tolérance à la posture debout prolongée @Fu2010menstrualCyclePOTS.
+
+Si c'est juste, une femme dont les étourdissements sont pires autour de ses règles ne traverse pas une nouvelle phase de sa maladie. Elle est debout dans un creux de soutien vasculaire hormonal.
+
+## L'étude qui n'était pas d'accord
+
+Une étude ultérieure du même laboratoire, encore dix femmes atteintes de POTS, a mesuré l'incidence de la pré-syncope, la sensibilité baroréflexe et l'activité nerveuse sympathique musculaire à travers les phases du cycle. Elle n'a trouvé **aucun effet de la phase du cycle** sur aucun d'entre eux. C'étaient les critères de jugement sur lesquels l'étude précédente avait rapporté un bénéfice lutéal @Stickford2015menstrualCyclePOTS. La pression artérielle et la vasoconstriction pendant le tilt ont bien varié avec la phase, ce qui est la partie qui survit.
+
+Ce n'est pas un résultat complémentaire. C'est une **non-réplication du même groupe** : une petite étude positive et une petite étude nulle, d'auteurs qui se recouvrent, sur le même critère de jugement. Le verdict du document primaire est net : la modulation de la tolérance orthostatique par la phase du cycle dans le POTS est *plausible d'après Fu, contredite par Stickford, et pas une base sûre pour des décisions de traitement spécifiques à une phase*.
+
+Deux choses que l'étude nulle vous donne quand même.
+
+**Elle restreint la revendication.** L'activité nerveuse sympathique et le gain baroréflexe n'ont pas bougé au cours du cycle. Donc « les hormones changent tout dans l'EM/SFC » n'est pas soutenu ; au mieux, les effets du cycle semblent **vasculaires et dépendants du volume** — ce qui est aussi là où se trouve l'histoire du POTS et du volume sanguin (voir l'[article sur le volume sanguin](../../autonomic-cardiovascular/blood-volume/index.qmd) et la [vue d'ensemble du POTS](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**Elle vous dit quelle question de traitement est conditionnelle.** Si l'effet était réel et médié par le volume, les mesures de soutien volémique (liquides, sel, compression, fludrocortisone) interagiraient avec la phase du cycle d'une façon que les médicaments à action sympathique (midodrine, bêtabloquants) ne feraient pas. C'est une implication *conditionnelle* — elle attend une étude qui n'a pas été faite. L'étude décisive est spécifiée : n ≥ 20, phases confirmées par l'ovulation, tilt ou position debout active avec score des symptômes, chez des femmes atteintes d'EM/SFC et de POTS. C'est une étude modeste. Elle n'a pas eu lieu.
+
+---
+
+## L'idée du sevrage mensuel — une spéculation étiquetée comme telle
+
+Il existe un second mécanisme candidat, et c'est une hypothèse dont la certitude se situe tout en bas de l'échelle (environ 0.25).
+
+La progestérone est métabolisée en **allopregnanolone**, un puissant modulateur positif des récepteurs GABA-A — calmant, favorisant le sommeil, amortissant le système autonomique. Elle augmente au cours de la phase lutéale et chute brutalement à la transition lutéalo-menstruelle. La version importante de cette chute survient après l'accouchement, et la fenêtre du post-partum est une période de vulnérabilité à l'EM/SFC reconnue (voir [La fenêtre du post-partum](../the-postpartum-window/index.qmd)). La version **mensuelle** est inexplorée : la chute prémenstruelle d'allopregnanolone de chaque cycle pourrait démasquer un peu à la fois une vulnérabilité GABAergique-autonomique, faisant de la fenêtre prémenstruelle un amplificateur récurrent du malaise post-effort.
+
+C'est une **hypothèse**, énoncée comme telle : aucune étude sur l'EM/SFC n'a mesuré l'allopregnanolone à travers le cycle et reliée au moment des crises de PEM. Elle suggère un test précis (des épisodes de PEM se regroupant dans les trois jours après le pic lutéal, atténués par de la progestérone micronisée en phase lutéale) et elle porte une limite de sécurité explicite : la progestérone micronisée est sédatrice, son bénéfice dans l'EM/SFC n'est pas testé, et ce n'est pas un supplément que l'on peut se prescrire soi-même.
+
+---
+
+## Ce qui est actionnable maintenant (et ce qui ne l'est pas)
+
+**Faites le suivi, et enregistrez la phase, pas seulement le symptôme.** L'enregistrement minimal utile est : jour du cycle (avec une conscience de l'ovulation, pas seulement les dates de saignements), un score quotidien de symptômes, les épisodes de PEM, et la tolérance debout. Trois cycles est le minimum proposé par le document primaire pour voir si un pattern existe chez *vous* — ce n'est pas une règle validée et aucun calcul de taille d'échantillon ne le sous-tend ; rien de plus court ne distingue un rythme du bruit. Enregistrer la phase du cycle est aussi la seule amélioration la moins coûteuse disponible pour tout essai de traitements de l'EM/SFC chez des femmes pré-ménopausées, où une phase non enregistrée est une source d'effets masqués et de fantômes. **Et le journal a un coût** : dans l'EM/SFC modéré à sévère, un enregistrement quotidien multi-items est lui-même une exertion cognitive, donc des entrées à fréquence réduite, un score sur une ligne, ou un enregistrement avec l'aide d'un aidant sont les adaptations qui conviennent à une ligne de base à faible énergie. Ce ne sont pas un effort moindre.
+
+**Essayez le pacing adapté au cycle comme une expérience d'organisation, pas comme un remède.** Le pacing standard vous donne un quota quotidien plat @NICE2021mecfs. Le pacing adapté au cycle façonne le quota sur le creux attendu : réduire l'exertion planifiée dans la fenêtre lutéale tardive et menstruelle, placer les engagements exigeants dans la fenêtre folliculaire précoce à médiane, et n'ajouter aucun nouvel engagement exigeant dans la semaine prémenstruelle. Dans la version du document primaire, la réduction en phase lutéale tardive est de l'ordre de 20 à 30 pour cent du quota. La justification est que l'enveloppe d'énergie n'est pas constante au cours du mois, donc une « mauvaise journée » qui est un creux prévisible ne doit pas être lue comme un échec du traitement ou une progression de la maladie.
+
+Deux mises en garde honnêtes s'y rattachent. D'abord, **aucun essai n'a testé le pacing adapté au cycle dans l'EM/SFC** ; la certitude se situe vers 0.30, et le chiffre de 20 à 30 pour cent est la proposition de protocole du document primaire — un point de départ énoncé, pas une dose dérivée d'une étude. Ensuite, concentrer l'activité dans la fenêtre perçue comme meilleure est exactement le pattern boom-bust que le pacing existe pour prévenir — et dans l'EM/SFC modéré à sévère, une seule surcharge peut coûter des semaines, pas une seule mauvaise journée de plus, donc le dommage n'est pas réversible de façon fiable en « s'arrêter quand la PEM augmente ». La lecture raisonnable : n'essayez cela que si vous êtes stable et légère à modérée, commencez la réduction **avant** le creux au lieu de le poursuivre, et considérez un quota plat comme le défaut que cette expérience doit battre.
+
+**Ne traitez pas l'aggravation prémenstruelle comme une biologie des récepteurs.** La fenêtre périmenstruelle vient avec des explications non hormonales plus simples : la perte de sang et la ferritine (voir [Règles abondantes, fer bas et fatigue](../heavy-periods-iron-and-fatigue/index.qmd)), les douleurs aux prostaglandines qui saccagent le sommeil, et l'activation sympathique pilotée par la douleur. La seule disruption du sommeil peut produire tout le profil symptomatique de la « semaine d'avant » (voir [l'article sur la gueule de bois du sommeil](../../sleep/sleep-hangover/index.qmd)). La cause la plus simple peut tout expliquer.
+
+**Les compléments utilisés dans la pratique prémenstruelle ne sont pas des traitements de l'EM/SFC.** Le magnésium et la vitamine B6 en phase lutéale viennent de la pratique du syndrome prémenstruel ; aucun essai ne les a évalués dans l'EM/SFC. La vitamine B6 au-delà de 50 mg/day prise en continu porte un risque documenté de neuropathie sensitive périphérique, ce qui est un cadeau empoisonné pour une maladie dont le diagnostic différentiel inclut la neuropathie. Toute discussion sur les compléments se fait avec votre prescripteur.
+
+---
+
+## Les contrepoids
+
+Trois choses empêchent cet article de devenir un essai bien-être.
+
+**Aucune cohorte EM/SFC.** La revendication destinée aux patientes repose sur une synthèse de revues plus la physiologie du POTS sur des échantillons de dix femmes. La base de preuves pour « j'empire avant mes règles » est, en termes formels, préliminaire.
+
+**L'attente est un effet mesuré.** Les femmes préparées à s'attendre à des symptômes prémenstruels en signalent davantage. Un cadre qui vous dit à quoi vos données devraient ressembler, tout en vous demandant de générer les données, n'est pas un instrument neutre. Faites le suivi avant de lire l'interprétation, si vous le pouvez.
+
+**La causalité inverse.** La maladie chronique sévère, la dérégulation de l'axe hypothalamo-hypophyso-surrénalien et l'inflammation suppriment la fonction de l'axe gonadique — causant des cycles irréguliers ou anovulatoires et des changements hormonaux secondaires. Sous ce regard, la fluctuation liée au cycle est la maladie *qui se déclare elle-même* à travers un axe supprimé, pas un moteur hormonal qui conduit la maladie. Traiter l'axe traiterait alors un signe en aval.
+
+---
+
+## Ce qui trancherait
+
+- **La question orthostatique :** une étude avec phase confirmée (n ≥ 20, vérifiée par le pic de LH) reproduisant l'amélioration lutéale de la tolérance orthostatique chez les mêmes femmes. Si elle se reproduit, l'explication vasculaire tient. Si elle retombe à plat, le cycle devient une observation de **moment des symptômes** sans mécanisme de volume — et le traitement volémique spécifique à une phase doit être abandonné.
+- **La question du pacing :** un crossover intra-sujet (n ≥ 15, phase confirmée) comparant la même activité hebdomadaire totale planifiée autour des creux hormonaux par rapport à une répartition uniforme, avec le nombre d'épisodes de PEM comme critère de jugement. Si la PEM ne tombe pas, le pacing adapté au cycle est du confort, pas du contrôle.
+- **La question du mécanisme :** l'allopregnanolone mesurée à travers le cycle face au moment de la PEM. Si la PEM ne se regroupe pas à la limite du sevrage, l'idée du sevrage mensuel meurt à l'heure prévue.
+
+---
+
+## L'essentiel
+
+Le pattern prémenstruel est réel en tant qu'expérience rapportée et faible en tant que phénomène mesuré. Une étude sur dix femmes a fourni un mécanisme volume-vasculaire plausible, une seconde étude sur dix femmes du même groupe ne l'a pas confirmé, et aucune cohorte EM/SFC prospective avec confirmation hormonale n'existe. Ce qui survit aujourd'hui est une idée d'organisation qui ne coûte rien et une habitude de suivi qui transforme l'« imprévisible » en « en partie prévisible » — et la discipline de ne promouvoir aucun des deux en un mécanisme.
+
+**Article suivant de cette série :** [Votre cycle est un essai de médicament que votre corps mène gratuitement](../your-cycle-is-a-drug-trial/index.qmd) — utiliser la même oscillation hormonale pour lire *comment votre médication fonctionne*, et les pièges qui font qu'une règle semble une biologie des récepteurs.
+
+Pour la version entièrement citée de ces preuves, incluant les grades de certitude et les lacunes de la recherche, voir [@Loth2026website].
