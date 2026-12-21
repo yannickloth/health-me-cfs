@@ -1,5 +1,5 @@
 ---
-title: "La fenêtre du post-partum — pourquoi les poussées et les débuts d'EM/SFC se concentrent dans les six mois après l'accouchement"
+title: "La fenêtre du post-partum — pourquoi les rechutes et les débuts d'EM/SFC se concentrent dans les six premiers mois après l'accouchement"
 description: "La grossesse est une expérience naturelle ; la période du post-partum est là où les résultats atterrissent. Rechutes et débuts se concentrent dans une fenêtre de 3–6 mois pendant que l'état immunitaire et hormonal de la grossesse s'effondre. L'hypothèse de reconstitution immunitaire, le sevrage en allopregnanolone, pourquoi c'est une fenêtre à planifier et pas une sentence, et le manque de données."
 author: "Yannick Loth"
 date: "2026-12-12"
@@ -7,9 +7,9 @@ categories: [Reproductive Lifespan, Postpartum, Immunology, ME/CFS, Patient Care
 lang: fr
 ---
 
-Dix semaines après la naissance, la fatigue qui s'était levée au deuxième trimestre revient — et elle ne revient pas à votre niveau d'avant. Vous êtes plus bas qu'avant la grossesse. Vous êtes aussi la mère d'un nouveau-né, privée de sommeil, et on vous dit que c'est ainsi que sont les premiers mois.
+Dix semaines après la naissance, la fatigue qui s'était dissipée au deuxième trimestre revient — et elle ne revient pas à votre niveau d'avant. Vous êtes plus bas qu'avant la grossesse. Vous êtes aussi la mère d'un nouveau-né, privée de sommeil, et on vous dit que c'est ainsi que sont les premiers mois.
 
-Vous ne vous l'imaginez pas, et ce n'est pas seulement « les premiers mois ». La période du post-partum est une fenêtre de vulnérabilité reconnue dans l'EM/SFC : pour la rechute chez les femmes qui étaient indisponibles pendant la grossesse, et pour le **début** chez les femmes qui se portaient bien avant.
+Vous ne vous l'imaginez pas, et ce n'est pas seulement « les premiers mois ». La période du post-partum est une fenêtre de vulnérabilité reconnue dans l'EM/SFC : pour la rechute chez les femmes qui n'étaient pas bien pendant la grossesse, et pour le **début** chez les femmes qui se portaient bien avant.
 
 ---
 
@@ -32,9 +32,9 @@ Vous ne vous l'imaginez pas, et ce n'est pas seulement « les premiers mois ». 
 
 ## Ce qui s'effondre après l'accouchement
 
-La grossesse est un état de tolérance immunitaire partielle : cellules T régulatrices élevées, cytotoxicité des cellules NK réduite, profil à dominance Th2, œstrogène et progestérone hauts, et modulation immunitaire placentaire active. Ce n'est pas une humeur ; c'est un régime physiologique soutenu, et il s'arrête brutalement.
+La grossesse est un état de tolérance immunitaire partielle : cellules T régulatrices élevées, cytotoxicité des cellules NK réduite, profil à dominance Th2, œstrogène et progestérone hauts, et modulation immunitaire placentaire active. Ce n'est pas une question d'humeur ; c'est un régime physiologique soutenu, et il s'arrête brutalement.
 
-Après l'accouchement, l'œstrogène et la progestérone tombent, les cellules T régulatrices déclinent, et le système immunitaire ré-entre dans un état non tolérant sur une fenêtre d'à peu près 3–6 mois. Chez une femme avec des réservoirs viraux latents (virus Epstein-Barr, HHV-6) ou une amorce immunitaire antérieure, ce rebond ressemble à une reconstitution immunitaire. Le cas du VIH est la même catégorie : un système immunitaire restauré peut réagir à des antigènes qu'il tolérait et produire un syndrome inflammatoire de reconstitution @Schacterle2004pregnancy @Slack2023pregnancyReview. Selon cette explication, la poussée du post-partum n'est pas de l'épuisement. C'est un système immunitaire qui revient avec son gain monté.
+Après l'accouchement, l'œstrogène et la progestérone tombent, les cellules T régulatrices déclinent, et le système immunitaire ré-entre dans un état non tolérant sur une fenêtre d'à peu près 3–6 mois. Chez une femme avec des réservoirs viraux latents (virus Epstein-Barr, HHV-6) ou une amorce immunitaire antérieure, ce rebond ressemble à une reconstitution immunitaire. Le cas du VIH est la même catégorie : un système immunitaire restauré peut réagir à des antigènes qu'il tolérait et produire un syndrome inflammatoire de reconstitution @Schacterle2004pregnancy @Slack2023pregnancyReview. Selon cette explication, la poussée du post-partum n'est pas de l'épuisement. C'est un système immunitaire qui revient avec son amplification poussée au maximum.
 
 La chose la plus forte qu'on puisse dire : le **moment correspond**. La fenêtre de rechute de 3–6 mois rapportée est l'échelle de temps de la reconstitution immunitaire, et la grossesse est rapportée comme déclencheur d'EM/SFC dans une minorité de cas @Thomas2022sexDifferences. L'accord de moment n'est pas une mesure. **Aucune étude n'a suivi des marqueurs immunitaires de la grossesse jusqu'à la fenêtre du post-partum dans l'EM/SFC et montré que les femmes qui rechutent sont celles dont les cellules T régulatrices sont tombées le plus vite.** C'est le test central non satisfait de l'hypothèse.
 

@@ -35,7 +35,7 @@ Chaque article couvre une étape ou un mécanisme, dans le même format que celu
 **Partie II — La grossesse et la fenêtre du post-partum**
 
 3. **[La grossesse ne se comporte pas comme on vous le raconte — la répartition 30/29/41 dans l'EM/SFC](../pregnancy-does-not-behave/index.qmd)** — la répartition (environ trois sur dix s'améliorent, trois sur dix s'aggravent, et le plus grand groupe, quatre sur dix, inchangé), pourquoi personne ne peut prédire laquelle, et ce qu'une réponse pendant la grossesse peut vous apprendre après.
-4. **[La fenêtre du post-partum — pourquoi les poussées et les débuts d'EM/SFC se concentrent dans les six mois après l'accouchement](../the-postpartum-window/index.qmd)** — la fenêtre de 3–6 mois pour les rechutes et les nouvelles apparitions, l'explication par la reconstitution immunitaire, et comment planifier pour une fenêtre de risque sans paniquer à son sujet.
+4. **[La fenêtre du post-partum — pourquoi les rechutes et les débuts d'EM/SFC se concentrent dans les six premiers mois après l'accouchement](../the-postpartum-window/index.qmd)** — la fenêtre de 3–6 mois pour les rechutes et les nouvelles apparitions, l'explication par la reconstitution immunitaire, et comment planifier pour une fenêtre de risque sans paniquer à son sujet.
 
 **Partie III — Le milieu de la vie**
 
