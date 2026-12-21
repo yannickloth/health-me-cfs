@@ -40,7 +40,7 @@ C'est l'association la plus forte de tout le chapitre sur la durée de vie repro
 
 Ce qui la maintient à 0.58 plutôt que plus haut : les designs transversaux prédominent (donc la *direction* n'est pas établie), et plus de la moitié de l'endométriose était auto-rapportée plutôt que confirmée chirurgicalement. L'endométriose auto-rapportée dans une population chroniquement fatiguée à forte charge de symptômes est exactement la mesure la plus vulnérable aux asymétries de contact avec les soins et de signalement.
 
-## L'hypothèse de l'axe partagé — étiquetée comme hypothèse
+## L'hypothèse de l'axe partagé — présentée comme hypothèse
 
 Les lésions d'endométriose produisent de l'IL-1β, du TNF-α et du facteur de croissance nerveuse ; l'affection comporte une hyperactivation mastocytaire, une sensibilisation nerveuse périphérique et une inflammation pilotée par les œstrogènes. Ces caractéristiques sont aussi impliquées dans l'EM/SFC @Compton2025endometriosis @Zaitsu2007estradiolMastCell (voir [Œstrogène, progestérone et mastocyte](../estrogen-progesterone-mast-cells/index.qmd)).
 

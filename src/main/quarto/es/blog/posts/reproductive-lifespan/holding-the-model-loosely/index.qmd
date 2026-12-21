@@ -9,7 +9,7 @@ lang: es
 
 Has leído toda la serie, y ahora tienes lo que nadie te entrega: una imagen. El ciclo, el embarazo, el desplome del posparto, el escalón perimenopáusico, la endometriosis, la ferritina baja, los huesos. Encaja tan bien que puedes sentir su forma — y ese sentimiento es exactamente el momento en que esta serie tiene que hacer su trabajo real.
 
-Un modelo que explica mucho no es lo mismo que un modelo que es correcto. Aquí está el modelo, y aquí están los tres argumentos en su contra, a plena potencia.
+Un modelo que explica mucho no es lo mismo que un modelo que es correcto. Aquí está el modelo, y aquí están los tres argumentos en su contra, con toda su fuerza.
 
 ---
 
@@ -21,7 +21,7 @@ Un modelo que explica mucho no es lo mismo que un modelo que es correcto. Aquí 
 
 ## El modelo, en la forma honesta más corta
 
-**Las hormonas reproductivas actúan como un eje modulador en la EM/SFC, cambiando la expresión de la enfermedad en cada etapa reproductiva, en lugar de sentarse como una comorbilidad accesoria.** Superpuesto a los relatos inmunitario, metabólico y autonómico — sin reemplazarlos. Sus componentes, cada uno con su propio peso:
+**Las hormonas reproductivas actúan como un eje modulador en la EM/SFC, cambiando la expresión de la enfermedad en cada etapa reproductiva, en lugar de ser una comorbilidad accesoria.** Superpuesto a los relatos inmunitario, metabólico y autonómico — sin reemplazarlos. Sus componentes, cada uno con su propio peso:
 
 - **Ciclo menstrual:** la carga de síntomas fluctúa con la fase (observación, ~0.45); la protección ortostática lútea es una **contradicción no resuelta de muestra pequeña** — un positivo con diez mujeres, un nulo con diez mujeres del mismo laboratorio @Fu2010menstrualCyclePOTS @Stickford2015menstrualCyclePOTS.
 - **Embarazo:** un desenlace tripartito informado en un estudio retrospectivo sin replicar — alrededor del 30 % mejora, el 29 % empeora, y el grupo más grande, el 41 %, no cambia @Schacterle2004pregnancy @Slack2023pregnancyReview.
@@ -65,17 +65,17 @@ Ese es el mismo patrón de fallo que este sitio documenta en otros lugares — e
 
 ## Los datos humanos que mantienen vivo el modelo
 
-Dos líneas recientes son la evidencia más fuerte de que las hormonas sexuales modulan la biología de la enfermedad en pacientes — no en placas.
+Dos líneas recientes son la evidencia más fuerte de que las hormonas sexuales modulan la biología de la enfermedad en pacientes — no en placas de Petri.
 
 **La inmunidad innata está amplificada con estradiol bajo.** Un estudio multi-ómico encontró respuestas inmunitarias innatas exageradas a la estimulación microbiana en la EM/SFC, con IL-6 y otras citocinas proinflamatorias elevadas antes del ejercicio y notablemente aumentadas después, y **respuestas hiperinflamatorias amplificadas en mujeres mayores de 45 con niveles disminuidos de estradiol** @Che2025. Esa es una interacción hormona sexual-inmunidad medida en pacientes, con su limitación declarada adjunta: el mecanismo hormonal necesita validación.
 
 **La disregulación inmunitaria es específica por sexo.** El perfilado integrado inmunitario, hormonal y transcriptómico en pacientes de COVID persistente con EM/SFC encontró mujeres con linfocitos disminuidos, neutrófilos y monocitos aumentados, citocinas proinflamatorias elevadas y señalización de interferón tipo 2 regulada al alza, mientras los hombres mostraron perfiles más equilibrados con IL-10 antiinflamatoria elevada y dominancia de señalización IL-1 @Shahbaz2025sexSpecific. La interpretación hormonal está **inferida, no medida**, y la cohorte es COVID persistente, no EM/SFC idiopática.
 
-**Los perfiles de esteroides se estratifican por sexo y gravedad.** El primer análisis de esteroides estratificado por sexo y de alta precisión (UHPLC-MS/MS) en la EM/SFC (n = 97) encontró 11-desoxicortisol y 17α-hidroxiprogesterona elevados en pacientes **femeninas graves** — apuntando a los pasos enzimáticos finales de la biosíntesis de cortisol —, progesterona aumentada en mujeres leves a moderadas, y cortisol y corticosterona reducidos con progesterona paradójicamente elevada en hombres leves a moderados; un clasificador de aprendizaje automático alcanzó un 71,2 % de precisión para mujeres y un 84,6 % para hombres solo con los perfiles de esteroides @pipper2024steroid. Lee esa precisión con su advertencia adjunta: en una cohorte de 97 sin conjunto de validación independiente informado, una alta precisión del clasificador es el escenario canónico de sobreajuste, así que muestra que los perfiles de esteroides son separables *en esa muestra*, no que un panel de esteroides clasifique la EM/SFC. Los biomarcadores hormonales específicos por sexo son un siguiente paso plausible, en una sola cohorte.
+**Los perfiles de esteroides se estratifican por sexo y gravedad.** El primer análisis de esteroides estratificado por sexo y de alta precisión (UHPLC-MS/MS) en la EM/SFC (n = 97) encontró 11-desoxicortisol y 17α-hidroxiprogesterona elevados en pacientes **de sexo femenino con EM/SFC grave** — apuntando a los pasos enzimáticos finales de la biosíntesis de cortisol —, progesterona aumentada en mujeres con EM/SFC leve a moderada, y cortisol y corticosterona reducidos con progesterona paradójicamente elevada en hombres con EM/SFC leve a moderada; un clasificador de aprendizaje automático alcanzó un 71,2 % de precisión para mujeres y un 84,6 % para hombres solo con los perfiles de esteroides @pipper2024steroid. Lee esa precisión con su advertencia adjunta: en una cohorte de 97 sin conjunto de validación independiente informado, una alta precisión del clasificador es el escenario canónico de sobreajuste, así que muestra que los perfiles de esteroides son separables *en esa muestra*, no que un panel de esteroides clasifique la EM/SFC. Los biomarcadores hormonales específicos por sexo son un siguiente paso plausible, en una sola cohorte.
 
 Contexto a escala poblacional: el sexo y la fisiología de las hormonas sexuales moldean la presentación, los grupos y la prevalencia de COVID persistente @Shah2025sexDifferencesLongCOVID.
 
-## El hecho que una explicación hormonal de la *predominancia femenina* no puede explicar
+## El hecho de que una explicación hormonal de la *predominancia femenina* no puede explicar
 
 La EM/SFC tiene **dos picos de inicio** — aproximadamente **16** años y aproximadamente **37** años — vistos primero en datos de registro noruegos @Bakken2014bimodalOnset, confirmados en una encuesta de diez países (n = 9.380) y replicados en el conjunto de datos británico DecodeME (n = 6.455) @McGrath2026bimodalOnset. Los picos difieren en biología: el pico temprano tiene más desencadenantes infecciosos (57 % frente a 47 %; odds ratio de mononucleosis 2,32), es más del doble de probable que sea grave o muy grave (odds ratio 2,15), y muestra más agrupamiento familiar (22,5 % frente a 14,9 %).
 
@@ -83,7 +83,7 @@ Y la ratio femenina es la misma en ambos picos — aproximadamente el 80 % @McGr
 
 Esa paridad es un problema para una explicación hormonal de **quién enferma**. La pubertad y la perimenopausia son tan distintas como los contextos hormonales pueden serlo, y la ratio de sexos no se mueve. Apunta hacia mecanismos de susceptibilidad femenina que no dependen de la etapa reproductiva — la dosificación de genes inmunitarios del cromosoma X como candidato estándar.
 
-Sé exacta sobre lo que eso refuta y lo que no. El modelo modulador que esta serie defiende hace afirmaciones sobre **la expresión de la enfermedad en mujeres que ya están enfermas** — valles del ciclo, cambios del embarazo, ventanas del posparto, transiciones de menopausia. No hace ninguna predicción sobre la ratio de sexos al inicio, así que la paridad no lo contradice, y citar la paridad como una refutación de la serie sería tan descuidado como el movimiento inverso. Lo que la paridad sí derrota es la afirmación más fuerte y más popular en la que esta literatura resbala constantemente: que la predominancia femenina *está explicada por* la endocrinología reproductiva. Son dos preguntas — por qué sobre todo mujeres, y qué hacen las hormonas en una mujer que ya está enferma — y la literatura las fusiona constantemente. Mantenlas separadas, y el resumen honesto es que el modelo de la serie no está refutado por los datos de inicio y tampoco está apoyado por ellos. El precedente del vitíligo muestra lo que compra la estratificación: el inicio bimodal allí revela una arquitectura genética distinta (un haplotipo MHC clase II con una odds ratio por encima de 8 en la enfermedad de inicio temprano) @Jin2019vitiligoBimodal, y **ningún estudio genómico de asociación amplia de la EM/SFC ha estratificado por edad de inicio**. La naturaleza autoinformada y transversal de los datos de inicio es la advertencia sobre todo este párrafo.
+Sé exacta sobre lo que eso refuta y lo que no. El modelo modulador que esta serie defiende hace afirmaciones sobre **la expresión de la enfermedad en mujeres que ya están enfermas** — valles del ciclo, cambios del embarazo, ventanas del posparto, transiciones de menopausia. No hace ninguna predicción sobre la ratio de sexos al inicio, así que la paridad no lo contradice, y citar la paridad como una refutación de la serie sería tan descuidado como el error inverso. Lo que la paridad sí derrota es la afirmación más fuerte y más popular en la que esta literatura resbala constantemente: que la predominancia femenina *está explicada por* la endocrinología reproductiva. Son dos preguntas — por qué sobre todo mujeres, y qué hacen las hormonas en una mujer que ya está enferma — y la literatura las fusiona constantemente. Mantenlas separadas, y el resumen honesto es que el modelo de la serie no está refutado por los datos de inicio y tampoco está apoyado por ellos. El precedente del vitíligo muestra lo que compra la estratificación: el inicio bimodal allí revela una arquitectura genética distinta (un haplotipo MHC clase II con una odds ratio por encima de 8 en la enfermedad de inicio temprano) @Jin2019vitiligoBimodal, y **ningún estudio genómico de asociación amplia de la EM/SFC ha estratificado por edad de inicio**. La naturaleza autoinformada y transversal de los datos de inicio es la advertencia sobre todo este párrafo.
 
 ---
 
@@ -97,7 +97,7 @@ Sé exacta sobre lo que eso refuta y lo que no. El modelo modulador que esta ser
 
 ---
 
-## Los estudios que moverían la aguja
+## Los estudios que cambiarían las cosas
 
 | Pregunta | Estudio | Población |
 |---|---|---|

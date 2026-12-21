@@ -40,7 +40,7 @@ Esta es la asociación más fuerte de todo el capítulo de la vida reproductiva,
 
 Lo que la mantiene en 0.58 y no más alto: predominan los diseños transversales (así que la *dirección* no está establecida), y más de la mitad de la endometriosis era autoinformada en lugar de confirmada quirúrgicamente. La endometriosis autoinformada en una población crónicamente fatigada y con alta carga de síntomas es exactamente la medición más vulnerable a las asimetrías de contacto sanitario y de reporte.
 
-## La hipótesis del eje compartido — etiquetada como hipótesis
+## La hipótesis del eje compartido — declarada como hipótesis
 
 Las lesiones de endometriosis producen IL-1β, TNF-α y factor de crecimiento nervioso; la condición presenta hiperactivación de mastocitos, sensibilización de nervios periféricos e inflamación impulsada por estrógenos. Esos rasgos también están implicados en la EM/SFC @Compton2025endometriosis @Zaitsu2007estradiolMastCell (ver [Estrógeno, progesterona y el mastocito](../estrogen-progesterone-mast-cells/index.qmd)).
 
