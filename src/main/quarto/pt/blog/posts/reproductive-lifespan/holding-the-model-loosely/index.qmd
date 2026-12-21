@@ -48,10 +48,10 @@ Nesse relato, o achado da menopausa precoce e as associações de sintomas com a
 Três explicações compatíveis com o nulo têm de ser excluídas antes de o modelo contar como um mecanismo coerente:
 
 - **Regressão à média e expectativa.** Mulheres a quem se diz que as hormonas importam relatam mais correlação hormona-sintoma; desfechos de gravidez com n pequeno agrupam-se perto do acaso. A literatura da sonda do ciclo mede este efeito diretamente: o priming aumenta os sintomas pré-menstruais relatados.
-- **Amplitude abaixo do limiar clínico.** Uma vez que a fase está confirmada hormonalmente e os desfechos são objetivos (actigrafia, contagens de mal-estar pós-esforço [PEM]), a fase do ciclo pode explicar menos de 5 % da variância de sintomas na maioria das mulheres — um eco do nulo simpático na POTS @Stickford2015menstrualCyclePOTS e da ausência de qualquer coorte prospetiva de EM/SFC.
+- **Amplitude abaixo do limiar clínico.** Uma vez que a fase está confirmada hormonalmente e os desfechos são objetivos (actigrafia, contagens de mal-estar pós-esforço [MPE]), a fase do ciclo pode explicar menos de 5 % da variância de sintomas na maioria das mulheres — um eco do nulo simpático na POTS @Stickford2015menstrualCyclePOTS e da ausência de qualquer coorte prospetiva de EM/SFC.
 - **Um composto de elos fracos.** O eixo é montado a partir de certezas descontadas entre cerca de **0.20 e 0.64**, sobretudo transversais ou de sistema modelo. Uma cadeia de elos fracos não é um mecanismo.
 
-**O seu teste:** uma coorte prospetiva com fase confirmada hormonalmente (fase verificada por pico de LH e estradiol/progesterona séricos, desfechos objetivos de PEM e actigrafia) a encontrar que a fase do ciclo explica menos de 5 % da variância, e uma trajetória de gravidez predita pela gravidade basal em vez de por qualquer marcador de subtipo. A afirmação do eixo só sobrevive se a variância por fase do ciclo e as trajetórias de gravidez preditas por subtipo baterem esses limiares.
+**O seu teste:** uma coorte prospetiva com fase confirmada hormonalmente (fase verificada por pico de LH e estradiol/progesterona séricos, desfechos objetivos de MPE e actigrafia) a encontrar que a fase do ciclo explica menos de 5 % da variância, e uma trajetória de gravidez predita pela gravidade basal em vez de por qualquer marcador de subtipo. A afirmação do eixo só sobrevive se a variância por fase do ciclo e as trajetórias de gravidez preditas por subtipo baterem esses limiares.
 
 **A consequência, dita claramente:** é possível que para a maioria das mulheres, as menstruações e a menopausa mudem apenas um pouco os sintomas da EM/SFC — e que uma forte crença prévia de que as hormonas importam tenha moldado o que os médicos perguntam e o que as doentes relatam.
 
@@ -103,9 +103,9 @@ Seja exata sobre o que isso refuta e o que não. O modelo modulador que esta sé
 |---|---|---|
 | Idade da menopausa, real ou artefacto | Replicação independente, menopausa cirúrgica analisada em separado, ajustada à gravidade | Coorte populacional fora dos CDC |
 | Envelhecimento ovárico em tempo real | AMH seriada com FSH/estradiol, 24 meses, n ≥ 60 | Mulheres com EM/SFC de 25–40 |
-| Fase do ciclo e sintomas, medidos | Fase confirmada hormonalmente + desfechos objetivos PEM/actigrafia | Coorte de EM/SFC diagnosticada |
+| Fase do ciclo e sintomas, medidos | Fase confirmada hormonalmente + desfechos objetivos MPE/actigrafia | Coorte de EM/SFC diagnosticada |
 | Efeito luteal ortostático | Tilt/teste ativo de pé com fase confirmada, n ≥ 20 | EM/SFC com POTS |
-| A TH ajuda a EM/SFC? | Ensaio de estradiol transdérmico estratificado por via, controlado por placebo, critérios fadiga/PEM/ortostáticos | EM/SFC perimenopáusica |
+| A TH ajuda a EM/SFC? | Ensaio de estradiol transdérmico estratificado por via, controlado por placebo, critérios fadiga/MPE/ortostáticos | EM/SFC perimenopáusica |
 | Heterogeneidade dos mastócitos | Ensaios de estabilizadores com fase do ciclo, estado menopáusico, razão E2:P4 como covariáveis | Ensaios existentes + novos |
 | Início pós-parto | ~150 primíparas em risco, biobancadas durante 12 meses pós-parto | Coortes em risco |
 | Osso | DXA estratificado por gravidade + marcadores de recambio + imobilidade objetiva | EM/SFC moderada–grave |

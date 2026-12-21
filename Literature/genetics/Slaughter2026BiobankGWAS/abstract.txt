@@ -1,0 +1,44 @@
+Slaughter J, Labayle O, Roskams-Hieter B, Dibble JJ, McGrath SJ, Beentjes SV, Khamseh A, Ponting CP (2026).
+Seven replicated genomic associations of myalgic encephalomyelitis/chronic fatigue syndrome: a biobank study.
+medRxiv preprint (posted 14 Sep 2026). DOI: 10.64898/2026.09.09.26362115
+
+TITLE: Seven replicated genomic associations of myalgic encephalomyelitis/chronic fatigue syndrome: a biobank study
+AUTHORS: Joshua Slaughter, Olivier Labayle, Breeshey Roskams-Hieter, Joshua J. Dibble, Simon J. McGrath, Sjoerd V. Beentjes, Ava Khamseh, Chris P. Ponting (Institute of Genetics and Cancer, U. Edinburgh + Roslin + Maxwell Institute)
+JOURNAL: medRxiv (preprint, not peer-reviewed)
+DOI: 10.64898/2026.09.09.26362115
+PMID: none (preprint)
+URL (this file's source): https://www.medrxiv.org/content/10.64898/2026.09.09.26362115v1.full.pdf
+RETRIEVED: 2026-12-21 (4,547,632 bytes, 50 pages, PDF 1.7)
+BIB KEY: Slaughter2026BiobankGWAS (src/main/typst/mecfs/bib/genetics-epigenetics.bib)
+FILED: Literature/genetics/Slaughter2026BiobankGWAS/Slaughter2026BiobankGWAS.pdf
+
+ABSTRACT (verbatim, condensed from PDF p.2):
+Used TarGene to perform a GWAS in the UK Biobank with 1,268 ME/CFS cases (multi-evidence
+phenotyping: EHR + survey responses), identifying 176 variants significantly associated with
+ME/CFS (FDR < 5%). Two replication studies with similar phenotyping in disjoint cohorts —
+UK Biobank (319 cases) and All of Us (371 cases) — replicated seven genomic ME/CFS risk
+loci, although none were significant across all three cohorts. Fine-mapping at one replicated
+locus resolved a credible set colocalising with reduced CLYBL expression in putamen (PP.H4 =
+0.994), in LD with the replicated variant; the CLYBL Arg259 stop-gain variant was NOT
+associated with ME/CFS risk. Other replicated loci contained BICD1, GRIN2A, CSMD1 and
+RORA genes. No gene-by-sex or gene-by-deprivation interactions survived multiple-testing
+correction.
+
+KEY HEADLINE NUMBERS (verified against full text):
+- Discovery: UKB MC1, 1,268 cases / 113,132 controls (self-reported CFS diagnosis at
+  assessment + Poor/Fair health + PQ doctor-diagnosis; White British)
+- Replication: UKB MC2 319 cases / 28,471 controls (disjoint criteria: fatigue-pattern PQ,
+  ICD10:G93.3, primary-care code) + All of Us MC3 371 cases (EHR codes + Poor/Fair health)
+- Seven replicated loci: ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1
+- CLYBL (chr13): lead rs9585273 intronic; SuSiE credible set of 5 variants; colocalisation
+  PP.H4 = 0.994 with CLYBL mRNA expression in putamen (basal ganglia); risk allele →
+  reduced CLYBL expression; Arg259 stop-gain NOT associated (p=0.19 region, Table 3)
+- DECODEME VALIDATION (the reciprocal non-replication): 2,143 DecodeME cases vs
+  191,336 White British UKB controls; only 4 of 7 replicated variants present in QC'd
+  DecodeME array data; NONE associated (ETV5 rs115186419 p=0.23, discovery RD -0.0053
+  vs DecodeME RD -0.0014, power 100%; CSMD1 rs73175505 p=0.72, power 99%; BICD1
+  rs261902 p=0.99 RD 0.0000, power 83%; CLYBL rs117553493 similar null). MAFs at these
+  loci are differential between DecodeME cases and biobank cases (Suppl. Fig. 4).
+- Authors: "first ME/CFS study to report genetic associations that replicate in independent
+  cohorts" + explicit caution that non-replication ≠ absence of effect (small replication cohorts)
+- No gene-by-sex or gene-by-deprivation interactions survived correction

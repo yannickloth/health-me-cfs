@@ -32,7 +32,7 @@ The UK ME/CFS Biobank provided the first systematic evidence that criteria-selec
 Most strikingly, 25% of patients meeting Fukuda criteria do not meet CCC criteria @Strand2019CFSICFcomparison. These "Fukuda-only" patients have idiopathic chronic fatigue under CCC — not ME/CFS. Their biology is more similar to healthy controls than to CCC-positive patients @Nacul2017BiobankCriteria. This means roughly one quarter of findings from Fukuda-based studies may reflect non-ME/CFS biology.
 
 #open-question(title: [Can the field standardize on a single case definition?])[
-The DecodeME GWAS (n $>$ 15,000) @DecodeME2025Criteria is the first large-scale study to systematically compare genetic architecture across diagnostic criteria. Preliminary results indicate that genetic signals differ when analyzed under different criteria — providing molecular-level validation that criteria choice determines which disease you are studying.
+The DecodeME GWAS (n = 15,579 cases) used Canadian Consensus and/or IOM criteria — both requiring post-exertional malaise — and did not compare genetic architecture across diagnostic criteria @DecodeME2025. A criteria-stratified genetic comparison therefore remains unperformed; the clinical and biological differences documented above stand on their own evidence, not on a genetic validation.
 
 *Argument for standardization:* The IOM/SEID criteria (2015) represent the closest the field has come to institutional consensus, were developed through a rigorous systematic review process, and require PEM — the cardinal feature of ME/CFS. Adopting SEID as the universal standard would eliminate criteria heterogeneity as a confound and make cross-study comparisons possible.
 

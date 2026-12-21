@@ -48,10 +48,10 @@ Según ese relato, el hallazgo de menopausia precoz y las asociaciones de sínto
 Tres explicaciones compatibles con el nulo deben excluirse antes de que el modelo cuente como un mecanismo coherente:
 
 - **Regresión a la media y expectativa.** Las mujeres a las que se les dice que las hormonas importan informan de más correlación hormona-síntoma; los desenlaces de embarazo con n pequeño se agrupan cerca del azar. La literatura de la sonda del ciclo mide este efecto directamente: el cebado aumenta los síntomas premenstruales informados.
-- **Amplitud por debajo del umbral clínico.** Una vez que la fase está confirmada hormonalmente y los desenlaces son objetivos (actigrafía, recuentos de malestar post-esfuerzo [PEM]), la fase del ciclo puede explicar menos del 5 % de la varianza de síntomas en la mayoría de las mujeres — un eco del nulo simpático en el POTS @Stickford2015menstrualCyclePOTS y de la ausencia de cualquier cohorte prospectiva de EM/SFC.
+- **Amplitud por debajo del umbral clínico.** Una vez que la fase está confirmada hormonalmente y los desenlaces son objetivos (actigrafía, recuentos de malestar post-esfuerzo [MPE]), la fase del ciclo puede explicar menos del 5 % de la varianza de síntomas en la mayoría de las mujeres — un eco del nulo simpático en el POTS @Stickford2015menstrualCyclePOTS y de la ausencia de cualquier cohorte prospectiva de EM/SFC.
 - **Un compuesto de eslabones débiles.** El eje está ensamblado a partir de certezas rebajadas entre aproximadamente **0.20 y 0.64**, en su mayoría transversales o de sistema modelo. Una cadena de eslabones débiles no es un mecanismo.
 
-**Su prueba:** una cohorte prospectiva con fase confirmada hormonalmente (fase verificada por pico de LH y estradiol/progesterona séricos, desenlaces objetivos de PEM y actigrafía) que encuentre que la fase del ciclo explica menos del 5 % de la varianza, y una trayectoria de embarazo predicha por la gravedad basal en lugar de por cualquier marcador de subtipo. La afirmación del eje solo sobrevive si la varianza por fase del ciclo y las trayectorias de embarazo predichas por subtipo superan esos umbrales.
+**Su prueba:** una cohorte prospectiva con fase confirmada hormonalmente (fase verificada por pico de LH y estradiol/progesterona séricos, desenlaces objetivos de MPE y actigrafía) que encuentre que la fase del ciclo explica menos del 5 % de la varianza, y una trayectoria de embarazo predicha por la gravedad basal en lugar de por cualquier marcador de subtipo. La afirmación del eje solo sobrevive si la varianza por fase del ciclo y las trayectorias de embarazo predichas por subtipo superan esos umbrales.
 
 **La consecuencia, dicha claramente:** es posible que para la mayoría de las mujeres, las reglas y la menopausia cambien solo un poco los síntomas de la EM/SFC — y que una fuerte creencia previa de que las hormonas importan haya moldeado lo que los médicos preguntan y lo que las pacientes informan.
 
@@ -103,9 +103,9 @@ Sé exacta sobre lo que eso refuta y lo que no. El modelo modulador que esta ser
 |---|---|---|
 | Edad de menopausia, real o artefacto | Réplica independiente, menopausia quirúrgica analizada por separado, ajustada por gravedad | Cohorte poblacional fuera de los CDC |
 | Envejecimiento ovárico en tiempo real | AMH seriada con FSH/estradiol, 24 meses, n ≥ 60 | Mujeres con EM/SFC de 25–40 |
-| Fase del ciclo y síntomas, medidos | Fase confirmada hormonalmente + desenlaces objetivos PEM/actigrafía | Cohorte de EM/SFC diagnosticada |
+| Fase del ciclo y síntomas, medidos | Fase confirmada hormonalmente + desenlaces objetivos MPE/actigrafía | Cohorte de EM/SFC diagnosticada |
 | Efecto lúteo ortostático | Tilt/test activo de pie con fase confirmada, n ≥ 20 | EM/SFC con POTS |
-| ¿Ayuda la TH a la EM/SFC? | Ensayo de estradiol transdérmico estratificado por vía, controlado con placebo, criterios fatiga/PEM/ortostáticos | EM/SFC perimenopáusica |
+| ¿Ayuda la TH a la EM/SFC? | Ensayo de estradiol transdérmico estratificado por vía, controlado con placebo, criterios fatiga/MPE/ortostáticos | EM/SFC perimenopáusica |
 | Heterogeneidad de mastocitos | Ensayos de estabilizadores con fase del ciclo, estado menopáusico, ratio E2:P4 como covariables | Ensayos existentes + nuevos |
 | Inicio posparto | ~150 primíparas en riesgo, biobancadas durante 12 meses posparto | Cohortes en riesgo |
 | Hueso | DXA estratificado por gravedad + marcadores de recambio + inmovilidad objetiva | EM/SFC moderada–grave |

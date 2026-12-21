@@ -83,7 +83,7 @@ All de-identified data (VMAT2 BP_ND values, DAT SBR values, microbiome OTU table
 === Relationship to Existing Work
 
 - *Identical Twin Matcher:* The present study generates the deep-phenotype twin registry that the Matcher requires. The Matcher is a patient-facing nearest-neighbor lookup; the present study provides the infrastructure-grade entries.
-- *DecodeME (@DecodeME2025):* The MSN enrichment finding provides the genetic rationale for targeting the striatum. The present study tests whether this genetic signal translates to functional pathology.
+- *Striatal genetic rationale (DecodeME tissue-level enrichment @DecodeME2025; MSN cell-type enrichment from the Maccallini 2026 meta-GWAS and cell-type reference analyses, not DecodeME's own tissue-level MAGMA):* The MSN finding provides the genetic rationale for targeting the striatum. The present study tests whether this genetic signal translates to functional pathology.
 - *Long COVID VMAT2 PET (@Liu2026VMAT2longcovid):* The present study extends the VMAT2 finding to ME/CFS, testing generalisability across post-infectious syndromes.
 - *LSR Biomarker Validation (@sec:lsr-biomarker-validation-study):* The present study provides within-subject genetic control evidence that complements the larger cross-sectional validation design.
 - *Striatal Dopaminergic Terminal Loss Speculation:* The present study provides the empirical test of this speculation.

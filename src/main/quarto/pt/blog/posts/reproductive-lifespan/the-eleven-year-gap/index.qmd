@@ -7,7 +7,7 @@ categories: [Reproductive Lifespan, Menopause, Diagnostics, Endocrinology, Evide
 lang: pt
 ---
 
-Tem 34 anos e a menstruação parou. O seu médico de família diz que a perimenopausa é invulgar à sua idade e não pede nada. A sua EM/SFC piora há dois anos, e ninguém ligou as duas linhas do seu processo. Os números de um grupo de investigação dizem que, numa pequena amostra populacional, esse padrão estava longe de ser invulgar: menopausa aos 37,6 anos em média em mulheres com síndrome de fadiga crónica, 48,6 nos controlos.
+Tem trinta e quatro anos e a menstruação parou. O seu médico de família diz que a perimenopausa é invulgar à sua idade e não pede nada. A sua EM/SFC piora há dois anos, e ninguém ligou as duas linhas do seu processo. Os números de um grupo de investigação dizem que, numa pequena amostra populacional, esse padrão estava longe de ser invulgar: menopausa aos 37,6 anos em média em mulheres com síndrome de fadiga crónica, 48,6 nos controlos.
 
 Onze anos. É o número mais marcante do capítulo da vida reprodutiva, e é também o que mais precisa de ter as letras pequenas lidas em voz alta.
 
@@ -58,7 +58,7 @@ Os quatro predizem o mesmo sinal precoce e mensurável: uma **reserva ovárica e
 
 A AMH é um marcador validado do conjunto folicular restante, e — importante — é **estável ao longo do ciclo menstrual**, pelo que não é confundida pelo dia em que sangra. Isso torna-a um exame de sangue limpo, barato e repetível numa doença onde a maioria das medidas é autorreferida e ruidosa @boneva2015menopause.
 
-A proposta no documento primário não é um valor único de AMH; é a **inclinação**. AMH seriada com FSH e estrogénios de 6–12 em 6–12 meses, em mulheres em idade reprodutiva com EM/SFC, usa a *taxa* de declínio como marcador da atresia folicular acelerada @Thomas2022sexDifferences. Uma inclinação acentuada sinaliza a menopausa precoce **anos antes do evento**, o que converte uma estatística retrospetiva num alerta precoce, e abre as intervenções que o alerta precoce torna possíveis: planeamento da fertilidade, vigilância da densidade óssea (ver [Ossos quando mal se consegue mover](../bones-when-you-cannot-move/index.qmd)), atenção ao risco cardiovascular, e uma conversa sobre terapia hormonal num calendário informado em vez de em crise.
+A proposta no documento primário não é um valor único de AMH; é a **inclinação**. AMH seriada com FSH e estrogénios a cada 6–12 meses, em mulheres em idade reprodutiva com EM/SFC, usa a *taxa* de declínio como marcador da atresia folicular acelerada @Thomas2022sexDifferences. Uma inclinação acentuada sinaliza a menopausa precoce **anos antes do evento**, o que converte uma estatística retrospetiva num alerta precoce, e abre as intervenções que o alerta precoce torna possíveis: planeamento da fertilidade, vigilância da densidade óssea (ver [Ossos quando mal se consegue mover](../bones-when-you-cannot-move/index.qmd)), atenção ao risco cardiovascular, e uma conversa sobre terapia hormonal num calendário informado em vez de em crise.
 
 O seu teste de falsificação declarado é concreto: em mulheres de 25–40 anos com EM/SFC seguidas durante 24 meses (n ≥ 60), a inclinação de declínio da AMH deve ser mais de 1,5 vezes mais acentuada do que em controlos emparelhados por idade, e o subgrupo de inclinação acentuada deve atingir a menopausa mais cedo e carregar marcadores inflamatórios e mastocitários de base mais altos. Falsificado se as inclinações não diferirem, ou não seguirem os marcadores da doença. Certeza: 0.40 — uma extensão sólida de uma associação não replicada.
 

@@ -7,7 +7,7 @@ categories: [Reproductive Lifespan, HRT, Treatment, Safety, Pharmacology]
 lang: pt
 ---
 
-Tem 51 anos, a sua EM/SFC piorou desde que os afrontamentos começaram, e leu que a terapia hormonal ajudou alguém. O seu farmacêutico pode-lhe citar o risco de coágulos com duas casas decimais. Ninguém lhe consegue dar um número para o que ela faz à mal-estar pós-esforço (PEM), porque o estudo que produziria esse número nunca foi feito.
+Tem 51 anos, a sua EM/SFC piorou desde que os afrontamentos começaram, e leu que a terapia hormonal ajudou alguém. O seu farmacêutico pode-lhe citar o risco de coágulos com duas casas decimais. Ninguém lhe consegue dar um número para o que ela faz ao mal-estar pós-esforço (MPE), porque o estudo que produziria esse número nunca foi feito.
 
 Esse intervalo — dados de segurança enormes, dados de eficácia zero nesta doença — é todo o artigo.
 
@@ -54,7 +54,7 @@ O fundamento fisiológico para que a terapia hormonal ajude a EM/SFC é genuinam
 
 E depois os dados param. **Nenhum ensaio controlado aleatorizado. Nenhuma coorte prospetiva a medir a gravidade dos sintomas da EM/SFC com terapia hormonal versus sem ela.** A evidência ao estilo do consórcio RECOVER diz-lhe que o eixo é biologicamente significativo; não lhe diz que o fármaco melhora a sua fadiga @Shah2025sexDifferencesLongCOVID. Um clínico não deve dizer a uma doente que a terapia hormonal «vai ajudar a sua EM/SFC». Uma doente que nota que a sua EM/SFC melhora quando a começa tem uma observação pessoal real e nenhuma evidência ao nível da população — que é exatamente a situação em que um registo n-de-1 documentado vale a pena manter (ver [os seus tratamentos falhados são dados](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
 
-**O experimento decisivo já existe em papel:** um ensaio estratificado por via, aleatorizado e controlado por placebo de estradiol **transdérmico**, com progesterona onde há útero, em mulheres perimenopáusicas com EM/SFC, potenciado para fadiga, mal-estar pós-esforço (PEM) e desfechos ortostáticos, com sintomas dependentes de mastócitos e marcadores de TEV como critérios de segurança. A barra de sucesso pré-especificada é uma separação clinicamente significativa do placebo (um efeito estandardizado de pelo menos 0.4 num instrumento de fadiga ou PEM, ou uma diferença de taxa de respondedoras de 30 % num critério composto). O documento primário é explícito em que isto é um **desenho de investigação, não uma afirmação de tratamento**, e é falsificado se o braço ativo não mostrar superioridade, ou se o benefício residir apenas em subgrupos de respondedoras ao placebo.
+**O experimento decisivo já existe em papel:** um ensaio estratificado por via, aleatorizado e controlado por placebo de estradiol **transdérmico**, com progesterona onde há útero, em mulheres perimenopáusicas com EM/SFC, potenciado para fadiga, mal-estar pós-esforço (MPE) e desfechos ortostáticos, com sintomas dependentes de mastócitos e marcadores de TEV como critérios de segurança. A barra de sucesso pré-especificada é uma separação clinicamente significativa do placebo (um efeito estandardizado de pelo menos 0.4 num instrumento de fadiga ou MPE, ou uma diferença de taxa de respondedoras de 30 % num critério composto). O documento primário é explícito em que isto é um **desenho de investigação, não uma afirmação de tratamento**, e é falsificado se o braço ativo não mostrar superioridade, ou se o benefício residir apenas em subgrupos de respondedoras ao placebo.
 
 ---
 
@@ -84,7 +84,7 @@ A consequência para uma decisão de terapia hormonal não é «evite o estrogé
 
 1. **Que via, e porque transdérmica — e qual é o meu risco de coágulo com o meu próprio padrão de mobilidade?** A via é a variável com a melhor evidência @Goldstajn2023transdermalOralHRT @Johansson2024HRTCardiovascular.
 2. **Que indicação estou a tratar** — sintomas vasomotores, perturbação do sono por afrontas, sintomas genitourinários, proteção óssea, humor? Nomeie o sintoma-alvo e como saberá que melhorou.
-3. **O que é que explicitamente não afirmamos?** Fadiga da EM/SFC e PEM: nenhuma evidência de ensaio.
+3. **O que é que explicitamente não afirmamos?** Fadiga da EM/SFC e MPE: nenhuma evidência de ensaio.
 4. **Qual é o plano de monitorização** — seguimento padrão da terapia hormonal da menopausa, mais a monitorização de coágulos e cardiovascular adequada à via, mais uma lista nomeada de sintomas de mastócitos? Não existe nenhum protocolo de monitorização específico da EM/SFC; aplica-se o seguimento ginecológico padrão.
 5. **Qual é o ponto de revisão e a regra de paragem?** Aplicam-se os critérios padrão de revisão da terapia hormonal (reavaliação periódica da necessidade, benefício versus risco); não existem critérios de paragem específicos da EM/SFC.
 6. **Se estou numa idade de insuficiência ovárica prematura, como é que isso muda o cálculo?** A menopausa precoce traz consequências ósseas, cardiovasculares e cognitivas para a vida (ver [o intervalo de onze anos](../the-eleven-year-gap/index.qmd)); a aritmética risco/benefício aos 38 não é a aritmética aos 62, e essa diferença é uma pergunta para um clínico, não para um fórum.

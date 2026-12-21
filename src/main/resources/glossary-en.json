@@ -13300,5 +13300,25 @@
   "category": "metabolite",
   "definition": "Fructose 1,6-bisphosphate (F-1,6-BP): a key glycolytic intermediate. Depleted to 0.68× wild-type in the WASF3-overexpression mouse hippocampus as part of the 'hypometabolic' signature observed in ME/CFS brain-energy models.",
   "also": "F-1,6-BP, FBP, phosphofructokinase substrate"
+ },
+ "LDSC": {
+  "label": "LDSC",
+  "category": "method",
+  "definition": "LD Score Regression: a statistical method that estimates how much disease risk is explained by common genetic variants (heritability) and how strongly two traits share genetic effects, using only genome-wide association summary data."
+ },
+ "eQTL": {
+  "label": "eQTL",
+  "category": "method",
+  "definition": "Expression quantitative trait locus: a DNA variant whose presence alters the expression level of a gene. Colocalization of eQTLs with disease signals can implicate specific genes."
+ },
+ "OSF": {
+  "label": "OSF",
+  "category": "method",
+  "definition": "Open Science Framework: a public repository where studies deposit protocols, supplementary data, and summary statistics, such as the DecodeME GWAS summary statistics."
+ },
+ "UKB": {
+  "label": "UKB",
+  "category": "method",
+  "definition": "UK Biobank: a large UK population cohort with genetic and health data, commonly used as population controls or replication cohorts in genetic studies."
  }
 }

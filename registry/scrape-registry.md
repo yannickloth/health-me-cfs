@@ -1877,3 +1877,13 @@ The DecodeME preprint had been integrated via medRxiv metadata, secondary analys
 | https://institute-genetics-cancer.ed.ac.uk/sites/default/files/2026-05/2025-08-03%20DecodeME%20Preprint.pdf | institute-genetics-cancer.ed.ac.uk (curl, 200, 6,175,203 B, 45 pages, PDF 1.7) | 2026-12-21 | 2026-12-21 | Literature/genetics/DecodeME2025/DecodeME2025.pdf — primary full text for existing bib key DecodeME2025; folder renamed from Literature/biomarkers/genetics/DecodeME_2025_GWAS per AuthorYEARkey contract; abstract.txt rewritten with verbatim abstract from PDF |
 
 **Result:** PDF identity verified against bib entry DecodeME2025 (title match; embargo date 6 Aug 2025 = medRxiv DOI 10.1101/2025.08.06.25333109). Abstract-level sidecar gene list (BTN2A2, OLFM4, RABGAP1L, CA10, ARFGEF2) confirmed verbatim against PDF p.2. Enables fragment-fidelity verification of existing @DecodeME2025 citations against the true full text.
+
+### Phase 1 searches — decodeme-gwas-primary-text (2026-12-21; inline execution, user-approved)
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://api.crossref.org/works/10.1101/2025.08.06.25333109 | Crossref API (200) | 2026-12-21 | — | Version check: posted-content, posted 2025-08-08, no updated-by DOI → no journal version |
+| https://www.medrxiv.org/content/10.64898/2026.09.09.26362115v1.full.pdf | medRxiv (curl, 200, 4,547,632 B, 50 pp) | 2026-12-21 | 2026-12-21 | Literature/genetics/Slaughter2026BiobankGWAS/ — new bib entry Slaughter2026BiobankGWAS + appendix-h |
+| https://www.medrxiv.org/content/10.64898/2026.06.29.26356818v1.full.pdf | medRxiv (curl, 200, 1,669,963 B, 30 pp) | 2026-12-21 | 2026-12-21 | Literature/genetics/StJean2026SymptomClusters/ — new bib entry StJean2026SymptomClusters + appendix-h |
+
+**Result:** Included set = 3 papers (DecodeME2025 primary re-read + 2 new). Search log: ops/research/search-log-decodeme-gwas-primary-text-2026-12-21.md. Primary-text extraction: ops/research/decodeme2025-primary-text-summary-2026-12-21.md. Bib certainty for DecodeME2025 corrected 0.80 → 0.50 (preprint tier cap); gene list corrected against main text. Search-index pages (research.ed.ac.uk, europepmc.org, institute-genetics-cancer.ed.ac.uk/decodeme, link.springer.com Sardell) used for discovery/metadata only, not scraped as sources.

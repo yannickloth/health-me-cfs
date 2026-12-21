@@ -316,6 +316,22 @@ Three 2026 follow-ups from the DecodeME team reshape how the original eight-locu
 
 #include "subsec-23-decodeme-2026-followups/achievements/ach-decodeme-symptom-burden-clusters.typ"
 
+#include "subsec-23-decodeme-2026-followups/speculations/spec-suds3-microglial-brake.typ"
+
+#include "subsec-23-decodeme-2026-followups/speculations/spec-rabgap1l-infection-gate.typ"
+
+#include "subsec-23-decodeme-2026-followups/speculations/spec-biobank-loci-mechanistic-bridge.typ"
+
+#include "subsec-23-decodeme-2026-followups/speculations/spec-hla-dqa1-protective-provisional.typ"
+
+#include "subsec-23-decodeme-2026-followups/speculations/spec-genotype-stratified-model-terms.typ"
+
+#include "subsec-23-decodeme-2026-followups/open-questions/oq-xy-chromosome-untested.typ"
+
+#include "subsec-23-decodeme-2026-followups/limitations/lim-decodeme-genetic-evidence-quality.typ"
+
+#include "subsec-23-decodeme-2026-followups/syntheses/syn-decodeme-genetic-architecture.typ"
+
 #include "subsec-21-glp1-genetics/sec-glp1-genetics.typ"
 
 ==== Computable Analyses Using Existing DecodeME Data

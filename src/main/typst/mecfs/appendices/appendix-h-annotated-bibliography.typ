@@ -32577,12 +32577,7 @@ sec-bib-rf-elevated-mecfs-duplicate
     / *Key Findings:*: Documents multiple biomarker findings that replicate in CCC/ICC cohorts but not in Fukuda cohorts. Argues criteria must narrow for replicable science.
     / *Certainty:*: 0.55
 
-=== DecodeME Consortium 2025 — GWAS of ME/CFS
-    / *Full Citation:*: DecodeME Consortium. Genome-wide association study of myalgic encephalomyelitis/chronic fatigue syndrome reveals polygenic architecture and brain tissue enrichment. _medRxiv_. 2025. @DecodeME2025Criteria
-    / *DOI:*: #link("https://doi.org/10.1101/2025.01.15.25320540")[10.1101/2025.01.15.25320540]
-    / *Study Design:*: Largest ME/CFS GWAS (n>15,000); 8 genome-wide significant loci; SNP heritability 9.5%.
-    / *Key Findings:*: Genetic architecture differs when analyzed under Oxford vs IOM criteria — strongest evidence that diagnostic criteria select for biologically different populations.
-    / *Certainty:*: 0.70 (preprint; n>15,000; rigorous design)
+// Removed 2026-12-21: DecodeME2025Criteria annotated entry — fabricated record (Crossref 404; DOI 10.1101/2025.01.15.25320540); real DecodeME record is the DecodeME2025 entry.
 
 // =============================================================================
 

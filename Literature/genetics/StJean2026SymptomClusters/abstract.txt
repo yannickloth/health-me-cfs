@@ -1,0 +1,33 @@
+St-Jean C, Dibble JJ, Ponting CP, Prigge R (2026).
+Cluster analysis of ME/CFS symptoms in DecodeME reveals two subgroups and a link to onset type.
+medRxiv preprint (posted 1 Jul 2026). DOI: 10.64898/2026.06.29.26356818
+
+TITLE: PREPRINT: Cluster analysis of ME/CFS symptoms in DecodeME reveals two subgroups and a link to onset type
+AUTHORS: Christa St-Jean (Usher Institute, U. Edinburgh), Joshua J. Dibble, Chris Ponting, Regina Prigge
+JOURNAL: medRxiv (preprint, not peer-reviewed)
+DOI: 10.64898/2026.06.29.26356818
+PMID: none (preprint)
+URL (this file's source): https://www.medrxiv.org/content/10.64898/2026.06.29.26356818v1.full.pdf
+RETRIEVED: 2026-12-21 (1,669,963 bytes, 30 pages, PDF 1.4)
+BIB KEY: StJean2026SymptomClusters (src/main/typst/mecfs/bib/genetics-epigenetics.bib)
+FILED: Literature/genetics/StJean2026SymptomClusters/StJean2026SymptomClusters.pdf
+
+ABSTRACT (verbatim, condensed from PDF p.2):
+Included 19,019 DecodeME participants (ages 16+, UK, 2022-2024). k-modes cluster analysis
+of symptom profiles identified two clusters: a high symptom burden cluster (HSBC; 57% of
+participants) and a lower symptom burden cluster (LSBC; 43%). The HSBC showed higher
+prevalence of symptoms across all domains, more comorbidities, and greater illness severity.
+Individuals with infectious onset (adjusted OR 1.24, 95% CI 1.15-1.35) and unknown onset
+(adjusted OR 1.30, 95% CI 1.18-1.43) had higher adjusted odds of HSBC membership relative
+to non-infectious onset (logistic regression adjusting for sex, age, deprivation, ethnicity). Sex-
+stratified analyses showed overall higher symptom prevalence for females and a higher
+proportion of females in the HSBC. NO GENETIC VARIANT was significantly associated with
+cluster membership (GWAS of cluster membership).
+
+KEY HEADLINE NUMBERS (verified against full text):
+- N = 19,019 DecodeME participants; k-modes clustering
+- Two clusters: HSBC 57% / LSBC 43%
+- Infectious onset → HSBC aOR 1.24 (1.15-1.35); unknown onset aOR 1.30 (1.18-1.43);
+  reference = non-infectious onset
+- Females: higher overall symptom prevalence; over-represented in HSBC
+- GWAS of cluster membership: no variant reached significance

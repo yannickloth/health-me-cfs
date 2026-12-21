@@ -23,7 +23,7 @@ What doesn't replicate — or replicates more weakly — across criteria:
 
 === The DecodeME GWAS: Genetic-Level Validation
 
-The DecodeME GWAS (n $>$ 15,000, using IOM/SEID criteria) provides the strongest evidence to date that diagnostic criteria matter at the molecular level @DecodeME2025Criteria. Preliminary analyses indicate that the genetic architecture of ME/CFS differs when analyzed under different diagnostic criteria — a finding that would be impossible if criteria-defined groups were biologically equivalent. The GWAS data effectively confirm what Jason's registry analyses and Nacul's biobank data suggested from clinical and metabolic perspectives: criteria determine biology.
+The DecodeME GWAS (n = 15,579 cases) defined cases by Canadian Consensus and/or IOM criteria (both requiring post-exertional malaise) and stratified by sex and infection onset — not by diagnostic criteria @DecodeME2025. It therefore does not provide a genetic-level comparison of criteria-defined strata; that comparison remains to be performed. The clinical and metabolic evidence that criteria select biologically distinct groups (above, and Jason's and Nacul's data) stands on its own; genetic validation of criteria boundaries is an open research question.
 
 === Implications for the Literature
 

@@ -12,8 +12,8 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [Glutamatergic Synaptic Dysfunction as Genetically-Driven Core ME/CFS Mechanism],
   type: "H",
   certainty: "0.60",
-  evidence: [Replicated enrichment of glutamatergic synapse genes across DecodeME (single-gene level: _SHISA6_, _UNC13C_) and Maccallini meta-GWAS (gene-set level, Bonferroni-corrected, 19,470 cases) provides convergent evidence that glutamatergic signaling dysfunction is genetically grounded, not an epiphenomenon. aligns with E/I imbalance model (Wirth/Scheibenbogen 2026).],
-  citations: [@Maccallini2026metaGWAS @DecodeME2025 @WirthScheibenbogen2026glutamate],
+  evidence: [Replicated enrichment of glutamatergic synapse genes across Maccallini meta-GWAS (gene-set level, Bonferroni-corrected, 19,470 cases), the replicated biobank-GWAS NMDA-subunit locus _GRIN2A_ @Slaughter2026BiobankGWAS, and DecodeME synaptic genes (_CA10_ neurexin-neuroligin biology, _ARFGEF2/CSE1L_) provides convergent evidence that glutamatergic/synaptic signaling dysfunction is genetically grounded, not an epiphenomenon. Aligns with E/I imbalance model (Wirth/Scheibenbogen 2026). Note (2026-12-21): the previous parenthetical naming _SHISA6_ and _UNC13C_ as DecodeME single-gene associations is not supported by the primary text and was removed.],
+  citations: [@Maccallini2026metaGWAS @DecodeME2025 @Slaughter2026BiobankGWAS @WirthScheibenbogen2026glutamate],
   mechanism: [Risk variants in glutamatergic synapse genes → altered synaptic transmission → excitation/inhibition imbalance → excessive neural activation → autonomic dysfunction, sensory hypersensitivity, PEM. Glutamatergic vulnerability establishes neuronal hyperexcitability substrate upon which physiological stressors trigger pathological cascade.],
   chapter-ref: [ch12: glutamatergic synaptic dysfunction],
   prediction: [iPSC-derived neurons from high-risk genotype carriers show altered glutamatergic synaptic transmission vs low-risk. PET with glutamate receptor ligands reveals altered receptor density in ME/CFS, correlating with glutamatergic PRS. Falsified if iPSC neurons show normal glutamatergic function or PET shows normal receptor density.],
@@ -78,7 +78,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   columns: (1fr, 2fr, 1fr),
   [*ID / Label*], [*Details*], [*Phase / Cert*],
 
-  [ach cell-type-enrichment-convergence], [Multiple partially overlapping post-GWAS enrichment analyses (MAGMA, stratified LDSC) applied to DecodeME+MVP meta-GWAS converge: ME/CFS genetic risk maps to neuronal cell types in the CNS (the brain-only atlases cannot test peripheral-immune cell types). Human Brain Atlas (Siletti 2023 via Duncan 2025 pipeline): eMSN is top cell-type hit. Dropviz mouse atlas: 7/13 significant cell types are striatal neurons. DESCARTES fetal atlas: inhibitory interneurons. ImmGen immune cell enrichment: no significant enrichment in a single power-limited, unpublished mouse-reference S-LDSC analysis (absence of evidence, not evidence of absence). Rare variant analysis (Snyder 2025): independently implicates neuronal genes. Broad neuronal signal robust (cert 0.80); fine MSN/eMSN resolution method-dependent (cert 0.40--0.50). MSN enrichment shared across brain traits (schizophrenia, depression, sleep duration, alcohol consumption). Key limitation: zero functional validation of MSN involvement in fatigue phenotype. Origin: literature integration.],[Phase 3 / 0.50],
+  [ach cell-type-enrichment-convergence], [Multiple partially overlapping post-GWAS enrichment analyses (MAGMA, stratified LDSC) applied to DecodeME+MVP meta-GWAS converge: ME/CFS genetic risk maps to neuronal cell types in the CNS (the brain-only atlases cannot test peripheral-immune cell types). Human Brain Atlas (Siletti 2023 via Duncan 2025 pipeline): eMSN is top cell-type hit. Dropviz mouse atlas: 7/13 significant cell types are striatal neurons. DESCARTES fetal atlas: inhibitory interneurons. ImmGen immune cell enrichment: no significant enrichment in a single power-limited, unpublished mouse-reference S-LDSC analysis (absence of evidence, not evidence of absence). Rare variant analysis (Snyder 2025): independently implicates neuronal genes. Broad neuronal signal carries certainty 0.50 after the preprint tier cap (corrected from 0.80, 2026-12-21); fine MSN/eMSN resolution method-dependent (cert 0.40--0.50). MSN enrichment shared across brain traits (schizophrenia, depression, sleep duration, alcohol consumption). Key limitation: zero functional validation of MSN involvement in fatigue phenotype. Origin: literature integration.],[Phase 3 / 0.50],
 
   [hyp striatal-symptom-signalling], [Chaudhuri & Behan (2000) proposed that central fatigue results from dysfunction of the striatal-thalamic-frontal cortical system — heterogeneous upstream pathology (immune, metabolic, infectious) converging on striatal circuits to generate the experience of fatigue. The DecodeME cell-type enrichment findings (eMSN/MSN as top hit) provide the first genetic evidence consistent with this 25-year-old hypothesis. Testable prediction: striatal connectivity patterns in resting-state fMRI will predict fatigue severity in ME/CFS independently of peripheral inflammation markers. Falsified if fatigue severity is predicted by peripheral markers but not striatal connectivity. Limitations: theoretical framework only; no direct measurement of striatal-thalamic-frontal circuit function in ME/CFS. Origin: literature synthesis.],[Phase 3 / 0.40],
 
@@ -224,7 +224,7 @@ This registry collects all hypotheses, speculations, open questions, and predict
   [CCC vs IOM: Do Diagnostic Criteria Cut Along Genetic Boundaries?],
   type: "H",
   certainty: "0.45",
-  evidence: [DecodeME accepted CCC, ICC, and IOM criteria. CCC requires PEM + neurological/autonomic/immune criteria; IOM is broader. GWAS separately for each subgroup vs shared controls can compare genetic architecture.],
+  evidence: [DecodeME required CCC and/or IOM criteria (both requiring PEM; ICC was not a separate criteria arm), and stratification was by sex and infection onset, not by diagnostic criteria. CCC requires PEM + neurological/autonomic/immune criteria; IOM is broader. A CCC-vs-IOM genetic comparison is not yet published.],
   citations: [@DecodeME2025],
   mechanism: [If CCC patients have different genetic architecture than IOM-only, criteria cut along biological boundary. If identical, criteria differences are clinically but not genetically meaningful.],
   chapter-ref: [ch12: diagnostic criteria genetic],
@@ -7715,4 +7715,97 @@ This registry collects all hypotheses, speculations, open questions, and predict
   chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — ach:decodeme-symptom-burden-clusters],
   prediction: [Two-cluster structure reproduces under latent-class analysis and in an independent cohort (SolveCFS) with kappa > 0.6; cluster-membership GWAS powered for OR >= 1.2 remains null. Failed reproduction or significant cluster-genetic association at adequate power refutes the achievement as stated.],
   treatment: [None directly; provides a measurable severity-adjacent stratifier for trial design.],
+)
+
+=== Entries added 2026-12-21: DecodeME 2026 follow-ups — Phase 5 brainstorm integrations
+
+#registry-entry(
+  [SUDS3 Risk Variant as Loss of a Microglial Inflammatory Brake],
+  type: "S",
+  certainty: "0.40 (preprint tier cap 0.50; eQTL-colocalisation inference only; raw 0.40 x population 1.00)",
+  evidence: [chr12q24.23 SUDS3 colocalises with ME/CFS risk in 22 GTEx-v10 tissues; SUDS3 encodes a negative regulator of microglial inflammation; risk allele concordant with SUDS3 expression. Preprint GWAS; no functional or cell-type validation.],
+  citations: [@DecodeME2025],
+  mechanism: [Weakened microglial inflammatory brake -> lower threshold for neuroinflammatory activation. Regulatory inference only; directionality untested.],
+  class: [speculation (brainstorm)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — spec:suds3-microglial-brake],
+  prediction: [iPSC-microglia carrying the SUDS3 risk allele show lower SUDS3 and higher baseline cytokine output after LPS/IFN-g; or risk-genotype ME/CFS cases show higher CSF/plasma neuroinflammatory markers.],
+  treatment: [None; target-validation-stage only.],
+)
+
+#registry-entry(
+  [RABGAP1L Risk Variant as an Early Infection-Clearance Gate],
+  type: "S",
+  certainty: "0.40 (preprint tier cap 0.50; regulatory inference only; raw 0.40 x population 1.00)",
+  evidence: [chr1q25.1 RABGAP1L: risk allele -> decreased expression; eQTLs colocalise in 24/50 tissues; RABGAP1L promotes S. pyogenes expulsion and limits viral replication; 63% of DecodeME cases report infection at onset.],
+  citations: [@DecodeME2025],
+  mechanism: [Impaired early pathogen clearance -> susceptibility to infection-triggered ME/CFS (trigger-step genetics, two-hit model).],
+  class: [speculation (brainstorm)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — spec:rabgap1l-infection-gate],
+  prediction: [RABGAP1L-knockdown cells show increased bacterial/viral load; prospective post-infectious cohorts: risk-genotype carriers show altered acute infection clearance and higher post-infectious ME/CFS incidence.],
+  treatment: [None; infection-prevention implications hypothetical.],
+)
+
+#registry-entry(
+  [The Biobank-Only Loci Still Point at Glutamate, Metabolism, and Circadian Neuroimmunity],
+  type: "S",
+  certainty: "0.35 (preprint tier cap 0.50; gene-annotation inference without enrichment testing; raw 0.35 x population 1.00)",
+  evidence: [Biobank loci genes: GRIN2A (NMDA subunit), CLYBL (citramalyl-CoA lyase; putamen colocalisation PP.H4=0.994), RORA (nuclear receptor, circadian/neuroinflammatory), SBK1, ETV5, CSMD1, BICD1. No pathway enrichment test reported for these loci in the preprint main text.],
+  citations: [@Slaughter2026BiobankGWAS @DecodeME2025],
+  mechanism: [Pathway-level convergence hypothesis: two disjoint locus sets may point at overlapping synaptic/metabolic biology despite variant-level non-overlap.],
+  class: [speculation (brainstorm)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — spec:biobank-loci-mechanistic-bridge],
+  prediction: [Formal gene-set enrichment of the biobank loci/credible sets nominally overlaps glutamatergic-synaptic and mitochondrial-metabolic gene sets; disjoint enrichment refutes the bridge.],
+  treatment: [None; interpretive bridge only.],
+)
+
+#registry-entry(
+  [HLA-DQA1*05:01 as a Provisional Protective Class II Signal],
+  type: "S",
+  certainty: "0.25 (preprint tier cap 0.50; unresolved internal LD anomaly; raw 0.25 x population 1.00)",
+  evidence: [HLA-DQA1*05:01 p=1.4e-10, lower in cases (21.7%) than controls (23.2%) -> protective; robust in White British subset (p=7.2e-8); BUT expected LD partners HLA-DRB1*03:01 (p=0.27) and HLA-DQB1*02:01 (p=0.042) not associated; authors: joint case-control imputation needed to verify or dismiss.],
+  citations: [@DecodeME2025],
+  mechanism: [Adaptive-immune germline foothold if confirmed; provisional by authors' own statement.],
+  class: [speculation (brainstorm)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — spec:hla-dqa1-protective-provisional],
+  prediction: [Joint case+control HLA imputation confirms (with compatible linked-allele behavior) or dismisses the association.],
+  treatment: [None; provisional signal.],
+)
+
+#registry-entry(
+  [Genotype-Stratified Risk Terms Could Parameterize Part V Models Without New Structure],
+  type: "S",
+  certainty: "0.30 (preprint tier cap 0.50; no quantitative parameter estimates exist; raw 0.30 x population 1.00)",
+  evidence: [Structural proposal: microglial-activation threshold shifted by SUDS3 status; mitophagy-flux parameter by FBXL4 status; nociceptive gain by CA10 status; infection-clearance rate by RABGAP1L status. No genotype-stratified ME/CFS measurements exist.],
+  citations: [@DecodeME2025 @Slaughter2026BiobankGWAS],
+  mechanism: [Population-homogeneous formal models extendable with genotype-modulated parameter terms; frame-bound to discovery cohort (ascertainment-dependence warning).],
+  class: [speculation (brainstorm)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — spec:genotype-stratified-model-terms],
+  prediction: [Genotype-stratified cohort data show parameter-relevant differences in mitophagy flux, microglial mediators, or pain thresholds by risk genotype; refuted if genotype explains no variance in intermediates.],
+  treatment: [None; model-extension proposal.],
+)
+
+#registry-entry(
+  [What Explains the Female Predominance? Chromosome X and Y Remain Genetically Untested],
+  type: "OQ",
+  certainty: "open question (no directional claim)",
+  evidence: [DecodeME restricted to chromosomes 1-22; X/Y explicitly untested; no sex-bias at the 8 loci; female predominance ~80% (84.5% in cohort vs 79.4% English G93.3 cohort) unexplained.],
+  citations: [@DecodeME2025],
+  mechanism: [None claimed; executable explicit gap in the paper.],
+  class: [open question (brainstorm)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — oq:xy-chromosome-untested],
+  prediction: [X-chromosome GWAS in DecodeME/comparable cohort identifies X-linked associations or returns a null; null narrows female predominance to non-common-variant/non-genetic explanations.],
+  treatment: [None; research question.],
+)
+
+#registry-entry(
+  [Evidence-Quality Limits of the 2025-2026 ME/CFS Genetic Findings],
+  type: "L",
+  certainty: "0.60 (methodological/epistemic bounds on the sources, not empirical claims)",
+  evidence: [All three sources preprints (tier cap 0.50); abstract-p\<0.05 framing omits correction-level null; R-2 n inconsistency Table 4 vs text; S1-S8 unverified; no-infection stratum power confound (n=5,841 vs 9,738); biobank discovery n=1,268; European-only (96.5% White); internet recruitment bias (84.5% female); tissue-level vs cell-type conflation; ORs 0.93-1.10 cannot separate cases (authors' lay summary).],
+  citations: [@DecodeME2025 @Slaughter2026BiobankGWAS @StJean2026SymptomClusters],
+  mechanism: [Bounds every claim above; guards against OR~1.1 variants becoming a "genetic test" or erasing the immune-gene nuance.],
+  class: [limitation (critical categories 10-12)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — lim:decodeme-genetic-evidence-quality],
+  prediction: [Not a falsifiable empirical claim; methodological bound.],
+  treatment: [None; evidence-quality guard.],
 )
