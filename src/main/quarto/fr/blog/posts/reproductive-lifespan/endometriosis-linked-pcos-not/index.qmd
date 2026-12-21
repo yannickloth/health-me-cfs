@@ -1,0 +1,95 @@
+---
+title: "L'endométriose est liée à l'EM/SFC. Le SOPK non. — une leçon sur l'asymétrie des preuves"
+description: "Une méta-analyse de 13 études met l'endométriose à une probabilité 2.8 fois plus élevée d'EM/SFC sans hétérogénéité, tandis que la comorbidité la plus demandée, le SOPK, n'a aucune étude correctement dimensionnée. Les chiffres, leurs faiblesses, l'hypothèse du mécanisme partagé, et la règle que le duo enseigne sur les affirmations de comorbidité."
+author: "Yannick Loth"
+date: "2026-12-17"
+categories: [Reproductive Lifespan, Endometriosis, PCOS, Evidence Quality, Comorbidities]
+lang: fr
+---
+
+Deux patientes, deux questions, un médecin. La première a une endométriose et une fatigue inexpliquée, et demande si les deux sont liées. La seconde a un SOPK et la même fatigue, et pose la même question. Les deux réponses sont différentes en nature, pas en degré : pour l'endométriose il y a une méta-analyse de treize études ; pour le SOPK il y a une petite étude de fatigue sans groupe témoin, et elle n'a rien trouvé.
+
+Cet article porte sur les deux réponses, et sur la règle qui les sépare.
+
+---
+
+## D'abord, un avertissement clair
+
+*Je ne suis pas médecin. L'endométriose est un diagnostic chirurgical et médical qui exige une évaluation — douleur pelvienne, règles douloureuses, douleur pendant les rapports, infertilité et symptômes cycliques méritent tous un bilan gynécologique, et aucun d'eux ne doit être attribué par défaut à l'EM/SFC. Une fatigue inexpliquée chez une patiente avec endométriose mérite le même sérieux dans l'autre direction. Rien ici n'est une raison de changer le traitement de l'une ou l'autre affection. Et chiffrez le bilan honnêtement : les études ici portent sur des femmes ambulatoires, et l'examen pelvien, l'échographie transvaginale et la laparoscopie sont physiquement exigeants, déclencheurs de PEM, et pas toujours accessibles à quelqu'un qui est confinée chez elle. Un parcours par étapes est une demande légitime — évaluation sur l'histoire d'abord, imagerie avant examen quand c'est possible, télésanté ou visites à domicile là où se déplacer coûte des jours.*
+
+---
+
+## La version courte, si vous ne lisez qu'une partie
+
+- **L'endométriose est associée à l'EM/SFC à une élévation d'environ 2.8 fois.** Une revue systématique et une méta-analyse (13 études ; tailles d'échantillon de 84 à 134 805) ont trouvé l'endométriose associée à un odds ratio de **2.79 (IC à 95 % 2.00–3.89)** pour développer l'EM/SFC, avec un OR combiné de **2.52 (IC à 95 % 2.45–2.60)** pour l'association globale @Compton2025endometriosis.
+- **L'association est la partie robuste ; les chiffres de prévalence ne le sont pas.** L'hétérogénéité de l'association était minimale (I² = 0.0 %) ; l'hétérogénéité de prévalence était extrême (I² > 98 %). Prévalence estimée : EM/SFC chez environ **17 %** des patientes avec endométriose, endométriose chez environ **13 %** des patientes avec EM/SFC @Compton2025endometriosis — des chiffres qui varient énormément selon le contexte.
+- **Ses faiblesses sont nommées.** Les designs transversaux prédominent, et **54 % des cas d'endométriose étaient auto-rapportés**. Certitude : 0.58.
+- **Une étude populationnelle plus ancienne pointe dans le même sens :** endométriose rapportée chez 36 % des cas de SFC contre 17 % des témoins @boneva2011gynecological — un cadre d'échantillonnage distinct, mais du **même groupe de recherche** que les chiffres de ménopause précoce et de saignement cités dans toute cette série, donc elle corrobore le schéma plutôt qu'elle ne le réplique indépendamment.
+- **Le SOPK n'a aucune preuve d'association avec l'EM/SFC.** Une recherche ciblée de la littérature n'a trouvé aucune étude directe correctement dimensionnée. La seule touche pertinente — une étude de fatigue dans le SOPK avec n = 37, sans groupe témoin, une corrélation nulle avec la fatigue, dans une revue de bas niveau — ne satisfait pas les critères de qualité d'inclusion. L'association est **non établie**, pas faiblement soutenue.
+- **L'explication par mécanisme partagé est une hypothèse** à certitude 0.35 : chevauchement mastocytaire et neuro-inflammatoire, bidirectionnel, et jamais démontré dans une cohorte combinée.
+
+---
+
+## Le résultat sur l'endométriose, avec son design attaché
+
+C'est l'association la plus forte de tout le chapitre sur la durée de vie reproductive, et elle mérite ce statut parce qu'elle est une **méta-analyse PRISMA-2020 avec un grand échantillon combiné** @Compton2025endometriosis. Deux caractéristiques en font plus qu'un titre.
+
+**Le motif d'hétérogénéité est informatif.** Les estimations d'association à travers les 13 études concordent presque parfaitement (I² = 0.0 %), tandis que les estimations de prévalence discordent violemment (I² > 98 %). Cette combinaison signifie que la relation *relative* est stable selon les contextes, tandis que les chiffres *absolus* dépendent fortement de qui a été échantillonné — un centre de référence pour l'endométriose, un registre d'EM/SFC auto-sélectionné, une enquête populationnelle. Donc les chiffres de 17 % et 13 % doivent être traités comme des descriptions dépendantes du contexte, et l'odds ratio comme la constatation transférable.
+
+**Ce que la taille du signal argumente, et ce qu'elle n'argumente pas.** Un échantillon combiné aussi grand rend le *hasard* une explication inconfortable pour un signal de 2.5 à 2.8 fois, et les estimations d'association concordent entre études avec essentiellement aucune hétérogénéité. Elle ne rend **pas** le biais systématique une explication inconfortable : le biais de référence, l'asymétrie de contact avec les soins et l'exposition auto-rapportée ne sont pas dilués par la taille de l'échantillon — ils augmentent avec elle. Donc la position honnête est que l'association est peu susceptible d'être du bruit aléatoire et n'est pas encore séparable d'une recherche de soins et d'un signalement partagés. La direction est corroborée par une étude cas-témoins populationnelle distincte rapportant 36 % contre 17 % — un design et un cadre d'échantillonnage différents, du même groupe de recherche @boneva2011gynecological, ce qui est une corroboration du schéma, pas une réplication indépendante. La même cohorte documente la charge gynécologique environnante : saignements menstruels excessifs 74 % contre 43 %, douleur pelvienne 22 % contre 2 %, hystérectomie 55 % contre 19 % @boneva2015menopause @boneva2011gynecological.
+
+Ce qui la maintient à 0.58 plutôt que plus haut : les designs transversaux prédominent (donc la *direction* n'est pas établie), et plus de la moitié de l'endométriose était auto-rapportée plutôt que confirmée chirurgicalement. L'endométriose auto-rapportée dans une population chroniquement fatiguée à forte charge de symptômes est exactement la mesure la plus vulnérable aux asymétries de contact avec les soins et de signalement.
+
+## L'hypothèse de l'axe partagé — étiquetée comme hypothèse
+
+Les lésions d'endométriose produisent de l'IL-1β, du TNF-α et du facteur de croissance nerveuse ; l'affection comporte une hyperactivation mastocytaire, une sensibilisation nerveuse périphérique et une inflammation pilotée par les œstrogènes. Ces caractéristiques sont aussi impliquées dans l'EM/SFC @Compton2025endometriosis @Zaitsu2007estradiolMastCell (voir [Œstrogène, progestérone et mastocyte](../estrogen-progesterone-mast-cells/index.qmd)).
+
+Deux directions sont plausibles et non mutuellement exclusives @Compton2025endometriosis :
+
+- L'inflammation systémique de bas grade de l'endométriose amorce une sensibilisation centrale qui contribue à l'EM/SFC.
+- La dysrégulation immunitaire associée à l'EM/SFC permet aux implants de menstruation rétrograde d'échapper à la clairance, produisant l'endométriose.
+
+Les tests de falsification sont énoncés : les femmes avec **les deux** diagnostics devraient montrer des marqueurs mastocytaires et inflammatoires plus élevés (tryptase, IL-1β, NGF) que les patientes EM/SFC seules appariées en sévérité, et **l'excision chirurgicale** des lésions endométriosiques devrait réduire la sévérité des symptômes d'EM/SFC dans un sous-groupe de patientes à double diagnostic. Falsifié si les patientes à double diagnostic ne montrent pas d'élévation des marqueurs, et si l'excision n'a aucun effet sur les symptômes d'EM/SFC.
+
+Certitude 0.35. L'association est forte ; le mécanisme est une inférence à partir de caractéristiques qui se chevauchent, jamais démontrée dans une cohorte combinée. La phrase clinique actuellement licenciée est modeste et utile : **rechercher l'endométriose chez les femmes avec EM/SFC qui ont des symptômes pelviens, envisager l'EM/SFC chez les patientes avec endométriose et fatigue inexpliquée, et traiter les deux affections comme potentiellement en interaction** — pas « traiter l'endométriose améliorera votre EM/SFC ». Une qualification sur le mot *rechercher* : les tests de dépistage dans cette littérature sont l'examen et l'imagerie, et pour une patiente avec allodynie au toucher, PEM, ou une base confinée chez elle, la première étape est une histoire prise d'une manière que la patiente peut suivre — une consultation par téléphone ou à domicile, et l'imagerie avant un examen interne là où c'est disponible. Un dépistage que vous ne pouvez pas tolérer n'est pas un dépistage.
+
+---
+
+## Le SOPK : la comorbidité que tout le monde suppose, sans preuve derrière
+
+Le syndrome des ovaires polykystiques est constamment évoqué comme comorbidité de l'EM/SFC, parce que les deux affections sont endocrino-métaboliques et les deux sont communes chez les femmes préménopausées. La recherche ciblée du document primaire n'a trouvé **aucune étude directe correctement dimensionnée démontrant une association de co-occurrence SOPK–EM/SFC**. La seule touche pertinente — une petite étude de fatigue dans le SOPK, n = 37, pas de groupe témoin, pas de corrélation avec la fatigue, revue de bas niveau — échoue aux critères de qualité pour l'inclusion.
+
+Le dossier honnête est donc une question ouverte — et la formulation correcte est **« pas encore de preuves »**, pas « montré comme non lié ». Une recherche ciblée qui ne trouve rien est une absence de preuves, pas une preuve d'absence, et cette série l'a dit au sujet d'autres affirmations. La justification mécaniste est aussi plus forte que ne le suggère le résultat de la recherche, et elle doit être énoncée à pleine force : le SOPK est une affection endocrinienne à dominante œstrogène/androgène, métaboliquement active, et la fatigue, les troubles du sommeil et la qualité de vie réduite sont parmi les résultats les plus mesurés de la littérature sur le SOPK en soi. C'est pourquoi une étude de co-occurrence vaut la peine d'être menée, ce n'est pas une raison de supposer qu'une telle association existe. Une justification n'est pas une preuve. Le test qui tranche est simple : une étude de prévalence correctement dimensionnée comparant les taux de SOPK diagnostiqués **par les critères de Rotterdam, pas par auto-déclaration**, dans une cohorte d'EM/SFC diagnostiquée contre des témoins appariés.
+
+Deux conséquences cliniques suivent immédiatement :
+
+- Un clinicien **ne devrait pas vous dire que le SOPK et l'EM/SFC sont liés**. Rien ne le soutient.
+- Si vous avez les deux, ils doivent être **pris en charge comme deux affections distinctes**, la prise en charge du SOPK (risque cardiométabolique, régulation du cycle, symptômes androgéniques) fonctionnant sur sa propre base de preuves, pas sur un lien imaginé.
+
+---
+
+## La règle que le duo enseigne
+
+L'endométriose et le SOPK ont la même démographie, la même saveur endocrinienne, et le même argument de plausibilité clinique. L'une a une méta-analyse ; l'autre a un nul non contrôlé n = 37. Rien dans la *plausibilité* des deux affirmations ne diffère — seulement les **études**.
+
+C'est la discipline que cette série vous demande d'appliquer à chaque affirmation de comorbidité que vous rencontrez, dans un sens ou dans l'autre. « C'est logique que X voyage avec l'EM/SFC » est le début d'une question de recherche, pas la fin d'une question clinique, et cette même phrase a produit trois résultats différents. Pour l'endométriose, elle a produit une vraie association. Pour le SOPK, elle a produit un nul. Pour l'activation mastocytaire, elle a produit une vaste littérature aux prévalences contestées (voir [l'aperçu du MCAS](../../mast-cell-mcas/mcas-mecfs-overview/index.qmd)). Le cluster de comorbidités de style Septad est bâti sur les mêmes décisions évidentielles, étude par étude (voir [les affections qui voyagent avec l'EM/SFC](../../co-occurring-conditions-series/index.qmd) et [enchaînées ensemble](../../synthesis/chained-together/index.qmd)).
+
+---
+
+## Ce qui trancherait
+
+| Question | Étude décisive | Falsification |
+|---|---|---|
+| L'association endométriose est-elle causale dans une direction ? | Cohorte prospective : incidence d'EM/SFC dans l'endométriose confirmée chirurgicalement contre témoins appariés, avec sévérité de l'EM/SFC suivie contre l'activité de la maladie endométriosique | Aucune incidence excessive, et aucune corrélation de sévérité, ne réduit l'association à une recherche de soins et un signalement partagés |
+| L'axe partagé est-il réel ? | Marqueurs mastocytaires et inflammatoires chez les patientes à double diagnostic contre patientes EM/SFC seules appariées en sévérité ; sévérité de l'EM/SFC avant et après excision des lésions | Aucune différence de marqueurs, aucun changement post-excision |
+| Le SOPK co-occurre-t-il ? | Étude de prévalence dimensionnée, critères de Rotterdam, cohorte d'EM/SFC diagnostiquée contre témoins appariés | Une prévalence comparable clôt la question comme non associée |
+
+---
+
+## L'essentiel
+
+L'endométriose est une comorbidité authentique de l'EM/SFC : une association de 2.5 à 2.8 fois avec essentiellement aucune hétérogénéité à travers treize études, pointant dans le même sens qu'une étude populationnelle distincte — du même groupe de recherche, donc corroboration, pas réplication indépendante — avec des designs transversaux, une exposition auto-rapportée à 54 %, et l'absence de toute réplication indépendante comme faiblesses énoncées. Son explication par mécanisme partagé est une hypothèse à 0.35, avec des prédictions testables sur les marqueurs inflammatoires et les résultats de l'excision. Le SOPK, la comorbidité que les gens supposent le plus fort, n'a aucune preuve à l'appui du tout. Le duo est le cas d'enseignement le plus propre de la littérature : la plausibilité n'est pas une preuve, et la différence entre « lié » et « supposé » est l'existence d'une étude.
+
+**Article suivant de cette série :** [Règles abondantes, fer bas et fatigue](../heavy-periods-iron-and-fatigue/index.qmd) — la seule voie gynécologique dans l'EM/SFC avec un essai randomisé derrière elle, et le seuil de ferritine que les laboratoires standard ne signalent pas.
+
+Pour les preuves sur l'endométriose et le SOPK entièrement citées, y compris les détails méta-analytiques et les questions ouvertes, voir [@Loth2026website].

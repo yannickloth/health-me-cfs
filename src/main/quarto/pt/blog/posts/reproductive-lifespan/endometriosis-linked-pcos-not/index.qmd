@@ -1,0 +1,95 @@
+---
+title: "A endometriose está ligada à EM/SFC. O SOP não. — uma lição sobre a assimetria da evidência"
+description: "Uma meta-análise de 13 estudos coloca a endometriose em probabilidades 2,8 vezes mais altas de EM/SFC sem heterogeneidade, enquanto a comorbilidade mais perguntada, o SOP, não tem nenhum estudo adequadamente potenciado. Os números, as suas fraquezas, a hipótese do mecanismo partilhado, e a regra que o par ensina sobre as afirmações de comorbilidade."
+author: "Yannick Loth"
+date: "2026-12-17"
+categories: [Reproductive Lifespan, Endometriosis, PCOS, Evidence Quality, Comorbidities]
+lang: pt
+---
+
+Duas doentes, duas perguntas, um médico. A primeira tem endometriose e fadiga inexplicada, e pergunta se estão ligadas. A segunda tem SOP e a mesma fadiga, e faz a mesma pergunta. As duas respostas são diferentes em natureza, não em grau: para a endometriose há uma meta-análise de treze estudos; para o SOP há um pequeno estudo de fadiga sem grupo de controlo, e não encontrou nada.
+
+Este artigo trata das duas respostas, e da regra que as separa.
+
+---
+
+## Primeiro, um aviso claro
+
+*Não sou médico. A endometriose é um diagnóstico cirúrgico e médico que requer avaliação — a dor pélvica, as menstruações dolorosas, a dor durante as relações, a infertilidade e os sintomas cíclicos merecem todos um estudo ginecológico, e nenhum deles deve ser atribuído à EM/SFC por defeito. A fadiga inexplicada numa doente com endometriose merece a mesma seriedade na outra direção. Nada aqui é razão para mudar o tratamento de qualquer das duas condições. E dê um preço honesto ao estudo: os estudos aqui são de mulheres ambulantes, e o exame pélvico, a ecografia transvaginal e a laparoscopia são fisicamente exigentes, provocam PEM, e não são sempre acessíveis a alguém confinada em casa. Um percurso por etapas é um pedido legítimo — avaliação baseada na história primeiro, imagem antes do exame onde possível, telessaúde ou visitas domiciliárias onde deslocar-se custa dias.*
+
+---
+
+## A versão curta, se só ler uma parte
+
+- **A endometriose está associada à EM/SFC com uma elevação de cerca de 2,8 vezes.** Uma revisão sistemática e meta-análise (13 estudos; tamanhos de amostra de 84 a 134.805) encontrou a endometriose associada a uma odds ratio de **2.79 (IC 95 % 2.00–3.89)** para desenvolver EM/SFC, com uma OR combinada de **2.52 (IC 95 % 2.45–2.60)** para a associação global @Compton2025endometriosis.
+- **A associação é a parte robusta; os números de prevalência não.** A heterogeneidade da associação era mínima (I² = 0.0 %); a heterogeneidade de prevalência era extrema (I² > 98 %). Prevalência estimada: EM/SFC em cerca de **17 %** das doentes com endometriose, endometriose em cerca de **13 %** das doentes com EM/SFC @Compton2025endometriosis — números que variam enormemente conforme o contexto.
+- **As suas fraquezas estão nomeadas.** Os desenhos transversais predominam, e **54 % dos casos de endometriose eram autorrelatados**. Certeza: 0.58.
+- **Um estudo populacional mais antigo aponta no mesmo sentido:** endometriose relatada em 36 % dos casos de SFC contra 17 % dos controlos @boneva2011gynecological — um quadro de amostragem separado, mas do **mesmo grupo de investigação** que os números de menopausa precoce e sangramento citados ao longo desta série, por isso corrobora o padrão em vez de o replicar de forma independente.
+- **O SOP não tem evidência de associação com a EM/SFC.** Uma pesquisa dirigida da literatura não encontrou nenhum estudo direto adequadamente potenciado. O único resultado relevante — um pequeno estudo de fadiga no SOP com n = 37, sem grupo de controlo, uma correlação nula com a fadiga, numa revista de baixo nível — falha os critérios de qualidade para inclusão. A associação está **não estabelecida**, não fracamente apoiada.
+- **A explicação do mecanismo partilhado é uma hipótese** com certeza 0.35: sobreposição de mastócitos e neuroinflamatória, bidirecional, e nunca demonstrada numa coorte combinada.
+
+---
+
+## O achado da endometriose, com o seu desenho anexado
+
+Esta é a associação mais forte de todo o capítulo da vida reprodutiva, e ganha esse estatuto por ser uma **meta-análise PRISMA-2020 com uma grande amostra combinada** @Compton2025endometriosis. Dois aspetos fazem dela mais do que uma manchete.
+
+**O padrão de heterogeneidade é informativo.** As estimativas de associação através dos 13 estudos concordam quase perfeitamente (I² = 0.0 %), enquanto as estimativas de prevalência discordam ferozmente (I² > 98 %). Essa combinação significa que a relação *relativa* é estável entre contextos, enquanto os números *absolutos* dependem fortemente de quem foi amostrado — um centro de referência de endometriose, um registo de EM/SFC autosselecionado, um inquérito populacional. Assim, os números de 17 % e 13 % devem ser tratados como descrições dependentes do contexto, e a odds ratio como o achado transferível.
+
+**O que o tamanho do sinal argumenta, e o que não argumenta.** Uma amostra combinada assim grande torna o *acaso* uma explicação desconfortável para um sinal de 2,5 a 2,8 vezes, e as estimativas de associação concordam entre estudos com essencialmente nenhuma heterogeneidade. **Não** torna o enviesamento sistemático uma explicação desconfortável: o enviesamento de referenciação, a assimetria de contacto com os cuidados de saúde e a exposição autorrelatada não são diluídos pelo tamanho da amostra — escalam com ela. Assim, a posição honesta é que a associação é improvável que seja ruído aleatório e ainda não é separável de procura de cuidados e relato partilhados. A direção é corroborada por um estudo de casos e controlos populacional separado que relata 36 % contra 17 % — um desenho e um quadro de amostragem diferentes, do mesmo grupo de investigação @boneva2011gynecological, o que é corroboração do padrão, não uma replicação independente. A mesma coorte documenta a carga ginecológica circundante: sangramento menstrual excessivo 74 % contra 43 %, dor pélvica 22 % contra 2 %, histerectomia 55 % contra 19 % @boneva2015menopause @boneva2011gynecological.
+
+O que a mantém em 0.58 e não mais alto: os desenhos transversais predominam (por isso a *direção* não está estabelecida), e mais de metade da endometriose era autorrelatada em vez de confirmada cirurgicamente. A endometriose autorrelatada numa população cronicamente fatigada e com alta carga de sintomas é exatamente a medição mais vulnerável às assimetrias de contacto com os cuidados de saúde e de relato.
+
+## A hipótese do eixo partilhado — etiquetada como hipótese
+
+As lesões de endometriose produzem IL-1β, TNF-α e fator de crescimento nervoso; a condição apresenta hiperativação de mastócitos, sensibilização de nervos periféricos e inflamação impulsionada por estrogénios. Esses aspetos também estão implicados na EM/SFC @Compton2025endometriosis @Zaitsu2007estradiolMastCell (ver [Estrogénio, progesterona e o mastócito](../estrogen-progesterone-mast-cells/index.qmd)).
+
+Duas direções são plausíveis e não mutuamente exclusivas @Compton2025endometriosis:
+
+- A inflamação sistémica de baixo grau da endometriose semeia sensibilização central que contribui para a EM/SFC.
+- A desregulação imunitária associada à EM/SFC permite que os implantes da menstruação retrógrada escapem à eliminação, produzindo endometriose.
+
+Os testes de falsificação estão enunciados: as mulheres com **ambos** os diagnósticos devem mostrar marcadores de mastócitos e inflamatórios mais altos (triptase, IL-1β, NGF) do que doentes com EM/SFC apenas emparelhadas por gravidade, e a **excisão cirúrgica** das lesões endometriósicas deve reduzir a gravidade dos sintomas de EM/SFC num subgrupo de doentes com duplo diagnóstico. Falsificado se as doentes com duplo diagnóstico não mostrarem elevação de marcadores, e a excisão não tiver efeito nos sintomas de EM/SFC.
+
+Certeza 0.35. A associação é forte; o mecanismo é uma inferência a partir de aspetos sobrepostos, nunca demonstrada numa coorte combinada. A frase clínica que está atualmente licenciada é modesta e útil: **procure endometriose em mulheres com EM/SFC que tenham sintomas pélvicos, considere a EM/SFC em doentes com endometriose e fadiga inexplicada, e trate ambas as condições como potencialmente interativas** — não «tratar a endometriose vai melhorar a sua EM/SFC». Uma qualificação sobre a palavra *procurar*: os testes de rastreio nesta literatura são o exame e a imagem, e para uma doente com alodínia ao toque, PEM, ou uma base confinada em casa, o primeiro passo é uma história colhida de uma forma que a doente possa acompanhar — uma consulta telefónica ou domiciliária, e imagem antes de um exame interno onde estiver disponível. Um rastreio que não consegue tolerar não é um rastreio.
+
+---
+
+## O SOP: a comorbilidade que todos assumem, sem evidência por trás
+
+A síndrome dos ovários policísticos é levantada constantemente como comorbilidade da EM/SFC, porque ambas as condições são endócrino-metabólicas e ambas são comuns em mulheres pré-menopáusicas. A pesquisa dirigida do documento primário não encontrou **nenhum estudo direto adequadamente potenciado que demonstre uma associação de coocorrência SOP–EM/SFC**. O único resultado relevante — um pequeno estudo de fadiga no SOP, n = 37, sem grupo de controlo, sem correlação com a fadiga, revista de baixo nível — falha os critérios de qualidade para inclusão.
+
+O registo honesto é, portanto, uma pergunta aberta — e a formulação correta é **«ainda sem evidência»**, não «demonstrado que não está ligado». Uma pesquisa dirigida que não encontra nada é ausência de evidência, não evidência de ausência, e esta série disse-o sobre outras afirmações. A justificação mecanicista é também mais forte do que o resultado da pesquisa sugere, e deve ser dita com toda a força: o SOP é uma condição endócrina com predominância de estrogénio/andrógenos, metabolicamente ativa, e a fadiga, as perturbações do sono e a qualidade de vida reduzida estão entre os desfechos mais medidos na literatura do SOP por direito próprio. É por isso que um estudo de coocorrência vale a pena realizar, não é uma razão para assumir que existe. Uma justificação não é evidência. O teste que o resolve é direto: um estudo de prevalência adequadamente potenciado que compare taxas de SOP diagnosticadas **por critérios de Rotterdam, não autorrelato**, numa coorte de EM/SFC diagnosticada contra controlos emparelhados.
+
+Duas consequências clínicas seguem-se imediatamente:
+
+- Um clínico **não deve dizer-lhe que o SOP e a EM/SFC estão ligados**. Nada o apoia.
+- Se tem ambos, devem ser **geridos como duas condições distintas**, com a gestão do SOP (risco cardiometabólico, regulação do ciclo, sintomas androgénicos) a correr sobre a sua própria base de evidência, não sobre uma ligação imaginada.
+
+---
+
+## A regra que o par ensina
+
+A endometriose e o SOP têm a mesma demografia, o mesmo sabor endócrino, e o mesmo argumento de plausibilidade clínica. Uma tem uma meta-análise; o outro tem um nulo não controlado n = 37. Nada na *plausibilidade* das duas afirmações difere — apenas os **estudos**.
+
+Essa é a disciplina que esta série lhe pede para aplicar a cada afirmação de comorbilidade que encontrar, em qualquer direção. «Faz sentido que X viaje com a EM/SFC» é o início de uma pergunta de investigação, não o fim de uma pergunta clínica, e essa mesma frase produziu três desfechos diferentes. Para a endometriose produziu uma associação real. Para o SOP produziu um nulo. Para a ativação de mastócitos produziu uma vasta literatura de prevalências contestadas (ver [a visão geral do MCAS](../../mast-cell-mcas/mcas-mecfs-overview/index.qmd)). O conjunto de comorbilidades ao estilo Septad é construído sobre as mesmas decisões evidentiárias, estudo a estudo (ver [as condições que viajam com a EM/SFC](../../co-occurring-conditions-series/index.qmd) e [encadeadas juntas](../../synthesis/chained-together/index.qmd)).
+
+---
+
+## O que decidiria a questão
+
+| Pergunta | Estudo decisivo | Falsificação |
+|---|---|---|
+| A associação da endometriose é causal numa direção? | Coorte prospetiva: incidência de EM/SFC em endometriose confirmada cirurgicamente contra controlos emparelhados, com gravidade da EM/SFC acompanhada contra a atividade da doença endometriósica | Nenhuma incidência excessiva, e nenhuma correlação de gravidade, reduz a associação a procura de cuidados e relato partilhados |
+| O eixo partilhado é real? | Marcadores de mastócitos e inflamatórios em doentes de duplo diagnóstico contra doentes com EM/SFC apenas emparelhadas por gravidade; gravidade da EM/SFC antes e depois da excisão das lesões | Nenhuma diferença de marcadores, nenhuma alteração pós-excisão |
+| O SOP coocorre? | Estudo de prevalência potenciado, critérios de Rotterdam, coorte de EM/SFC diagnosticada contra controlos emparelhados | Uma prevalência comparável fecha a questão como não associada |
+
+---
+
+## O essencial
+
+A endometriose é uma comorbilidade genuína da EM/SFC: uma associação de 2,5 a 2,8 vezes com essencialmente nenhuma heterogeneidade através de treze estudos, a apontar na mesma direção que um estudo populacional separado — do mesmo grupo de investigação, por isso corroboração, não replicação independente — com desenhos transversais, exposição autorrelatada em 54 %, e a ausência de qualquer replicação independente como fraquezas declaradas. A sua explicação de mecanismo partilhado é uma hipótese a 0.35, com predições testáveis sobre marcadores inflamatórios e desfechos de excisão. O SOP, a comorbilidade que as pessoas assumem com mais força, não tem qualquer evidência de apoio. O par é o caso de ensino mais limpo da literatura: a plausibilidade não é evidência, e a diferença entre «ligado» e «assumido» é a existência de um estudo.
+
+**A seguir nesta série:** [Menstruações abundantes, ferro baixo e fadiga](../heavy-periods-iron-and-fatigue/index.qmd) — a única via ginecológica na EM/SFC com um ensaio aleatorizado atrás, e o limiar de ferritina que os laboratórios padrão não assinalam.
+
+Para a evidência de endometriose e SOP totalmente citada, incluindo os detalhes meta-analíticos e as perguntas abertas, veja [@Loth2026website].
