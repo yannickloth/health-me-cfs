@@ -1,0 +1,96 @@
+---
+title: "La grossesse ne se comporte pas comme on vous le raconte — la répartition 30/29/41 dans l'EM/SFC"
+description: "On dit aux femmes atteintes d'EM/SFC que la grossesse les aggravera, et d'autres femmes jurent qu'elle leur a rendu leur vie. La seule étude quantitative avant-après a trouvé les deux : environ trois sur dix se sont améliorées, trois sur dix se sont aggravées, et le plus grand groupe — 41 % — est resté inchangé, sur 252 grossesses. Ce qu'est la répartition, ce qui la prédit, ce que signifie le signal de fausse couche non répliqué, et le manque de données obstétricales."
+author: "Yannick Loth"
+date: "2026-12-11"
+categories: [Reproductive Lifespan, Pregnancy, ME/CFS, Symptoms, Evidence Quality]
+lang: fr
+---
+
+Vous essayez de décider au sujet d'une grossesse, et internet a déjà décidé pour vous. Un camp affirme que la maladie chronique s'aggrave toujours pendant la grossesse. L'autre camp publie sur ce trimestre où ils se sont sentis humains pour la première fois depuis une décennie. Votre propre médecin, gentiment, change de sujet.
+
+Les deux camps rapportent quelque chose de réel, et chacun généralise à partir du tiers dans lequel il est tombé — tandis que le groupe le plus grand, 41 %, ne rapportait aucun changement.
+
+---
+
+## D'abord, un avertissement clair
+
+*Je ne suis pas médecin, et ceci n'est pas un conseil de préconception, d'obstétrique ou de médication. Plusieurs médicaments couramment utilisés dans l'EM/SFC n'ont aucune donnée de sécurité pendant la grossesse ; ne commencez, n'arrêtez et ne modifiez rien pendant une grossesse ou une tentative sans votre prescripteur et un clinicien obstétrical. Cet article porte sur ce que dit la littérature, et sur combien il en existe peu. La seule affirmation sûre : personne ne peut prédire votre trajectoire à l'avance avec les outils qui existent aujourd'hui.*
+
+---
+
+## La version courte, si vous ne lisez qu'une partie
+
+- **La répartition est le résultat.** Dans la seule étude quantitative avant/après — 86 femmes atteintes du syndrome de fatigue chronique, **252 grossesses** — environ **30 % se sont améliorées, 29 % se sont aggravées, et le plus grand groupe, 41 %, est resté inchangé** par rapport à leur propre état de base avant la grossesse @Schacterle2004pregnancy. Lisez la forme avant l'histoire : ce ne sont pas trois tiers égaux, c'est une pluralité de non-changement. Une revue systématique à méthodes mixtes de 2023 portant sur 16 études a trouvé la même répartition : 27–30 % d'amélioration, 29–42 % d'aggravation, avec des comptes rendus qualitatifs de femmes décrivant leurs « meilleures périodes de santé de leur vie » à côté de détériorations marquées @Slack2023pregnancyReview. L'étude de 2004 utilisait la définition du syndrome de fatigue chronique de 1994, donc ses participantes sont SFC-aux-critères-de-1994, pas EM/SFC moderne — un écart de définition de cas qui compte quand les chiffres sont cités comme des faits d'EM/SFC.
+- **Les preuves sont minces.** L'étude avant/après est rétrospective, petite, et **non répliquée depuis plus de vingt ans**. La revue est la meilleure synthèse disponible et décrit les données sous-jacentes comme « très limitées et non concluantes ».
+- **« La grossesse aggrave toujours l'EM/SFC » est réfuté. « La grossesse guérit » aussi.** Les résultats sont véritablement mixtes et, avec les outils actuels, imprévisibles à l'avance.
+- **Le signal de fausse couche n'est pas répliqué et ne doit pas être présenté comme un risque.** La même étude rapportait 30 % d'avortements spontanés après le début du SFC contre 8 % avant le début chez les mêmes femmes @Schacterle2004pregnancy ; elle n'a pas été répliquée indépendamment en deux décennies, et la revue systématique a constaté que les participantes ne percevaient pas de risque de fausse couche élevé @Slack2023pregnancyReview.
+- **L'explication par sous-types est une hypothèse.** Pourquoi certaines femmes s'améliorent n'est pas testé. Personne n'a stratifié les trajectoires de grossesse par pathophysiologie de base.
+- **La prise en charge obstétricale de l'EM/SFC repose sur presque rien,** et ce manque devrait être énoncé clairement plutôt que comblé par des recommandations qui sonnent sûr.
+
+---
+
+## Ce que la grossesse fait à la physiologie — les explications candidates
+
+Neuf mois sont une grande expérience forcée en physiologie immunitaire, hormonale, volumique et métabolique. Trois axes candidats expliquent la répartition ; tous testables, tous non testés @Slack2023pregnancyReview @Thomas2022sexDifferences.
+
+**Maladie à dominance immunitaire → amélioration.** La grossesse est un état de tolérance immunitaire partielle : œstrogène et progestérone en hausse, cellules T régulatrices élevées, cytotoxicité des cellules NK réduite, modulation immunitaire placentaire active. Si l'EM/SFC d'une femme est menée par une activation immunitaire, cette suppression est plausiblement thérapeutique pour la durée. C'est le compte rendu mécanistiquement le plus cohérent du groupe d'amélioration, à une certitude que le document primaire situe près de 0.35. Il fait une prédiction de trajectoire précise — **amélioration pendant la grossesse, rebond dans la fenêtre du post-partum** — ce qui distingue « suppression immunitaire » de « se sentait mieux », et c'est le schéma que décrit la littérature du post-partum (voir [la fenêtre du post-partum](../the-postpartum-window/index.qmd)).
+
+**Maladie à dominance volumique et orthostatique → amélioration.** La grossesse augmente considérablement le volume sanguin. Pour une femme dont la charge dominante est l'intolérance orthostatique et des symptômes de type POTS, c'est une intervention physiologique (voir [l'article sur le volume sanguin](../../autonomic-cardiovascular/blood-volume/index.qmd)).
+
+**Maladie à dominance métabolique → aggravation.** La gestation est une demande métabolique et mitochondriale énorme et non négociable. Si le goulot d'étranglement de la maladie est la production d'énergie, la demande peut submerger la réserve. On ne peut pas se sortir d'un fœtus qui grandit par la gestion de l'énergie.
+
+Le résumé honnête : la répartition est compatible avec un EM/SFC biologiquement hétérogène, et elle *suggère* des sous-types. Elle ne les prouve pas. L'affirmation plus forte — qu'un test de base pourrait vous dire dans quel groupe vous êtes — n'a jamais été testée, et la lecture compatible avec le nul est que la répartition est largement une régression vers la moyenne plus l'attente : les femmes qui se sentent terrible à leur pire tombent enceintes près d'une remontée naturelle.
+
+---
+
+## L'idée avec la plus grande valeur clinique : votre réponse comme sonde
+
+Si la lecture par sous-types est juste, l'histoire de grossesse d'une femme est un **test diagnostique gratuit qu'elle a peut-être déjà passé** @Thomas2022sexDifferences.
+
+- Amélioration pendant la grossesse → les axes immuno-tolérance et volume font quelque chose pour elle ; les stratégies immunomodulatrices et de soutien volumique deviennent des leviers candidats.
+- Aggravation pendant la grossesse → la charge métabolique est le maillon faible, ce qui plaide pour une conservation énergétique agressive et un soutien métabolique plutôt que des expériences dirigées contre l'immunité.
+- Inchangée → le phénotype, pas la grossesse, devrait guider le plan.
+
+C'est une **prédiction à certitude 0.35, pas une recommandation**, et elle a une faiblesse logique que vous devriez voir avant de l'utiliser. « Si la suppression immunitaire aide, les patientes immuno-dominantes s'améliorent ; vous vous êtes améliorée ; donc vous êtes immuno-dominante » est une affirmation du conséquent — une erreur de raisonnement qui prend un signe pour la preuve d'un mécanisme. Deux des trois axes ci-dessus, la tolérance immunitaire et l'expansion du volume, prédisent tous deux l'amélioration. Donc s'améliorer vous resserre sur « un mécanisme immunitaire-ou-volumique d'une certaine sorte », pas sur un seul mécanisme. Personne ne peut actuellement lire une réponse à la grossesse comme un test de sous-type. Ce qui en fait une sonde plutôt qu'une histoire, c'est le test de concordance : des mesures de base prises *avant* une grossesse — panel d'autoanticorps, réponse au tilt, seuil à l'effort cardiopulmonaire — devraient prédire la direction de la trajectoire de cette grossesse avec un accord meilleur que le hasard (concordance au-dessus de 0.6, la barre proposée par le document primaire, pas une taille d'effet estimée), et la direction rapportée rétrospectivement devrait prédire la réponse à la classe de traitement correspondante dans un essai hors grossesse. Personne ne l'a mené. S'il échoue, la réponse à la grossesse est une biographie, pas une biologie.
+
+Ce que cela signifie pour vous aujourd'hui : la version utile et à faible risque est descriptive. Écrivez ce qui vous est arrivé — pendant chaque grossesse, et dans les mois qui suivent. Apportez-le à la conversation de traitement comme des données sur vos systèmes, pas comme un verdict.
+
+---
+
+## Le manque de données obstétricales, énoncé clairement
+
+Il n'existe **aucune étude prospective contrôlée des résultats obstétricaux ou des stratégies de prise en charge spécifiques à l'EM/SFC** @Slack2023pregnancyReview @Allen2008childbearing. Les recommandations disponibles reposent sur une seule revue clinique d'avant 2011 et une synthèse qualitative. Les domaines non étudiés comprennent :
+
+- **Les décisions sur le mode d'accouchement** sous fatigue sévère et malaise post-effort.
+- **La gestion de la douleur** compatible avec la conservation de l'énergie.
+- **La sécurité des co-prescriptions** pendant la grossesse et l'allaitement — plusieurs médicaments courants de l'EM/SFC n'ont aucune donnée de grossesse (une référence médicament par médicament des plages de posologie et de leur signification est [l'article pharmacopée](../../treatment/pharmacopoeia-dose-meaning/index.qmd)).
+- **Les considérations anesthésiques** chez les patientes avec intolérance orthostatique et dysautonomie (voir [l'article sur le traitement du POTS](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd)).
+
+La conséquence pratique est une instruction à l'équipe de soins, pas un protocole : assemblez des cliniciens qui connaissent la maladie (obstétricien, anesthésiste, médecin traitant), planifiez l'accouchement et la gestion de la douleur autour de la préservation de l'énergie, et passez en revue chaque médicament actuel pour sa sécurité pendant la grossesse et l'allaitement *avant* la conception. Là où la littérature n'a rien, la phrase honnête est « il n'y a pas de données pour cela », pas une valeur par défaut assurée.
+
+**Le point de référence contemporain le plus proche est post-infectieux, pas l'EM/SFC.** Une cohorte rétrospective de 150 grossesses avec infection aiguë au SARS-CoV-2 pendant la grossesse a trouvé qu'environ 27 % ont présenté au moins un symptôme de Long COVID — fatigue, douleur et symptômes de santé mentale dominant — avec des issues indésirables différentes entre sous-cohortes @Adeyemi2025SARSCoV2Pregnancy. Le Long COVID partage des recouvrements mécanistes avec l'EM/SFC et est une affection distincte : cela soutient une surveillance dans une grossesse post-infectieuse ; cela ne remplace pas des données d'EM/SFC.
+
+---
+
+## La sévérité, et qui manque dans tout cela
+
+Chaque étude de grossesse citée ici a recruté des patientes ambulatoires, légères à modérées. La cohorte de Schacterle est antérieure à la stratification moderne par sévérité @Schacterle2004pregnancy. Les patientes sévères et très sévères sont sous-représentées dans toute la littérature sur la grossesse, ce qui signifie que le groupe qui a le plus d'enjeux est celui qui a le moins de données. Si vous êtes gravement malade, la réponse honnête à « qu'est-ce que la grossesse fera à mon EM/SFC » est : **personne ne l'a mesuré chez des personnes comme vous.**
+
+---
+
+## Ce qui trancherait
+
+- **Une cohorte prospective de grossesses dans l'EM/SFC** avec des mesures de base avant la conception (autoanticorps, tilt, épreuve d'effort cardiopulmonaire), une stratification par sévérité, et un suivi des issues jusqu'à la fin de l'année post-partum. Elle remplacerait un questionnaire vieux de vingt ans chez 86 femmes par un profil de risque — y compris la question de la fausse couche, qui a besoin d'une vraie réponse.
+- **Le test de sous-type :** des mesures de base prédisant la trajectoire de grossesse avec une concordance au-dessus de 0.6, et une réponse à la grossesse prédisant la réponse à la classe de traitement.
+- **Falsifié si :** aucune mesure de base ne prédit la trajectoire ; dans ce cas la répartition en trois parties est une description de la variation, pas une fenêtre sur des sous-types — et le conseil devrait cesser de laisser entendre que les « amélioratrices » forment un groupe biologique.
+
+---
+
+## L'essentiel
+
+La grossesse dans l'EM/SFC n'est pas une prévision. Environ trois sur dix s'améliorent, trois sur dix s'aggravent, et le plus grand groupe — quatre sur dix — ne rapporte aucun changement ; aucun test existant ne dit laquelle. Le groupe d'amélioration est le résultat le plus intéressant de toute la littérature reproductive — c'est l'expérience naturelle qui laisse entrevoir des sous-types immunitaires et volumiques — et c'est aussi le groupe dont le bénéfice est, selon le compte rendu dominant, temporaire, payé dans la fenêtre du post-partum.
+
+**Article suivant de cette série :** [La fenêtre du post-partum](../the-postpartum-window/index.qmd) — la période de 3 à 6 mois où rechutes et débuts se concentrent, l'explication par la reconstitution immunitaire, et comment planifier pour une fenêtre de risque connue sans la traiter comme une sentence.
+
+Pour les données sur la grossesse entièrement citées, y compris les notes de certitude et les avertissements sur les signaux non répliqués, voir [@Loth2026website].
