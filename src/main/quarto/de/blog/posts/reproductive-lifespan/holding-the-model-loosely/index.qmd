@@ -35,7 +35,7 @@ Was die Evidenz stützt, ist die **modulierende, deskriptive** Behauptung. Was o
 
 ---
 
-## Angriff eins: umgekehrte Kausalität (Sicherheit, dass dies ernst ist: 0.50)
+## Angriff eins: umgekehrte Kausalität (Gewissheit, dass dies ernst ist: 0.50)
 
 Die Rahmung der reproduktiven Achse setzt voraus, dass Hormone den ME/CFS-Ausdruck *treiben*. Das Umgekehrte ist mindestens ebenso plausibel und weitgehend ungetestet: Chronische schwere Krankheit, Hypothalamus-Hypophysen-Nebennieren-Dysregulation und systemische Entzündung unterdrücken die Hypothalamus-Hypophysen-Gonaden-Achse und verursachen Anovulation, unregelmäßige Zyklen und **sekundäre** frühe Menopause und Hypogonadismus.
 
@@ -49,7 +49,7 @@ Drei nullkompatible Erklärungen müssen ausgeschlossen werden, bevor das Modell
 
 - **Regression zur Mitte und Erwartung.** Frauen, denen gesagt wird, dass Hormone etwas ausmachen, berichten mehr Hormon-Symptom-Korrelation; Schwangerschaftsergebnisse bei kleinem n clusteren nahe am Zufall. Die Zyklus-Sonden-Literatur misst diesen Effekt direkt: Priming erhöht berichtete prämenstruelle Symptome.
 - **Amplitude unterhalb der klinischen Schwelle.** Ist die Phase hormonell bestätigt und die Outcomes objektiv (Aktigrafie, Post-Exertional-Malaise-[PEM-]Zählungen), kann die Zyklusphase bei den meisten Frauen unter 5 % der Symptomvarianz erklären — ein Echo des sympathischen Nulls bei POTS @Stickford2015menstrualCyclePOTS und der Abwesenheit jeder prospektiven ME/CFS-Kohorte.
-- **Ein Verbund schwacher Glieder.** Die Achse ist aus abgewerteten Sicherheiten zwischen grob **0.20 und 0.64** zusammengesetzt, überwiegend querschnittlich oder Modellsystem. Eine Kette schwacher Glieder ist kein Mechanismus.
+- **Ein Verbund schwacher Glieder.** Die Achse ist aus abgewerteten Gewissheiten zwischen grob **0.20 und 0.64** zusammengesetzt, überwiegend querschnittlich oder Modellsystem. Eine Kette schwacher Glieder ist kein Mechanismus.
 
 **Sein Test:** Eine hormonell bestätigte prospektive Kohorte (Phase verifiziert durch LH-Spitze und Serum-Östradiol/Progesteron, objektive PEM- und Aktigrafie-Outcomes), die findet, dass Zyklusphase unter 5 % der Varianz erklärt, und eine Schwangerschaftstrajektorie, die durch Baseline-Schweregrad statt durch irgendeinen Subtypenmarker vorhergesagt wird. Die Achsenbehauptung übersteht nur, wenn Zyklusphasenvarianz und subtypvorhergesagte Schwangerschaftstrajektorien diese Schwellen schlagen.
 
@@ -65,7 +65,7 @@ Das ist dasselbe Versagensmuster, das diese Website anderswo dokumentiert — di
 
 ## Die humanen Daten, die das Modell am Leben halten
 
-Zwei neuere Linien sind die stärkste Evidenz, dass Sexualhormone die Krankheitsbiologie bei Patienten modulieren — nicht in Schalen.
+Zwei neuere Linien sind die stärkste Evidenz, dass Sexualhormone die Krankheitsbiologie bei Patienten modulieren — nicht in Petrischalen.
 
 **Angeborene Immunität ist bei niedrigem Östradiol verstärkt.** Eine Multi-Omik-Studie fand übertriebene angeborene Immunantworten auf mikrobielle Stimulation bei ME/CFS, mit IL-6 und anderen proinflammatorischen Zytokinen vor Belastung erhöht und nach ihr deutlich gesteigert, und **hyperinflammatorische Antworten verstärkt bei Frauen über 45 mit verminderten Östradiolspiegeln** @Che2025. Das ist eine Sexualhormon-Immun-Interaktion, gemessen bei Patientinnen, mit ihrer angegebenen Grenze daran: Der Hormonmechanismus braucht Validierung.
 
@@ -73,7 +73,7 @@ Zwei neuere Linien sind die stärkste Evidenz, dass Sexualhormone die Krankheits
 
 **Steroidprofile stratifizieren nach Geschlecht und Schweregrad.** Die erste geschlechtsstratifizierte Hochpräzisions-(UHPLC-MS/MS-)Steroidanalyse bei ME/CFS (n = 97) fand erhöhtes 11-Deoxycortisol und 17α-Hydroxyprogesteron bei **schwer erkrankten Frauen** — ein Hinweis auf die letzten enzymatischen Schritte der Kortisolbiosynthese —, erhöhtes Progesteron bei leicht-bis-mittelgradig erkrankten Frauen, und reduziertes Kortisol und Kortikosteron mit paradox erhöhtem Progesteron bei leicht-bis-mittelgradig erkrankten Männern; ein Machine-Learning-Klassifikator erreichte 71,2 % Genauigkeit für Frauen und 84,6 % für Männer allein anhand der Steroidprofile @pipper2024steroid. Lesen Sie diese Genauigkeit mit ihrem Vorbehalt daran: In einer Kohorte von 97 ohne berichteten unabhängigen Validierungsdatensatz ist hohe Klassifikatorgenauigkeit das kanonische Overfitting-Szenario, also zeigt sie, dass die Steroidprofile *in dieser Stichprobe* trennbar sind, nicht dass ein Steroid-Panel ME/CFS klassifiziert. Geschlechtsspezifische Hormonbiomarker sind ein plausibler nächster Schritt, in einer einzigen Kohorte.
 
-Populationsmaßstab-Kontext: Sex und Sexualhormon-Physiologie prägen Long-COVID-Präsentation, Cluster und Prävalenz @Shah2025sexDifferencesLongCOVID.
+Populationsmaßstab-Kontext: Geschlecht und Geschlechtshormon-Physiologie prägen Long-COVID-Präsentation, Cluster und Prävalenz @Shah2025sexDifferencesLongCOVID.
 
 ## Der Befund, den eine hormonelle Erklärung der *Frauenüberzahl* nicht erklären kann
 
@@ -125,4 +125,4 @@ Und der ehrliche Gebrauch der ganzen Serie sortiert sich in drei Stufen, in abst
 
 Und fordern Sie die Studien, die niemand durchgeführt hat. Alles, was das Modell auf diese Liste aufsetzt, ist eine Hypothese, wunderschön organisiert, auf einer dünnen Basis.
 
-**Beginnen Sie die Serie hier:** [Die reproduktive Lebensspanne — Startseite](../reproductive-lifespan-series/index.qmd). Für das vollständig zitierte Modell, seine Sicherheitsgrade und seine genannten Grenzen, siehe [@Loth2026website].
+**Beginnen Sie die Serie hier:** [Die reproduktive Lebensspanne — Startseite](../reproductive-lifespan-series/index.qmd). Für das vollständig zitierte Modell, seine Gewissheitsgrade und seine genannten Grenzen, siehe [@Loth2026website].
