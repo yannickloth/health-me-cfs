@@ -7,7 +7,7 @@ categories: [Reproductive Lifespan, Postpartum, Immunology, ME/CFS, Patient Care
 lang: pt
 ---
 
-Dez semanas após o parto, a fadiga que se levantou no segundo trimestre volta — e não volta ao ponto onde estava. Está mais abaixo do que antes da gravidez. Além disso é mãe de um recém-nascido, privada de sono, e dizem-lhe que assim são os primeiros meses.
+Dez semanas após o parto, a fadiga que tinha melhorado no segundo trimestre regressa — e não volta ao ponto onde estava. Está mais abaixo do que antes da gravidez. Além disso é mãe de um recém-nascido, privada de sono, e dizem-lhe que assim são os primeiros meses.
 
 Não está a imaginar, e não são apenas «os primeiros meses». O período pós-parto é uma janela de vulnerabilidade reconhecida na EM/SFC: para recaída em mulheres que estiveram mal durante a gravidez, e para **novo início** em mulheres que estavam bem antes.
 
@@ -15,7 +15,7 @@ Não está a imaginar, e não são apenas «os primeiros meses». O período pó
 
 ## Primeiro, um aviso claro
 
-*Não sou médico. O pós-parto tem urgências que não são EM/SFC, e precisam de cuidados imediatos: hemorragia vaginal abundante ou recorrente, febre, infeção mamária ou uterina, inchaço da panturrilha ou dor no peito, dor de cabeça intensa, e depressão ou psicose pós-parto — perante qualquer destes, procure ajuda médica urgente, agora. Este artigo trata do padrão de recaída e início da EM/SFC. Não é aconselhamento obstétrico, psiquiátrico ou de medicação, e nenhuma parte dele é razão para começar, parar ou mudar um fármaco durante a amamentação.*
+*Não sou médico. O pós-parto tem urgências que não são EM/SFC, e precisam de cuidados imediatos: hemorragia vaginal abundante ou recorrente, febre, infeção mamária ou uterina, inchaço da barriga da perna (gémeos) ou dor no peito, dor de cabeça intensa, e depressão ou psicose pós-parto — perante qualquer destes, procure ajuda médica urgente, agora. Este artigo trata do padrão de recaída e início da EM/SFC. Não é aconselhamento obstétrico, psiquiátrico ou de medicação, e nenhuma parte dele é razão para começar, parar ou mudar um fármaco durante a amamentação.*
 
 ---
 
@@ -42,7 +42,7 @@ A coisa mais forte que se pode dizer: o **momento coincide**. A janela de recaí
 
 A mesma janela carrega um desabamento de neuroesteroides. A alopregnanolona sobe de forma acentuada durante a gravidez e desce após o nascimento; é um potente modulador positivo dos recetores GABA-A, com ações ansiolíticas, favoráveis ao sono e amortecedoras do sistema autonómico @MeltzerBrodyKanes2020allopregnanolone. A sua privação não é uma ideia marginal na medicina: a descida pós-parto de neuroesteroides é o mecanismo por trás de um fármaco aprovado, testado em fase 3, para a depressão pós-parto, a brexanolona, que é alopregnanolona exógena @MeltzerBrody2018brexanolone.
 
-Esse é o uso honesto deste facto: **a medicina convencional já aceitou que uma privação pós-parto de neuroesteroides é um estado fisiológico real e tratável** — num domínio da doença pós-parto. Se a mesma privação desmascara instabilidade autonómica e de sono na EM/SFC está por testar. É um mecanismo que merece ser sondado, não um plano de suplementos. E tem um primo mensual em dose baixa na descida premenstrual de alopregnanolona — discutido em [o artigo do ciclo](../the-cycle-you-can-plan-around/index.qmd).
+Esse é o uso honesto deste facto: **a medicina convencional já aceitou que uma privação pós-parto de neuroesteroides é um estado fisiológico real e tratável** — num domínio da doença pós-parto. Se a mesma privação desmascara instabilidade autonómica e de sono na EM/SFC está por testar. É um mecanismo que merece ser sondado, não um plano de suplementos. E tem um primo mensal em dose baixa na descida premenstrual de alopregnanolona — discutido em [o artigo do ciclo](../the-cycle-you-can-plan-around/index.qmd).
 
 ---
 
@@ -53,7 +53,7 @@ O enquadramento do documento primário é o certo: prepare-se com antecedência.
 Concretamente, com a sua equipa de cuidados, antes do parto:
 
 - **Decida com antecedência a que se atribui uma recaída no mês três.** As causas pós-parto comuns têm o pico na mesma janela e são tratáveis: **tireoidite pós-parto, anemia ferropénica por perda de sangue no parto, privação de sono e depressão pós-parto.** São o conjunto óbvio de confusores, são mensuráveis, e nenhuma delas é uma recaída de EM/SFC. Incluí-las ou excluí-las é o primeiro passo — a especificidade de uma «recaída de EM/SFC pós-parto» nunca foi testada contra elas.
-- **Organize apoio de poupança de energia para os meses 1–6, não as semanas 1–2.** A janela de recaída estende-se muito além do período de recém-nascido, e a curva de procura prática — amamentações noturnas, transportar, sem tempo de recuperação — tem o pico no mesmo intervalo. Ajuda com o bebé é uma intervenção de gestão de energia. Se não tem apoio familiar nem um clínico que conheça a EM/SFC, isso é exatamente o que deve dizer em voz alta na consulta pré-natal — porque «organizar apoio» não é um plano por si só.
+- **Organize apoio de poupança de energia para os meses 1–6, não as semanas 1–2.** A janela de recaída estende-se muito além do período de recém-nascido, e a curva de procura prática — amamentações noturnas, transportar, sem tempo de recuperação — tem o pico no mesmo intervalo. Ajuda com o bebé é uma intervenção de pacing. Se não tem apoio familiar nem um clínico que conheça a EM/SFC, isso é exatamente o que deve dizer em voz alta na consulta pré-natal — porque «organizar apoio» não é um plano por si só.
 - **Decida com antecedência o plano de monitorização.** Um conjunto nomeado de sintomas a seguir (contagem de mal-estar pós-esforço, tolerância à posição de pé, horas de sono), um limiar que dispare uma chamada ao clínico, e um clínico que sabe como é uma recaída de EM/SFC pós-parto.
 - **Reveja a medicação antes da conceção e antes da amamentação,** com o prescritor. Vários medicamentos comuns da EM/SFC não têm dados de segurança na gravidez ou na amamentação; a suspensão abrupta tem os seus próprios custos.
 - **Nomeie o padrão em voz alta às pessoas à sua volta,** para que um agravamento no mês três seja lido como um padrão reconhecido e não como um fracasso pessoal, uma má mãe, ou a prova de que a gravidez «causou» a doença de forma permanente.

@@ -1,6 +1,6 @@
 ---
 title: "O intervalo de onze anos — menopausa precoce na EM/SFC e o que pode mesmo pedir para dosar"
-description: "Um estudo de casos e controlos de base populacional descobriu que mulheres com EM/SFC atingiam a menopausa aos 37,6 anos em média, contra 48,6 nos controlos. Aqui está o achado, a ressalva da histerectomia que o encolhe, os quatro mecanismos candidatos, o teste de diagnóstico que hoje é padrão, e a proposta da declive de AMH que não o é."
+description: "Um estudo de casos e controlos de base populacional descobriu que mulheres com EM/SFC atingiam a menopausa aos 37,6 anos em média, contra 48,6 nos controlos. Aqui está o achado, a ressalva da histerectomia que o encolhe, os quatro mecanismos candidatos, o teste de diagnóstico que hoje é padrão, e a proposta do declive de AMH que não o é."
 author: "Yannick Loth"
 date: "2026-12-13"
 categories: [Reproductive Lifespan, Menopause, Diagnostics, Endocrinology, Evidence Quality]
@@ -54,7 +54,7 @@ Os quatro predizem o mesmo sinal precoce e mensurável: uma **reserva ovárica e
 
 ---
 
-## A declive de AMH: a ideia com mais valor para uma mulher de 28 anos
+## O declive de AMH: a ideia com mais valor para uma mulher de 28 anos
 
 A AMH é um marcador validado do conjunto folicular restante, e — importante — é **estável ao longo do ciclo menstrual**, pelo que não é confundida pelo dia em que sangra. Isso torna-a um exame de sangue limpo, barato e repetível numa doença onde a maioria das medidas é autorreferida e ruidosa @boneva2015menopause.
 
