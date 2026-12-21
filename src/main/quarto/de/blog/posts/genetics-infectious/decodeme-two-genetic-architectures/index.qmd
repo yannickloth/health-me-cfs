@@ -1,0 +1,103 @@
+---
+title: "Teil 2: Zwei ME/CFS-Genarchitekturen, die sich nicht wechselseitig replizieren"
+description: "Eine zweite GWAS aus 2026 fand sieben replizierte ME/CFS-Loci in Biobanken. Keiner davon gehört zu den acht von DecodeME, und DecodeME repliziert keinen davon. Warum zwei disjunkte Genarchitekturen vielleicht die eigentliche Geschichte sind."
+author: "Yannick Loth"
+date: "2026-12-22"
+categories: [Genetics, ME/CFS, Evidence, Neurology]
+lang: de
+---
+
+Hier ist eine Tatsache, die ändern sollte, wie Sie ME/CFS-Genetik-Schlagzeilen lesen: 2026 berichteten zwei genomweite Studien **derselben Forschungsgruppe** über zwei disjunkte Sätze von ME/CFS-Risiko-Loci — und jede Studie scheiterte daran, die andere zu replizieren.
+
+Das ist kein Skandal. Es ist das interessanteste Ergebnis im Feld.
+
+---
+
+## Die beiden Architekturen
+
+**DecodeME** bat Menschen mit klinischer Diagnose und Post-Exertional Malaise, sich direkt anzumelden. Community-Rekrutierung, strenge Fragebogenkriterien, 15.579 Fälle. Acht Loci @DecodeME2025.
+
+**Die Biobank-Studie** (Slaughter et al., veröffentlicht September 2026) ging den anderen Weg. Sie durchforstete die UK Biobank nach 1.268 ME/CFS-Fällen anhand **mehrerer Evidenzlinien** — einer selbstberichteten Diagnose beim Assessment, einer schlechten oder mäßigen Gesundheitsbewertung und einer Arzt-Diagnose-Frage — und testete diese Signale dann in einer disjunkten UK-Biobank-Kohorte (319 Fälle) und im All of Us Research Program (371 Fälle) @Slaughter2026BiobankGWAS.
+
+| | DecodeME | Biobank-GWAS (Slaughter 2026) |
+|---|---|---|
+| Entdeckungsfälle | 15.579 (Community, CCC/IOM + PEM) | 1.268 (UK Biobank, multipel belegt) |
+| Replikation | Externe Biobanken: Null nach Korrektur | Disjunkte UKB + All of Us: 7 Loci repliziert |
+| Loci | RABGAP1L, BTN2A2, FBXL4, SUDS3, OLFM4, CCPG1, CA10, ARFGEF2/CSE1L | ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1 |
+| Überlappung | **Null** | **Null** |
+
+Sieben Loci replizierten sich über unabhängige Kohorten — laut ihren Autor:innen die ersten ME/CFS-Genassoziationen, denen dies gelang @Slaughter2026BiobankGWAS. (Kein Locus war in allen drei Kohorten signifikant.) Und doch ist keiner davon ein DecodeME-Locus.
+
+---
+
+## Das wechselseitige Null
+
+Das Biobank-Team machte den ehrlichen Test. Es schaute seine sieben replizierten Varianten in 2.143 DecodeME-Fällen gegen 191.336 Kontrollen britischer weißer Abstammung nach. Nur vier der sieben Varianten waren in den qualitätskontrollierten Genotypdaten von DecodeME vorhanden — und **keine der vier war mit ME/CFS assoziiert**, trotz 83–100 % Power, die Biobank-Effektstärken zu entdecken @Slaughter2026BiobankGWAS.
+
+Die Allelfrequenzen selbst unterschieden sich zwischen DecodeME-Fällen und den Biobank-Fällen @Slaughter2026BiobankGWAS.
+
+Die Nicht-Replikation läuft also in beide Richtungen:
+
+- Die acht DecodeME-Loci **überstanden** die Korrektur für multiples Testen in der externen Biobank-Replikation **nicht** (R-1 nur nominal bei 9/22; R-2 null) @DecodeME2025.
+- Die sieben replizierten Biobank-Loci **assoziieren nicht** in DecodeME @Slaughter2026BiobankGWAS.
+
+Keiner der beiden Sätze sind „die ME/CFS-Gene“. Vielleicht ist es keiner.
+
+---
+
+## Warum würden zwei echte Studien disjunkte Antworten geben?
+
+Zwei Erklärungen wiegen gleich schwer, und die Evidenzbasis kann nicht zwischen ihnen wählen — beide Studien sind Preprints, beide liegen unter derselben Gewissheits-Obergrenze von 0,50.
+
+**Determinismus der Fallauswahl.** Community-Rekrutierung mit internationalen Kriterien und geforderter PEM wählt eine biologisch andere Population als elektronische Gesundheitsdaten-Phänotypisierung mit Umfrage-Bestätigung. Die Autor:innen der DecodeME-Replikationsanalyse brachten dieses Argument selbst vor, um ihre eigene fehlgeschlagene Replikation zu erklären; die abweichenden Allelfrequenzen im Biobank-Nachschlagen stützen es @DecodeME2025 @Slaughter2026BiobankGWAS. Demnach hängt „ME/CFS-Genetik“ davon ab, wie man einen Fall definiert — und die beiden Studien messen zwei teilweise verschiedene Populationen.
+
+**Zufall und Power.** Die Biobank-Entdeckungsstichprobe ist klein (1.268 Fälle), kein Locus erreichte Signifikanz über alle drei ihrer Kohorten, und Nullresultate in kleineren Stichproben sind mit reduzierter Power konfundiert @Slaughter2026BiobankGWAS. In der Gegenrichtung hat DecodeMEs Stratum ohne Infektion etwa 40 % weniger Fälle als das Stratum mit Infektion, und das Paper veröffentlicht keine Power-Analyse pro Stratum @DecodeME2025.
+
+Die wechselseitige Struktur — jede Studie setzt die andere auf null — macht reinen Zufall schwerer geltend zu machen. Aber sie sagt uns nicht, welche Erklärung richtig ist. Deshalb führt das Primärdokument dies jetzt als **offene Frage**, mit beiden Erklärungen gleich gewichtet — nicht als Sieger.
+
+---
+
+## Die Brücke, die niemand erwartete
+
+Trotz der disjunkten Loci sind die Biobank-Gene mechanistisch nicht fremd:
+
+- **GRIN2A** kodiert eine NMDA-Rezeptor-Untereinheit — mitten im glutamatergen Synapsen-Thema der Maccallini-2026-Metaanalyse @Maccallini2026metaGWAS @Slaughter2026BiobankGWAS.
+- **CLYBL** kodiert Citramalyl-CoA-Lyase, und sein Leitsignal kolokalisiert mit **verringerter CLYBL-Expression im Putamen** (Posterior-Wahrscheinlichkeit 99,4 %) — ein metabolisches Signal der Basalganglien @Slaughter2026BiobankGWAS. (Die proteinverkürzende *Arg259*-Stop-Gain-Variante selbst war *nicht* assoziiert.)
+- **RORA** ist ein Kernrezeptor, der mit zirkadianer und neuroinflammatorischer Regulation verbunden ist.
+
+Eine prüfbare Möglichkeit ist also, dass die beiden Locus-Sätze auf der **Pfad**ebene konvergieren, wo sie auf der Variantenebene divergieren: beide Architekturen deuten auf synaptische/neuronale Biologie mit metabolischen und neuroimmunen Modifikatoren. Das ist eine Hypothese, kein Befund — für die Biobank-Loci wurde im Haupttext des Preprints kein Enrichment-Test berichtet.
+
+---
+
+## Was das für Patient:innen bedeutet
+
+- **Weiterhin kein Gentest.** Odds Ratios 0,93–1,10 in der einen Architektur, kleine Risikodifferenzen in der anderen.
+- **„Die Wissenschaft ist sich uneinig“ ist kein Grund, sie abzutun.** Es ist ein Grund zu fragen, welche Falldefinition eine Studie verwendete, bevor man sie mit einer anderen vergleicht.
+- **Seien Sie vorsichtig bei Metaanalysen, die biobank-kodierte und community-rekrutierte Fälle zusammenwerfen, als wären sie dieselbe Population.** Wenn die Fallauswahl die Architektur bestimmt, mischt eine gepoolte Analyse zwei Architekturen.
+- **Polygene Risikoscores erben das Problem.** Ein Score aus DecodeME-Loci mag wenig über einen biobank-definierten Patienten sagen, und umgekehrt.
+
+---
+
+## Der Test, der es entscheiden würde
+
+Die wechselseitige Nicht-Replikation hat eine klare falsifizierbare Vorhersage. Klassifizieren Sie eine Teilstichprobe unter **beiden** Schemata — CCC/IOM mit PEM und Multi-Evidenz-Biobank-Kriterien —, genotypisieren Sie einmal und vergleichen Sie:
+
+- Wenn **Fallauswahl-Determinismus** richtig ist, bleiben die beiden Architekturen *innerhalb derselben Individuen* disjunkt.
+- Wenn **Zufall/Power** richtig ist, überlappen die Loci, sobald die Stichprobengröße angeglichen wird.
+
+Ein zweiter, billigerer Test ist bereits versprochen. DecodeMEs UK-Biobank-gerichtete Replikation — kriteriendefinierte Fälle innerhalb derselben Biobank, die R-2 scheiterte — wird im Preprint als ausstehend beschrieben @DecodeME2025. Wenn sie vier oder mehr der acht Loci repliziert, gewinnt die Fallauswahl-Erklärung an Unterstützung. Wenn sie scheitert, verliert die Erklärung an Kraft.
+
+---
+
+## Gewissheitseinschätzung
+
+| Behauptung | Gewissheit |
+|---|---|
+| Die beiden Locus-Sätze sind disjunkt und wechselseitig nicht replizierend | Mittel-hoch wie berichtet — gedeckelt bei 0,50 (Preprint-Stufe) |
+| Die sieben Loci der Biobank-Studie replizieren über unabhängige Kohorten | Mittel — Autoren-Aussage; kein Locus in allen drei Kohorten signifikant |
+| Die DecodeME-Loci scheitern an korrigierter externer Replikation | Mittel-hoch — direkt im Primärtext |
+| Fallauswahl-Determinismus erklärt die Diskrepanz | Offene Frage — Gleichgewicht mit Zufall/Power |
+| Pfad-Ebenen-Konvergenz der beiden Architekturen | Spekulativ — Gen-Annotations-Inferenz, kein Enrichment-Test berichtet |
+| Ein PRS aus einer Architektur überträgt sich auf die andere | Nicht gestützt — keine Validierung existiert |
+
+*Beitrag 2 von 3 in der DecodeME-Primärtext-Serie. Vorher: [Was das DecodeME-Paper tatsächlich sagt](../decodeme-what-the-paper-says/) · Weiter: [Genetik bei Infektionsbeginn, zwei Symptomlast-Cluster und die Grenzen der Evidenz](../decodeme-infection-onset-and-clusters/)*

@@ -1,0 +1,103 @@
+---
+title: "Partie 2 : Deux architectures génétiques de l'EM/SFC qui ne se répliquent pas l'une l'autre"
+description: "Un second GWAS de 2026 a trouvé sept loci de l'EM/SFC répliqués dans des biobanques. Aucun ne figure parmi les huit de DecodeME, et DecodeME n'en réplique aucun. Pourquoi deux architectures génétiques disjointes peuvent être la vraie histoire."
+author: "Yannick Loth"
+date: "2026-12-22"
+categories: [Genetics, ME/CFS, Evidence, Neurology]
+lang: fr
+---
+
+Voici un fait qui devrait changer votre façon de lire les titres sur la génétique de l'EM/SFC : en 2026, deux études d'association pangénomique du **même groupe de recherche** ont rapporté deux ensembles disjoints de loci de risque de l'EM/SFC — et chaque étude n'a pas réussi à répliquer celle de l'autre.
+
+Ce n'est pas un scandale. C'est le résultat le plus intéressant du domaine.
+
+---
+
+## Les deux architectures
+
+**DecodeME** a demandé aux personnes ayant un diagnostic clinique et un malaise post-effort de s'inscrire directement. Recrutement communautaire, critères stricts par questionnaire, 15 579 cas. Huit loci @DecodeME2025.
+
+**L'étude de biobanques** (Slaughter et al., publiée en septembre 2026) a pris l'autre chemin. Elle a passé au peigne fin l'UK Biobank à la recherche de 1 268 cas d'EM/SFC à partir de **plusieurs lignes de preuve** — un diagnostic auto-déclaré à l'évaluation, une note de santé mauvaise ou passable et une question sur le diagnostic médical — puis a testé ces signaux dans une cohorte UK Biobank disjointe (319 cas) et dans l'All of Us Research Program (371 cas) @Slaughter2026BiobankGWAS.
+
+| | DecodeME | GWAS de biobanques (Slaughter 2026) |
+|---|---|---|
+| Cas de découverte | 15 579 (communautaire, CCC/IOM + PEM) | 1 268 (UK Biobank, multi-preuves) |
+| Réplication | Biobanques externes : nulle après correction | UKB disjoint + All of Us : 7 loci répliqués |
+| Loci | RABGAP1L, BTN2A2, FBXL4, SUDS3, OLFM4, CCPG1, CA10, ARFGEF2/CSE1L | ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1 |
+| Recouvrement | **Zéro** | **Zéro** |
+
+Sept loci se sont répliqués dans des cohortes indépendantes — décrits par leurs auteurs comme les premières associations génétiques de l'EM/SFC à y parvenir @Slaughter2026BiobankGWAS. (Aucun locus n'était significatif dans les trois cohortes.) Pourtant aucun n'est un locus de DecodeME.
+
+---
+
+## Le nul réciproque
+
+L'équipe du biobanque a fait le test honnête. Elle a recherché ses sept variantes répliquées dans 2 143 cas DecodeME face à 191 336 témoins britanniques blancs. Seules quatre des sept variantes étaient présentes dans les données génotypées de DecodeME après contrôle qualité — et **aucune des quatre n'était associée à l'EM/SFC**, malgré une puissance de 83–100 % pour détecter les tailles d'effet du biobanque @Slaughter2026BiobankGWAS.
+
+Les fréquences alléliques elles-mêmes différaient entre les cas DecodeME et les cas du biobanque @Slaughter2026BiobankGWAS.
+
+La non-réplication joue donc dans les deux sens :
+
+- Les huit loci de DecodeME n'ont **pas** survécu à la correction pour tests multiples dans la réplication externe par biobanques (R-1 nominaux seulement, 9/22 ; R-2 nul) @DecodeME2025.
+- Les sept loci répliqués du biobanque **ne s'associent pas** dans DecodeME @Slaughter2026BiobankGWAS.
+
+Aucun des deux ensembles n'est « les gènes de l'EM/SFC ». Peut-être aucun ne l'est.
+
+---
+
+## Pourquoi deux vraies études donneraient-elles des réponses disjointes ?
+
+Deux explications pèsent du même poids, et la base de preuves ne permet pas de choisir entre elles — les deux études sont des preprints, donc les deux relèvent du même plafond de certitude de 0,50.
+
+**Le déterminisme de la sélection des cas.** Un recrutement communautaire avec critères internationaux et PEM obligatoire sélectionne une population biologiquement différente de la phénotypisation par dossiers de santé électroniques avec corroboration par enquête. Les auteurs de l'analyse de réplication de DecodeME ont eux-mêmes avancé cet argument pour expliquer leur propre échec de réplication ; les fréquences alléliques différentes dans la recherche du biobanque le soutiennent @DecodeME2025 @Slaughter2026BiobankGWAS. Selon cette lecture, la « génétique de l'EM/SFC » dépend de la façon dont on définit un cas — et les deux études mesurent deux populations partiellement différentes.
+
+**Le hasard et la puissance.** L'échantillon de découverte du biobanque est petit (1 268 cas), aucun locus n'a atteint la signification dans les trois de ses cohortes, et les nuls dans des échantillons plus petits sont confondus avec une moindre puissance @Slaughter2026BiobankGWAS. Dans l'autre sens, la strate sans infection de DecodeME compte environ 40 % de cas de moins que la strate avec infection, et l'article ne publie aucune analyse de puissance par strate @DecodeME2025.
+
+La structure réciproque — chaque étude annule l'autre — rend le pur hasard plus difficile à invoquer. Mais elle ne nous dit pas quelle explication est la bonne. C'est pourquoi le document primaire la traite désormais comme une **question ouverte**, les deux explications étant mises à égalité — et non comme une gagnante.
+
+---
+
+## Le pont que personne n'attendait
+
+Malgré des loci disjoints, les gènes du biobanque ne sont pas mécanistiquement étrangers :
+
+- **GRIN2A** code une sous-unité du récepteur NMDA — en plein dans le thème de la synapse glutamatergique de la méta-analyse Maccallini 2026 @Maccallini2026metaGWAS @Slaughter2026BiobankGWAS.
+- **CLYBL** code la citramalyl-CoA lyase, et son signal directeur colocalise avec une **expression réduite de CLYBL dans le putamen** (probabilité postérieure 99,4 %) — un signal métabolique des ganglions de la base @Slaughter2026BiobankGWAS. (La variante stop-gain *Arg259* elle-même, tronquante, n'était *pas* associée.)
+- **RORA** est un récepteur nucléaire lié à la régulation circadienne et neuro-inflammatoire.
+
+Une possibilité testable est donc que les deux ensembles de loci convergent au niveau de la **voie** là où ils divergent au niveau de la variante : deux architectures pointant vers une biologie synaptique/neuronale avec des modificateurs métaboliques et neuro-immuns. C'est une hypothèse, pas un résultat — aucun test d'enrichissement n'a été rapporté pour les loci du biobanque dans le texte principal du preprint.
+
+---
+
+## Ce que cela signifie pour les patients
+
+- **Toujours pas de test génétique.** Odds ratios 0,93–1,10 dans une architecture, petites différences de risque dans l'autre.
+- **« La science se contredit » n'est pas une raison de la rejeter.** C'est une raison de demander quelle définition de cas une étude a utilisée avant de la comparer à une autre.
+- **Méfiez-vous des méta-analyses qui regroupent cas codés en biobanque et cas recrutés en communauté comme s'il s'agissait de la même population.** Si la sélection des cas détermine l'architecture, une analyse regroupée mélange deux architectures.
+- **Les scores de risque polygéniques héritent du problème.** Un score construit sur les loci DecodeME peut dire peu d'un patient défini par biobanque, et inversement.
+
+---
+
+## Le test qui trancherait
+
+La non-réplication réciproque a une prédiction falsifiable claire. Classer un sous-échantillon selon **les deux** schémas — CCC/IOM avec PEM et critères de biobanque multi-preuves — génotyper une fois, et comparer :
+
+- Si le **déterminisme de la sélection des cas** est juste, les deux architectures restent disjointes *à l'intérieur des mêmes individus*.
+- Si **hasard/puissance** est juste, les loci se recouvrent une fois la taille d'échantillon égalisée.
+
+Un second test, moins coûteux, est déjà promis. La réplication ciblée sur l'UK Biobank de DecodeME — cas définis par critères à l'intérieur de la même biobanque qui a échoué pour R-2 — est décrite comme en attente dans le preprint @DecodeME2025. S'il réplique quatre loci ou plus sur les huit, l'explication par la sélection des cas gagne du soutien. S'il échoue, l'explication s'affaiblit.
+
+---
+
+## Estimation du degré de certitude
+
+| Affirmation | Certitude |
+|---|---|
+| Les deux ensembles de loci sont disjoints et mutuellement non réplicables | Modérée-élevée selon le rapport — plafonnée à 0,50 (niveau preprint) |
+| Les sept loci de l'étude biobanque se répliquent dans des cohortes indépendantes | Modérée — affirmation des auteurs ; aucun locus significatif dans les trois cohortes |
+| Les loci DecodeME échouent à la réplication externe corrigée | Modérée-élevée — directement dans le texte primaire |
+| Le déterminisme de la sélection des cas explique l'écart | Question ouverte — à égalité avec hasard/puissance |
+| Convergence au niveau des voies entre les deux architectures | Spéculative — inférence d'annotation génique, aucun test d'enrichissement rapporté |
+| Un PRS construit sur une architecture se transfère à l'autre | Non étayé — aucune validation n'existe |
+
+*Billet 2 sur 3 de la série sur le texte primaire de DecodeME. Précédent : [Ce que dit vraiment l'article DecodeME](../decodeme-what-the-paper-says/) · Suivant : [Génétique du début infectieux, deux groupes de charge symptomatique et les limites des preuves](../decodeme-infection-onset-and-clusters/)*
