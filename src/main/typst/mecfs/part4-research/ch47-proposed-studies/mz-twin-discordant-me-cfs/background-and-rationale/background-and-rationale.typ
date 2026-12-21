@@ -14,7 +14,7 @@ But these prior twin studies used small samples (n=1--22 pairs) and measured blo
 
 DecodeME (n=15,579 cases, n=259,909 controls) identified eight genome-wide significant loci and a brain-wide tissue enrichment pattern that changes the strategic value of the twin design @DecodeME2025.
 
-*Brain tissue enrichment.* MAGMA gene-tissue analysis found significant enrichment in all 13 brain tissues examined, with glutamatergic synapse genes (SHISA6, UNC13C) among the implicated loci @DecodeME2025 @MECFSScience2025decodeme.
+*Brain tissue enrichment.* MAGMA gene-tissue analysis found significant enrichment in all 13 brain tissues examined, with infection-response genes (BTN2A2, OLFM4, RABGAP1L) and synaptic/neuronal genes (CA10, ARFGEF2/CSE1L) among the prioritised loci @DecodeME2025.
 
 *Cell-type convergence on striatal MSNs.* The Maccallini 2026 meta-GWAS (n=19,470) found medium spiny neurons (MSNs) in the striatum as the most specific cell-type hit using the Human Brain Atlas pipeline, replicated in Dropviz (7/13 significant cell types are striatal neurons) @Maccallini2026metaGWAS. Immune cell enrichment (ImmGen) was null.
 

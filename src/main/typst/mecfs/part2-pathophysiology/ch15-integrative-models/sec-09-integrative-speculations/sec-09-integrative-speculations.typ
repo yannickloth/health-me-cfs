@@ -19,7 +19,7 @@
 === Glutamatergic-Autonomic Bridge
 <spec:glutamatergic-autonomic-bridge>
 
-*Certainty: 0.35.* DecodeME GWAS identified glutamatergic genes (SHISA6, UNC13C) and neuronal development genes (CA10, DCC) associated with ME/CFS. This suggests a two-hit model: genetically vulnerable glutamatergic circuits are tipped into dysfunction by infection-driven quinolinic acid accumulation.
+*Certainty: 0.35.* The Maccallini meta-GWAS enriched for glutamatergic-synapse genes, the replicated biobank-GWAS locus GRIN2A encodes an NMDA-receptor subunit (@Slaughter2026BiobankGWAS), and DecodeME prioritised synaptic/neuronal genes (CA10, ARFGEF2/CSE1L) @DecodeME2025. This suggests a two-hit model: genetically vulnerable glutamatergic circuits are tipped into dysfunction by infection-driven quinolinic acid accumulation.
 
 *Mechanistic basis:* Kynurenine pathway activation produces quinolinic acid, an NMDA agonist. In genetically vulnerable glutamatergic circuits, this creates excitatory/inhibitory imbalance. Simultaneously, disrupted neuronal development impairs autonomic regulatory centers, creating convergence between glutamatergic dysfunction and autonomic dysregulation.
 
@@ -27,20 +27,20 @@
 
 *Testable predictions:*
 1. ME/CFS patients will show abnormal glutamate/GABA ratios in CSF.
-2. Genetic variants at SHISA6/UNC13C will correlate with symptom severity and autonomic measures.
+2. Genetic variants at CA10 (and, in the biobank-replicated set, GRIN2A) will correlate with symptom severity and autonomic measures.
 3. NMDA antagonists will improve both cognitive and autonomic symptoms in genotyped subgroups.
 
 === Amitriptyline Signal Hypothesis
 <spec:amitriptyline-signal>
 
-*Certainty: 0.30.* DecodeME GWAS found r_g = 0.61 between ME/CFS and amitriptyline use, comparable to depression correlation (r_g = 0.60). This may reflect more than confounding: amitriptyline's NMDA antagonism targets same glutamatergic circuits identified at DecodeME genome-wide significant loci.
+*Certainty: 0.30.* DecodeME GWAS found r_g = 0.61 between ME/CFS and amitriptyline use, comparable to depression correlation (r_g = 0.60). This may reflect more than confounding: amitriptyline's NMDA antagonism targets glutamatergic circuits implicated by the glutamatergic gene-set enrichment and the replicated NMDA-subunit locus GRIN2A.
 
 *Mechanistic basis:* Amitriptyline at low doses (5 mg) acts primarily as NMDA antagonist rather than antidepressant. Low-dose amitriptyline may thus act on genetically-identified neural substrates in ME/CFS, not merely palliate symptoms.
 
 *Clinical implications:* Explains why low-dose amitriptyline shows efficacy in ME/CFS where standard antidepressant doses fail. Suggests precision psychiatry approach: target specific receptor abnormalities rather than treating fatigue generically as depression.
 
 *Testable predictions:*
-1. ME/CFS patients with SHISA6/UNC13C variants will respond preferentially to low-dose amitriptyline.
+1. ME/CFS patients with CA10 (or, in the biobank-replicated set, GRIN2A) variants will respond preferentially to low-dose amitriptyline.
 2. Amitriptyline response will correlate with glutamatergic biomarker profiles.
 3. NMDA antagonists (memantine) will show similar efficacy patterns.
 

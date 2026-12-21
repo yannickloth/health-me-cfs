@@ -7512,11 +7512,11 @@ _Note: This bibliography was compiled in January 2025 and updated March 2026. Th
 === DecodeME 2025 — ME/CFS Genome-Wide Association Study
 
     *Full Citation:*: DecodeME Consortium, Ponting CP, et al.\ Initial Findings from the DecodeME Genome-Wide Association Study of Myalgic Encephalomyelitis/Chronic Fatigue Syndrome. _medRxiv_. 2025. @DecodeME2025
-    *DOI:*: #link("https://doi.org/10.1101/2025.01.13.25320567")[10.1101/2025.01.13.25320567]
+    *DOI:*: #link("https://doi.org/10.1101/2025.08.06.25333109")[10.1101/2025.08.06.25333109]
     *Key Findings:*:
 
-        - Largest ME/CFS GWAS to date ($n$=21,620)
-        - Preprint; identifies genetic risk loci for ME/CFS
+        - Largest ME/CFS GWAS to date (21,620 met criteria; 15,579 cases in the primary GWAS vs 259,909 controls)
+        - Preprint; eight genome-wide significant loci
 
     *Relevance to Part V:*: Genetic architecture data for modeling genetic susceptibility and gene–environment interactions.
 
@@ -9782,21 +9782,20 @@ _Note: This bibliography was compiled in January 2025 and updated March 2026. Th
     *Key Findings:*:
 
         - 8 million+ SNPs tested; 8 genome-wide significant loci identified ($p < 5 times 10^(-8)$)
-        - Strongest signal: chr20 ($-log_10 p = 11.02$, OR = 1.095); candidate genes _ARFGEF2_, _CSE1L_, _STAU1_
-        - Other loci implicate _CA10_ (chr17), _UNC13C_ (chr15), _OLFM4_ (chr13)
-        - All 8 loci are common variants (MAF 13--63%) with small effect sizes (OR 0.93--1.10)
-        - SNP heritability: $h^2_"SNP" = 0.095$ (9.5%) via LD Score Regression
-        - MAGMA tissue expression analysis: all significantly enriched tissues are brain regions
-        - Genetic correlations: IBS ($r_g = 0.75$), depression ($r_g = 0.60$), fatigue/sleep traits ($r_g = 0.57$--$0.66$)
-        - No significant genetic correlation with MS, RA, Crohn's disease, T1D, or T2D
-        - Genomic inflation factor: 1.066 (minimal population stratification)
+        - Strongest signal: chr20 ($-log_10 p = 11.02$, OR = 1.095); prioritised genes _ARFGEF2_ and _CSE1L_ (plus _ZNFX1_)
+        - All eight loci: _RABGAP1L_, _BTN2A2_, _FBXL4_, _SUDS3_, _OLFM4_, _CCPG1_, _CA10_, _ARFGEF2_/_CSE1L_ (FBXL4, OLFM4, CCPG1 are Tier-2 nearest-gene assignments)
+        - Small effect sizes (GWAS-1 OR 0.93--1.10); h² = 0.095 (SD 0.006); λ = 1.003--1.066
+        - MAGMA tissue expression analysis: 13 of 54 tissues significant, all brain regions (tissue-level only)
+        - Infection-response genes among lead loci (BTN2A2, OLFM4, RABGAP1L); OLFM4 stronger in infection-onset; no-infection stratum zero loci
+        - No shared causal variants with depression or anxiety; CA10 colocalises with multisite chronic pain (PPH4 92.8%)
+        - Replication: none survived multiple-testing correction externally; reciprocal non-replication with Slaughter2026BiobankGWAS
 
     *Relevance:*: Watershed study establishing the polygenic, brain-focused genetic architecture of ME/CFS. The convergence on neuronal genes challenges purely peripheral/immune models. The absence of autoimmune genetic correlation constrains the autoimmune hypothesis. The autophagy gene signals (_FBXL4_, _CCPG1_) provide a novel genetic link to mitochondrial dysfunction. Effect sizes are small individually but the loci point to major biological pathways amenable to therapeutic targeting.
     *Certainty Assessment:*:
 
         - *Quality:* High (largest ME/CFS genetic study ever; rigorous methodology; British ancestry with PCA correction)
-        - *Replication:* Not yet replicated (by design---discovery cohort; no comparable replication cohort exists)
-        - *Certainty:* 0.70 (robust methodology and convergence with independent rare-variant study; awaits independent replication and peer review)
+        - *Replication:* No multiple-testing-corrected external replication; UK Biobank-targeted replication pending in the preprint
+        - *Certainty:* 0.50 (preprint tier cap)
 
 
 === ME/CFS Science 2025 --- Critical Analysis of DecodeME (Two-Part Series)
@@ -25270,12 +25269,12 @@ This section reviews biomechanical literature on rowing ergometer physics, speci
     *Key Findings:*:
         - 8 genome-wide significant loci in up to 15,579 cases, 259,909 controls
         - Three loci near infection-response genes (BTN2A2, OLFM4, RABGAP1L)
-        - Four of eight replicated in UK Biobank/Lifelines
+        - Four of eight associated at nominal p<0.05 in UK Biobank/Lifelines; none survived multiple-testing correction
         - CA10 colocalises with multisite chronic pain
         - No shared causal variants with depression or anxiety
     *Conclusion:*: Both immunological and neurological processes involved in ME/CFS genetic risk.
     *Limitations:*: Preprint; European ancestry only; fine-mapping not conclusive for causal genes.
-    *Certainty:*: 0.60
+    *Certainty:*: 0.50 (preprint tier cap)
 
 === Sardell et al.\ 2026 — Combinatorial Genetic Risk Factors in DecodeME
 
