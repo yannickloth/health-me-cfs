@@ -1,0 +1,106 @@
+---
+title: "Part 3: Infection-Onset Genetics, Two Symptom-Burden Clusters, and the Limits of the Evidence"
+description: "OLFM4's signal concentrates in infection-onset cases while the no-infection stratum finds nothing. Two symptom-burden clusters track onset type but have no genetic signature. What the evidence supports, what it does not, and what would change our mind."
+author: "Yannick Loth"
+date: "2026-12-23"
+categories: [Genetics, ME/CFS, Evidence, Patient Care]
+lang: en
+---
+
+About 63% of DecodeME participants reported an infection when, or just before, their ME/CFS symptoms began @DecodeME2025. For years that number sat mostly in the background. The 2026 analyses put it in the foreground.
+
+---
+
+## The infection-onset signal
+
+DecodeME ran separate genome-wide scans for cases who reported an infection at onset (9,738 cases) and cases who did not (5,841 cases).
+
+The infection-onset scan found three genome-wide significant loci. The non-infection-onset scan found **zero** @DecodeME2025.
+
+One signal carries the difference: **OLFM4**. Its effect was almost three times stronger in infection-onset cases (β = 0.095 ± 0.017, −log₁₀p = 7.59) than in the no-infection stratum (β = 0.034 ± 0.022, −log₁₀p = 0.93), and it reached genome-wide significance only in the infection-onset GWAS @DecodeME2025. OLFM4 — a Tier-2 nearest-gene assignment rather than an eQTL-colocalised causal gene — encodes olfactomedin-4, a neutrophil granule protein that suppresses antibacterial and inflammatory responses: a plausible bridge between infection-response biology and disease onset @DecodeME2025.
+
+The same paper lists other infection-response genes among its eight loci: *BTN2A2* (butyrophilin — T-cell antigen discrimination), *RABGAP1L* (promotes expulsion of streptococci and limits viral replication), *ZNFX1* (an interferon-stimulated RNA-virus sensor), and *TRIM38* (restrains excessive DNA-viral responses) @DecodeME2025. And two more loci point at other biology: *SUDS3*, a negative regulator of microglial inflammation (colocalised in 22 tissues), and *FBXL4*, whose Mendelian mutations cause increased mitophagy and mitochondrial DNA depletion @DecodeME2025.
+
+---
+
+## The caveat that must travel with it
+
+The no-infection stratum has roughly **40% fewer cases** than the infection stratum, and the paper publishes no stratum-specific power analysis @DecodeME2025. With odds ratios this small (0.93–1.10 across the eight loci), that stratum's null is confounded with reduced power.
+
+So the accurate statement is:
+
+- **Supported:** OLFM4's association is stronger in infection-onset cases, and the infection-onset scan found three significant loci while the no-infection scan found none.
+- **Suggestive, not established:** that infection-onset vs non-infection-onset ME/CFS are genetically distinct populations.
+- **Testable now:** a formal infection-status × variant interaction test at OLFM4, and a powered look-up in the pending UK Biobank replication @DecodeME2025.
+
+The source document keeps this as a hypothesis with the power caveat attached to every mention.
+
+---
+
+## Two symptom-burden clusters — clinical, not genetic
+
+A second DecodeME analysis (St-Jean et al., July 2026) clustered 19,019 participants by symptom profile @StJean2026SymptomClusters. Two clusters emerged:
+
+| | High symptom burden (HSBC) | Lower symptom burden (LSBC) |
+|---|---|---|
+| Share of participants | 57% | 43% |
+| Profile | More symptoms across all domains, more comorbidities, greater illness severity | Fewer symptoms across domains |
+| Onset link | Infectious onset aOR 1.24 (1.15–1.35); unknown onset aOR 1.30 (1.18–1.43) vs non-infectious | Reference group for onset link |
+| Sex | Females over-represented; higher overall symptom prevalence | — |
+| Genetics | **No variant associated with cluster membership** | — |
+
+Read that last row carefully: the clinical subtypes are real and onset-linked, but they are **not genetically distinct** within the DecodeME cohort. The infection-stratified *OLFM4* signal and the symptom-burden clusters align — infection-triggered cases are more symptomatic and carry the stronger OLFM4 signal — but both analyses draw on the **same cohort**. They are a same-cohort convergence, not two independent replications.
+
+---
+
+## The limits of the whole evidence base
+
+Every claim above inherits the same boundary conditions. They are not footnotes; they are how you should read the series:
+
+1. **All three primary papers are preprints.** No peer review. They carry a certainty cap of 0.50 by the project's evidence-grading rules.
+2. **European ancestry only.** DecodeME's cohort is 96.5% White; the biobank discovery cohort is White British. Generalization to other ancestries is unknown.
+3. **Internet-based recruitment bias.** 84.5% female (vs 79.4% in the English G93.3 cohort), fewer older participants, and severity labels skew mild/moderate by NICE definitions — though 13.2% of genotyped cases were severe or very severe (12.4% severe, 0.8% very severe, 28.7% mild, 58.2% moderate).
+4. **No locus × severity analysis** is published — genetic results are not stratified by severity anywhere in this evidence base.
+5. **Tissue-level ≠ cell-type-level.** DecodeME's enrichment is tissue-level (13/13 brain tissues by MAGMA); it includes no cell-type analysis. The cell-type claims come from separate reference-atlas analyses of the same GWAS @Duncan2025cellTypeBrain @Siletti2023.
+6. **X and Y chromosomes are untested.** No sex bias at the eight loci; ~80% female prevalence remains genetically unexplained.
+7. **Reporting quirks.** The abstract's "four loci associated at p < 0.05" omits that none survived correction; the R-2 replication sample size differs between Table 4 and the text of the preprint. Supplementary Tables S1–S8 were not independently verified.
+
+---
+
+## What would change our mind
+
+| If this is true | Then this claim fails |
+|---|---|
+| A formal interaction test shows no OLFM4 × onset heterogeneity | Infection-onset specificity collapses |
+| Matched-n subsampling (5,841 vs 5,841) removes the stratum difference | The no-infection null was pure power |
+| DecodeME's pending UKB-targeted replication replicates <4/8 loci | Ascertainment-determinism weakens |
+| Dual phenotyping in one subsample shows overlapping loci | Two-architecture story collapses |
+| An X-chromosome GWAS finds signals | Female predominance gets a genetic anchor |
+| Cluster structure fails to reproduce in another cohort | Two-cluster clinical finding weakens |
+
+---
+
+## How to read the next ME/CFS genetics headline
+
+- **Check the ascertainment.** Community-recruited criteria-based cases or biobank-coded cases? The answer may decide the loci you get.
+- **Check the correction level.** Nominal p < 0.05 is not a replication; multiple-testing-corrected is.
+- **Check the effect size.** Odds ratios near 1 rule out individual-level prediction, whatever the press release says.
+- **Check separation of levels.** "No immune cell-type enrichment" and "immune genes among the lead loci" can both be true.
+- **Do not buy a genetic test for ME/CFS.** None exists, and the effect sizes explain why.
+
+---
+
+## Certainty estimate
+
+| Claim | Certainty |
+|---|---|
+| OLFM4 signal stronger in infection-onset; no-infection stratum null | Moderate — preprint, tier cap 0.50; power-confounded |
+| Infection-response genes among DecodeME lead loci | Moderate — annotation-level |
+| Two symptom-burden clusters, onset-linked | Moderate — single cohort, single algorithm, null genetics |
+| Clusters are genetically distinct | Not supported — cluster GWAS null |
+| Every causal gene→mechanism chain in this series | Speculative (certainty 0.25–0.40) |
+| Findings change clinical practice today | No — research-only; no genetic test or therapy exists |
+
+*Post 3 of 3 (final) in the DecodeME primary-text series. Previous: [Two ME/CFS Genetic Architectures](../decodeme-two-genetic-architectures/) · Start over: [What the DecodeME Paper Actually Says](../decodeme-what-the-paper-says/)*
+
+*Sourcing: every figure in this series was checked against the full 45-page preprint text, not only its abstract.*

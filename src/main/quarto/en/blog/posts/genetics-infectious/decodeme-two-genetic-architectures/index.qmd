@@ -1,0 +1,103 @@
+---
+title: "Part 2: Two ME/CFS Genetic Architectures That Do Not Replicate Each Other"
+description: "A second 2026 GWAS found seven replicated ME/CFS loci in biobanks. None of them is among DecodeME's eight, and DecodeME replicates none of them. Why two disjoint genetic architectures may be the real story."
+author: "Yannick Loth"
+date: "2026-12-22"
+categories: [Genetics, ME/CFS, Evidence, Neurology]
+lang: en
+---
+
+Here is a fact that should change how you read ME/CFS genetics headlines: in 2026, two genome-wide studies from the **same research group** reported two disjoint sets of ME/CFS risk loci — and each study failed to replicate the other's.
+
+This is not a scandal. It is the most interesting result in the field.
+
+---
+
+## The two architectures
+
+**DecodeME** asked people with a clinical diagnosis and post-exertional malaise to join directly. Community recruitment, strict questionnaire criteria, 15,579 cases. Eight loci @DecodeME2025.
+
+**The biobank study** (Slaughter et al., posted September 2026) went the other way. It combed the UK Biobank for 1,268 ME/CFS cases using **multiple lines of evidence** — a self-reported diagnosis at assessment, a poor or fair health rating, and a doctor-diagnosis question — then tested those signals in a disjoint UK Biobank cohort (319 cases) and in the All of Us Research Program (371 cases) @Slaughter2026BiobankGWAS.
+
+| | DecodeME | Biobank GWAS (Slaughter 2026) |
+|---|---|---|
+| Discovery cases | 15,579 (community, CCC/IOM + PEM) | 1,268 (UK Biobank, multi-evidence) |
+| Replication | External biobanks: null after correction | Disjoint UKB + All of Us: 7 loci replicated |
+| Loci | RABGAP1L, BTN2A2, FBXL4, SUDS3, OLFM4, CCPG1, CA10, ARFGEF2/CSE1L | ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1 |
+| Overlap | **Zero** | **Zero** |
+
+Seven loci replicated across independent cohorts — described by their authors as the first ME/CFS genetic associations to replicate in independent cohorts @Slaughter2026BiobankGWAS. (No locus was significant in all three of their cohorts.) Yet none is a DecodeME locus.
+
+---
+
+## The reciprocal null
+
+The biobank team did the honest test. They looked up their seven replicated variants in 2,143 DecodeME cases against 191,336 White British controls. Only four of the seven variants were present in the quality-controlled DecodeME genotype data — and **none of the four was associated with ME/CFS**, despite 83–100% power to detect the biobank effect sizes @Slaughter2026BiobankGWAS.
+
+The allele frequencies themselves differed between DecodeME cases and the biobank cases @Slaughter2026BiobankGWAS.
+
+So the non-replication runs both ways:
+
+- DecodeME's eight loci did **not** survive multiple-testing correction in external biobank replication (R-1 nominal only at 9/22; R-2 null) @DecodeME2025.
+- The biobank's seven replicated loci do **not** associate in DecodeME @Slaughter2026BiobankGWAS.
+
+Neither set is "the ME/CFS genes". Maybe neither is.
+
+---
+
+## Why would two real studies give disjoint answers?
+
+Two explanations carry equal weight, and the evidence base cannot choose between them — both studies are preprints, so both sit under the same 0.50 certainty cap.
+
+**Case-ascertainment determinism.** Community recruitment with international criteria and required PEM selects a biologically different population than electronic-health-record phenotyping with survey corroboration. The authors of the DecodeME replication analysis made this argument themselves to explain their own failed replication; the differing allele frequencies in the biobank look-up support it @DecodeME2025 @Slaughter2026BiobankGWAS. On this account, "ME/CFS genetics" depends on how you define a case — and the two studies are measuring two partly different populations.
+
+**Chance and power.** The biobank discovery sample is small (1,268 cases), no locus reached significance across all three of its cohorts, and nulls in smaller samples are confounded with reduced power @Slaughter2026BiobankGWAS. In the opposite direction, DecodeME's no-infection stratum has about 40% fewer cases than the infection stratum, and the paper publishes no stratum power analysis @DecodeME2025.
+
+The reciprocal structure — each study nulls the other — makes pure chance harder to invoke. But it does not tell us which explanation is right. That is why the source document now carries this as an **open question** with an equal-weight band rule, not as a winner.
+
+---
+
+## The bridge nobody expected
+
+Despite the disjoint loci, the biobank genes are not mechanistically alien:
+
+- **GRIN2A** encodes an NMDA-receptor subunit — squarely inside the glutamatergic-synapse theme of the Maccallini 2026 meta-analysis @Maccallini2026metaGWAS @Slaughter2026BiobankGWAS.
+- **CLYBL** encodes citramalyl-CoA lyase, and its lead signal colocalises with **reduced CLYBL expression in the putamen** (posterior probability 99.4%) — a basal-ganglia metabolic signal @Slaughter2026BiobankGWAS. (The protein-truncating *Arg259* stop-gain variant itself was *not* associated.)
+- **RORA** is a nuclear receptor tied to circadian and neuroinflammatory regulation.
+
+So one testable possibility is that the two locus sets converge at the **pathway** level even where they diverge at the variant level: both architectures pointing at synaptic/neuronal biology with metabolic and neuroimmune modifiers. That is a hypothesis, not a finding — no enrichment test for the biobank loci was reported in the preprint's main text.
+
+---
+
+## What this means for patients
+
+- **Still no genetic test.** Odds ratios 0.93–1.10 in one architecture, small risk differences in the other.
+- **"The science disagrees" is not a reason to dismiss it.** It is a reason to ask which case definition a study used before you compare it with another.
+- **Be wary of meta-analyses that pool biobank-coded and community-recruited cases as if they were the same population.** If ascertainment determines the architecture, a pooled analysis blends two architectures.
+- **Polygenic risk scores inherit the problem.** A score built on DecodeME loci may say little about a biobank-defined patient, and vice versa.
+
+---
+
+## The test that would settle it
+
+The reciprocal non-replication has a clear falsifiable prediction. Classify one subsample under **both** schemes — CCC/IOM with PEM and multi-evidence biobank criteria — genotype once, and compare:
+
+- If **ascertainment determinism** is right, the two architectures stay disjoint *within the same individuals*.
+- If **chance/power** is right, the loci overlap once sample size is equalised.
+
+A second, cheaper test is already promised. DecodeME's UK Biobank-targeted replication — criteria-defined cases inside the same biobank that failed R-2 — is described as pending in the preprint @DecodeME2025. If it replicates four or more of the eight loci, the ascertainment explanation gains support. If it fails, the explanation weakens.
+
+---
+
+## Certainty estimate
+
+| Claim | Certainty |
+|---|---|
+| The two locus sets are disjoint and mutually non-replicating | Moderate-high as reported — capped at 0.50 (preprint tier) |
+| The biobank study's seven loci replicate across independent cohorts | Moderate — authors' claim; no locus significant across all three cohorts |
+| The DecodeME loci fail corrected external replication | Moderate-high — directly in the primary text |
+| Ascertainment determinism explains the discrepancy | Open question — equal weight with chance/power |
+| Pathway-level convergence across the two architectures | Speculative — gene-annotation inference, no enrichment test reported |
+| A PRS built on one architecture transfers to the other | Not supported — no validation exists |
+
+*Post 2 of 3 in the DecodeME primary-text series. Previous: [What the DecodeME Paper Actually Says](../decodeme-what-the-paper-says/) · Next: [Infection-Onset Genetics, Two Symptom-Burden Clusters, and the Limits of the Evidence](../decodeme-infection-onset-and-clusters/)*
