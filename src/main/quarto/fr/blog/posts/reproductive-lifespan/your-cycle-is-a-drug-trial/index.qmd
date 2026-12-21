@@ -57,4 +57,58 @@ Sa valeur est qu'il est calculable à partir d'un journal que vous tenez déjà,
 
 ---
 
-<!--PART2-->
+## Pourquoi la lecture est fragile, point par point
+
+**Les données humaines sur les récepteurs sont un résultat nul.** Les données mécanistes directes sur un changement de récepteurs selon la phase du cycle chez l'humain sont des études TEP qui n'ont trouvé **aucun changement significatif** du potentiel de liaison 5-HT1A au fil du cycle (n = 13) @Jovanovic2009serotoninPET et **aucun changement** de la disponibilité striatale en D2 (n = 16) @Petersen2021D2estradiol. Elles manquent de puissance pour détecter des effets modérés, et ce sont les données les plus proches que nous ayons. Si le *nombre* de récepteurs ne change pas, l'œstrogène et la progestérone peuvent encore agir sur la signalisation intracellulaire en aval — une biochimie plausible avec, dans ce contexte, zéro donnée humaine directe in vivo. La sonde repose sur une corrélation plus un mécanisme non testé.
+
+**Le facteur de confusion pharmacocinétique n'est pas résolu.** Une différence de réponse selon la phase du cycle peut être une différence de *taux sanguins du médicament* (absorption, métabolisme, clairance) plutôt que de *sensibilité tissulaire*. Les données humaines sur la modulation des enzymes CYP par l'œstrogène sont mitigées @Bosch2025sexPKreview ; les travaux chez l'animal suggèrent que l'expression des CYP reste stable au fil du cycle œstral du rongeur @Lee2012CYPestrous, ce qui n'est pas le cycle menstruel humain. Interpréter une courbe de réponse comme une biologie des récepteurs exige de mesurer les taux sériques du médicament dans les deux phases — et la plupart des médicaments de l'EM/SFC (naltrexone à faible dose, aripiprazole à faible dose) n'ont aucun dosage sérique clinique validé avec une fourchette thérapeutique. Pour ces médicaments, le facteur de confusion n'est actuellement pas éliminable.
+
+**Les creux périmenstruels sont multiplement confondus.** Le saignement menstruel fait perdre du fer, et le fer transporte l'oxygène. Les prostaglandines provoquent des crampes, et les crampes détruisent le sommeil. La douleur élève le tonus sympathique, ce qui imite un signal de sonde autonome. Un médicament qui « cesse de fonctionner » les jours 1 à 3 peut échouer dans un corps qui subit une chute d'hémoglobine et une nuit brisée. Le document primaire énonce la version directe : vérifiez votre fer et votre sommeil avant de conclure quoi que ce soit sur les récepteurs (voir [Règles abondantes, fer bas et fatigue](../heavy-periods-iron-and-fatigue/index.qmd)).
+
+**Le résultat nul est ininterprétable sans prise de sang.** Une réponse plate après confirmation de l'ovulation a au moins trois explications de poids équivalent : une véritable indépendance hormonale ; un récepteur cible si altéré que la modulation hormonale ne peut pas déplacer les symptômes ; ou un cycle dont l'amplitude hormonale est trop petite pour compter (anovulation, insuffisance lutéale, niveaux périménopausiques erratiques). Le document primaire indique des cycles anovulatoires à 10–30 pour cent des cycles même chez des femmes à menstruations régulières — un chiffre donné sans source, donc à traiter comme une borne supérieure ; la lecture conservatrice est que des cycles anovulatoires occasionnels sont normaux, et qu'ils deviennent fréquents à la périménopause. Ils pourraient être plus fréquents dans l'EM/SFC via la suppression de l'hormone de libération des gonadotrophines par l'axe du stress. Le cadre ne peut pas séparer les trois explications sans un taux de progestérone sérique confirmant l'ovulation.
+
+**Vous êtes l'instrument et le public.** Les patientes à qui l'on dit à quoi le modèle devrait ressembler le rapportent. Les effets d'attente dans le signalement des symptômes sont bien documentés, et les études sur les symptômes du cycle montrent que les femmes amenées à attendre des symptômes prémenstruels en rapportent davantage. L'atténuation est procédurale : terminez un cycle de suivi sans médicament *avant* de lire un cadre d'interprétation, pour que les données soient produites sans l'hypothèse dans la pièce.
+
+**Applicabilité.** Rien de tout cela ne s'applique après la ménopause, en cas d'aménorrhée, sous contraception hormonale continue, avec des cycles anovulatoires, ou chez des patientes prépubères. Dans l'EM/SFC sévère, un journal quotidien est lui-même un effort cognitif — des entrées à fréquence réduite ou un enregistrement assisté par une aidante sont l'adaptation honnête.
+
+---
+
+## D'où vient la méthode — elle n'est pas inventée ici
+
+Trois affections gèrent déjà des médicaments selon la phase du cycle, et leur méthodologie est éprouvée sur le terrain.
+
+**L'épilepsie cataméniale** utilise un ajustement posologique périmenstruel des benzodiazépines, avec plus de trente ans de méthodologie de journal, une catégorisation formelle des phases (périmenstruelle, pérovulatoire, lutéale), et des méthodes statistiques pour séparer une véritable variation liée à la phase du cycle d'un bruit de fond dans un symptôme bruyant. **La migraine menstruelle** utilise une mini-prophylaxie périmenstruelle de niveau guideline. **Le trouble dysphorique prémenstruel** utilise une posologie intermittente d'IRS en phase lutéale — sans doute l'analogue le plus proche de l'EM/SFC, car il traite un symptôme subjectif avec un médicament sérotoninergique selon un calendrier.
+
+Les modèles de journal, la logique de catégorisation des phases et la vérification de la phase par deux hormones sont directement transférables (certitude d'environ 0.50 pour la *méthodologie*, 0.20 pour l'extrapolation du mécanisme). Le hic : l'épilepsie compte des crises, et l'EM/SFC compte des scores subjectifs, donc le problème du rapport signal-bruit est plus dur, et les seuils de magnitude validés sur des données de crises ne peuvent pas être empruntés.
+
+## Le piège dans l'autre sens : le moment du début
+
+La phase du cycle à laquelle un essai de médicament *commence* peut biaiser son résultat. Un médicament commencé en phase folliculaire peut produire une première réponse forte qui s'estompe quand l'œstrogène chute — ce qui ressemble exactement à la tachyphylaxie et est souvent appelé ainsi. Un médicament commencé en phase lutéale peut paraître plat dès le premier jour et être abandonné comme inefficace. Certitude 0.20, aucune donnée prospective — et un facteur de confusion du facteur de confusion : on commence un nouveau médicament quand on se sent au pire, ce qui pour beaucoup est périmenstruel, si bien que la régression vers la moyenne covarie avec la phase. L'étape pratique est la moins chère : **notez où vous en étiez dans votre cycle au moment du début**, et demandez une analyse phase-par-réponse dans tout essai n-de-1 que vous menez (voir [les protocoles de recherche de dose](../../treatment/dose-finding-protocols/index.qmd) et [vos traitements échoués sont des données](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+---
+
+## Le jumeau exogène : le test à la buspirone avec prolactine
+
+Le cycle est la sonde endogène ; le test à la buspirone en est la version contrôlée et injectée, et il a une histoire plus longue.
+
+La prolactine est maintenue basse par la dopamine au niveau du lactotrophe hypophysaire ; lever ce frein laisse la prolactine monter, si bien que l'ampleur d'une élévation de prolactine stimulée par un médicament est une lecture périphérique de la régulation dopaminergique et sérotoninergique centrale @BenJonathan2001ProlactinDopamine @QiLytle2023TIDA. De petites études de test menées de 1992 à 2001 ont trouvé une **réponse de prolactine exagérée à la buspirone** dans l'EM/SFC à prolactine de base normale @Bakheit1992Buspirone, répliquée par un groupe indépendant en 1996 @Sharpe1996Buspirone, avec une série de cas rapportant une normalisation accompagnant la récupération clinique @Sharma2001Buspirone. Deux contraintes : les tests au fenfluramine étaient **nuls** dans le SFC par rapport aux témoins @Yatham1995Fenfluramine @Bearn1995Fenfluramine, ce qui va contre un mécanisme sérotoninergique global ; et le contraste rapporté SFC-contre-dépression a été mesuré avec la d-fenfluramine, jamais avec la buspirone @Cleare1995DepressionCFS. Le cortisol module la réponse et doit être mesuré en même temps qu'elle @Dinan2001Buspirone.
+
+Le lien avec cet article : l'estradiol régule la prolactine à la fois en modulant le frein dopaminergique sur le lactotrophe et en agissant directement sur le lactotrophe, ce qui fait de la réponse un signal candidat **modulé par les hormones sexuelles** — et les études de test historiques appariaient la phase menstruelle et analysaient les sexes séparément précisément parce que le statut hormonal est un modulateur connu. Aucune réplique moderne n'a stratifié la réponse par sexe, phase du cycle ou œstradiol. Une réplique pré-enregistrée qui le ferait est bon marché, rapide, et ressusciterait une piste de quarante ans ou la mettrait à la retraite.
+
+---
+
+## Ce qui trancherait
+
+- **Un registre, pas une intuition.** Le design décisif est un registre prospectif n-de-1 : des patientes d'EM/SFC préménopausées menant des essais de médicaments contribuent des scores de symptômes quotidiens, le jour du cycle, la dose et le moment, et des taux sériques appariés du médicament plus œstradiol et progestérone aux pics folliculaire et lutéal. Cela contrôle le facteur de confusion pharmacocinétique dans la même prise de sang. Environ 50 patientes et 3 médicaments chacune produiraient la première estimation de la fréquence à laquelle des différences de réponse selon la phase du cycle existent du tout — la taille d'effet qui décide si c'est cliniquement actionnable ou simplement élégant.
+- **Falsifié si :** les taux sériques varient selon la phase (le facteur de confusion PK possède le schéma) ; le même schéma apparaît sous placebo ; le schéma disparaît une fois hémoglobine, efficacité du sommeil et scores de douleur contrôlés ; ou le LFDRR s'avère trop instable pour être répliqué (CCI en dessous de 0.4).
+- **La question clinique étroite, toujours ouverte :** si la posologie synchronisée au cycle était validée, la *direction et la magnitude* de tout ajustement ne sont pas quantifiées, et l'exposition chronique aux neurostéroïdes change les sous-unités GABA-A de façons qui pourraient inverser la direction prédite @Locci2017neurosteroidGABA. Personne ne peut actuellement écrire ce protocole.
+
+---
+
+## L'essentiel
+
+Le cycle est une véritable perturbation pharmacologique, gratuite et prévisible, et pour une femme préménopausée à cycles ovulatoires réguliers, suivre la réponse aux médicaments au fil du cycle est un moyen raisonnable et peu coûteux de transformer « cette pilule semble cesser de fonctionner » en données datées. Ce qu'il produit, c'est une **hypothèse sur le mécanisme** et une **question pour votre prescripteur** — pas un diagnostic, pas un sous-type, et pas un calendrier de posologie. Le propre document du cadre dit que le risque de dommage est négligeable et que le risque de sur-interprétation est réel. Construisez le journal. Ne construisez pas la théorie par-dessus.
+
+**Article suivant de cette série :** [La grossesse ne se comporte pas comme on vous le raconte](../pregnancy-does-not-behave/index.qmd) — la plus grande expérience naturelle dans l'EM/SFC, et la répartition 30/29/41 qui réfute toute histoire simple.
+
+Pour la version entièrement citée de ce cadre, y compris la liste complète des facteurs de confusion et le design de registre proposé, voir [@Loth2026website].
