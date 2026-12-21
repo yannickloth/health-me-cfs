@@ -35,11 +35,11 @@ Este artigo coloca a pergunta seguinte: **o que fez essa evidência às hipótes
 
 **«Início não infecioso = subtipo de maior carga genética.»** Os primeiros dados estratificados vão na direção oposta: os casos de início infecioso carregavam os três loci significativos e o sinal *OLFM4* mais forte. Enfraquecida direcionalmente — não falsificada, porque o estrato sem infeção é cerca de 40 % menor, não tem análise de potência e a comparação de PRS prevista não foi realizada.
 
-**Arquitetura autossómica diferencial por sexo.** Nenhum dos oito loci mostrou viés de sexo, e dois dos três loci significativos em mulheres replicaram em homens. A hipótese está restringida: a parte autossómica de «loci distintos» não é sustentada; os cromossomas X e Y não testados, e os modificadores não genéticos do limiar, continuam a ser os candidatos vivos @DecodeME2025.
+**Arquitetura autossómica diferencial por sexo.** Nenhum dos oito loci mostrou viés de sexo, e dois dos três loci significativos em mulheres replicaram em homens. A hipótese está restringida: a parte autossómica de «loci distintos» não é sustentada; os cromossomas X e Y não testados, e os modificadores não genéticos do limiar, continuam a ser os candidatos em aberto @DecodeME2025.
 
 **«Sem sinal imunitário» / patologia imunitária puramente adquirida.** Exagerado. Três dos oito genes líder são genes de resposta a infeções (*BTN2A2*, *OLFM4*, *RABGAP1L*), e a própria conclusão do preprint é que estão envolvidos processos imunológicos e neurológicos. Além disso, a DecodeME nunca realizou o teste de tipos celulares imunitários a que o antigo nulo foi atribuído. A hipótese de causa raiz autoimune (autoanticorpos GPCR) fica limitada, não refutada: a autoimunidade adquirida continua viável; uma predisposição genética constitucional nas células imunitárias não é detetada.
 
-**Utilidade das pontuações de risco poligénico.** Limitada em baixo: herdabilidade 9,5 % (DP 0,6 pontos percentuais), odds ratios 0,93–1,10; o resumo para leigos dos autores diz que as variantes «não conseguem separar claramente quem está em risco e quem não está» @DecodeME2025. Os tamanhos de efeito relatados não sustentam gradientes de gravidade por PRS ao estilo da esquizofrenia.
+**Utilidade das pontuações de risco poligénico.** Limitada a um valor baixo: herdabilidade 9,5 % (DP 0,6 pontos percentuais), odds ratios 0,93–1,10; o resumo para o público geral dos autores diz que as variantes «não conseguem separar claramente quem está em risco e quem não está» @DecodeME2025. Os tamanhos de efeito relatados não sustentam gradientes de gravidade por PRS ao estilo da esquizofrenia.
 
 **Qualquer afirmação de arquitetura genética de uma só coorte.** Os loci da DecodeME e os loci replicados em biobancos são disjuntos, e cada conjunto é nulo na outra coorte. A arquitetura genética depende da seleção de casos — uma pergunta aberta com igual peso, não um achado — e qualquer hipótese baseada numa coorte carrega agora essa ressalva.
 
@@ -65,7 +65,7 @@ Nenhuma hipótese formal do registo foi invalidada de forma categórica. As afir
 | Observação | Veredicto que muda |
 |---|---|
 | Um teste formal de interação não mostra heterogeneidade OLFM4 × início | A especificidade do início infecioso enfraquece |
-| A subamostragem com n emparelhado (5.841 vs 5.841) apaga a diferença entre estratos | O nulo sem infeção era potência, não biologia |
+| A subamostragem com n emparelhado (5.841 vs 5.841) apaga a diferença entre estratos | O nulo sem infeção devia-se à falta de potência, não à biologia |
 | A replicação dirigida ao UK Biobank da DecodeME replica <4/8 loci | O determinismo da seleção de casos enfraquece |
 | A fenotipagem dupla numa subamostra mostra loci sobrepostos | A história das duas arquiteturas enfraquece |
 | Um GWAS do cromossoma X encontra sinais | A predominância feminina ganha uma âncora genética |
@@ -73,9 +73,9 @@ Nenhuma hipótese formal do registo foi invalidada de forma categórica. As afir
 
 ## O que isto significa para si
 
-- **Nenhuma mudança de tratamento ou teste sai destas análises.** São preprints, os tamanhos de efeito são pequenos e não existe análise de locus × gravidade.
+- **Estas análises não mudam nenhum tratamento nem teste.** São preprints, os tamanhos de efeito são pequenos e não existe análise de locus × gravidade.
 - **O que muda é para onde a investigação deve olhar a seguir** — e que afirmações devem agora carregar ressalvas.
-- **A grelha de avaliação é o ponto.** Uma área que só lista pontos fortes não faz ciência. Cada hipótese aqui tem um falsificador escrito; os próximos artigos podem avaliar-nos da mesma forma.
+- **A grelha de avaliação é o essencial.** Uma área que só lista pontos fortes não faz ciência. Cada hipótese aqui tem um falsificador escrito; os próximos artigos podem avaliar-nos da mesma forma.
 
 ---
 
@@ -92,7 +92,7 @@ Nenhuma hipótese formal do registo foi invalidada de forma categórica. As afir
 | Arquitetura autossómica diferencial por sexo | Enfraquecida; X/Y não testados |
 | Início não infecioso = maior carga genética | Enfraquecida direcionalmente; não falsificada |
 | «Sem sinal imunitário» | Corrigida — limitada / não estabelecida |
-| Utilidade clínica da PRS | Limitada em baixo |
+| Utilidade clínica da PRS | Limitada a um valor baixo |
 | MSN/eMSN, genética dos critérios, HSAT2, TRPM3 | Intactas face à DecodeME |
 
 *Companheiro da série sobre o texto primário da DecodeME: [Parte 1 — O que o artigo diz realmente](../decodeme-what-the-paper-says/) · [Parte 2 — Duas arquiteturas que não se replicam](../decodeme-two-genetic-architectures/) · [Parte 3 — Início infecioso, grupos e limites](../decodeme-infection-onset-and-clusters/).*

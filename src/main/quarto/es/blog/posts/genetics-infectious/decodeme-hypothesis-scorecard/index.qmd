@@ -35,11 +35,11 @@ Este artículo plantea la siguiente pregunta: **¿qué hizo esa evidencia con la
 
 **“Inicio no infeccioso = subtipo de mayor carga genética.”** Los primeros datos estratificados van en la dirección contraria: los casos de inicio infeccioso llevaban los tres loci significativos y la señal *OLFM4* más fuerte. Debilitada direccionalmente — no falsificada, porque el estrato sin infección es aproximadamente un 40 % menor, no tiene análisis de potencia y la comparación de PRS predicha no se ha realizado.
 
-**Arquitectura autosómica diferencial por sexo.** Ninguno de los ocho loci mostró sesgo de sexo, y dos de los tres loci significativos en mujeres se replicaron en hombres. La hipótesis queda acotada: la parte autosómica de “loci distintos” no está respaldada; los cromosomas X e Y no probados, y los modificadores no genéticos del umbral, siguen siendo los candidatos vivos @DecodeME2025.
+**Arquitectura autosómica diferencial por sexo.** Ninguno de los ocho loci mostró sesgo de sexo, y dos de los tres loci significativos en mujeres se replicaron en hombres. La hipótesis queda acotada: la parte autosómica de “loci distintos” no está respaldada; los cromosomas X e Y no probados, y los modificadores no genéticos del umbral, siguen siendo los candidatos que quedan @DecodeME2025.
 
 **“Sin señal inmunitaria” / patología inmunitaria puramente adquirida.** Exagerado. Tres de los ocho genes líder son genes de respuesta a infecciones (*BTN2A2*, *OLFM4*, *RABGAP1L*), y la propia conclusión del preprint es que participan procesos inmunológicos y neurológicos. Además, DecodeME nunca realizó la prueba de tipos celulares inmunitarios a la que se atribuyó el viejo nulo. La hipótesis de causa raíz autoinmune (autoanticuerpos GPCR) queda limitada, no refutada: la autoinmunidad adquirida sigue siendo viable, y no se detecta una predisposición genética constitucional en células inmunitarias.
 
-**Utilidad de las puntuaciones de riesgo poligénico.** Acotada a la baja: heredabilidad 9,5 % (DE 0,6 puntos porcentuales), odds ratios 0,93–1,10; el resumen para legos de los autores dice que las variantes “no pueden separar limpiamente quién está en riesgo y quién no” @DecodeME2025. Los tamaños de efecto informados no respaldan gradientes de severidad por PRS al estilo de la esquizofrenia.
+**Utilidad de las puntuaciones de riesgo poligénico.** Acotada a la baja: heredabilidad 9,5 % (DE 0,6 puntos porcentuales), odds ratios 0,93–1,10; el resumen divulgativo de los autores dice que las variantes “no pueden separar limpiamente quién está en riesgo y quién no” @DecodeME2025. Los tamaños de efecto informados no respaldan gradientes de severidad por PRS al estilo de la esquizofrenia.
 
 **Cualquier afirmación de arquitectura genética de una sola cohorte.** Los loci de DecodeME y los loci replicados en biobancos son disjuntos, y cada conjunto es nulo en la otra cohorte. La arquitectura genética depende de la selección de casos — una pregunta abierta con igual peso, no un hallazgo — y toda hipótesis basada en una cohorte lleva ahora esa salvedad.
 
@@ -65,7 +65,7 @@ Ninguna hipótesis formal del registro quedó invalidada de plano. Las afirmacio
 | Observación | Veredicto que cambia |
 |---|---|
 | Un test formal de interacción no encuentra heterogeneidad OLFM4 × inicio | La especificidad del inicio infeccioso se debilita |
-| El submuestreo con n emparejado (5.841 vs. 5.841) borra la diferencia entre estratos | El nulo sin infección era potencia, no biología |
+| El submuestreo con n emparejado (5.841 vs. 5.841) borra la diferencia entre estratos | El nulo sin infección se debía a la falta de potencia, no a la biología |
 | La replicación dirigida al UK Biobank de DecodeME replica <4/8 loci | El determinismo de la selección de casos se debilita |
 | La fenotipificación dual de una submuestra muestra loci solapados | La historia de dos arquitecturas se debilita |
 | Un GWAS del cromosoma X encuentra señales | La predominancia femenina gana un anclaje genético |
@@ -73,9 +73,9 @@ Ninguna hipótesis formal del registro quedó invalidada de plano. Las afirmacio
 
 ## Qué significa esto para usted
 
-- **Ningún cambio de tratamiento o prueba sale de estos análisis.** Son preprints, los tamaños de efecto son pequeños y no existe análisis de locus × gravedad.
+- **Estos análisis no cambian ningún tratamiento ni prueba.** Son preprints, los tamaños de efecto son pequeños y no existe análisis de locus × gravedad.
 - **Lo que cambia es hacia dónde debe mirar la investigación** — y qué afirmaciones deben llevar ahora salvedades.
-- **La tarjeta de evaluación es el punto.** Un campo que solo enumera fortalezas no hace ciencia. Cada hipótesis aquí tiene un falsificador escrito; los próximos artículos pueden calificarnos igual.
+- **La tarjeta de evaluación es lo esencial.** Un campo que solo enumera fortalezas no hace ciencia. Cada hipótesis aquí tiene un falsificador escrito; los próximos artículos pueden calificarnos igual.
 
 ---
 

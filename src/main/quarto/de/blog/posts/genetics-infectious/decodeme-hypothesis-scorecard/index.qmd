@@ -25,7 +25,7 @@ Dieser Artikel stellt die nächste Frage: **Was hat diese Evidenz mit den Hypoth
 
 **Genetische Mitophagie-Vulnerabilität.** *FBXL4* (chr6q16.1) ist ein genomweit signifikanter Locus; seine Mendel-Mutationen verursachen gesteigerte Mitophagie und mitochondriale DNA-Depletion @DecodeME2025. Es ist eine Tier-2-Zuordnung zum nächstgelegenen Gen, kein eQTL-kolokalisiertes Gen — aber die Mitophagie-Hypothese hat jetzt ihren ersten genomweiten Anker.
 
-**Die CA10-Chronische-Schmerzen-Achse.** Der *CA10*-Locus kolokalisiert mit multisite chronic pain (Posterior-Wahrscheinlichkeit 92,8 %) @DecodeME2025. Eine direkte genetische Korrelation zwischen Fibromyalgie und ME/CFS ist weiterhin ungemessen.
+**Die CA10-Chronische-Schmerzen-Achse.** Der *CA10*-Locus kolokalisiert mit chronischem Schmerz an mehreren Körperstellen (Posterior-Wahrscheinlichkeit 92,8 %) @DecodeME2025. Eine direkte genetische Korrelation zwischen Fibromyalgie und ME/CFS ist weiterhin ungemessen.
 
 **Depression als unabhängige Phänokopie.** Keine gemeinsamen kausalen Varianten mit Depression an den drei getesteten Loci; Angstsymptale sind getrennt @DecodeME2025.
 
@@ -35,17 +35,17 @@ Dieser Artikel stellt die nächste Frage: **Was hat diese Evidenz mit den Hypoth
 
 **„Nicht infektiöser Beginn = Subtyp mit höherer genetischer Last."** Die ersten stratifizierten Daten laufen in die andere Richtung: Fälle mit Infektionsbeginn trugen alle drei signifikanten Loci und das stärkere *OLFM4*-Signal. Richtungsmäßig geschwächt — nicht falsifiziert, weil das Stratum ohne Infektion etwa 40 % kleiner ist, keine Power-Analyse hat und der vorhergesagte PRS-Vergleich unerledigt ist.
 
-**Geschlechtsdifferenzielle autosomale Architektur.** Keiner der acht Loci zeigte Geschlechts-Bias, und zwei der drei bei Frauen signifikanten Loci replizierten sich bei Männern. Die Hypothese ist eingeengt: Der autosomale Teil mit „unterschiedlichen Loci" wird nicht gestützt; die ungetesteten X- und Y-Chromosomen und nicht-genetische Schwellenmodifikatoren bleiben die lebenden Kandidaten @DecodeME2025.
+**Geschlechtsdifferenzielle autosomale Architektur.** Keiner der acht Loci zeigte Geschlechts-Bias, und zwei der drei bei Frauen signifikanten Loci replizierten sich bei Männern. Die Hypothese ist eingeengt: Der autosomale Teil mit „unterschiedlichen Loci" wird nicht gestützt; die ungetesteten X- und Y-Chromosomen und nicht-genetische Schwellenmodifikatoren bleiben die offenen Kandidaten @DecodeME2025.
 
-**„Kein Immunsignal" / rein erworbene Immunpathologie.** Überzeichnet. Drei von acht Leitgenen sind Infektionsantwort-Gene (*BTN2A2*, *OLFM4*, *RABGAP1L*), und die eigene Schlussfolgerung des Preprints ist, dass sowohl immunologische als auch neurologische Prozesse beteiligt sind. DecodeME führte außerdem nie den Immunzelltyp-Test durch, dem das alte Null zugeschrieben wurde. Die Autoimmun-Hypothese zur Wurzelursache (GPCR-Autoantikörper) ist eingeschränkt, nicht widerlegt: erworbene Autoimmunität bleibt tragfähig; eine konstitutionelle genetische Prädisposition in Immunzellen ist nicht nachweisbar.
+**„Kein Immunsignal" / rein erworbene Immunpathologie.** Überzeichnet. Drei von acht Leitgenen sind Infektionsantwort-Gene (*BTN2A2*, *OLFM4*, *RABGAP1L*), und die eigene Schlussfolgerung des Preprints ist, dass sowohl immunologische als auch neurologische Prozesse beteiligt sind. DecodeME führte außerdem nie den Immunzelltyp-Test durch, dem das alte Nullresultat zugeschrieben wurde. Die Autoimmun-Hypothese zur Wurzelursache (GPCR-Autoantikörper) ist eingeschränkt, nicht widerlegt: erworbene Autoimmunität bleibt tragfähig; eine konstitutionelle genetische Prädisposition in Immunzellen ist nicht nachweisbar.
 
-**Nutzen polygener Risikoscores.** Niedrig begrenzt: Heritabilität 9,5 % (SD 0,6 Prozentpunkte), Odds Ratios 0,93–1,10; die Laiensummary der Autor:innen sagt, die Varianten „können nicht sauber trennen, wer gefährdet ist und wer nicht" @DecodeME2025. Die berichteten Effektstärken stützen keine schizophrenieartigen PRS-Schweregrad-Gradienten.
+**Nutzen polygener Risikoscores.** Niedrig begrenzt: Heritabilität 9,5 % (SD 0,6 Prozentpunkte), Odds Ratios 0,93–1,10; die Zusammenfassung für Laien der Autor:innen sagt, die Varianten „können nicht sauber trennen, wer gefährdet ist und wer nicht" @DecodeME2025. Die berichteten Effektstärken stützen keine schizophrenieartigen PRS-Schweregrad-Gradienten.
 
-**Jede Behauptung einer Einzelkohorten-Genarchitektur.** DecodeMEs Loci und die biobank-replizierten Loci sind disjunkt, und jeder Satz ist in der anderen Kohorte null. Die Genarchitektur ist fallauswahlabhängig — eine gleichgewichtige offene Frage, kein Befund — und jede auf eine Kohorte gestützte Hypothese trägt jetzt diesen Vorbehalt.
+**Jede Behauptung einer Einzelkohorten-Genarchitektur.** DecodeMEs Loci und die biobank-replizierten Loci sind disjunkt, und jeder der beiden Loci-Sätze ist in der anderen Kohorte null. Die Genarchitektur ist fallauswahlabhängig — eine gleichgewichtige offene Frage, kein Befund — und jede auf eine Kohorte gestützte Hypothese trägt jetzt diesen Vorbehalt.
 
 ## Invalidierte Behauptungen (keine Hypothesen)
 
-Keine formale Hypothese im Register wurde rundheraus invalidiert. Behauptungen, die als Unterstützung aufgezeichnet waren, waren:
+Keine formale Hypothese im Register wurde rundheraus invalidiert. Zu den Behauptungen, die als Unterstützung aufgezeichnet waren, gehörten:
 
 - **Das „DecodeME-Kriterienvergleich-GWAS"** — ein Zitat, dessen DOI keinen Registry-Eintrag lieferte; entfernt, und die beiden Passagen, die sich darauf stützten, neu geschrieben. DecodeME verglich die genetische Architektur nicht über diagnostische Kriterien hinweg.
 - **DecodeME-Einzelgen-Zuordnungen zu SHISA6 und UNC13C** — nicht im Primärtext; entfernt und durch die realen priorisierten Loci ersetzt.
@@ -56,7 +56,7 @@ Keine formale Hypothese im Register wurde rundheraus invalidiert. Behauptungen, 
 
 - **MSN/eMSN-Zelltypspezifität** — DecodeME führte keine Zelltyp-Analyse durch.
 - **Genetische Grenzen diagnostischer Kriterien (CCC vs. IOM)** — ein genetischer Vergleich über diagnostische Kriterien hinweg ist nicht veröffentlicht.
-- **Heritabilitäts-Partitionierung, partitionierte IBS-Genetik-Korrelation, PRS-Modifikatoren, Amitriptylin-Pharmakogenomik, Zwischen-Cluster-Epistase** — von diesem Preprint nicht getestet.
+- **Heritabilitäts-Partitionierung, partitionierte genetische Korrelation mit IBS, PRS-Modifikatoren, Amitriptylin-Pharmakogenomik, Zwischen-Cluster-Epistase** — von diesem Preprint nicht getestet.
 - **TRPM3-Kanalopathie** — kein *TRPM3*-Locus im GWAS, konsistent mit einem erworbenen statt Keimbahn-Mechanismus; weder gestärkt noch widerlegt.
 - **Fourels HSAT2-Hypothese** — DecodeME kann sie nicht testen. Perizentromere Satelliten-Repeats sind nicht von SNP-Arrays abgedeckt, und der Preprint maß Genotyp, nicht RNA oder Methylierung. Keine ihrer Komponenten (HSAT2, DNMT3B, CTCF, HSF1, EV-Maschinerie) erscheint unter den Loci. Indirekt sind die Ergebnisse kompatibel: mäßige Heritabilität durch häufige Varianten lässt Raum für erworbene epigenetische Mechanismen, und die Infektionsbeginn-Spezifität passt zu ihrer postviralen Vorhersage. Das ist Kompatibilität, keine Evidenz. Sie braucht HSAT2-RNA-, Methylierungs- und Zentromer-Kopienzahl-Assays — kein weiteres GWAS.
 
@@ -65,7 +65,7 @@ Keine formale Hypothese im Register wurde rundheraus invalidiert. Behauptungen, 
 | Beobachtung | Bewertung, die sich ändert |
 |---|---|
 | Formaler Interaktionstest findet keine OLFM4-×-Beginn-Heterogenität | Infektionsbeginn-Spezifität schwächt sich ab |
-| Gematchtes-n-Subsampling (5.841 vs. 5.841) beseitigt den Stratum-Unterschied | Das Null ohne Infektion war Power, nicht Biologie |
+| Subsampling mit angeglichenem n (5.841 vs. 5.841) beseitigt den Stratum-Unterschied | Das Null ohne Infektion war ein Potenzproblem, nicht Biologie |
 | DecodeMEs UK-Biobank-gerichtete Replikation repliziert <4/8 Loci | Fallauswahl-Determinismus schwächt sich ab |
 | Duale Phänotypisierung einer Teilstichprobe zeigt überlappende Loci | Die Zwei-Architekturen-Geschichte schwächt sich ab |
 | Ein X-Chromosom-GWAS findet Signale | Weibliche Prädominanz bekommt einen genetischen Anker |
@@ -73,9 +73,9 @@ Keine formale Hypothese im Register wurde rundheraus invalidiert. Behauptungen, 
 
 ## Was das für Sie bedeutet
 
-- **Keine Behandlungs- oder Teständerungen aus diesen Analysen.** Sie sind Preprints, die Effektstärken sind klein, und es existiert keine Locus-×-Schweregrad-Analyse.
+- **Diese Analysen ändern nichts an Behandlung oder Tests.** Sie sind Preprints, die Effektstärken sind klein, und es existiert keine Locus-×-Schweregrad-Analyse.
 - **Was sich ändert, ist die Richtung der nächsten Forschung** — und welche Behauptungen künftig Vorbehalte tragen sollten.
-- **Die Bewertung ist der Punkt.** Ein Feld, das nur Stärken auflistet, macht keine Wissenschaft. Jede Hypothese hier hat einen geschriebenen Falsifizierer; die nächsten Papers können uns genauso bewerten.
+- **Die Bewertung ist das Entscheidende.** Ein Feld, das nur Stärken auflistet, macht keine Wissenschaft. Jede Hypothese hier hat einen geschriebenen Falsifizierer; die nächsten Papers können uns genauso bewerten.
 
 ---
 
@@ -87,12 +87,12 @@ Keine formale Hypothese im Register wurde rundheraus invalidiert. Behauptungen, 
 | Glutamaterge synaptische Dysfunktion | Gestärkt über Metaanalyse + GRIN2A; alte DecodeME-Genzitate entfernt |
 | Zwei-Treffer-/Infektions-Trigger-Interaktion | Suggestiv gestärkt; power-konfundiert |
 | Genetische Mitophagie-Vulnerabilität | Gestärkt (FBXL4, Tier-2-Genzuordnung) |
-| CA10-Chronische-Schmerzen-Achse | Gestärkt bei chronischem Schmerz; Fibromyalgie-Genetik-Korrelation weiterhin ungetestet |
+| CA10-Chronische-Schmerzen-Achse | Gestärkt bei chronischem Schmerz; genetische Korrelation mit Fibromyalgie weiterhin ungetestet |
 | Depression ist eine unabhängige Phänokopie | Gestärkt |
 | Geschlechtsdifferenzielle autosomale Architektur | Geschwächt; X/Y ungetestet |
 | Nicht infektiöser Beginn = höhere genetische Last | Richtungsmäßig geschwächt; nicht falsifiziert |
 | „Kein Immunsignal" | Korrigiert — begrenzt / nicht etabliert |
-| PRS-Klinischer Nutzen | Niedrig begrenzt |
+| Klinischer Nutzen von PRS | Niedrig begrenzt |
 | MSN/eMSN, Kriterien-Genetik, HSAT2, TRPM3 | Von DecodeME unberührt |
 
 *Begleiter der DecodeME-Primärtext-Serie: [Teil 1 — Was das Paper tatsächlich sagt](../decodeme-what-the-paper-says/) · [Teil 2 — Zwei Architekturen, die sich nicht replizieren](../decodeme-two-genetic-architectures/) · [Teil 3 — Infektionsbeginn, Cluster und Grenzen](../decodeme-infection-onset-and-clusters/).*

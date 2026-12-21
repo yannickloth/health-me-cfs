@@ -25,7 +25,7 @@ Cet article pose la question suivante : **qu'est-ce que ces preuves ont fait aux
 
 **Vulnérabilité génétique à la mitophagie.** *FBXL4* (chr6q16.1) est un locus significatif à l'échelle du génome ; ses mutations mendéliennes causent une augmentation de la mitophagie et une déplétion de l'ADN mitochondrial @DecodeME2025. C'est une attribution de niveau 2 au gène le plus proche, pas un gène colocalisé avec des eQTL — mais l'hypothèse de la mitophagie a maintenant sa première ancre pangénomique.
 
-**L'axe douleur chronique CA10.** Le locus *CA10* colocalise avec la douleur chronique multisite (probabilité postérieure 92,8 %) @DecodeME2025. Une corrélation génétique directe fibromyalgie × EM/SFC reste non mesurée.
+**L'axe de douleur chronique CA10.** Le locus *CA10* colocalise avec la douleur chronique multisite (probabilité postérieure 92,8 %) @DecodeME2025. Une corrélation génétique directe fibromyalgie × EM/SFC reste non mesurée.
 
 **La dépression comme phénocopie indépendante.** Aucune variante causale partagée avec la dépression aux trois loci testés ; les signaux d'anxiété sont distincts @DecodeME2025.
 
@@ -35,17 +35,17 @@ Cet article pose la question suivante : **qu'est-ce que ces preuves ont fait aux
 
 **« Début non infectieux = sous-type à charge génétique plus élevée. »** Les premières données stratifiées vont dans l'autre sens : les cas à début infectieux portaient les trois loci significatifs et le signal *OLFM4* plus fort. Affaiblie directionnellement — non falsifiée, car la strate sans infection est environ 40 % plus petite, n'a pas d'analyse de puissance et la comparaison de PRS prédite n'a pas été faite.
 
-**Architecture autosomique différentielle selon le sexe.** Aucun des huit loci ne montrait de biais de sexe, et deux des trois loci significatifs chez les femmes se répliquaient chez les hommes. L'hypothèse est resserrée : la partie autosomique « loci distincts » n'est pas soutenue ; les chromosomes X et Y non testés, et les modificateurs de seuil non génétiques, restent les candidats vivants @DecodeME2025.
+**Architecture autosomique différentielle selon le sexe.** Aucun des huit loci ne montrait de biais de sexe, et deux des trois loci significatifs chez les femmes se répliquaient chez les hommes. L'hypothèse est resserrée : la partie autosomique « loci distincts » n'est pas soutenue ; les chromosomes X et Y non testés, et les modificateurs de seuil non génétiques, restent les candidats encore en lice @DecodeME2025.
 
 **« Aucun signal immunitaire » / pathologie immunitaire purement acquise.** Exagéré. Trois des huit gènes directeurs sont des gènes de réponse aux infections (*BTN2A2*, *OLFM4*, *RABGAP1L*), et la conclusion même du preprint est que des processus immunologiques et neurologiques sont tous deux impliqués. DecodeME n'a par ailleurs jamais réalisé le test de types cellulaires immunitaires auquel l'ancien nul était attribué. L'hypothèse de cause racine auto-immune (autoanticorps GPCR) est limitée, non réfutée : l'auto-immunité acquise reste viable ; une prédisposition génétique constitutionnelle des cellules immunitaires n'est pas détectée.
 
-**Utilité des scores de risque polygéniques.** Bornée bas : héritabilité 9,5 % (ET 0,6 point de pourcentage), odds ratios 0,93–1,10 ; le résumé grand public des auteurs dit que les variantes « ne peuvent pas séparer proprement qui est à risque et qui ne l'est pas » @DecodeME2025. Les tailles d'effet rapportées ne soutiennent pas de gradients de sévérité par PRS à la manière de la schizophrénie.
+**Utilité des scores de risque polygéniques.** Bornée à la baisse : héritabilité 9,5 % (ET 0,6 point de pourcentage), odds ratios 0,93–1,10 ; le résumé grand public des auteurs dit que les variantes « ne peuvent pas séparer proprement qui est à risque et qui ne l'est pas » @DecodeME2025. Les tailles d'effet rapportées ne soutiennent pas de gradients de sévérité par PRS à la manière de la schizophrénie.
 
 **Toute affirmation d'architecture génétique fondée sur une seule cohorte.** Les loci de DecodeME et les loci répliqués en biobanque sont disjoints, et chaque ensemble est nul dans l'autre cohorte. L'architecture génétique dépend de la sélection des cas — une question ouverte à égalité, pas un résultat — et toute hypothèse fondée sur une cohorte porte désormais cette réserve.
 
 ## Affirmations invalidées (pas des hypothèses)
 
-Aucune hypothèse formelle du registre n'a été invalidée de plein droit. Les affirmations qui avaient été consignées comme soutien étaient :
+Aucune hypothèse formelle du registre n'a été invalidée de plein droit. Parmi les affirmations consignées comme soutien :
 
 - **Le « GWAS de comparaison de critères DecodeME »** — une citation dont le DOI n'a renvoyé aucune entrée de registre ; supprimée, et les deux passages qui s'appuyaient sur elle réécrits. DecodeME n'a pas comparé l'architecture génétique entre critères diagnostiques.
 - **Les attributions de gènes uniques de DecodeME à SHISA6 et UNC13C** — absentes du texte primaire ; supprimées et remplacées par les vrais loci priorisés.
@@ -65,7 +65,7 @@ Aucune hypothèse formelle du registre n'a été invalidée de plein droit. Les 
 | Observation | Verdict qui change |
 |---|---|
 | Un test formel d'interaction ne montre aucune hétérogénéité OLFM4 × début | La spécificité du début infectieux s'affaiblit |
-| Un sous-échantillonnage à effectif apparié (5 841 vs 5 841) efface la différence entre strates | Le nul sans infection était une puissance, pas de la biologie |
+| Un sous-échantillonnage à effectif apparié (5 841 vs 5 841) efface la différence entre strates | Le nul sans infection relevait d'un manque de puissance, pas de la biologie |
 | La réplication ciblée UK Biobank de DecodeME réplique <4/8 loci | Le déterminisme de la sélection des cas s'affaiblit |
 | La phénotypisation double dans un sous-échantillon montre des loci qui se recouvrent | L'histoire des deux architectures s'affaiblit |
 | Un GWAS du chromosome X trouve des signaux | La prédominance féminine gagne une ancre génétique |
@@ -73,9 +73,9 @@ Aucune hypothèse formelle du registre n'a été invalidée de plein droit. Les 
 
 ## Ce que cela signifie pour vous
 
-- **Aucun changement de traitement ou de test ne sort de ces analyses.** Ce sont des preprints, les tailles d'effet sont petites, et aucune analyse locus × gravité n'existe.
+- **Ces analyses ne changent rien aux traitements ni aux tests.** Ce sont des preprints, les tailles d'effet sont petites, et aucune analyse locus × gravité n'existe.
 - **Ce qui change, c'est où la recherche devrait regarder ensuite** — et quelles affirmations devraient désormais porter des réserves.
-- **La carte de notation est le point.** Un domaine qui ne liste que ses forces ne fait pas de la science. Chaque hypothèse ici a un falsificateur écrit ; les prochains articles pourront nous noter de la même façon.
+- **La carte de notation est l'essentiel.** Un domaine qui ne liste que ses forces ne fait pas de la science. Chaque hypothèse ici a un falsificateur écrit ; les prochains articles pourront nous noter de la même façon.
 
 ---
 
@@ -92,7 +92,7 @@ Aucune hypothèse formelle du registre n'a été invalidée de plein droit. Les 
 | Architecture autosomique différentielle selon le sexe | Affaiblie ; X/Y non testés |
 | Début non infectieux = charge génétique plus élevée | Affaiblie directionnellement ; non falsifiée |
 | « Aucun signal immunitaire » | Corrigée — bornée / non établie |
-| Utilité clinique du PRS | Bornée bas |
+| Utilité clinique du PRS | Bornée à la baisse |
 | MSN/eMSN, génétique des critères, HSAT2, TRPM3 | Intactes face à DecodeME |
 
 *Complément de la série sur le texte primaire de DecodeME : [Partie 1 — Ce que dit vraiment l'article](../decodeme-what-the-paper-says/) · [Partie 2 — Deux architectures qui ne se répliquent pas](../decodeme-two-genetic-architectures/) · [Partie 3 — Début infectieux, groupes et limites](../decodeme-infection-onset-and-clusters/).*
