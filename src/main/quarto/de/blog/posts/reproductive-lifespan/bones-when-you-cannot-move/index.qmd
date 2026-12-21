@@ -1,0 +1,110 @@
+---
+title: "Knochen, wenn Sie sich kaum bewegen können — Entlastung, Östrogenverlust und das Risiko, das niemand bei ME/CFS gemessen hat"
+description: "Mechanische Entlastung verursacht messbaren Knochenverlust innerhalb von Wochen in Bettruhe-, Rückenmarkverletzungs- und Immobilisierungspopulationen, und die Schwersterkrankungs-Leitlinie berichtet, dass bettlägerige Patienten 1–2 Prozent Knochendichte pro Monat verlieren — eine Rate, die aus jenen Populationen importiert und bei ME/CFS nie gemessen wurde. Der Mechanismus, die Östrogenschicht, das Vitamin-D-Ergebnis, das in die andere Richtung zeigt, die Medikamentenvorbehalte, und das Screening-Gespräch."
+author: "Yannick Loth"
+date: "2026-12-19"
+categories: [Reproductive Lifespan, Bone Health, Severe ME/CFS, Supplements, Safety]
+lang: de
+---
+
+Sie sind seit elf Monaten weitgehend horizontal. Niemand hat Ihre Knochen erwähnt. Im Primärdokument hinter dieser Website listet die pädiatrische Schwer-ME/CFS-Leitlinie Knochenverlust durch Bettruhe als zu verhindernde Komplikation — Kalzium, Vitamin D, Stehtransfers, Überwachung von 25(OH)D. Beachten Sie, was der stehende Teil ist: Belastung, verordnet und überwacht von einer Klinik oder Therapeutin, denn unbeaufsichtigtes Stehen bei einer dysautonomen Patientin riskiert Ohnmacht und einen Sturz auf Knochen, die bereits dünn sein könnten. Die Erwachsenenkapitel tragen keine äquivalente Präventionsliste; was sie tragen, ist eine an Betreuende zitierte Rate. Der Grund für die Lücke ist, dass niemand die Knochendichte bei adultem ME/CFS gemessen hat. Die Asymmetrie ist in der Literatur, nicht in Ihrem Körper.
+
+Es gibt einen Grund, bei ME/CFS über Knochen zu sprechen, und er ist keine Studie. Es ist ein Mechanismus, der in anderen immobilen Populationen so gut etabliert ist, dass seine Abwesenheit bei ME/CFS eine Forschungslücke ist, keine Beruhigung.
+
+---
+
+## Zuerst eine klare Warnung
+
+*Ich bin kein Arzt. Knochendichtemessung, Vitamin-D-Dosierung, Kalziumaufnahme und Osteoporosemedikamente sind klinische Entscheidungen. Bisphosphonate und anabole Agenten haben Verabreichungsanforderungen und Nebenwirkungsprofile, die schlecht mit ME/CFS-Symptomen interagieren, und Bisphosphonate und Teriparatid werden in Schwangerschaft und Stillzeit nicht verwendet. Vitamin D ist in hohen Dosen nicht harmlos, und Kalzium-Monopräparate tragen ein dokumentiertes kardiales Signal. Nichts unten ist ein Grund, etwas ohne Ihre verschreibende Person zu beginnen, abzusetzen oder zu ändern.*
+
+*Zwei Notfall-Zeilen, weil dieser Artikel für Menschen geschrieben ist, die sich kaum bewegen. **Einseitige Beinschwellung, Wadenschmerz, Brustkorbschmerz oder plötzliche Atemnot ist jetzt eine Notfallabklärung** — Immobilisierung ist selbst ein venöser Thromboembolie-Risikofaktor (siehe [den HT-Artikel](../hrt-safety-known-benefit-unknown/index.qmd)). **Jedes davon unter hochdosiertem Vitamin D oder Kalzium — ungewöhnlicher Durst mit mehr Urin als üblich, Übelkeit, Erbrechen, Verwirrung, Schläfrigkeit, Schwindel — ist mögliche Hyperkalzämie: dringende Abklärung, und stoppen Sie das Supplement bis dahin.** Hautschäden über Druckstellen bei einer nicht-gewichttragenden Patientin sind ebenfalls ein klinisches Problem zum Melden, kein kosmetisches.*
+
+---
+
+## Die Kurzfassung, falls Sie nur einen Teil lesen
+
+- **Der Mechanismus ist etabliert, in anderen Populationen.** Anhaltende mechanische Entlastung reduziert die Osteozyten-Mechanosensierung, erhöht Sclerostin, und verschiebt die RANKL/OPG-Balance Richtung Resorption, was messbaren Knochenverlust innerhalb von Wochen bis Monaten nach Immobilisierung und Bettruhe erzeugt @Rolvien2022DisuseOsteoporosis. Muskelkontraktion wirkt dem durch Muskel-Knochen-Lastkopplung entgegen @Qin2013MuscleBone, und chronisches Deconditioning baut Muskel und Knochen parallel ab @Hart2021Deconditioning. In diesem Satz meint „Deconditioning" **Verlust mechanischer Belastung** — es ist nicht das diskreditierte Deconditioning-Modell der ME/CFS-Müdigkeit, und es ist kein Argument für Bewegung.
+- **Auf ME/CFS angewandt, ist dies eine Inferenz bei Sicherheit 0.40.** Mittel-schweres ME/CFS umfasst anhaltende Aktivitätsreduktion und, am schweren Ende, verlängerte Bettlägerigkeit. **Es existiert keine direkte ME/CFS-Knochenmineraldichte-Studie.** Die Schwersterkrankungs-Management-Leitlinie des Primärdokuments sagt Betreuenden, dass bettlägerige Patientinnen Knochendichte schnell verlieren, „1–2 Prozent pro Monat an gewichttragenden Stellen"; diese Rate ist **importiert**, nicht bei ME/CFS gemessen — sie ist die Zahl, die für Astronauten in Mikrogravitation und für Populationen mit nahezu vollständiger Entlastung berichtet wird, die dasselbe Dokument als vergleichbar mit einer bettlägerigen Patientin behandelt @Rolvien2022DisuseOsteoporosis. Lesen Sie sie als plausible Größenordnung für die am stärksten immobilisierten Patientinnen und als genau den Transfer, von dem die eigene Logik dieses Artikels sagt, dass er nicht getestet wurde.
+- **Die Östrogenschicht sitzt darauf.** Frühe Menopause — der Befund 37,6 gegenüber 48,6 Jahre im Mittel — trägt dokumentierte lebenslange Konsequenzen für Knochendichte, kardiovaskuläres Risiko und Kognition @boneva2015menopause (siehe [die Elf-Jahre-Lücke](../the-eleven-year-gap/index.qmd)).
+- **Die Vitamin-D-Prämisse wird durch die einzige direkte Kohorte kompliziert.** Von ans Haus gebundenen ME/CFS-Patientinnen wird angenommen, sie seien Vitamin-D-defizient; die ME/CFS-Kohorte, die es gemessen hat, fand **höheres** 25(OH)D als Kontrollen (60.2 gegenüber 47.3 nmol/L, p = 0.001), weitgehend auf Supplementgebrauch zurückgeführt, mit **keiner Assoziation zwischen Vitamin D und Müdigkeitsschwere** @Earl2017VitaminD. Diese Kohorte war nicht nach Schweregrad stratifiziert, also könnten die am stärksten ans Haus gebundenen Patientinnen darin fehlen — was der Grund ist, warum der Befund die Prämisse schwächt, statt sie zu klären. Messen; nicht annehmen.
+- **Kalzium hat ein dokumentiertes Schadenssignal.** Kalzium-Monopräparate erhöhten das Herzinfarktrisiko (relatives Risiko 1.31, 95 %-KI 1.02–1.67) @Bolland2010CalciumCV. Die Knochenbegründung ist am stärksten, wenn ein Mangel dokumentiert, nicht angenommen ist.
+- **Behandlung existiert, und sie ist für diese Population nicht von der Stange.** Langfristige Antiresorptiva tragen atypisches Femurfrakturrisiko (grob 100 pro 100.000 Personenjahre) @Shane2014AtypicalFemur, verlangen aufrechte, nüchterne Verabreichung, die viele bettlägerige Patientinnen nicht schaffen @Arjunan2023Bisphosphonates, und anabole Therapie verursacht Übelkeit, Insomnie, Flushing, Myalgien und Hyperkalzämie @TaylorSaag2019Anabolics — Symptome, die als ME/CFS gelesen werden.
+
+---
+
+## Das Argument, so gebaut, wie die Quelle es baut
+
+Schritt 1 ist keine ME/CFS-Forschung, und das Gegenteil vorzutäuschen wäre die unehrliche Version dieses Artikels. Bei Immobilisierung, Bettruhe und Rückenmarkverletzung ist Knochenverlust unter Entlastung ein gemessenes, mechanistisch charakterisiertes Phänomen: Der Osteozyt hört auf, Last zu spüren, Sclerostin steigt, die RANKL/OPG-Balance kippt Richtung Resorption, und der Verlust ist innerhalb von Wochen bis Monaten nachweisbar @Rolvien2022DisuseOsteoporosis. Muskel ist kein Zuschauer: kontraktionsgetriebene Belastung hebt OPG relativ zu RANKL und begünstigt Formation in Tiermodellen @Qin2013MuscleBone, und Deconditioning erodiert Muskel und Knochen zusammen @Hart2021Deconditioning.
+
+Schritt 2 ist die Anwendung: Mittel-schweres ME/CFS ist definiert durch anhaltende Aktivitätsreduktion und am schweren Ende durch verlängerte Bettlägerigkeit. Diese Patientinnen sind demselben Entlastungsreiz ausgesetzt. **Das ist das ganze Argument, und seine Sicherheit ist aus genau diesem Grund 0.40: Der Mechanismus ist in anderen Populationen gut repliziert und in dieser ungetestet.**
+
+Schritt 3 ist die ehrliche Lückenaussage, die das Primärdokument an drei Stellen zugleich macht:
+
+- **Ist die Entlastung bei ME/CFS kontinuierlich genug, um die Knochenverlustschwelle zu überschreiten?** Bettruhe- und Rückenmarkverletzungs-Präzedenzen beinhalten nahezu vollständige Entlastung, während eine moderat erkrankte ME/CFS-Patientin Transfers, Toilettengänge und kurzes Gehen behält — und Knochen reagiert auf niedrige, nicht-null Last. Ungelöst. Die entscheidende Studie ist eine schweregradstratifizierte Querschnittsmessung: DXA an Hüfte und Lendenwirbelsäule, Serum-Sclerostin, CTX und P1NP, 25(OH)D, Kalziumaufnahme, plus ein objektives Immobilitätsmaß (Schrittzahl, Liegestunden).
+- **Ist das Risiko im schweren Subset konzentriert?** Die Disuse-Dosis-Wirkungs-Beziehung sagt einen Schweregradienten vorher — wenig Verlust bei gehfähigen Patientinnen, messbarer Abfall bei bettlägerigen — mit Turnover-Markern (Sclerostin, CTX, P1NP), die sich auf einer Wochen-bis-Monats-Zeitskala bewegen, lange vor DXA-Veränderungen. Wenn wahr, brauchen die meisten Patientinnen keine Knochenüberwachung, und ein kleines Subset dringend.
+- **Könnten gehfähige Patientinnen Knochen durch Entzündung verlieren?** Entzündliche Zytokine (IL-6, TNF-α) fördern RANKL und unterdrücken Osteoblastenaktivität unabhängig von Last, also könnte ein entzündungsgetriebenes Subset Knochen bei normaler Aktivität verlieren. Dies ist eine konkurrierende Erklärung bei Sicherheit 0.20, unterscheidbar durch das Turnover-Markerprofil (erhöhtes CTX mit unterdrücktem P1NP und hohen Zytokinen, normales Sclerostin).
+
+Beachten Sie, dass die erste offene Frage das ganze Thema beenden kann: Wenn Knochendichte über Schweregradstrata erhalten ist und Sclerostin der Immobilität nicht folgt, ist der Disuse-Mechanismus bei ME/CFS klinisch irrelevant.
+
+---
+
+## Wo die reproduktive Achse zur mechanischen hinzukommt
+
+Zwei Schichten, und sie sind additiv in der Richtung, die zählt.
+
+**Frühe Menopause.** Östrogenmangel ist ein Knochendichteproblem mit langer Halbwertszeit. Wenn das Frühmenopause-Signal bei ME/CFS real ist — mit dem chirurgischen-Menopause-Vorbehalt daran —, dann haben Frauen mit ME/CFS mehr Jahre bei niedrigem Östrogen verbracht, und vorzeitige Ovarinsuffizienz trägt dokumentierte lebenslange Knochen-, kardiovaskuläre und kognitive Konsequenzen @boneva2015menopause.
+
+**Alltägliche Aufnahme.** Restriktives und vermeidendes Essen ist bei ME/CFS häufig — Eliminationsdiäten, Lebensmittelunverträglichkeiten, verminderter Appetit und verminderte Fähigkeit, Essen zuzubereiten. Molkerei, Blattgemüse, Soja, Tofu, Nüsse, angereichertes Brot und Konservenfisch mit Gräten zu streichen, entfernt die meisten diätetischen Kalziumquellen (und der Oxalat in Spinat schwächt das Kalzium, das er enthält). Chronisch niedrige Kalziumaufnahme sitzt auf einem Resorptionszustand. Dies ist eine Inferenz bei Sicherheit 0.25, aus der Prävalenz von Diätrestriktion statt aus gemessenem Kalziumstatus bei ME/CFS, und sie ist die billigste Variable auf der Seite zu prüfen.
+
+---
+
+## Das Screening-Gespräch, in klaren Worten
+
+**Wer sollte es ansprechen?** Jemand, die seit Monaten weitgehend nicht gewichttragend war, jemand mit vorzeitiger Ovarinsuffizienz, jemand unter langfristigen Kortikosteroiden oder Protonenpumpenhemmern, jemand, deren Ernährung seit Jahren restringiert ist, und jemand, die bei minimalem Trauma eine Fraktur erlitten hat.
+
+**Was erfragen:** ein **DXA**-Scan (Hüfte und Lendenwirbelsäule) als Baseline, Serum-**25(OH)D**, **Kalziumaufnahme** bewertet mit Nahrung zuerst, und — wo verfügbar und wo die Klinik ein früheres Signal will — Knochenturnover-Marker (CTX, P1NP, Sclerostin als Forschungsgrad). Sturzrisiko- und Fraktur-Anamnese-Review gehört in dasselbe Gespräch, denn bei ME/CFS ist das Sturzrisiko orthostatisch (siehe [die POTS-Übersicht](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**Wie das Ergebnis gelesen wird, damit Sie die Antwort prüfen können.** DXA berichtet einen **T-Score** gegen eine Jungerwachsenen-Referenz: Die WHO-Klassifikation ist normal bei −1.0 und darüber, niedrige Knochenmasse (Osteopenie) zwischen −1.0 und −2.5, Osteoporose bei −2.5 oder darunter. Zwei Qualifikationen zählen in dieser Population. Bei prämenopausalen Frauen ist die densitometrische Konvention ein **Z-Score** gegen altersgematchte Kontrollen, mit „niedriger Knochenmasse für das Alter" um einen Z-Score von −2.0 oder darunter — eine 34-Jährige mit vorzeitiger Ovarinsuffizienz wird nicht auf der postmenopausalen T-Score-Leiter bewertet. Und **FRAX**, der 10-Jahres-Frakturrisiko-Rechner, ist validiert für postmenopausale Frauen und Männer ab 50, nicht für jüngere Erwachsene. Das sind allgemeine Referenzkonventionen, keine ME/CFS-spezifischen — was genau die Lücke ist: Niemand hat festgelegt, welche Frakturrisikoschwelle für eine Patientin gelten sollte, die nicht stehen kann.
+
+**Was zu sagen vernünftig ist, und was nicht.** Vernünftig: „Verminderte Mobilität ist eine gut dokumentierte Ursache von Knochenverlust in anderen immobilisierenden Zuständen, also ist ein DXA-Gespräch begründet." Nicht vernünftig: „ME/CFS verursacht Osteoporose." Der erste Satz ist eine Screening-Begründung aus einem replizierten Mechanismus; der zweite ist eine Behauptung, die die Literatur nicht getestet hat.
+
+---
+
+## Supplemente, mit der Schadensspalte gedruckt
+
+**Vitamin D.** Die Ans-Haus-gebunden-Defizienz-Prämisse ist intuitiv, und die direkte ME/CFS-Evidenz zeigt in die andere Richtung: Eine Kohorte von 92 ME/CFS-Patientinnen und 94 Kontrollen, gemessen mit LC-MS/MS, fand **höheres** 25(OH)D bei Patientinnen (60.2 gegenüber 47.3 nmol/L, p = 0.001), weitgehend auf Supplementgebrauch zurückgeführt, ohne Assoziation mit Müdigkeitsschwere @Earl2017VitaminD. Diese Kohorte war nicht nach Schweregrad stratifiziert, also könnten die am stärksten ans Haus gebundenen Patientinnen — die plausiblen Extreme — darin fehlen. Die korrekte Haltung ist: **messen Sie 25(OH)D, supplementieren Sie einen dokumentierten Mangel, überwachen Sie; nehmen Sie keinen Mangel an, und behandeln Sie Müdigkeit nicht mit Vitamin D.** Es existiert keine ME/CFS-Vitamin-D-Supplementierungsstudie für Müdigkeit.
+
+**Bitten Sie um Serumkalzium im selben Panel wie 25(OH)D.** Verlängerte Entlastung setzt Kalzium aus dem Knochen frei. Eine immobilisierte Patientin, die 1.000–1.200 mg/Tag Kalzium plus 2.000–4.000 IU/Tag Vitamin D3 nimmt, befindet sich in der Konstellation, in der Immobilisierungs-Hyperkalzämie auftritt, also braucht die Dosis ein Blutergebnis davor, keine Faustregel. Die Referenzzahlen, damit das Gespräch eine Untergrenze hat: 25(OH)D unter **50 nmol/L** ist Mangel und 52–72 nmol/L ist Insuffizienz nach Endocrine-Society-Konvention; die Defizienzschwelle des Institute of Medicine ist **30 nmol/L**. Die Schwersterkrankungs-Leitlinie des Primärdokuments zielt auf **50–80 nmol/L** mit vierteljährlicher Überwachung. Das sind die Protokollzahlen des Primärdokuments, keine ME/CFS-Studienergebnisse, und Vitamin D ist am oberen Ende dieses Bereichs nicht harmlos. Das Ziel, die Dosis und das Nachkontrollintervall sind ein Anruf bei der verschreibenden Person.
+
+**Kalzium.** Nahrung zuerst. Kalzium-Monopräparate tragen ein Herzinfarktsignal (relatives Risiko 1.31, 95 %-KI 1.02–1.67) @Bolland2010CalciumCV, und die Knochengesundheitsbegründung ist am stärksten gegen ein dokumentiertes Aufnahmedefizit.
+
+**Medikamentenreview.** Langfristige Kortikosteroide und Protonenpumpenhemmer sind knochenaktiv, und beide erscheinen in der ME/CFS-Verschreibung. Fragen Sie. Und die zwei Standardrisikofaktoren, die keine Medikamente sind: **Rauchen und Alkohol** erhöhen beide direkt das Frakturrisiko, und Rauchen fügt Thromboserisiko hinzu und multipliziert das Herzinfarkt- und Schlaganfallrisiko oralen Östrogens, besonders über 35 (siehe [den HT-Artikel](../hrt-safety-known-benefit-unknown/index.qmd)).
+
+---
+
+## Wenn Knochen bereits verloren ist: die Medikamentenvorbehalte, die für diese Krankheit spezifisch sind
+
+- **Antiresorptiva (Alendronat, Risedronat)** reduzieren den Knochenumsatz, mit **strengen Verabreichungsanforderungen** — aufrechte Haltung, nüchtern, nur klares Wasser (kein Kaffee, andere Getränke oder Alkohol), und Kalzium, Eisen, Magnesium, Antazida oder Multimineralpräparate stundenweise von der Dosis entfernt — die viele bettlägerige Patientinnen nicht erfüllen können @Arjunan2023Bisphosphonates. Diese Regeln existieren, weil das Medikament direkt ätzend auf den oberen Darm wirkt: **erosive Ösophagitis und Magenverletzung** sind die dosislimitierenden Probleme, was ein zweiter Grund ist, warum orales Bisphosphonat bei GI-dominantem ME/CFS versagt, nicht nur die Haltung. Langfristiger Gebrauch ist mit **atypischer Femurfraktur** bei grob 100 pro 100.000 Personenjahre assoziiert @Shane2014AtypicalFemur, und Kiefernekrose erfordert zahnärztliche Überprüfung.
+- **Die Route ist die Antwort auf das Haltungsproblem, und sie ist in der Konsultation zu benennen.** Intravenöses Bisphosphonat (Zoledronsäure) und subkutanes Denosumab verlangen kein Aufsitzen nach einer Dosis. Das entfernt die Einschränkung, die orales Bisphosphonat für eine bettlägerige Patientin ausschließt. Sie bringen ihre eigenen Bedingungen. Zoledronsäure verursacht eine Akutphase-Reaktion nach der ersten Infusion bei einer großen Minderheit: Fieber, Muskel- und Gelenkschmerzen und Unwohlsein für 1–3 Tage, zytokinvermittelt. Bei ME/CFS ist das ununterscheidbar von einem schweren Crash, also fragen Sie nach Hydratation, fiebersenkender Prämedikation und Terminierung gegen Ihre Erholungskapazität, bevor Sie zustimmen. Vitamin D und Kalzium müssen vor dem Start korrigiert werden, weil Hypokalzämie das akute Risiko ist; die Nierenfunktion wird geprüft; eine zahnärztliche Überprüfung wird arrangiert. **Denosumab braucht einen Ausstiegsplan, der vor der ersten Dosis vereinbart wird.** Das Absetzen — auch nach einer verpassten Dosis — kann einen raschen Turnover-Rebound mit Verlust der gewonnenen Dichte und multiplen Wirbelkörperfrakturen verursachen, mit Spitzenrisiko grob 7–12 Monate nach der letzten Injektion. Das Standardmanagement ist ein Folge-Antiresorptivum, meist ein Bisphosphonat. Welches davon angemessen ist und bei welcher Schwelle, ist eine Entscheidung der verschreibenden Person: Es gibt keine ME/CFS-spezifischen Dosis-, Monitoring- oder Stoppdaten für irgendeines davon.
+- **Anabole Therapie (Teriparatid)** stimuliert die Formation, mit Nebenwirkungen — Übelkeit, Insomnie, Flushing, Myalgien, Hyperkalzämie und **transienter orthostatischer Hypotonie mit Schwindel nach der ersten Dosis** (weshalb die erste Dosis überwacht wird) @TaylorSaag2019Anabolics — die schwer von ME/CFS-Symptomen zu unterscheiden und leicht zu verschlimmern sind. Es ist auch eine **tägliche Selbstinjektion, gekühlt**, was in schwerem ME/CFS eine echte Machbarkeitsbarriere ist: Wenden Sie denselben Praktikabilitätstest an, den dieser Artikel auf orale Bisphosphonate anwendet.
+- **Beide Klassen** werden in Schwangerschaft und Stillzeit nicht empfohlen, und es gibt **keine ME/CFS-spezifischen Sicherheits-, Monitoring- oder Stoppdaten** für irgendeines davon.
+
+Die Schlussfolgerung des Primärdokuments ist schroff und sollte Patientinnen zitiert werden: Osteoporosebehandlung bei ME/CFS ist generell verfügbar und wirksam, aber die Medikamentenauswahl wird wahrscheinlich **Versuch und Irrtum unter klinischer Überwachung** erfordern, weil das Nebenwirkungsprofil die Krankheit überlappt und die Verabreichungseinschränkungen mit der Behinderung kollidieren.
+
+---
+
+## Was die Frage entscheiden würde
+
+- **Eine schwerergradstratifizierte Querschnittsstudie** — DXA plus Turnover-Marker plus objektive Immobilität plus Vitamin D und Kalziumaufnahme — beantwortet die Schwellenfrage und füllt die dokumentierte Lücke. Für das Disuse-Konto falsifiziert, wenn Knochendichte über Strata erhalten ist und Sclerostin der Immobilität nicht folgt.
+- **Der Schweregradienten-Test:** Sclerostin und CTX steigen, P1NP fällt, monoton von leicht bis schwer, korreliert mit Liegestunden unabhängig von Alter, Geschlecht und Vitamin D.
+- **Der entzündungsgetriebene Konkurrent:** eine gehfähige Untergruppe mit erhöhtem CTX, unterdrücktem P1NP, hohem IL-6/TNF-α, normalem Sclerostin und normal gemessener Aktivität.
+
+---
+
+## Die Kernaussage
+
+Knochen ist das klarste Beispiel in dieser Serie für ein Risiko, das *mechanistisch in anderen Populationen sicher, bei ME/CFS ungemessen und klinisch billig zu prüfen ist*. Schwere und bettlägerige Patientinnen sind einem Reiz ausgesetzt, der anderswo innerhalb von Wochen dokumentierten Knochenverlust erzeugt, und sie tragen möglicherweise auch Jahre des Östrogenmangels und eine restringierte Kalziumaufnahme. Die Antwort ist kein Supplementprotokoll. Sie ist eine benannte Bitte — DXA, 25(OH)D, Kalziumaufnahme, Medikamentenreview, Sturzrisiko — plus die Ehrlichkeit zu sagen, dass die Größe des Risikos bei ME/CFS derzeit unbekannt ist, und dass Vitamin D in dieser Population eine Messung ist, keine Verordnung (siehe [die Schwer-ME/CFS-Versorgungsdiskussionen auf dieser Website](../../mechanisms/root-cause-not-treatment-priority/index.qmd)).
+
+**Nächster Teil dieser Serie:** [Das Modell locker halten](../holding-the-model-loosely/index.qmd) — der Schlussartikel: das Modell der reproduktiven Lebensspanne an einem Ort zusammengesetzt und dann von seinen eigenen drei Nullhypothesen angegriffen.
+
+Für die vollständig zitierte Knochengesundheitsanalyse, einschließlich der offenen Fragen und der Medikamentenvorbehalte, siehe [@Loth2026website].

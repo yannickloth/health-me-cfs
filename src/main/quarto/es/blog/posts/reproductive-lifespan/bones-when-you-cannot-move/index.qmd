@@ -1,0 +1,110 @@
+---
+title: "Huesos cuando apenas puedes moverte — descarga mecánica, pérdida de estrógenos y un riesgo que nadie ha medido en la EM/SFC"
+description: "La descarga mecánica causa pérdida ósea medible en pocas semanas en poblaciones de reposo en cama, lesión medular e inmovilización, y la guía de enfermedad grave informa de que las pacientes encamadas pierden 1–2 por ciento de densidad ósea al mes — una tasa importada de esas poblaciones, nunca medida en la EM/SFC. El mecanismo, la capa estrogénica, el resultado de vitamina D que apunta en sentido contrario, las advertencias sobre fármacos, y la conversación de cribado."
+author: "Yannick Loth"
+date: "2026-12-19"
+categories: [Reproductive Lifespan, Bone Health, Severe ME/CFS, Supplements, Safety]
+lang: es
+---
+
+Llevas once meses en gran parte horizontal. Nadie ha mencionado tus huesos. En el documento primario detrás de este sitio, la guía pediátrica de EM/SFC grave incluye la pérdida ósea por reposo en cama como una complicación que prevenir — calcio, vitamina D, transferencias de pie, control de 25(OH)D. Fíjate en qué es la parte de ponerse de pie: carga prescrita y supervisada por un clínico o terapeuta, porque estar de pie sin ayuda en una paciente disautonómica arriesga un desmayo y una caída sobre huesos que pueden estar ya delgados. Los capítulos de adultos no llevan ninguna lista de prevención equivalente; lo que llevan es una tasa citada a los cuidadores. La razón de la brecha es que nadie ha medido la densidad ósea en la EM/SFC adulta. La asimetría está dentro de la literatura, no dentro de tu cuerpo.
+
+Hay una razón para hablar de hueso en la EM/SFC, y no es un estudio. Es un mecanismo tan bien establecido en otras poblaciones inmóviles que su ausencia en la EM/SFC es una brecha de investigación, no una tranquilidad.
+
+---
+
+## Primero, una advertencia clara
+
+*No soy médico. La evaluación de la densidad ósea, la dosificación de vitamina D, la ingesta de calcio y los fármacos para la osteoporosis son decisiones clínicas. Los bifosfonatos y los agentes anabólicos tienen requisitos de administración y perfiles de efectos adversos que interactúan mal con los síntomas de la EM/SFC, y los bifosfonatos y la teriparatida no se usan en el embarazo o la lactancia. La vitamina D no es benigna a dosis altas, y los suplementos solo de calcio llevan una señal cardíaca documentada. Nada de lo que sigue es razón para empezar, suspender o cambiar nada sin tu prescriptor.*
+
+*Dos líneas de emergencia, porque este artículo está escrito para personas que apenas se mueven. **La hinchazón de una sola pierna, el dolor en la pantorrilla, el dolor en el pecho o la falta de aire súbita es una evaluación de urgencia ahora** — la inmovilidad es en sí un factor de riesgo de tromboembolismo venoso (ver [el artículo de TH](../hrt-safety-known-benefit-unknown/index.qmd)). **Cualquiera de estos mientras tomas vitamina D o calcio a dosis altas — sed inusual con más orina de lo habitual, náuseas, vómitos, confusión, somnolencia, mareo — es una posible hipercalcemia: evaluación urgente, y suspende el suplemento hasta entonces.** La lesión de piel sobre puntos de presión en una paciente que no soporta peso es también un problema clínico que reportar, no uno estético.*
+
+---
+
+## La versión corta, si solo lees una parte
+
+- **El mecanismo está establecido, en otras poblaciones.** La descarga mecánica sostenida reduce la mecanosensación de los osteocitos, eleva la esclerostina, y desplaza el equilibrio RANKL/OPG hacia la resorción, produciendo pérdida ósea medible en semanas a meses de inmovilización y reposo en cama @Rolvien2022DisuseOsteoporosis. La contracción muscular lo contrarresta mediante el acoplamiento músculo-hueso @Qin2013MuscleBone, y el desacondicionamiento crónico degrada músculo y hueso en paralelo @Hart2021Deconditioning. En esta frase «desacondicionamiento» significa **pérdida de carga mecánica** — no es el modelo de desacondicionamiento desacreditado de la fatiga de la EM/SFC, y no es un argumento a favor del ejercicio.
+- **Aplicado a la EM/SFC, esto es una inferencia con certeza 0.40.** La EM/SFC moderada a grave implica una reducción sostenida de la actividad y, en el extremo grave, recumbencia prolongada. **No existe ningún estudio directo de densidad mineral ósea en la EM/SFC.** La guía de manejo de enfermedad grave del documento primario dice a los cuidadores que las pacientes encamadas pierden densidad ósea rápidamente, «1–2 por ciento al mes en los sitios que soportan peso»; esa tasa es **importada**, no medida en la EM/SFC — es la cifra informada para astronautas en microgravedad y para poblaciones de descarga casi total, que el mismo documento trata como comparables a una paciente encamada @Rolvien2022DisuseOsteoporosis. Léela como un orden de magnitud plausible para las pacientes más inmovilizadas, y como exactamente la transferencia cuya lógica propia de este artículo dice que no se ha probado.
+- **La capa estrogénica se sienta encima.** La menopausia precoz — el hallazgo de media 37.6 frente a 48.6 años — lleva consecuencias documentadas de por vida para la densidad ósea, el riesgo cardiovascular y la cognición @boneva2015menopause (ver [la brecha de once años](../the-eleven-year-gap/index.qmd)).
+- **La premisa de vitamina D se complica con la única cohorte directa.** Se asume que las pacientes de EM/SFC confinadas en casa tienen deficiencia de vitamina D; la cohorte de EM/SFC que la midió encontró **mayor** 25(OH)D que los controles (60.2 frente a 47.3 nmol/L, p = 0,001), en gran parte atribuido al uso de suplementos, con **ninguna asociación entre la vitamina D y la gravedad de la fatiga** @Earl2017VitaminD. Esa cohorte no estaba estratificada por gravedad, así que las pacientes más confinadas pueden faltar en ella — que es por lo que el hallazgo debilita la premisa en lugar de zanjarla. Mide; no asumas.
+- **El calcio tiene una señal de daño documentada.** Los suplementos solo de calcio elevaron el riesgo de infarto de miocardio (riesgo relativo 1.31, IC 95 % 1.02–1.67) @Bolland2010CalciumCV. El fundamento óseo es más fuerte cuando la deficiencia está documentada, no asumida.
+- **El tratamiento existe, y no es de usar tal cual en esta población.** Los antirresortivos a largo plazo llevan riesgo de fractura atípica de fémur (unos 100 por 100.000 personas-año) @Shane2014AtypicalFemur, exigen administración de pie y en ayunas que muchas pacientes encamadas no pueden cumplir @Arjunan2023Bisphosphonates, y la terapia anabólica causa náuseas, insomnio, sofocos, mialgias e hipercalcemia @TaylorSaag2019Anabolics — síntomas que se leen como EM/SFC.
+
+---
+
+## El argumento, construido como lo construye la fuente
+
+El paso 1 no es investigación de EM/SFC, y pretender lo contrario sería la versión deshonesta de este artículo. En la inmovilización, el reposo en cama y la lesión medular, la pérdida ósea bajo descarga es un fenómeno medido y caracterizado mecanísticamente: el osteocito deja de sentir la carga, la esclerostina sube, el equilibrio RANKL/OPG se inclina hacia la resorción, y la pérdida es detectable en semanas a meses @Rolvien2022DisuseOsteoporosis. El músculo no es un espectador: la carga inducida por la contracción eleva OPG respecto a RANKL y favorece la formación en modelos animales @Qin2013MuscleBone, y el desacondicionamiento erosiona músculo y hueso juntos @Hart2021Deconditioning.
+
+El paso 2 es la aplicación: la EM/SFC moderada a grave se define por una reducción sostenida de la actividad, y el extremo grave por recumbencia prolongada. Estas pacientes están expuestas al mismo estímulo de descarga. **Ese es todo el argumento, y su certeza es 0.40 exactamente por esta razón: el mecanismo está bien replicado en otras poblaciones y sin probar en esta.**
+
+El paso 3 es la declaración honesta de la brecha, que el documento primario hace en tres lugares a la vez:
+
+- **¿Es la descarga en la EM/SFC lo bastante continua para cruzar el umbral de pérdida ósea?** Los precedentes de reposo en cama y lesión medular implican descarga casi total, mientras una paciente de EM/SFC moderada conserva transferencias, ir al baño y deambulación breve — y el hueso responde a carga baja y no nula. Sin resolver. El estudio decisivo es una medición transversal estratificada por gravedad: DXA en cadera y columna lumbar, esclerostina sérica, CTX y P1NP, 25(OH)D, ingesta de calcio, más una medida objetiva de inmovilidad (recuento de pasos, horas recostada).
+- **¿Está el riesgo concentrado en el subconjunto grave?** La relación dosis-respuesta del desuso predice un gradiente de gravedad — poca pérdida en pacientes ambulatorias, declive medible en las encamadas — con marcadores de recambio (esclerostina, CTX, P1NP) moviéndose en una escala de semanas a meses, mucho antes de los cambios en DXA. Si es verdad, la mayoría de las pacientes no necesita vigilancia ósea, y un pequeño subconjunto la necesita desesperadamente.
+- **¿Podrían las pacientes ambulatorias perder hueso por inflamación?** Las citocinas inflamatorias (IL-6, TNF-α) promueven RANKL y suprimen la actividad osteoblástica independientemente de la carga, así que un subconjunto impulsado por la inflamación podría perder hueso con actividad normal. Es una explicación competidora con certeza 0.20, distinguible por el perfil de marcadores de recambio (CTX elevado con P1NP suprimido y citocinas altas, esclerostina normal).
+
+Fíjate en que la primera pregunta abierta puede acabar con todo el tema: si la densidad ósea se preserva a través de los estratos de gravedad y la esclerostina no sigue a la inmovilidad, el mecanismo de desuso es clínicamente irrelevante en la EM/SFC.
+
+---
+
+## Dónde el eje reproductivo se añade al mecánico
+
+Dos capas, y son aditivas en la dirección que importa.
+
+**Menopausia precoz.** La deficiencia de estrógenos es un problema de densidad ósea con una larga vida media. Si la señal de menopausia precoz en la EM/SFC es real — con la advertencia de la menopausia quirúrgica adjunta —, las mujeres con EM/SFC han pasado más años con estrógenos bajos, y la insuficiencia ovárica prematura lleva consecuencias documentadas de por vida para hueso, corazón y cognición @boneva2015menopause.
+
+**Ingesta cotidiana.** La alimentación restrictiva y evitativa es común en la EM/SFC — dietas de eliminación, sensibilidades alimentarias, apetito reducido y capacidad reducida de preparar comida. Cortar los lácteos, las verduras de hoja verde, la soja, el tofu, los frutos secos, el pan enriquecido y el pescado en lata con espinas elimina la mayoría de las fuentes dietéticas de calcio (y el oxalato de las espinacas amortigua el calcio que contienen). Una ingesta crónicamente baja de calcio se sienta sobre un estado de resorción. Es una inferencia con certeza 0.25, a partir de la prevalencia de restricción dietética más que del estado de calcio medido en la EM/SFC, y es la variable más barata de comprobar de la página.
+
+---
+
+## La conversación de cribado, en términos llanos
+
+**¿Quién debería plantearlo?** Cualquiera que haya estado en gran parte sin soportar peso durante meses, cualquiera con insuficiencia ovárica prematura, cualquiera con corticosteroides o inhibidores de la bomba de protones a largo plazo, cualquiera cuya dieta haya sido restringida durante años, y cualquiera que se haya fracturado con un trauma mínimo.
+
+**Qué pedir:** un **DXA** (cadera y columna lumbar) como basal, **25(OH)D** sérica, **ingesta de calcio** evaluada con la comida primero, y — donde esté disponible y donde el clínico quiera una señal más temprana — marcadores de recambio óseo (CTX, P1NP, esclerostina como calidad de investigación). La revisión del riesgo de caídas y la historia de fracturas pertenece a la misma conversación, porque en la EM/SFC el riesgo de caída es ortostático (ver [la visión general del POTS](../../autonomic-cardiovascular/pots-mecfs/index.qmd)).
+
+**Cómo se lee el resultado, para que puedas comprobar la respuesta.** El DXA informa un **T-score** frente a una referencia de adulto joven: la clasificación de la OMS es normal en −1.0 y por encima, masa ósea baja (osteopenia) entre −1.0 y −2.5, osteoporosis en −2.5 o por debajo. Dos matices importan en esta población. En mujeres premenopáusicas, la convención densitométrica es un **Z-score** frente a controles emparejados por edad, con «masa ósea baja para la edad» alrededor de un Z-score de −2.0 o por debajo — una mujer de 34 años con insuficiencia ovárica prematura no se puntúa en la escalera de T-scores posmenopáusica. Y el **FRAX**, la calculadora de riesgo de fractura a 10 años, está validado para mujeres posmenopáusicas y hombres de 50 años o más, no para adultos jóvenes. Son convenciones de referencia generales, no específicas de la EM/SFC — que es precisamente la brecha: nadie ha establecido qué umbral de riesgo de fractura debería aplicarse a una paciente que no puede estar de pie.
+
+**Qué es razonable decir, y qué no.** Razonable: «la movilidad reducida es una causa bien documentada de pérdida ósea en otras condiciones inmovilizantes, así que una conversación sobre DXA está justificada». No razonable: «la EM/SFC causa osteoporosis». La primera frase es un fundamento de cribado a partir de un mecanismo replicado; la segunda es una afirmación que la literatura no ha probado.
+
+---
+
+## Suplementos, con la columna de daño impresa
+
+**Vitamina D.** La premisa de deficiencia en personas confinadas es intuitiva y la evidencia directa de la EM/SFC apunta en sentido contrario: una cohorte de 92 pacientes de EM/SFC y 94 controles, medida por LC-MS/MS, encontró **mayor** 25(OH)D en pacientes (60.2 frente a 47.3 nmol/L, p = 0,001), en gran parte atribuido al uso de suplementos, sin asociación con la gravedad de la fatiga @Earl2017VitaminD. Esa cohorte no estaba estratificada por gravedad, así que las pacientes más confinadas — los extremos plausibles — pueden faltar en ella. La postura correcta es: **mide el 25(OH)D, suplementa una deficiencia documentada, vigila; no asumas deficiencia, y no trates la fatiga con vitamina D.** No existe ningún ensayo de suplementación de vitamina D para la fatiga en la EM/SFC.
+
+**Pide calcio sérico en el mismo panel que el 25(OH)D.** La descarga prolongada libera calcio del hueso. Una paciente inmovilizada que toma 1.000–1.200 mg/día de calcio más 2.000–4.000 UI/día de vitamina D3 está en el contexto donde ocurre la hipercalcemia de inmovilización, así que la dosis necesita un resultado de sangre delante, no una regla de bolsillo. Las cifras de referencia, para que la conversación tenga un piso: 25(OH)D por debajo de **50 nmol/L** es deficiencia y 52–72 nmol/L es insuficiencia según la convención de la Endocrine Society; el umbral de deficiencia del Institute of Medicine es **30 nmol/L**. La guía de enfermedad grave del documento primario apunta a **50–80 nmol/L** con vigilancia trimestral. Son las cifras de protocolo del documento primario, no resultados de ensayos en EM/SFC, y la vitamina D no es benigna en el extremo alto de ese rango. El objetivo, la dosis y el intervalo de recontrol son decisión del prescriptor.
+
+**Calcio.** La comida primero. Los suplementos solo de calcio llevan una señal de infarto de miocardio (riesgo relativo 1.31, IC 95 % 1.02–1.67) @Bolland2010CalciumCV, y el fundamento de salud ósea es más fuerte frente a un déficit de ingesta documentado.
+
+**Revisión de medicación.** Los corticosteroides a largo plazo y los inhibidores de la bomba de protones son óseo-activos, y ambos aparecen en la prescripción de la EM/SFC. Pregunta. Y los dos factores de riesgo estándar que no son fármacos: **el tabaquismo y el alcohol** elevan ambos directamente el riesgo de fractura, y el tabaquismo añade al riesgo de coágulo y multiplica el riesgo de infarto y de ictus del estrógeno oral, especialmente por encima de los 35 años (ver [el artículo de TH](../hrt-safety-known-benefit-unknown/index.qmd)).
+
+---
+
+## Si el hueso ya está perdido: las advertencias sobre fármacos específicas de esta enfermedad
+
+- **Antirresortivos (alendronato, risedronato)** reducen el recambio óseo, con **requisitos estrictos de administración** — postura erguida, estómago vacío, solo agua (sin café, otras bebidas ni alcohol), y calcio, hierro, magnesio, antiácidos o suplementos multiminerales tomados horas aparte de la dosis — que muchas pacientes encamadas no pueden cumplir @Arjunan2023Bisphosphonates. Esas reglas existen porque el fármaco es directamente corrosivo para la parte superior del tubo digestivo: **la esofagitis erosiva y la lesión gástrica** son los problemas que limitan la dosis, lo que es una segunda razón por la que el bifosfonato oral falla en la EM/SFC de predominio digestivo, no solo la postura. El uso a largo plazo se asocia a **fractura atípica de fémur** a unos 100 por 100.000 personas-año @Shane2014AtypicalFemur, y la osteonecrosis de la mandíbula requiere revisión dental.
+- **La vía es la respuesta al problema de postura, y merece nombrarse en la consulta.** El bifosfonato intravenoso (ácido zoledrónico) y el denosumab subcutáneo no requieren estar sentada erguida tras la dosis. Eso elimina la restricción que descarta el bifosfonato oral para una paciente encamada. Traen sus propias condiciones. El ácido zoledrónico causa una reacción de fase aguda tras la primera infusión en una gran minoría: fiebre, dolor muscular y articular y malestar durante 1–3 días, mediada por citocinas. En la EM/SFC eso es indistinguible de una crisis grave, así que pregunta por la hidratación, la premedicación antipirética y programarlo contra tu capacidad de recuperación antes de aceptarlo. La vitamina D y el calcio deben corregirse antes de empezar, porque la hipocalcemia es el riesgo agudo; se comprueba la función renal; se organiza la revisión dental. **El denosumab necesita un plan de salida acordado antes de la primera dosis.** Suspenderlo, incluso tras una dosis omitida, puede causar un rebote rápido del recambio con pérdida de la densidad ganada y fracturas vertebrales múltiples, con riesgo máximo unos 7–12 meses tras la última inyección. El manejo estándar es un antirresortivo de relevo, normalmente un bifosfonato. Cuál de estos es apropiado y a qué umbral es decisión del prescriptor: no hay datos de dosificación, vigilancia o suspensión específicos de la EM/SFC para ninguno.
+- **Terapia anabólica (teriparatida)** estimula la formación, con efectos adversos — náuseas, insomnio, sofocos, mialgias, hipercalcemia, e **hipotensión ortostática transitoria con mareo de primera dosis** (que es por lo que la primera dosis se supervisa) @TaylorSaag2019Anabolics — que son difíciles de distinguir de los síntomas de la EM/SFC y fáciles de empeorar. Es también una **autoinyección diaria, refrigerada**, lo que es una barrera real de viabilidad en la EM/SFC grave: aplica la misma prueba de practicidad que este artículo aplica a los bifosfonatos orales.
+- **Ambas clases** no se recomiendan en el embarazo o la lactancia, y hay **datos de seguridad, vigilancia o suspensión específicos de la EM/SFC** para ninguna de ellas.
+
+La conclusión del documento primario es directa y debería citarse a las pacientes: el tratamiento de la osteoporosis en la EM/SFC está disponible y es eficaz en general, pero la selección del fármaco probablemente requerirá **ensayo y error bajo supervisión clínica**, porque el perfil de efectos secundarios solapa la enfermedad y las restricciones de administración chocan con la discapacidad.
+
+---
+
+## Qué lo resolvería
+
+- **Un estudio transversal estratificado por gravedad** — DXA más marcadores de recambio más inmovilidad objetiva más vitamina D e ingesta de calcio — responde la pregunta del umbral y llena la brecha documentada. Falsado para el relato del desuso si la densidad ósea se preserva a través de los estratos y la esclerostina no sigue la inmovilidad.
+- **La prueba del gradiente de gravedad:** esclerostina y CTX subiendo, P1NP bajando, monótonamente de leve a grave, correlacionando con las horas recostada independientemente de edad, sexo y vitamina D.
+- **El competidor impulsado por la inflamación:** un subgrupo ambulatorio con CTX elevado, P1NP suprimido, IL-6/TNF-α altos, esclerostina normal y actividad medida normal.
+
+---
+
+## Lo esencial
+
+El hueso es el ejemplo más claro de esta serie de un riesgo *mecanísticamente seguro en otras poblaciones, no medido en la EM/SFC, y clínicamente barato de comprobar*. Las pacientes graves y encamadas están expuestas a un estímulo que produce pérdida ósea documentada en semanas en otros lugares, y pueden además llevar años de deficiencia de estrógenos y una ingesta restringida de calcio. La respuesta no es un protocolo de suplementos. Es una petición con nombre — DXA, 25(OH)D, ingesta de calcio, revisión de medicación, riesgo de caída — más la honestidad de decir que la magnitud del riesgo en la EM/SFC es actualmente desconocida, y que la vitamina D en esta población es una medición, no una receta (ver [las discusiones de cuidados de EM/SFC grave en este sitio](../../mechanisms/root-cause-not-treatment-priority/index.qmd)).
+
+**A continuación en esta serie:** [Sujetar el modelo con poco firmeza](../holding-the-model-loosely/index.qmd) — el artículo final: el modelo de la vida reproductiva ensamblado en un solo lugar, y luego atacado por sus propias tres hipótesis nulas.
+
+Para el análisis de salud ósea con todas las citas, incluidas las preguntas abiertas y las advertencias sobre fármacos, véase [@Loth2026website].
