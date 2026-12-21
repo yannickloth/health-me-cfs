@@ -43,6 +43,15 @@ This article asks the next question: **what did that evidence do to the hypothes
 
 **Any single-cohort genetic architecture claim.** DecodeME's loci and the biobank-replicated loci are disjoint, and each set is null in the other cohort. The genetic architecture is ascertainment-dependent — an equal-weight open question, not a finding — and every hypothesis built on one cohort now carries that caveat.
 
+## Invalidated claims (not hypotheses)
+
+No formal hypothesis in the registry was invalidated outright. Claims that had been recorded as support were:
+
+- **The "DecodeME criteria-comparison GWAS"** — a citation whose DOI returned no registry record; removed, and the two passages that relied on it rewritten. DecodeME did not compare genetic architecture across diagnostic criteria.
+- **DecodeME single-gene attributions to SHISA6 and UNC13C** — absent from the primary text; removed and replaced with the real prioritised loci.
+- **Per-allele odds ratios of 1.1–1.3** — actual range 0.93–1.10; **ICC as a criteria arm** — CCC and/or IOM only; the claimed **diagnostic-subtype sensitivity analyses** and **PRS development** — not reported in the preprint.
+- **The "replicated" reading of the abstract's four loci at p < 0.05** — none survived multiple-testing correction.
+
 ## Untouched — and hypotheses a GWAS cannot test
 
 - **MSN/eMSN cell-type specificity** — DecodeME ran no cell-type analysis.
