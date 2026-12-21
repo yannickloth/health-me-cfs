@@ -53,7 +53,7 @@ Wenn das stimmt, erlebt eine Frau, deren Schwindel um ihre Periode am schlimmste
 
 Eine spätere Studie desselben Labors, wieder zehn Frauen mit POTS, maß die Häufigkeit von Präsynkope, die Baroreflexsensitivität und die muskuläre sympathische Nervenaktivität über die Zyklusphasen hinweg. Sie fand **keinen Zyklusphaseneffekt** bei einem davon. Das waren die Ergebnisse, bei denen die frühere Studie einen Lutealphase-Vorteil berichtet hatte @Stickford2015menstrualCyclePOTS. Blutdruck und Vasokonstriktion während des Kipptests verschoben sich mit der Phase, und das ist der Teil, der Bestand hat.
 
-Das ist kein ergänzendes Ergebnis. Es ist eine **Nicht-Replikation derselben Gruppe**: eine kleine positive und eine kleine null, von überschneidender Autorschaft, am selben Endpunkt. Das Urteil des Primärdokuments ist offen: Zyklusphasen-Modulation der orthostatischen Toleranz bei POTS ist *plausibel aus Fu, widerlegt durch Stickford, und keine sichere Grundlage für phasenspezifische Behandlungsentscheidungen*.
+Das ist kein ergänzendes Ergebnis. Es ist eine **Nicht-Replikation derselben Gruppe**: eine kleine positive und eine kleine null, von überschneidender Autorschaft, am selben Endpunkt. Das Urteil des Primärdokuments ist unmissverständlich: Zyklusphasen-Modulation der orthostatischen Toleranz bei POTS ist *plausibel aus Fu, widersprochen durch Stickford, und keine sichere Grundlage für phasenspezifische Behandlungsentscheidungen*.
 
 Zwei Dinge, die Ihnen die null-Studie gibt.
 
@@ -102,7 +102,7 @@ Drei Dinge verhindern, dass dieser Artikel zu einem Wellness-Essay wird.
 
 ## Was die Frage entscheiden würde
 
-- **Die orthostatische Frage:** Eine phasengesicherte Studie (n ≥ 20, LH-Surge-verifiziert), die die Lutealphasen-Verbesserung der orthostatischen Toleranz bei denselben Frauen reproduziert. Wenn sie sich reproduziert, steht die vaskuläre Erklärung. Wenn sie ausbleibt, wird der Zyklus eine **Symptom-Timing**-Beobachtung ohne Volumenmechanismus — und phasenspezifische Volumenbehandlung sollte verworfen werden.
+- **Die orthostatische Frage:** Eine phasengesicherte Studie (n ≥ 20, LH-Surge-verifiziert), die die Lutealphasen-Verbesserung der orthostatischen Toleranz bei denselben Frauen reproduziert. Wenn sie sich reproduziert, steht die vaskuläre Erklärung. Wenn das Ergebnis flach ausfällt, wird der Zyklus eine **Symptom-Timing**-Beobachtung ohne Volumenmechanismus — und phasenspezifische Volumenbehandlung sollte verworfen werden.
 - **Die Pacing-Frage:** Ein Intra-Individuum-Crossover (n ≥ 15, phasengesichert), das dieselbe wöchentliche Gesamtaktivität vergleicht, geplant um hormonelle Tiefs verteilt versus gleichmäßig verteilt, mit PEM-Episodenzahlen als Endpunkt. Wenn PEM nicht sinkt, ist zyklus-bewusstes Pacing Komfort, nicht Kontrolle.
 - **Die Mechanismus-Frage:** Allopregnanolon über den Zyklus gegen PEM-Timing gemessen. Wenn PEM nicht an der Entzugsgrenze sich ballt, stirbt die monatliche Entzugsidee termingerecht.
 
