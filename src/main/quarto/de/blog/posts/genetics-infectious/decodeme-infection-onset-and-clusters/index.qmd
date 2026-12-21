@@ -1,0 +1,106 @@
+---
+title: "Teil 3: Genetik bei Infektionsbeginn, zwei Symptomlast-Cluster und die Grenzen der Evidenz"
+description: "Das OLFM4-Signal konzentriert sich auf Fälle mit Infektionsbeginn, während das Stratum ohne Infektion nichts findet. Zwei Symptomlast-Cluster folgen dem Beginn-Typ, haben aber keine genetische Signatur. Was die Evidenz stützt, was nicht, und was unsere Meinung ändern würde."
+author: "Yannick Loth"
+date: "2026-12-23"
+categories: [Genetics, ME/CFS, Evidence, Patient Care]
+lang: de
+---
+
+Etwa 63 % der DecodeME-Teilnehmenden berichteten eine Infektion, als ihre ME/CFS-Symptome begannen oder kurz davor @DecodeME2025. Jahrelang stand diese Zahl eher im Hintergrund. Die Analysen aus 2026 rücken sie in den Vordergrund.
+
+---
+
+## Das Signal bei Infektionsbeginn
+
+DecodeME führte getrennte genomweite Scans für Fälle durch, die eine Infektion zum Beginn berichteten (9.738 Fälle), und für Fälle, die keine berichteten (5.841 Fälle).
+
+Der Scan mit Infektionsbeginn fand drei genomweit signifikante Loci. Der Scan ohne Infektionsbeginn fand **null** @DecodeME2025.
+
+Ein Signal trägt den Unterschied: **OLFM4**. Sein Effektschätzer war bei Fällen mit Infektionsbeginn fast dreimal so groß (β = 0,095 ± 0,017, −log₁₀p = 7,59) wie im Stratum ohne Infektion (β = 0,034 ± 0,022, −log₁₀p = 0,93), und es erreichte genomweite Signifikanz nur im GWAS mit Infektionsbeginn @DecodeME2025. OLFM4 — eine Tier-2-Zuordnung zum nächstgelegenen Gen statt eines eQTL-kolokalisierten kausalen Gens — kodiert Olfactomedin-4, ein Neutrophilen-Granula-Protein, das antibakterielle und entzündliche Antworten unterdrückt: eine plausible Brücke zwischen Infektionsantwort-Biologie und Krankheitsbeginn @DecodeME2025.
+
+Das Paper nennt weitere Infektionsantwort-Gene innerhalb der acht assoziierten Intervalle: *BTN2A2* (Butyrophilin — T-Zell-Antigendiskriminierung), *RABGAP1L* (fördert die Ausstoßung von Streptokokken und begrenzt die Virusreplikation), *ZNFX1* (ein interferon-stimulierter RNA-Virus-Sensor) und *TRIM38* (dämpft übermäßige DNA-Virus-Antworten) @DecodeME2025. Und zwei weitere Loci deuten auf andere Biologie: *SUDS3*, ein negativer Regulator der Mikroglia-Entzündung (in 22 Geweben kolokalisiert), und *FBXL4*, dessen Mendel-Mutationen gesteigerte Mitophagie und mitochondriale DNA-Depletion verursachen @DecodeME2025.
+
+---
+
+## Der Vorbehalt, der mitreisen muss
+
+Das Stratum ohne Infektion hat etwa **40 % weniger Fälle** als das Stratum mit Infektion, und das Paper veröffentlicht keine stratumspezifische Power-Analyse @DecodeME2025. Bei so kleinen Odds Ratios (0,93–1,10 über die acht Loci) ist das Null dieses Stratums mit reduzierter Power konfundiert.
+
+Die zutreffende Aussage lautet also:
+
+- **Gestützt:** Die OLFM4-Assoziation ist bei Fällen mit Infektionsbeginn stärker, und der Scan mit Infektionsbeginn fand drei signifikante Loci, während der Scan ohne Infektion keinen fand.
+- **Griffig, nicht etabliert:** dass ME/CFS mit Infektionsbeginn und ohne Infektionsbeginn genetisch getrennte Populationen sind.
+- **Jetzt testbar:** ein formaler Infektionsstatus-×-Varianten-Interaktionstest an OLFM4 und ein gepowertes Nachschlagen in der ausstehenden UK-Biobank-Replikation @DecodeME2025.
+
+Das Primärdokument führt dies als Hypothese, mit angehängtem Power-Vorbehalt.
+
+---
+
+## Zwei Symptomlast-Cluster — klinisch, nicht genetisch
+
+Eine zweite DecodeME-Analyse (St-Jean et al., Juli 2026) clusterte 19.019 Teilnehmende nach Symptomprofil @StJean2026SymptomClusters. Es ergaben sich zwei Cluster:
+
+| | Hohe Symptomlast (HSBC) | Niedrigere Symptomlast (LSBC) |
+|---|---|---|
+| Anteil der Teilnehmenden | 57 % | 43 % |
+| Profil | Mehr Symptome in allen Bereichen, mehr Komorbiditäten, größerer Schweregrad | Weniger Symptome in den Bereichen |
+| Bezug zum Beginn | Infektiöser Beginn aOR 1,24 (1,15–1,35); unbekannter Beginn aOR 1,30 (1,18–1,43) vs. nicht infektiös | Referenzgruppe für den Beginn-Bezug |
+| Geschlecht | Frauen überrepräsentiert; höhere Gesamtsymptomprävalenz | — |
+| Genetik | **Keine Variante mit Cluster-Zugehörigkeit assoziiert** | — |
+
+Lesen Sie die letzte Zeile sorgfältig: Die klinischen Subtypen sind real und mit dem Beginn verknüpft, aber innerhalb der DecodeME-Kohorte **nicht genetisch getrennt**. Das infektionsstratifizierte *OLFM4*-Signal und die Symptomlast-Cluster stimmen überein — infektionsausgelöste Fälle sind symptomatischer und tragen das stärkere OLFM4-Signal —, aber beide Analysen beziehen sich auf die **dieselbe Kohorte**. Sie sind eine Kohorten-interne Konvergenz, keine zwei unabhängigen Replikationen.
+
+---
+
+## Die Grenzen der gesamten Evidenzbasis
+
+Jede Aussage oben erbt dieselben Randbedingungen. Das sind keine Fußnoten; sie sind die Art, wie Sie die Serie lesen sollten:
+
+1. **Alle drei Primärpaper sind Preprints.** Kein Peer Review. Sie tragen eine Gewissheits-Obergrenze von 0,50 nach den Evidenzbewertungsregeln des Projekts.
+2. **Nur europäische Abstammung.** DecodeMEs Kohorte ist zu 96,5 % weiß; die Biobank-Entdeckungskohorte ist weiß-britisch. Die Übertragbarkeit auf andere Abstammungen ist unbekannt.
+3. **Internetbasierte Rekrutierungsverzerrung.** 84,5 % Frauen (vs. 79,4 % in der englischen G93.3-Kohorte — G93.3 ist der ICD-10-Code für postvirales Erschöpfungssyndrom), weniger ältere Teilnehmende, und die Schweregrad-Labels neigen nach NICE-Definitionen zu leicht/mittel — wobei 13,2 % der genotypisierten Fälle schwer oder sehr schwer waren (12,4 % schwer, 0,8 % sehr schwer, 28,7 % leicht, 58,2 % mittel).
+4. **Keine Locus-×-Schweregrad-Analyse** ist veröffentlicht — genetische Ergebnisse sind in dieser Evidenzbasis nirgends nach Schweregrad stratifiziert.
+5. **Gewebeebene ≠ Zelltypenebene.** DecodeMEs Anreicherung ist auf Gewebeebene (13/13 Hirngewebe per MAGMA); sie enthält keine Zelltyp-Analyse. Die Zelltyp-Aussagen stammen aus separaten Referenzatlas-Analysen desselben GWAS @Duncan2025cellTypeBrain @Siletti2023.
+6. **X- und Y-Chromosomen sind ungetestet.** Kein Geschlechts-Bias an den acht Loci; ~80 % weibliche Prävalenz bleibt genetisch unerklärt.
+7. **Berichts-Eigenheiten.** Das Abstract-„vier Loci assoziiert bei p < 0,05“ lässt aus, dass keiner die Korrektur überstand; die R-2-Replikationsstichprobengröße unterscheidet sich zwischen Tabelle 4 und dem Text des Preprints. Die Supplement-Tabellen S1–S8 wurden nicht unabhängig verifiziert.
+
+---
+
+## Was unsere Meinung ändern würde
+
+| Wenn das zutrifft | Dann scheitert diese Aussage |
+|---|---|
+| Ein formaler Interaktionstest zeigt keine OLFM4-×-Beginn-Heterogenität | Infektionsbeginn-Spezifität kollabiert |
+| Gematchtes-n-Subsampling (5.841 vs. 5.841) beseitigt den Stratum-Unterschied | Das Null ohne Infektion war reine Power |
+| DecodeMEs ausstehende UKB-gerichtete Replikation repliziert <4/8 Loci | Fallauswahl-Determinismus schwächt sich ab |
+| Duale Phänotypisierung einer Teilstichprobe zeigt überlappende Loci | Die Zwei-Architekturen-Geschichte kollabiert |
+| Ein X-Chromosom-GWAS findet Signale | Weibliche Prädominanz bekommt einen genetischen Anker |
+| Die Cluster-Struktur reproduziert sich in einer anderen Kohorte nicht | Der klinische Zwei-Cluster-Befund schwächt sich ab |
+
+---
+
+## Wie Sie die nächste ME/CFS-Genetik-Schlagzeile lesen
+
+- **Prüfen Sie die Fallauswahl.** Community-rekrutierte kriterienbasierte Fälle oder biobank-kodierte Fälle? Die Antwort entscheidet womöglich, welche Loci Sie bekommen.
+- **Prüfen Sie die Korrektur-Ebene.** Nominales p < 0,05 ist keine Replikation; mehrfachtest-korrigiert ist es eine.
+- **Prüfen Sie die Effektstärke.** Odds Ratios nahe 1 schließen Vorhersage auf Individualebene aus, was auch immer die Pressemitteilung sagt.
+- **Prüfen Sie die Trennung der Ebenen.** „Keine Anreicherung in Immunzelltypen“ und „Immungene unter den Leit-Loci“ können beide wahr sein.
+- **Kaufen Sie keinen Gentest für ME/CFS.** Es gibt keinen, und die Effektstärken erklären warum.
+
+---
+
+## Gewissheitseinschätzung
+
+| Behauptung | Gewissheit |
+|---|---|
+| OLFM4-Signal stärker bei Infektionsbeginn; Stratum ohne Infektion null | Mittel — Preprint, Stufen-Obergrenze 0,50; Power-konfundiert |
+| Infektionsantwort-Gene unter DecodeME-Leit-Loci | Mittel — Annotationsebene |
+| Zwei Symptomlast-Cluster, mit dem Beginn verknüpft | Mittel — Einzelkohorte, Einzelalgorithmus, Genetik null |
+| Cluster sind genetisch getrennt | Nicht gestützt — Cluster-GWAS null |
+| Jede kausale Gen→Mechanismus-Kette in dieser Serie | Spekulativ (Gewissheit 0,25–0,40) |
+| Befunde ändern heute die klinische Praxis | Nein — reine Forschung; weder Gentest noch Therapie existiert |
+
+*Beitrag 3 von 3 (letzter) in der DecodeME-Primärtext-Serie. Vorher: [Zwei ME/CFS-Genarchitekturen](../decodeme-two-genetic-architectures/) · Von vorn beginnen: [Was das DecodeME-Paper tatsächlich sagt](../decodeme-what-the-paper-says/)*
+
+*Quellenprüfung: Jede Zahl in dieser Serie wurde gegen den vollständigen 45-seitigen Preprinttext geprüft, nicht nur gegen sein Abstract.*

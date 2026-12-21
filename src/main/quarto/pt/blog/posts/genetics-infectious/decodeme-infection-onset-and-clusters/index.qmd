@@ -1,0 +1,106 @@
+---
+title: "Parte 3: Genética do início infecioso, dois grupos de carga sintomática e os limites da evidência"
+description: "O sinal da OLFM4 concentra-se nos casos de início infecioso enquanto o estrato sem infeção não encontra nada. Dois grupos de carga sintomática seguem o tipo de início mas não têm assinatura genética. O que a evidência sustenta, o que não sustenta, e o que nos faria mudar de opinião."
+author: "Yannick Loth"
+date: "2026-12-23"
+categories: [Genetics, ME/CFS, Evidence, Patient Care]
+lang: pt
+---
+
+Cerca de 63 % dos participantes da DecodeME relataram uma infeção quando os seus sintomas de EM/SFC começaram, ou pouco antes @DecodeME2025. Durante anos esse número ficou sobretudo em segundo plano. As análises de 2026 colocam-no em primeiro plano.
+
+---
+
+## O sinal do início infecioso
+
+A DecodeME realizou análises genómicas separadas para os casos que relataram uma infeção no início (9.738 casos) e para os que não relataram (5.841 casos).
+
+A análise com início infecioso encontrou três loci significativos à escala genómica. A análise sem início infecioso encontrou **zero** @DecodeME2025.
+
+Um sinal marca a diferença: **OLFM4**. A sua estimativa de efeito foi quase três vezes maior nos casos de início infecioso (β = 0,095 ± 0,017, −log₁₀p = 7,59) do que no estrato sem infeção (β = 0,034 ± 0,022, −log₁₀p = 0,93), e atingiu significância genómica apenas no GWAS com início infecioso @DecodeME2025. A OLFM4 — uma atribuição de nível 2 ao gene mais próximo, não um gene causal colocalizado com eQTL — codifica a olfactomedina-4, uma proteína dos grânulos dos neutrófilos que suprime as respostas antibacterianas e inflamatórias: uma ponte plausível entre a biologia da resposta a infeções e o início da doença @DecodeME2025.
+
+O mesmo artigo enumera outros genes de resposta a infeções dentro dos oito intervalos associados: *BTN2A2* (butirofilina — discriminação de antigénios por células T), *RABGAP1L* (promove a expulsão de estreptococos e limita a replicação viral), *ZNFX1* (um sensor de ARN viral estimulado por interferão) e *TRIM38* (trava respostas excessivas a vírus de ADN) @DecodeME2025. E mais dois loci apontam para outra biologia: *SUDS3*, um regulador negativo da inflamação microglial (colocalizado em 22 tecidos), e *FBXL4*, cujas mutações mendelianas causam aumento da mitofagia e depleção do ADN mitocondrial @DecodeME2025.
+
+---
+
+## A ressalva que tem de viajar com ela
+
+O estrato sem infeção tem cerca de **40 % menos casos** do que o estrato com infeção, e o artigo não publica qualquer análise de potência específica por estrato @DecodeME2025. Com odds ratios tão pequenos (0,93–1,10 nos oito loci), o nulo desse estrato está confundido com menor potência.
+
+Portanto, a afirmação exata é:
+
+- **Sustentado:** a associação da OLFM4 é mais forte nos casos de início infecioso, e a análise com início infecioso encontrou três loci significativos enquanto a análise sem infeção não encontrou nenhum.
+- **Sugestivo, não estabelecido:** que o EM/SFC com início infecioso e sem início infecioso sejam populações geneticamente distintas.
+- **Testável agora:** um teste formal de interação estado de infeção × variante na OLFM4, e uma consulta com potência suficiente na replicação pendente do UK Biobank @DecodeME2025.
+
+O documento primário mantém isto como hipótese, com a ressalva de potência anexada.
+
+---
+
+## Dois grupos de carga sintomática — clínicos, não genéticos
+
+Uma segunda análise da DecodeME (St-Jean et al., julho de 2026) agrupou 19.019 participantes por perfil de sintomas @StJean2026SymptomClusters. Emergiram dois grupos:
+
+| | Carga sintomática elevada (HSBC) | Carga sintomática mais baixa (LSBC) |
+|---|---|---|
+| Proporção de participantes | 57 % | 43 % |
+| Perfil | Mais sintomas em todos os domínios, mais comorbilidades, maior gravidade da doença | Menos sintomas nos domínios |
+| Ligação ao início | Início infecioso aOR 1,24 (1,15–1,35); início desconhecido aOR 1,30 (1,18–1,43) vs não infecioso | Grupo de referência para a ligação ao início |
+| Sexo | Mulheres sobrerrepresentadas; maior prevalência global de sintomas | — |
+| Genética | **Nenhuma variante associada à pertença ao grupo** | — |
+
+Leia essa última linha com atenção: os subtipos clínicos são reais e ligados ao início, mas **não são geneticamente distintos** dentro da coorte da DecodeME. O sinal de *OLFM4* estratificado por infeção e os grupos de carga sintomática alinham-se — os casos desencadeados por infeção são mais sintomáticos e carregam o sinal de OLFM4 mais forte —, mas ambas as análises assentam na **mesma coorte**. São uma convergência dentro da mesma coorte, não duas replicações independentes.
+
+---
+
+## Os limites de toda a base de evidência
+
+Cada afirmação acima herda as mesmas condições-limite. Não são notas de rodapé; são a forma como deve ler a série:
+
+1. **Os três artigos primários são preprints.** Sem revisão por pares. Carregam um teto de certeza de 0,50 segundo as regras de avaliação de evidência do projeto.
+2. **Apenas ascendência europeia.** A coorte da DecodeME é 96,5 % branca; a coorte de descoberta do biobanco é britânica branca. A generalização a outras ascendências é desconhecida.
+3. **Viés de recrutamento pela internet.** 84,5 % mulheres (vs 79,4 % na coorte inglesa G93.3 — G93.3 é o código CID-10 de síndrome de fadiga pós-viral), menos participantes mais velhos, e os rótulos de gravidade inclinam-se para ligeiro/moderado segundo as definições NICE — embora 13,2 % dos casos genotipados fossem graves ou muito graves (12,4 % graves, 0,8 % muito graves, 28,7 % ligeiros, 58,2 % moderados).
+4. **Nenhuma análise de locus × gravidade** está publicada — os resultados genéticos não estão estratificados por gravidade em parte alguma desta base de evidência.
+5. **Nível de tecido ≠ nível de tipo celular.** O enriquecimento da DecodeME é ao nível do tecido (13/13 tecidos cerebrais por MAGMA); não inclui qualquer análise de tipo celular. As afirmações sobre tipos celulares vêm de análises separadas de atlas de referência do mesmo GWAS @Duncan2025cellTypeBrain @Siletti2023.
+6. **Os cromossomas X e Y não foram testados.** Sem viés de sexo nos oito loci; a prevalência feminina de ~80 % continua geneticamente inexplicada.
+7. **Peculiaridades do relato.** O «quatro loci associados a p < 0,05» do resumo omite que nenhum sobreviveu à correção; o tamanho da amostra da replicação R-2 difere entre a Tabela 4 e o texto do preprint. As Tabelas Suplementares S1–S8 não foram verificadas independentemente.
+
+---
+
+## O que nos faria mudar de opinião
+
+| Se isto for verdade | Então esta afirmação falha |
+|---|---|
+| Um teste formal de interação não mostra heterogeneidade OLFM4 × início | A especificidade do início infecioso colapsa |
+| A subamostragem com n emparelhado (5.841 vs 5.841) elimina a diferença entre estratos | O nulo sem infeção era pura potência |
+| A replicação pendente da DecodeME dirigida ao UKB replica <4/8 loci | O determinismo da seleção de casos enfraquece |
+| A fenotipagem dupla numa subamostra mostra loci sobrepostos | A história das duas arquiteturas colapsa |
+| Um GWAS do cromossoma X encontra sinais | A predominância feminina ganha uma âncora genética |
+| A estrutura dos grupos não se reproduz noutra coorte | O achado clínico de dois grupos enfraquece |
+
+---
+
+## Como ler a próxima manchete de genética do EM/SFC
+
+- **Verifique a seleção de casos.** Casos comunitários definidos por critérios ou casos codificados em biobancos? A resposta pode decidir os loci que obtém.
+- **Verifique o nível de correção.** Um p < 0,05 nominal não é uma replicação; corrigido para testes múltiplos é.
+- **Verifique o tamanho do efeito.** Odds ratios perto de 1 excluem a previsão individual, diga o que disser o comunicado de imprensa.
+- **Verifique a separação de níveis.** «Nenhum enriquecimento em tipos celulares imunitários» e «genes imunitários entre os loci líderes» podem ambas ser verdadeiras.
+- **Não compre um teste genético para EM/SFC.** Não existe, e os tamanhos de efeito explicam porquê.
+
+---
+
+## Estimativa de certeza
+
+| Afirmação | Certeza |
+|---|---|
+| Sinal da OLFM4 mais forte no início infecioso; estrato sem infeção nulo | Moderada — preprint, teto 0,50; confundida com potência |
+| Genes de resposta a infeções entre os loci líderes da DecodeME | Moderada — nível de anotação |
+| Dois grupos de carga sintomática, ligados ao início | Moderada — coorte única, algoritmo único, genética nula |
+| Os grupos são geneticamente distintos | Não sustentado — GWAS dos grupos nulo |
+| Cada cadeia causal gene→mecanismo desta série | Especulativa (certeza 0,25–0,40) |
+| Os achados mudam hoje a prática clínica | Não — apenas investigação; não existe teste genético nem terapia |
+
+*Entrada 3 de 3 (última) da série sobre o texto primário da DecodeME. Anterior: [Duas arquiteturas genéticas do EM/SFC](../decodeme-two-genetic-architectures/) · Recomeçar: [O que o artigo da DecodeME diz realmente](../decodeme-what-the-paper-says/)*
+
+*Fontes: cada número desta série foi verificado contra o texto integral do preprint de 45 páginas, não apenas contra o seu resumo.*
