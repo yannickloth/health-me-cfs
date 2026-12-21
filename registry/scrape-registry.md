@@ -1867,3 +1867,13 @@ So the KEEPS data sits **inside** the 34-RCT base through the `Espeland 2013` / 
 bodies** (same trial data), which is stronger than the "Independence is not established" wording the
 appendix carried. File metadata note: the supplementary PDF's Author field is **Lisa Mosconi**
 (Andy's co-author), consistent with the disclosed Mosconi↔Andy overlap.
+
+### DecodeME2025 full-text PDF acquisition (2026-12-21; filing of the primary preprint PDF)
+
+The DecodeME preprint had been integrated via medRxiv metadata, secondary analyses (mecfsscience.org) and the published locus list, but no full-text PDF existed on disk. The official preprint PDF (University of Edinburgh, Institute of Genetics and Cancer hosting) was downloaded and filed per the naming contract.
+
+| URL | Source | Scraped | Integrated | Target |
+|-----|--------|---------|------------|--------|
+| https://institute-genetics-cancer.ed.ac.uk/sites/default/files/2026-05/2025-08-03%20DecodeME%20Preprint.pdf | institute-genetics-cancer.ed.ac.uk (curl, 200, 6,175,203 B, 45 pages, PDF 1.7) | 2026-12-21 | 2026-12-21 | Literature/genetics/DecodeME2025/DecodeME2025.pdf — primary full text for existing bib key DecodeME2025; folder renamed from Literature/biomarkers/genetics/DecodeME_2025_GWAS per AuthorYEARkey contract; abstract.txt rewritten with verbatim abstract from PDF |
+
+**Result:** PDF identity verified against bib entry DecodeME2025 (title match; embargo date 6 Aug 2025 = medRxiv DOI 10.1101/2025.08.06.25333109). Abstract-level sidecar gene list (BTN2A2, OLFM4, RABGAP1L, CA10, ARFGEF2) confirmed verbatim against PDF p.2. Enables fragment-fidelity verification of existing @DecodeME2025 citations against the true full text.

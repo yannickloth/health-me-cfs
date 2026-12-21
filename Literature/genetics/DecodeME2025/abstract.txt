@@ -1,0 +1,48 @@
+DecodeME Genetics Consortium (Bretherick AD, Boutin T, Dibble JJ, et al.) (2025).
+Initial findings from the DecodeME genome-wide association study of myalgic
+encephalomyelitis/chronic fatigue syndrome. medRxiv preprint (embargo lifted 6 Aug 2025 BST).
+DOI: 10.1101/2025.08.06.25333109
+
+TITLE: PREPRINT: Initial findings from the DecodeME genome-wide association study of
+myalgic encephalomyelitis/chronic fatigue syndrome
+
+AUTHORS: DecodeME Consortium; author list at end of manuscript (first authors:
+Andrew D. Bretherick, Thibaud Boutin, Joshua J. Dibble)
+
+JOURNAL: medRxiv (preprint, not peer-reviewed)
+DOI: 10.1101/2025.08.06.25333109
+PMID: none (preprint)
+URL (full-text PDF, this file's source): https://institute-genetics-cancer.ed.ac.uk/sites/default/files/2026-05/2025-08-03%20DecodeME%20Preprint.pdf
+RETRIEVED: 2026-12-21 (6,175,203 bytes, 45 pages, PDF 1.7)
+BIB KEY: DecodeME2025 (src/main/typst/mecfs/bib/genetics-epigenetics.bib)
+FILED: Literature/genetics/DecodeME2025/DecodeME2025.pdf
+
+ABSTRACT (verbatim, from PDF p.2):
+
+Myalgic encephalomyelitis / chronic fatigue syndrome (ME/CFS) is a common, poorly
+understood disease that has no effective treatments, and has long been underserved by
+scientific research and national health systems. It is a sex-biased disease towards females that
+is often triggered by an infection, and its hallmark symptom is post-exertional malaise. People
+with ME/CFS often report their symptoms being disbelieved. The biological mechanisms
+causing ME/CFS remain unclear. We recruited 21,620 ME/CFS cases and performed genomewide association studies (GWAS) for up to 15,579 cases and 259,909 population controls with
+European genetic ancestry. In these GWAS, we discovered eight loci that are significantly
+associated with ME/CFS, including three near BTN2A2, OLFM4, and RABGAP1L genes that act
+in the response to viral or bacterial infection. Four of the eight loci (RABGAP1L, FBXL4, OLFM4,
+CA10) were associated at p < 0.05 with cases ascertained using post-exertional malaise and
+fatigue in the UK Biobank and the Netherlands biobank Lifelines. We found no evidence of
+sex-bias among discovered associations, and replicated in males two genetic signals
+(ARFGEF2, CA10) discovered in females. The ME/CFS association near CA10 colocalises with a
+known association to multisite chronic pain. We found no evidence that the eight ME/CFS
+genetic signals share common causal genetic variants with depression or anxiety. Our findings
+suggest that both immunological and neurological processes are involved in the genetic risk
+of ME/CFS.
+
+KEY HEADLINE NUMBERS (verified against full text):
+- 21,620 cases recruited; up to 15,579 cases vs 259,909 controls (European ancestry)
+- 8 genome-wide significant loci
+- Infection-response genes: BTN2A2, OLFM4, RABGAP1L
+- Partial replication (p<0.05, UK Biobank + Lifelines): RABGAP1L, FBXL4, OLFM4, CA10
+- Male replication of female signals: ARFGEF2, CA10
+- CA10 locus colocalises with multisite chronic pain
+- NO shared causal variants with depression or anxiety
+- No sex-bias among the discovered associations
