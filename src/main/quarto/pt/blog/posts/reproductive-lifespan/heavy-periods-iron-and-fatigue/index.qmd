@@ -1,0 +1,90 @@
+---
+title: "Menstruações abundantes, ferro baixo e fadiga — a ferritina que o seu exame não assinala"
+description: "Sangramento menstrual excessivo é relatado por 74 % das mulheres com EM/SFC contra 43 % dos controlos, e perda mensal de sangue significa perda mensal de ferro. Dois ensaios aleatorizados em mulheres não anémicas que menstruam — ferro intravenoso e ferro oral — relataram ambos benefício na fadiga com ferro em níveis de ferritina que não produzem diagnóstico de anemia. O resultado oral é uma média de coorte abaixo de ferritina 50; o sinal intravenoso mais forte situou-se em 15, o próprio limiar do laboratório. Doentes com EM/SFC e sangramento abundante mostram também um padrão de sequestro de ferro que torna a ferritina sozinha difícil de ler. O que medir, o que significam os números, e o que nunca autoprescrever."
+author: "Yannick Loth"
+date: "2026-12-18"
+categories: [Reproductive Lifespan, Iron, Fatigue, Diagnostics, Treatment]
+lang: pt
+---
+
+A sua ferritina é 18 e a sua hemoglobina é normal, por isso os seus resultados voltam «normais» e a fadiga continua sem explicação. Sangra sete dias por mês, fá-lo desde os catorze anos, e ninguém juntou esses dois factos. A literatura de ensaios diz que pode ser exatamente o perfil que responde ao ferro, e o sinal mais forte nesses ensaios está no próprio limiar do laboratório, não confortavelmente abaixo dele. A ordem importa: meça primeiro, porque uma cifra de ferritina sozinha não é razão para tomar ferro.
+
+---
+
+## Primeiro, um aviso claro
+
+*Não sou médico, e isto não é uma recomendação de suplementos. O ferro não é um aditivo benigno: o excesso de ferro é tóxico, a sobrecarga de ferro tem uma causa genética comum (hemocromatose) que tem de ser excluída, o ferro intravenoso acarreta risco de reação à perfusão, e a suplementação não monitorizada em alguém que não tem carência é um tratamento com danos reais. A ferritina também sobe com a inflamação, por isso uma ferritina «normal» durante uma crise pode esconder uma verdadeira carência. Análises de sangue e um prescritor decidem isto, não um fio de fórum.*
+
+---
+
+## A versão curta, se só ler uma parte
+
+- **A carga ginecológica na EM/SFC inclui o sangramento.** Em trabalho de casos e controlos de base populacional, o sangramento menstrual excessivo foi relatado por **74 % dos casos de EM/SFC contra 43 % dos controlos**, a histerectomia por **55 % contra 19 %**, a dor pélvica por 22 % contra 2 %, e a endometriose por 36 % contra 17 % @boneva2015menopause @boneva2011gynecological.
+- **Perda mensal de sangue é perda mensal de ferro.** O eixo reprodutivo na EM/SFC é, em termos de ferro, sobretudo um problema de **carência**: menstruações abundantes e exigência da gravidez.
+- **Há ensaios aleatorizados da intervenção óbvia — numa população próxima, não na EM/SFC.** Um ECA duplo-cego de 90 mulheres pré-menopáusicas não anémicas com ferritina ≤ 50 µg/L deu ferro sacarato intravenoso (800 mg) ou placebo; o benefício concentrou-se no subgrupo **ferritina ≤ 15 µg/L** (fadiga 1.8 contra 0.4 pontos, p = 0,005; 82 % contra 47 % melhoraram, p = 0.03) @Krayenbuehl2011. Um ECA multicêntrico maior e independente de 198 mulheres não anémicas que menstruam com ferritina < 50 µg/L, sulfato ferroso oral 80 mg/dia durante 12 semanas — reduziu a fadiga em 47.7 % contra 28.8 % com placebo (p = 0.02), sem melhoria na qualidade de vida, depressão ou ansiedade @Vaucher2012.
+- **Ambos os sinais trazem uma bandeira metodológica, e é a honesta.** O resultado 82 %-contra-47 % é uma **análise de subgrupo** (a própria lista de limitações do documento primário: análise de subgrupo para o efeito principal, centro único, apenas mulheres), e o braço de perfusão relatou mais eventos adversos que o placebo (21 % contra 7 %) @Krayenbuehl2011. Um limite de subgrupo é uma hipótese sobre onde o benefício se concentra, não um ponto de corte validado.
+- **O limiar é o ponto, e não há limiar acordado.** A OMS define carência de ferro abaixo de 15 µg/L; a maioria dos laboratórios clínicos assinala-o abaixo de 12–15 µg/L (`µg/L` e `ng/mL` são o mesmo número; este artigo usa `µg/L`); e os limiares de ferritina usados nesta literatura para definir «baixo» vão de abaixo de 12 a abaixo de 50. Ambos os ensaios recrutaram em 50, e o sinal mais forte estava em 15. Isso é evidência direta de que não existe consenso sobre onde acabam as reservas normais de ferro e começa a carência funcional @Vaucher2012 @Krayenbuehl2011. No ensaio oral, a fadiga melhorou com ferro **como média de coorte** entre mulheres recrutadas abaixo de 50 — um nível que os laboratórios reportam como normal; o ensaio não mostrou benefício por faixas escalonadas. No ensaio intravenoso, o sinal concentrou-se em ≤ 15 µg/L — no limiar do laboratório, não claramente abaixo dele. «A sua ferritina é normal» não é a mesma frase que «o seu ferro lhe basta».
+- **A extrapolação para a EM/SFC é uma inferência.** O ensaio recrutou mulheres pré-menopáusicas com fadiga e ferritina baixa — uma população que se sobrepõe à descrição da EM/SFC, e que não é EM/SFC.
+- **A transição inversa é especulação, e um aviso.** O fim da menstruação para a excreção mensal de ferro; um relato acumulação-de-ferro → ferroptose do agravamento pós-menopáusico existe com certeza 0.20. É uma proposta de estudo, não um plano.
+
+---
+
+## Porque é esta a página mais acionável da série
+
+A maior parte do material da vida reprodutiva acaba em «não existe ensaio». Esta acaba em «existem dois ensaios independentes, numa população próxima, e ambos relatam benefício na fadiga com ferro em mulheres com hemoglobina normal».
+
+A ligação à EM/SFC é a história de sangramento, e não é subtil nos dados populacionais: sangramento menstrual excessivo em 74 % contra 43 %, histerectomia em 55 % contra 19 % @boneva2015menopause. Esses números vêm das coortes de um grupo de investigação, incluem menopausa cirurgicamente induzida dentro das médias de idade de menopausa (ver [o intervalo de onze anos](../the-eleven-year-gap/index.qmd)), e correlacionam-se com endometriose e dor pélvica (ver [a endometriose está ligada, o SOP não](../endometriosis-linked-pcos-not/index.qmd)). O que sugerem ao pé da cama, a partir dessa única coorte, é simples: uma grande fração das mulheres nela tinha um padrão de sangramento que drena ferro todos os meses, durante décadas — o que é razão para medir ferro nesta população, não uma medição de quão comum esse padrão é.
+
+Os ensaios de intervenção fornecem depois a parte quantitativa. Mulheres pré-menopáusicas não anémicas — hemoglobina normal, por isso nenhum diagnóstico de anemia, por isso nenhuma bandeira de anemia — com ferritina em ou abaixo de 50 µg/L foram aleatorizadas para ferro intravenoso ou placebo, em duplo-cego. Em todo o grupo o sinal foi modesto. Dentro do subgrupo com ferritina em ou abaixo de **15 µg/L**, a fadiga melhorou substancialmente mais do que com placebo, e a proporção que melhorou foi de 82 % contra 47 % @Krayenbuehl2011. No ano seguinte, um ensaio maior, independente e multicêntrico usou a via oral — **198 mulheres não anémicas que menstruam com ferritina abaixo de 50 µg/L**, sulfato ferroso 80 mg elementares por dia durante 12 semanas — e relatou fadiga a cair 47.7 % contra 28.8 % com placebo (p = 0.02), sem **nenhuma** melhoria significativa na qualidade de vida, depressão ou ansiedade @Vaucher2012. Dois ensaios, duas vias, uma mensagem consistente: o ferro ajudou a fadiga em mulheres cuja hemoglobina era normal e cuja ferritina estava em ou abaixo de 50, uma banda que não produz diagnóstico de anemia. O benefício ficou confinado a uma pontuação de fadiga. Não se estendeu à qualidade de vida, depressão ou ansiedade.
+
+Seguem-se duas coisas. Primeiro, a banda de entrada de nenhum dos dois ensaios produz diagnóstico de anemia — o resultado do ensaio oral é uma média de coorte entre mulheres abaixo de 50, e o sinal intravenoso estava em 15: no limiar do laboratório, não claramente abaixo. Segundo, **nenhuma das duas populações dos ensaios foi selecionada para EM/SFC**, por isso estender o resultado à fadiga da EM/SFC é um passo razoável e explicitamente inferencial: a variável partilhada é a carência de ferro com fadiga, não o diagnóstico de EM/SFC.
+
+---
+
+## A confusão perimenstrual, na sua outra direção
+
+Em [o artigo da sonda cíclica](../your-cycle-is-a-drug-trial/index.qmd), o argumento corria numa direção: um fármaco que deixa de funcionar nos dias 1–3 pode estar a falhar num corpo com uma queda de hemoglobina e uma noite quebrada, não num corpo cujos recetores perderam a potenciação pelo estrogénio.
+
+Corre também na outra direção. Uma mulher que conclui que a sua EM/SFC «piora» ao longo do mês pode estar a ver uma onda de fadiga mediada pelo ferro, sobreposta a uma perda de sono por dor. Isso não é uma crise hormonal, e não responderá a nada hormonal. Responde a que o sangramento seja quantificado e o ferro seja reposto, sob supervisão.
+
+---
+
+## O que pedir, especificamente
+
+**Traga a história de sangramento em números, não em adjetivos.** Ciclos por ano, dias de sangramento, pensos ou tampões por hora no mais forte, coágulos, enxurradas, mudanças noturnas, e o efeito na função diária. «Abundante» não é uma variável clínica; «empapar um penso de hora a hora durante três horas» é. Note que empapar um penso de hora a hora é em si um sinal de urgência, não um número para guardar para uma visita posterior (ver o aviso abaixo). O registo tem um custo, e esta é uma doença em que registar é esforço: uma linha por dia basta, e basta pedir a uma **cuidadora que faça a contagem** nos dias mais fortes para não estar a registar durante a semana que dói. Se manter a contagem lhe custa mais do que diz ao clínico, diga o pior dia por palavras e traga a receita de qualquer método hormonal que use.
+
+**Peça o painel, e peça que seja interpretado, não apenas reportado:**
+
+- **Hemograma completo** — hemoglobina e índices eritrocitários (volume corpuscular médio, amplitude de distribuição dos glóbulos vermelhos).
+- **Ferritina sérica**, lida em conjunto com a **proteína C reativa**, porque a ferritina é um reatante de fase aguda e sobe com inflamação, infeção e crises — exatamente quando uma verdadeira carência é mais provável de ficar mascarada.
+- **Saturação da transferrina**, que é a outra metade do quadro e não um duplicado da ferritina. De uma forma específica da EM/SFC: uma linha de estudos relata doentes com SFC com **ferro sérico baixo, ferritina elevada e saturação da transferrina reduzida** — um padrão de sequestro de ferro impulsionado por IL-6 e hepcidina, não uma carência verdadeira @Swiatczak2022 @Morceau2010. Essa combinação é a razão pela qual um único número não pode decidir isto: ferritina alta com saturação baixa não é «repleto», e ferritina baixa com saturação baixa é outra pergunta ainda. Uma saturação da transferrina acima de cerca de **45 %** é o estímulo padrão para investigar sobrecarga de ferro antes de alguém suplementar.
+- **Teste de hemocromatose (HFE)** onde a saturação esteja elevada, haja história familiar, ou se esteja a considerar suplementação a longo prazo.
+- **Serologia de doença celíaca e B12/folato** onde a absorção seja plausivelmente um contribuinte.
+
+**Pergunte qual é o alvo, e quando é o recontrolo.** O sinal do ensaio estava em ferritina ≤ 15 µg/L, o limiar de carência da OMS é 15 µg/L, as bandeiras de laboratório estão em 12–15, e os critérios de entrada dos ensaios iam até 50 @Krayenbuehl2011 @Vaucher2012 — por isso as perguntas defensáveis são «para que número estamos a tratar, e quando voltamos a medir para saber se funcionou?» Um plano de reposição sem data de recontrolo não é um plano. Duas coisas tornam isto barato: a maior parte do painel abaixo é **uma colheita de sangue numa visita**, e as populações dos ensaios eram mulheres ambulantes e que menstruam — por isso, para uma doente confinada em casa, a extensão à EM/SFC é inferencial duas vezes, e diferir parte do painel é uma escolha clínica válida, não um fracasso.
+
+**Pergunte pelas vias, e pela farmacologia da via.** O ferro oral foi a intervenção no ensaio maior: sulfato ferroso 80 mg elementares por dia durante 12 semanas @Vaucher2012. Isso é um protocolo de ensaio, não uma instrução de dosagem para si. A absorção é limitada pela hepcidina. Uma dose de cerca de 60 mg elementares ou mais eleva a hepcidina durante cerca de 24 horas, e volta perto da linha de base às 48, por isso uma dose no dia seguinte aterra num canal bloqueado enquanto uma dose em dias alternados não. É por isso que o ferro oral uma vez ao dia ou em dias alternados é hoje prática comum. Pergunte em que esquema está, e porquê. A razão habitual de a reposição oral falhar é a tolerância: náusea, dor epigástrica, obstipação. O envolvimento gastrointestinal é comum na EM/SFC, por isso o ferro oral a falhar é um problema da via, não uma falha da sua força de vontade.
+
+O ferro intravenoso foi a intervenção no ensaio mais pequeno @Krayenbuehl2011, com mais eventos adversos que o placebo (21 % contra 7 %). Acarreta o risco de reação à perfusão, mais um que depende da preparação: o carboximaltosato férrico e o derisomaltose férrico podem causar hipofosfatemia mediada por FGF23, por vezes prolongada. Os seus sintomas são fadiga, fraqueza muscular e dor óssea, por isso é indistinguível de um agravamento da doença, e os casos graves progridem para osteomalacia. O sacarato férrico, a preparação usada naquele ensaio, acarreta um risco menor. **Pergunte que preparação intravenosa é proposta, e peça um controlo de fosfato se se sentir pior após uma perfusão.**
+
+A absorção oral depende do ácido gástrico, por isso um inibidor da bomba de protões atenua-a; esse fármaco aparece na prescrição da EM/SFC e na discussão do osso. O ferro oral também tem de ser separado por horas da levotiroxina, do cálcio, dos antiácidos, e do magnésio, zinco ou suplementos multivitamínicos, que todos o quelam. Isso inclui o cálcio que esta série recomenda noutros lugares (ver [Ossos quando mal se consegue mover](../bones-when-you-cannot-move/index.qmd)). Seguir ambos os artigos ao mesmo tempo, sem espaçamento, é uma forma fiável de tomar ferro que nunca aterra. Nomeie essas interações na consulta, antes de começar, em vez de as descobrir depois.
+
+**Não comece ferro a partir de uma cifra de ferritina sozinha.** Duas das formas como isto corre mal são comuns: suplementar alguém cuja ferritina já é normal-e-inflamatória, e suplementar alguém com doença de sobrecarga de ferro não diagnosticada. Nenhuma é descuido; ambas são razões para um clínico ler o painel, não o número. E uma linha de segurança, dita antes dos passos práticos: **o sangramento que empapa um penso ou tampão de hora a hora, a passagem de coágulos grandes, ou o sentir-se prestes a desmaiar é uma avaliação de emergência, não uma conversa sobre ferritina.**
+
+---
+
+## A transição inversa — especulação etiquetada, com o parágrafo de segurança anexado
+
+A imagem espelho não examinada: quando a perda de sangue menstrual para, a excreção mensal de ferro para com ela, e décadas de acumulação podem deixar reservas em excesso. O excesso crónico de ferro impulsiona o stress oxidativo da química de Fenton e a ferroptose — morte celular dependente de ferro com uma linha direta para a disfunção mitocondrial, o tema central da EM/SFC. Nesse relato, algumas mulheres que pioram *depois* da menopausa estariam a piorar por uma razão não hormonal, e a intervenção seria a **redução** do ferro, não a reposição.
+
+Certeza 0.20, e o documento primário anexa o aviso à especulação em si: **isto não deve ser posto em prática sem um clínico.** A flebotomia e a restrição de ferro acarretam os seus próprios riscos, incluindo anemia; a carência de ferro continua muito mais comum que a sobrecarga de ferro na EM/SFC; e nenhum ensaio apoia o mecanismo. O seu teste declarado é uma comparação de mulheres pós-menopáusicas com EM/SFC e história pré-menopáusica de sangramento abundante contra controlos pós-menopáusicos, olhando para ferritina, saturação da transferrina e marcadores de peroxidação lipídica, acompanhados contra a gravidade da fadiga. Leia-o como uma proposta de estudo, e note a armadilha: o mesmo biomarcador (ferritina) aponta para intervenções opostas em extremos opostos da vida reprodutiva, que é precisamente por que um único número não pode carregar uma decisão de autotratamento.
+
+---
+
+## O essencial
+
+Uma história de sangramento abundante é comum na EM/SFC, a perda mensal de sangue é perda mensal de ferro, e **dois ensaios aleatorizados independentes em mulheres não anémicas que menstruam — um intravenoso, um oral — relataram ambos benefício na fadiga com ferro em níveis de ferritina que não produzem diagnóstico de anemia** @Krayenbuehl2011 @Vaucher2012. Leia as suas formas com honestidade: o resultado oral é uma média de coorte entre mulheres recrutadas abaixo de 50, e o sinal intravenoso é uma análise de subgrupo em ou abaixo de 15 — o próprio limiar do laboratório. Nenhum dos ensaios recrutou doentes com EM/SFC. Essa é uma conversa concreta e testável: quantificar o sangramento, medir ferritina com PCR e saturação da transferrina, excluir sobrecarga, acordar um alvo e uma data de recontrolo, e tratar o sangramento em si como um problema ginecológico, não como uma nota de rodapé sobre fadiga. E mantenha a ideia espelho no seu lugar: uma especulação sobre menopausa, carga de ferro e ferroptose, com certeza 0.20, com um aviso de dano impresso por cima.
+
+**A seguir nesta série:** [Ossos quando mal se consegue mover](../bones-when-you-cannot-move/index.qmd) — descarga mecânica, perda de estrogénios, e um risco documentado em todas as outras populações imóveis e medido em nenhuma das de EM/SFC.
+
+Para a evidência do ferro, do sangramento e da história ginecológica totalmente citada, veja [@Loth2026website].
