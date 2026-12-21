@@ -305,6 +305,17 @@ The largest multi-ancestry GWAS of fibromyalgia (Kerrebijn et al.\ 2026, _Nature
 {{/* Phase 10a synthesis: shared central genetic architecture across fibromyalgia and ME/CFS */}}
 #include "subsec-22-fibromyalgia-gwas-kerrebijn-2026/syntheses/syn-fibromyalgia-genetics-shared-central-architecture.typ"
 
+=== DecodeME Follow-Ups 2026: Biobank GWAS, Infection Strata, Symptom Clusters
+<sec:decodeme-followups-2026>
+
+Three 2026 follow-ups from the DecodeME team reshape how the original eight-locus discovery (Section @sec:decodeme-genes) should be read: a biobank GWAS whose seven replicated loci are disjoint from DecodeME's and which nulls DecodeME's loci in return @Slaughter2026BiobankGWAS; the stratum analyses within DecodeME itself showing infection-onset specificity at _OLFM4_ and a null no-infection stratum @DecodeME2025; and a symptom-cluster analysis that formalises two burden subtypes while finding no genetic association with cluster membership @StJean2026SymptomClusters. All three are preprints (certainty capped at 0.50); none of the source papers stratified genetic results by severity.
+
+#include "subsec-23-decodeme-2026-followups/open-questions/oq-ascertainment-dependent-genetic-architecture.typ"
+
+#include "subsec-23-decodeme-2026-followups/hypotheses/hyp-infection-onset-genetic-specificity.typ"
+
+#include "subsec-23-decodeme-2026-followups/achievements/ach-decodeme-symptom-burden-clusters.typ"
+
 #include "subsec-21-glp1-genetics/sec-glp1-genetics.typ"
 
 ==== Computable Analyses Using Existing DecodeME Data

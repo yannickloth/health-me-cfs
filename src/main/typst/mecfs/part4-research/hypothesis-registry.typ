@@ -7675,3 +7675,44 @@ This registry collects all hypotheses, speculations, open questions, and predict
   prediction: [A controlled trial of the sequencing showing no benefit over a stimulant increase refutes the advice. A revision of the review is a change of opinion, not a test, and is not counted as one. No trial in perimenopausal women tests any specific sequencing in this cycle's search base - that is the absence this row registers, and it is bounded to the cycle's base.],
   treatment: [Screening advice only; does not authorise starting or changing a stimulant or hormone therapy in an ME/CFS patient.],
 )
+
+=== Entries added 2026-12-21: DecodeME 2026 follow-ups (reciprocal non-replication, infection strata, symptom clusters)
+
+#registry-entry(
+  [Which Genetic Architecture Is "ME/CFS Genetics"? Reciprocal Non-Replication Between DecodeME and Biobank GWAS],
+  type: "OQ",
+  certainty: "0.50 (tier cap: both sources preprint; raw 0.85/0.75 x population 1.00; band rule forbids weighting either competing explanation)",
+  evidence: [DecodeME2025: 8 GWS loci, community CCC/IOM+PEM cases (15,579), external replication null after multiple-testing correction (R-1 9/22 nominal; R-2 null). Slaughter2026BiobankGWAS: 7 loci replicated in disjoint UKB + All of Us cohorts (multi-evidence EHR phenotyping, 1,268 discovery cases), all disjoint from DecodeME's; DecodeME validation of 4 testable loci: 0/4 associated despite 83-100% power, MAFs differential between case groups. Reciprocal structure noted; competing explanations: (a) case-ascertainment determinism (supported by MAF differences + authors' own R-2 interpretation), (b) chance/power (small discovery cohort, no locus significant in all 3 cohorts).],
+  citations: [@DecodeME2025 @Slaughter2026BiobankGWAS],
+  mechanism: [Unresolved: the mechanism level (genes) is established separately per cohort; the question is whether the two architectures are one disease's genetics sampled two ways or two partially distinct populations. No causal claim is made by the pairing itself.],
+  class: [open question (competing explanations, equal certainty)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — oq:ascertainment-dependent-genetic-architecture],
+  prediction: [Dual-phenotyping one subsample under both schemes with a single genotyping: ascertainment-determinism predicts the architectures stay disjoint within the same individuals; chance/power predicts locus overlap at equalised n. Second test: DecodeME's pending UKB criteria-defined replication replicating >=4/8 loci supports ascertainment as driver; its failure weakens the claim.],
+  treatment: [None; research question. Constrains PRS/stratification plans built on either locus set alone.],
+)
+
+#registry-entry(
+  [Infection-Onset ME/CFS Carries a Partially Distinct Common-Variant Architecture],
+  type: "H",
+  certainty: "0.50 (tier cap: preprint; raw 0.85 x population 1.00; power caveat mandatory — no-infection stratum n=5,841, no stratum power analysis)",
+  evidence: [OLFM4 beta 0.095 +/- 0.017 (-log10p 7.59) in infection-onset (9,738 cases) vs beta 0.034 +/- 0.022 (-log10p 0.93) in no-infection stratum; OLFM4 genome-wide significant only in the infection-onset GWAS; no-infection stratum yielded zero GWS loci; cluster analysis (19,019): infectious onset aOR 1.24 (1.15-1.35) for high-symptom-burden cluster. OLFM4 = neutrophil granule suppressor of antibacterial/inflammatory responses. Evidence type: cross-sectional genetic association; not causal demonstration. Replication status: not yet replicated (internal stratum comparison only).],
+  citations: [@DecodeME2025 @StJean2026SymptomClusters],
+  mechanism: [Infection-response genetics concentrated where the reported trigger is an infection; OLFM4's neutrophil biology gives a candidate molecular handle, but the gene-to-trigger pathway is untested. The stratum null is power-confounded (G0 finding F-1); the claim is suggestive, not established.],
+  class: [hypothesis (genetic stratification)],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — hyp:infection-onset-genetic-specificity],
+  prediction: [(a) Formal infection x variant interaction test at OLFM4 significant; (b) OLFM4 associates in DecodeME's pending UKB replication only in PEM/infection-defined cases; (c) matched-n subsampling (5,841 vs 5,841) preserves the effect-size difference — if it vanishes, the specificity is a power artifact and the hypothesis is refuted.],
+  treatment: [None; if confirmed, onset type becomes a mandatory stratifier for infection-directed prevention trials.],
+)
+
+#registry-entry(
+  [DecodeME Symptom Space Splits into Two Burden Clusters — Clinically Distinct, Genetically Null],
+  type: "A",
+  certainty: "0.50 (tier cap: preprint; raw 0.60 x population 1.00)",
+  evidence: [k-modes clustering, 19,019 DecodeME participants: high symptom burden cluster 57% / lower 43%; high-burden = more comorbidities + greater severity; infectious onset aOR 1.24 (1.15-1.35), unknown onset aOR 1.30 (1.18-1.43) vs non-infectious; females over-represented in high-burden cluster. GWAS of cluster membership: no variant significant.],
+  citations: [@StJean2026SymptomClusters],
+  mechanism: [None claimed: the achievement is phenomenological (burden strata exist and track onset type); the null genetics explicitly bounds against genetic interpretation of the clusters.],
+  class: [achievement (clinical structure) + null bound],
+  chapter-ref: [ch14: subsec-23 DecodeME 2026 follow-ups — ach:decodeme-symptom-burden-clusters],
+  prediction: [Two-cluster structure reproduces under latent-class analysis and in an independent cohort (SolveCFS) with kappa > 0.6; cluster-membership GWAS powered for OR >= 1.2 remains null. Failed reproduction or significant cluster-genetic association at adequate power refutes the achievement as stated.],
+  treatment: [None directly; provides a measurable severity-adjacent stratifier for trial design.],
+)

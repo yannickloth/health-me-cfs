@@ -21840,16 +21840,46 @@ individuals. Evidence spans iron, magnesium, vitamin B12, vitamin D, and thyroid
     *Full Citation:*: DecodeME Genetics Consortium, Bretherick AD, Boutin T, Dibble JJ, et al. Initial findings from the DecodeME genome-wide association study of myalgic encephalomyelitis/chronic fatigue syndrome. _medRxiv_. 2025.
     *DOI:*: 10.1101/2025.08.06.25333109
     *Key Findings:*:
-        - Largest ME/CFS GWAS: 15,579 cases vs 259,909 controls
-        - 8 genome-wide significant loci identified
-        - MAGMA analysis showed brain tissue enrichment in all 13 brain tissues
-        - Genes implicated in immune function (BTN2A2, OLFM4, RABGAP1L) and neurological processes (CA10, ARFGEF2)
+        - Largest ME/CFS GWAS: 15,579 European-ancestry cases vs 259,909 controls (21,620 recruited; CCC/IOM + PEM required); six GWAS incl. sex and infection-onset strata
+        - 8 genome-wide significant loci: RABGAP1L, BTN2A2, FBXL4, SUDS3/TAOK3, OLFM4, CCPG1, CA10, ARFGEF2/CSE1L; SNP h2l = 0.095 (SD 0.006)
+        - MAGMA: expression enrichment in all 13 significant tissues of 54 — all brain regions (tissue-level only; no cell-type analysis)
+        - Genes implicated in immune function (BTN2A2, OLFM4, RABGAP1L; +ZNFX1, TRIM38) and neurological processes (CA10, ARFGEF2/CSE1L, SUDS3)
+        - OLFM4 effect stronger in infection-onset cases (beta 0.095 vs 0.034); GWAS-No-Infection yielded ZERO significant loci
+        - SUDS3 = negative regulator of microglial inflammation (colocalised 22 tissues); CA10 colocalises with multisite chronic pain (PPH4 92.8%); no colocalisation with depression; HLA-DQA1*05:01 protective (provisional — LD-partner anomaly)
         - NO eMSN-specific findings reported (analysis was tissue-level, not cell-type specific)
-    *Conclusion:*: ME/CFS has genetic component with both immunological and neurological involvement. Brain tissue enrichment suggests striatal/basal ganglia relevance but eMSN not identified.
-    *Relevance:*: First large-scale genetic evidence for ME/CFS. Brain tissue enrichment is significant but broad. Critical null result: no eMSN-specific genes despite brain enrichment (tissue-level analysis, not cell-type specific). Not a refutation of eMSN hypothesis but indicates cell-type specific analysis required.
-    *Quality:*: High (large sample, rigorous methods, preprint)
-    *Certainty:*: 0.80
-    *Limitations:*: Preprint (not peer-reviewed); limited to European ancestry; case definition challenges; no cell-type specific analysis.
+    *Conclusion:*: ME/CFS has a genetic component with both immunological and neurological involvement (paper's own summary). Brain tissue expression enrichment suggests striatal/basal ganglia relevance but eMSN not identified.
+    *Relevance:*: First large-scale genetic evidence for ME/CFS. Critical replication caveat (verified against full text 2026-12-21): NO association survived multiple-testing correction in external replication (R-1 Lifelines+UKB: 9/22 nominal p\<0.05 incl. RABGAP1L/FBXL4/OLFM4/CA10; R-2 EHR-defined: null); UKB-targeted replication pending at preprint time. Abstract's "four loci associated at p\<0.05" omits the correction-level null. Internal inconsistency: R-2 n = 15,251/1,878,066 (Table 4) vs 14,250/1,433,490 (text). Reciprocal non-replication with Slaughter2026BiobankGWAS suggests case-ascertainment defines the detected genetic architecture.
+    *Quality:*: High (large sample, rigorous pre-registered methods, preprint)
+    *Certainty:*: 0.50 (tier cap: preprint; raw 0.85 corrected from 0.80 on 2026-12-21 primary-text re-read)
+    *Limitations:*: Preprint (not peer-reviewed); European ancestry only; no published journal version as of 2026-12-21; external replication null after correction; X/Y untested; no cell-type analysis; supplementary Tables S1–S8 not independently verified.
+
+=== Slaughter2026BiobankGWAS — Seven Replicated Biobank GWAS Loci (Reciprocal Non-Replication with DecodeME)
+    *Full Citation:*: Slaughter J, Labayle O, Roskams-Hieter B, Dibble JJ, McGrath SJ, Beentjes SV, Khamseh A, Ponting CP. Seven replicated genomic associations of myalgic encephalomyelitis/chronic fatigue syndrome: a biobank study. _medRxiv_. 2026.
+    *DOI:*: 10.64898/2026.09.09.26362115
+    *Key Findings:*:
+        - UKB TarGene GWAS, multi-evidence phenotyping: 1,268 cases / 113,132 controls; 176 variants FDR < 5%
+        - Seven loci replicated across disjoint UKB (319 cases) and All of Us (371 cases) cohorts: ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1
+        - CLYBL credible set colocalises with reduced CLYBL expression in putamen (PP.H4 = 0.994); Arg259 stop-gain not associated
+        - DecodeME validation: 0 of 4 testable replicated variants associated in 2,143 DecodeME cases despite 83–100% power; MAFs differential between DecodeME and biobank cases
+    *Conclusion:*: First ME/CFS genetic associations to replicate in independent (biobank) cohorts — but the replicated loci are disjoint from DecodeME's eight; case-ascertainment (community CCC/IOM recruitment vs multi-evidence EHR phenotyping) determines which genetic architecture is detected.
+    *Relevance:*: Reframes the DecodeME loci as phenotype-specific rather than disease-universal. Both discoveries are internally robust and mutually non-replicating: the ME/CFS "genetic architecture" is plural, contingent on how cases are defined. Directly constrains PRS/stratification plans built solely on DecodeME loci.
+    *Quality:*: Moderate-high (modest discovery n, dual-cohort replication, rigorous phenotyping; preprint)
+    *Certainty:*: 0.50 (tier cap: preprint; raw 0.75)
+    *Limitations:*: Preprint; discovery cohort small (1,268 cases); no locus significant in all three cohorts; non-replication in DecodeME could reflect power/ascertainment interplay, not absence of effect (authors' own caution); White British discovery.
+
+=== StJean2026SymptomClusters — DecodeME Symptom Clusters (Two Subgroups, Null Genetics)
+    *Full Citation:*: St-Jean C, Dibble JJ, Ponting CP, Prigge R. Cluster analysis of ME/CFS symptoms in DecodeME reveals two subgroups and a link to onset type. _medRxiv_. 2026.
+    *DOI:*: 10.64898/2026.06.29.26356818
+    *Key Findings:*:
+        - k-modes clustering of 19,019 DecodeME participants: high symptom burden cluster (57%) vs lower symptom burden cluster (43%)
+        - Infectious onset aOR 1.24 (95% CI 1.15–1.35), unknown onset aOR 1.30 (1.18–1.43) for high-symptom-burden membership vs non-infectious onset
+        - Females: higher overall symptom prevalence; over-represented in the high-burden cluster
+        - GWAS of cluster membership: NO variant significantly associated
+    *Conclusion:*: DecodeME's symptom space splits into two reproducible burden subtypes linked to onset type — but these clinical subtypes are not (yet) genetically distinct within the same cohort.
+    *Relevance:*: Supports infection-triggered severity gradient (complements OLFM4 infection-stratified effect in DecodeME2025) while nulling the expectation that symptom clusters map onto the eight GWAS loci. Subtype genetics awaits larger strata or different phenotypes.
+    *Quality:*: Moderate-high (very large n; single clustering method; null genetic result)
+    *Certainty:*: 0.50 (tier cap: preprint; raw 0.60)
+    *Limitations:*: Preprint; single clustering algorithm (k-modes, k=2 forced by metrics — alternative k not equally supported?); self-reported symptoms; cluster-membership GWAS underpowered for small effects.
 
 === Maccallini2025 — ME/CFS Disease Module (Metabolic Focus)
     *Full Citation:*: Maccallini P. Toward a Disease Module for ME/CFS: A Network-Based Gene Prioritization. _medRxiv_. 2025.

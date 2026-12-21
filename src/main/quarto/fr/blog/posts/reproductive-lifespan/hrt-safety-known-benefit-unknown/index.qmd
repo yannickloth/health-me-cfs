@@ -1,0 +1,100 @@
+---
+title: "TH et EM/SFC — la sécurité est connue, le bénéfice ne l'est pas"
+description: "Près d'un million de femmes donnent des chiffres de risque précis et dépendants de la voie : l'œstrogène-progestogène oral augmente le risque de caillot, le transdermique ne porte pas la même pénalité thrombotique de premier passage. Aucun essai randomisé n'a jamais testé si le traitement hormonal améliore l'EM/SFC. L'asymétrie, la ligne clinique POTS-ménopause, la double tranche mastocytaire, et les questions à poser à un prescripteur."
+author: "Yannick Loth"
+date: "2026-12-15"
+categories: [Reproductive Lifespan, HRT, Treatment, Safety, Pharmacology]
+lang: fr
+---
+
+Vous avez 51 ans, votre EM/SFC a fait un pas vers le bas depuis que les bouffées ont commencé, et vous avez lu qu'un traitement hormonal a aidé quelqu'un. Votre pharmacien peut vous citer le risque de caillot à deux décimales. Personne ne peut vous citer un chiffre pour ce que cela fait au malaise post-effort, parce que l'étude qui produirait ce chiffre n'a jamais été faite.
+
+Cet écart — des données de sécurité énormes, zéro donnée d'efficacité dans cette maladie — est tout l'article.
+
+---
+
+## D'abord, un avertissement clair
+
+*Je ne suis pas médecin. Le traitement hormonal de la ménopause est un médicament sur ordonnance avec de vrais risques quantifiés et de vraies contre-indications — y compris des antécédents personnels de thromboembolie veineuse, d'AVC, d'infarctus du myocarde, de cancer hormono-dépendant, et de saignement vaginal inexpliqué. Deux autres appartiennent à la conversation parce qu'ils sont fréquents dans la population que cette série adresse, et les niveaux de preuve diffèrent. **La migraine avec aura** est une contre-indication absolue aux doses d'éthinylestradiol utilisées en contraception hormonale combinée ; dans le traitement hormonal à dose de ménopause, c'est la raison standard pour laquelle un prescripteur choisit la voie transdermique plutôt qu'orale, et ce n'est pas une contre-indication à l'œstrogène vaginal à faible dose. **Le tabagisme** ajoute au risque de caillot et multiplie le risque d'infarctus et d'AVC de l'œstrogène oral, surtout après 35 ans, alors il appartient à l'arithmétique, pas à une note de bas de page. L'essoufflement soudain, la douleur thoracique, le gonflement d'une jambe d'un seul côté, ou les signes d'AVC — visage qui tombe, faiblesse ou engourdissement d'un côté, difficulté à parler, perte de vision soudaine — sont des urgences. Rien ici n'est une recommandation pour ou contre le traitement hormonal, et aucun choix de dose, de voie ou de schéma ne doit être fait hors d'un prescripteur qui a votre histoire complète.*
+
+---
+
+## La version courte, si vous ne lisez qu'une partie
+
+- **La sécurité est bien caractérisée et dépend de la voie.** Dans un essai cible émulé sur registre suédois de 919 614 femmes âgées de 50 à 58 ans (77 512 initiatrices d'un traitement hormonal), le traitement **oral** œstrogène-progestogène était associé à un risque élevé de thromboembolie veineuse (hazard ratio 1.61 en continu, 2.00 en séquentiel), l'œstrogène oral seul à un risque de MTEV (HR 1.57), et la **tibolone** à un risque accru de cardiopathie ischémique, d'infarctus cérébral et d'infarctus du myocarde (mais pas de MTEV) @Johansson2024HRTCardiovascular.
+- **La voie est la variable centrale de sécurité.** La preuve de revue systématique soutient que l'œstrogène **transdermique** porte un risque de MTEV plus bas que l'oral, parce qu'il évite le métabolisme hépatique de premier passage et l'effet procoagulant associé @Goldstajn2023transdermalOralHRT.
+- **L'utérus change le schéma, et la raison est le risque de cancer.** Si vous avez un utérus, l'œstrogène doit être opposé par un progestogène : **l'œstrogène non opposé cause une hyperplasie endométriale et augmente le risque de cancer de l'endomètre**, ce qui est toute la raison pour laquelle la progestérone fait partie du schéma. Le document primaire l'énonce comme une frontière dure, pas une préférence. **L'œstrogène vaginal (local) pour les symptômes génito-urinaires est l'exception sur l'exposition systémique.** Aux faibles doses étiquetées, son absorption est minimale, et la guidance dominante n'exige pas de progestogène pour la protection endométriale à ces doses — ce qui fait partie des raisons pour lesquelles c'est l'option la plus sûre dans la guidance dysautonomie ci-dessous. Les doses plus élevées, l'usage prolongé et tout saignement sont des décisions du prescripteur, et la règle d'opposition n'est pas ce dont il faut débattre à faible dose.
+- **L'efficacité dans l'EM/SFC n'est pas testée.** Il n'y a **aucun essai contrôlé randomisé de traitement hormonal dans l'EM/SFC**, et aucune cohorte prospective quantifiant si cela change la sévérité des symptômes de l'EM/SFC. Une justification n'est pas une preuve.
+- **Dans la dysautonomie, la guidance clinique est prudente, pas prohibitive.** Pour les femmes avec des symptômes ménopausiques significatifs et/ou une exacerbation du POTS autour de la transition de ménopause, le traitement hormonal peut être envisagé ; **l'œstrogène vaginal semble être l'option la plus sûre**, et l'œstrogène transdermique avec progestérone micronisée peut traiter les symptômes ménopausiques — avec des résultats à long terme dans le POTS explicitement inconnus @Blitshteyn2026POTSmenopause.
+- **L'axe mastocytaire rend la direction de l'effet individuelle.** L'estradiol peut amorcer les mastocytes vers l'activation dans les systèmes modèles, si bien qu'augmenter l'œstrogène peut aggraver les bouffées et les symptômes de type histamine chez une femme et aider une autre @Zaitsu2007estradiolMastCell.
+- **L'immobilité change l'arithmétique.** Les patientes alitées portent l'immobilité comme un facteur de risque indépendant de MTEV, ce qui déplace le calcul de la voie vers l'option au MTEV le plus bas et en fait une décision de prescripteur avec plus de poids dessus — une prudence graduée, pas une contre-indication générale.
+
+---
+
+## Les chiffres de sécurité, avec leur design attaché
+
+Les données de dommage les plus grandes et les plus actuelles pour les schémas contemporains sont un **essai cible émulé sur registre national** — un design observationnel construit pour émuler une comparaison randomisée, dans toute la population suédoise des femmes de 50 à 58 ans, comparant 77 512 initiatrices d'un traitement hormonal à des non-initiatrices @Johansson2024HRTCardiovascular.
+
+| Schéma | Signal principal rapporté |
+|---|---|
+| Œstrogène + progestogène oral, continu | MTEV HR **1.61** |
+| Œstrogène + progestogène oral, séquentiel | MTEV HR **2.00** |
+| Œstrogène oral seul | MTEV HR **1.57** |
+| Tibolone | Cardiopathie ischémique, infarctus cérébral, infarctus du myocarde accrus (pas de MTEV) |
+
+Ce sont des données de **population générale**, à une certitude que le document primaire situe à 0.64. Ce ne sont pas des données d'EM/SFC, elles ne sont pas stratifiées par sévérité, et elles ne portent pas sur des femmes de 35 ans avec insuffisance ovarienne prématurée — une population dont le risque de base et l'horizon thérapeutique diffèrent substantiellement. Ce qu'elles établissent est que « le traitement hormonal est-il sûr » est la mauvaise question. **« Quelle voie et quel schéma »** est la question, et la différence transdermique-vs-orale est la meilleure réponse étayée disponible @Goldstajn2023transdermalOralHRT.
+
+**Pour une patiente alitée en particulier**, la position énoncée du document primaire est précise : l'immobilité est un facteur de risque indépendant de MTEV, donc l'œstrogène oral (la voie à MTEV le plus élevé) est l'option la moins souhaitable, le transdermique est l'option à MTEV plus bas, et la décision doit peser la contribution propre de l'immobilité à côté de l'indication ménopausique habituelle. C'est une prudence sur la voie et l'empilement des risques — **pas** une recommandation de renoncer au traitement hormonal pour ses indications établies.
+
+---
+## La question de l'efficacité, énoncée comme le vide qu'elle est
+
+La justification physiologique pour que le traitement hormonal aide l'EM/SFC est réellement séduisante. Il remplacerait le soutien hormonal du volume, du tonus vasculaire et de la régulation métabolique dont le retrait est impliqué dans l'aggravation liée à la transition. L'axe œstrogène-progestérone-mastocyte fournit une route mécaniste. Un grand travail de cohorte dans le COVID long confirme que le sexe et la physiologie des hormones sexuelles façonnent la maladie post-infectieuse à l'échelle populationnelle — les grappes de symptômes, la prévalence et la présentation diffèrent selon le sexe de façons **cohérentes avec** une modulation hormonale @Shah2025sexDifferencesLongCOVID. Notez ce que cette phrase peut et ne peut pas porter : les différences de sexe dans une maladie sont tout aussi cohérentes avec des différences de sexe non hormonales — génétique immunitaire, dosage du chromosome X, recours aux soins, exposition — et le propre article de clôture de cette série traite le rapport féminin stable d'environ 80 % sur les deux pics d'apparition comme une preuve *contre* une explication hormonale de la prédominance @McGrath2026bimodalOnset. Le même fait ne peut pas être utilisé comme soutien dans un article et comme problème dans un autre. Utilisez-le ici comme une faible cohérence, rien de plus.
+
+Et puis les données s'arrêtent. **Aucun essai contrôlé randomisé. Aucune cohorte prospective mesurant la sévérité des symptômes de l'EM/SFC sous traitement hormonal par rapport à sans.** La preuve de type consortium RECOVER vous dit que l'axe est biologiquement significatif ; elle ne vous dit pas que le médicament améliore votre fatigue @Shah2025sexDifferencesLongCOVID. Un clinicien ne devrait pas dire à une patiente que le traitement hormonal « va aider son EM/SFC ». Une patiente qui remarque que son EM/SFC s'améliore quand elle le commence a une vraie observation personnelle et aucune preuve au niveau de la population — ce qui est exactement la situation où une fiche n-de-1 documentée vaut la peine d'être tenue (voir [vos traitements échoués sont des données](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+**L'expérience décisive existe déjà sur papier :** un essai stratifié par voie, randomisé et contrôlé par placebo d'estradiol **transdermique**, avec progestérone là où il y a un utérus, chez des femmes périménopausées avec EM/SFC, dimensionné pour la fatigue, le malaise post-effort (PEM) et les issues orthostatiques, avec les symptômes dépendants des mastocytes et les marqueurs de MTEV comme critères de sécurité. La barre de succès pré-spécifiée est une séparation cliniquement significative du placebo (un effet standardisé d'au moins 0.4 sur un instrument de fatigue ou de PEM, ou une différence de taux de répondeurs de 30 % sur un critère composite). Le document primaire dit explicitement que c'est un **design de recherche, pas une affirmation de traitement**, et il est falsifié si le bras actif ne montre pas de supériorité, ou si le bénéfice ne se situe que dans des sous-groupes de répondeurs au placebo.
+
+---
+
+## Ce que la littérature de dysautonomie ajoute
+
+Une revue clinique de 2026 sur le POTS, la ménopause et le traitement hormonal est la chose la plus proche d'une guidance de prise en charge disponible, et c'est une **revue narrative** — synthèse d'experts, pas preuve d'essai @Blitshteyn2026POTSmenopause. Son contenu :
+
+- Le POTS touche surtout des femmes en âge de procréer ; les symptômes sont couramment **exacerbés pendant les menstruations**, et la grossesse est un déclencheur reconnu.
+- Pour les femmes avec des symptômes ménopausiques significatifs, et/ou un POTS qui s'aggrave en péri- ou post-ménopause, le traitement hormonal **peut être envisagé**.
+- **L'œstrogène vaginal semble être l'option la plus sûre** (pertinent pour les symptômes génito-urinaires ; ce n'est pas un traitement de la fatigue ou de l'intolérance orthostatique).
+- **L'œstrogène transdermique plus progestérone micronisée** peut traiter les symptômes ménopausiques.
+- **Les résultats à long terme du traitement hormonal dans le POTS sont inconnus** — énoncé comme une lacune, par l'autrice, qui est éditrice invitée du numéro spécial sur les conditions chroniques associées aux infections.
+
+Notez ce que ceci est et n'est pas. C'est une clinicienne qui dit : *le profil de risque dépend de la voie, la charge de symptômes est réelle, et j'envisagerais un traitement tout en reconnaissant que je ne connais pas la réponse à long terme dans cette population.* Ce n'est pas un protocole, et ce n'est pas spécifique à l'EM/SFC (voir [l'article sur le traitement du POTS](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd) pour ce qui est établi dans la dysautonomie).
+
+---
+
+## La double tranche : les mastocytes
+
+L'estradiol peut sensibiliser ou amorcer les mastocytes vers l'activation et la dégranulation, tandis que la progestérone a un rôle modulateur plus complexe, souvent suppresseur — établi dans des systèmes cellulaires et animaux, répliqué par des groupes indépendants, et **non confirmé chez les patientes d'EM/SFC** @Zaitsu2007estradiolMastCell (voir [Œstrogène, progestérone et mastocyte](../estrogen-progesterone-mast-cells/index.qmd)).
+
+La conséquence pour une décision de traitement hormonal n'est pas « évitez l'œstrogène si vous avez des symptômes mastocytaires ». Elle est que l'axe prédit une **variation individuelle de la direction** : chez une femme dont l'activation mastocytaire est œstrogéno-sensible, élever l'œstrogène peut aggraver les bouffées et les symptômes de type histamine ; chez une femme dont le problème dominant est le retrait hormonal post-ménopausique, la même ordonnance peut aider. L'instruction pratique qui suit est une règle de surveillance, pas une contre-indication : **suivez les symptômes dépendants des mastocytes (bouffées, réactions de type histamine, poussées de douleur) comme un signal explicite bénéfice-et-dommage** à côté de la surveillance standard des caillots et cardiovasculaire pour la voie choisie, et apportez votre statut de syndrome d'activation mastocytaire (MCAS) à la conversation risque/bénéfice comme un facteur, pas comme un veto.
+
+---
+
+## Questions à emmener chez le prescripteur
+
+1. **Quelle voie, et pourquoi transdermique — et quel est mon risque de caillot avec mon propre schéma de mobilité ?** La voie est la variable avec la meilleure preuve @Goldstajn2023transdermalOralHRT @Johansson2024HRTCardiovascular.
+2. **Quelle indication je traite** — symptômes vasomoteurs, perturbation du sommeil par les bouffées, symptômes génito-urinaires, protection osseuse, humeur ? Nommez le symptôme cible et comment vous saurez qu'il s'est amélioré.
+3. **Qu'est-ce que nous ne prétendons explicitement pas ?** La fatigue de l'EM/SFC et le PEM : aucune preuve d'essai.
+4. **Quel est le plan de surveillance** — suivi standard du traitement hormonal de la ménopause, plus la surveillance des caillots et cardiovasculaire appropriée à la voie, plus une liste nommée de symptômes mastocytaires ? Il n'y a pas de protocole de surveillance spécifique à l'EM/SFC ; le suivi gynécologique standard s'applique.
+5. **Quel est le point de revue et la règle d'arrêt ?** Les critères standard de revue du traitement hormonal (réévaluation périodique du besoin, bénéfice contre risque) s'appliquent ; aucun critère d'arrêt spécifique à l'EM/SFC n'existe.
+6. **Si je suis à un âge d'insuffisance ovarienne prématurée, comment cela change-t-il le calcul ?** La ménopause précoce porte des conséquences osseuses, cardiovasculaires et cognitives à vie (voir [le fossé de onze ans](../the-eleven-year-gap/index.qmd)) ; l'arithmétique risque/bénéfice à 38 ans n'est pas l'arithmétique à 62 ans, et cette différence est une question pour un clinicien, pas pour un forum.
+7. **Qu'est-ce qui interagit avec mes médicaments actuels, précisément ?** Nommez les classes qui valent d'être nommées : les médicaments inducteurs enzymatiques (certains antiépileptiques, la rifampicine, le millepertuis) abaissent l'exposition aux œstrogènes et peuvent rendre le traitement hormonal inefficace ; l'œstrogène oral élève la clairance de la lamotrigine, ce qui peut faire chuter substantiellement les taux de lamotrigine ; et tout choix de traitement hormonal doit être vérifié contre la liste complète, y compris les compléments et tout ce que prescrit un spécialiste qui n'a jamais vu le reste.
+
+---
+
+## L'essentiel
+
+Le traitement hormonal dans l'EM/SFC est un traitement avec un **profil de risque bien mesuré et un bénéfice non mesuré dans cette maladie**. La voie est le levier le mieux étayé sur ce risque, le transdermique est le choix à moindre risque de caillot, et l'œstrogène vaginal est l'option la plus sûre là où la cible est locale. Le statut mastocytaire rend la direction de l'effet individuelle. L'immobilité élève les enjeux de la décision de voie. Et la question « m'aidera-t-il pour mon EM/SFC » a une seule réponse correcte aujourd'hui : **personne ne sait, l'essai est concevable, et il n'a pas été mené.**
+
+**Article suivant de cette série :** [Œstrogène, progestérone et mastocyte](../estrogen-progesterone-mast-cells/index.qmd) — la découverte de laboratoire qui peut relier l'EM/SFC à l'ensemble MCAS/POTS/hypermobilité, et pourquoi elle ne prédit un protocole pour personne.
+
+Pour les données de sécurité et d'efficacité du traitement hormonal entièrement citées, y compris les hazard ratios par voie et le design d'essai proposé, voir [@Loth2026website].

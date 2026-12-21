@@ -1,0 +1,100 @@
+---
+title: "HT bei ME/CFS — die Sicherheit ist bekannt, der Nutzen nicht"
+description: "Fast eine Million Frauen liefern präzise, routenabhängige Risiko­zahlen zur Hormontherapie: orales Östrogen-Gestagen erhöht das Thromboserisiko, transdermal trägt nicht dieselbe First-Pass-Thrombose­last. Kein randomisierter Versuch hat je geprüft, ob Hormontherapie die ME/CFS verbessert. Die Asymmetrie, die POTS-Menopause-Klinik-Leitlinie, die Mastzell-Doppelschneide, und die Fragen an die verschreibende Person."
+author: "Yannick Loth"
+date: "2026-12-15"
+categories: [Reproductive Lifespan, HRT, Treatment, Safety, Pharmacology]
+lang: de
+---
+
+Sie sind 51, Ihr ME/CFS hat einen Schritt nach unten gemacht, seit die Wallungen begannen, und Sie haben gelesen, dass Hormontherapie jemandem geholfen hat. Ihre Apotheke kann Ihnen das Thromboserisiko auf zwei Nachkommastellen nennen. Niemand kann Ihnen eine Zahl dafür nennen, was es mit der Post-Exertional Malaise macht, denn die Studie, die diese Zahl liefern würde, wurde nie durchgeführt.
+
+Diese Lücke — gewaltige Sicherheitsdaten, null Wirksamkeitsdaten bei dieser Krankheit — ist der ganze Artikel.
+
+---
+
+## Zuerst eine klare Warnung
+
+*Ich bin kein Arzt. Hormontherapie ist verschreibungspflichtige Medizin mit realen, quantifizierten Risiken und echten Kontraindikationen — einschließlich einer persönlichen Vorgeschichte venöser Thromboembolie, Schlaganfall, Herzinfarkt, hormonsensitiver Krebs und unerklärter vaginaler Blutung. Zwei weitere gehören in das Gespräch, weil sie in der Population, die diese Serie anspricht, häufig sind — und die Evidenz-Grade unterscheiden sich. **Migräne mit Aura** ist eine absolute Kontraindikation für die Ethinylestradiol-Dosen der kombinierten hormonellen Verhütung; in der Menopause-Dosis der Hormontherapie ist sie der Standardgrund, warum die verschreibende Person die transdermale Route der oralen vorzieht, und sie ist keine Kontraindikation für low-dose vaginale Östrogene. **Rauchen** fügt Thromboserisiko hinzu und multipliziert das Herzinfarkt- und Schlaganfallrisiko oralen Östrogens, besonders über 35 — es gehört in die Rechnung, nicht in eine Fußnote. Plötzliche Atemnot, Brustkorbschmerz, einseitige Beinschwellung oder die Schlaganfall-Zeichen — hängender Mundwinkel, einseitige Schwäche oder Taubheit, Sprachprobleme, plötzlicher Sehverlust — sind Notfälle. Nichts hier ist eine Empfehlung für oder gegen Hormontherapie, und keine Dosis-, Routen- oder Regimen-Entscheidung sollte außerhalb einer verschreibenden Person getroffen werden, die Ihre volle Vorgeschichte kennt.*
+
+---
+
+## Die Kurzfassung, falls Sie nur einen Teil lesen
+
+- **Die Sicherheit ist gut charakterisiert und routenabhängig.** In einem schwedischen registerbasierten emulierten Zielversuch mit 919.614 Frauen im Alter 50–58 (77.512 Hormontherapie-Beginnerinnen) war **orale** Östrogen-Gestagen-Therapie mit erhöhtem venösen Thromboembolie-Risiko verbunden (Hazard Ratio 1.61 kontinuierlich, 2.00 sequenziell), orales Östrogen-only mit VTE-Risiko (HR 1.57), und **Tibolon** mit erhöhtem ischämischem Herzkrankheits-, Hirninfarkt- und Herzinfarktrisiko (aber nicht VTE) @Johansson2024HRTCardiovascular.
+- **Die Route ist die zentrale Sicherheitsvariable.** Systematic-Review-Evidenz stützt, dass **transdermales** Östrogen ein niedrigeres VTE-Risiko trägt als orales, weil es den First-Pass-Stoffwechsel in der Leber und die damit verbundene prokoagulatorische Wirkung vermeidet @Goldstajn2023transdermalOralHRT.
+- **Die Gebärmutter verändert das Regimen, und der Grund ist das Krebsrisiko.** Wenn Sie eine Gebärmutter haben, muss Östrogen durch ein Gestagen ergänzt werden: **unkomplementiertes Östrogen verursacht Endometriumhyperplasie und erhöht das Endometriumkarzinomrisiko** — das ist der ganze Grund, warum Progesteron Teil des Regimens ist. Das Primärdokument formuliert es als harte Grenze, nicht als Präferenz. **Vaginales (lokales) Östrogen für urogenitale Symptome ist die Ausnahme bei der systemischen Exposition.** In den deklarierten Niedrigdosen ist seine Resorption minimal, und die etablierte Leitlinie verlangt in diesen Dosen kein Gestagen zum Endometriumsschutz — ein Grund, warum es die sicherste Option in der Dysautonomie-Leitlinie unten ist. Höhere Dosen, Langzeitanwendung und jede Blutung sind Entscheidungen der verschreibenden Person, und die Komplementierungsregel ist bei niedriger Dosis nicht der Streitpunkt.
+- **Wirksamkeit bei ME/CFS ist ungetestet.** Es gibt **keinen randomisierten kontrollierten Versuch der Hormontherapie bei ME/CFS** und keine prospektive Kohorte, die quantifiziert, ob sie die ME/CFS-Symptomschwere verändert. Plausibilität ist keine Evidenz.
+- **Bei Dysautonomie ist die klinische Leitlinie vorsichtig, nicht verbietend.** Bei Frauen mit ausgeprägten menopausalen Symptomen und/oder POTS-Verschlechterung um die Menopause-Transition kann Hormontherapie erwogen werden; **vaginales Östrogen erscheint als die sicherste Option**, und transdermales Östrogen mit mikronisiertem Progesteron kann menopausale Symptome adressieren — mit ausdrücklich unbekannten Langzeitverläufen bei POTS @Blitshteyn2026POTSmenopause.
+- **Die Mastzell-Achse macht die Wirkungsrichtung individuell.** Östradiol kann Mastzellen in Modellsystemen zur Aktivierung primen, sodass die Erhöhung von Östrogen bei einer Frau Wallungen und histaminartige Symptome verschlimmern und einer anderen helfen kann @Zaitsu2007estradiolMastCell.
+- **Immobilisierung verändert die Rechnung.** Bettlägerige Patientinnen tragen Immobilisierung als unabhängigen VTE-Risikofaktor, was die Routenrechnung zur niedrigsten-VTE-Option verschiebt und daraus eine Entscheidung der verschreibenden Person mit mehr Gewicht macht — eine abgestufte Vorsicht, keine Pauschalkontraindikation.
+
+---
+
+## Die Sicherheitszahlen, mit ihrem Design dabei
+
+Die größten und aktuellsten Schadensdaten für zeitgemäße Regimen sind ein **landesweiter registerbasierter emulierter Zielversuch** — ein beobachtendes Design, gebaut, um einen randomisierten Vergleich zu emulieren, in der gesamten schwedischen Bevölkerung von Frauen im Alter 50–58, vergleichend 77.512 Hormontherapie-Beginnerinnen mit Nicht-Beginnerinnen @Johansson2024HRTCardiovascular.
+
+| Regimen | Hauptsignal berichtet |
+|---|---|
+| Orale Östrogene + Gestagen, kontinuierlich | VTE HR **1.61** |
+| Orale Östrogene + Gestagen, sequenziell | VTE HR **2.00** |
+| Orale Östrogene nur | VTE HR **1.57** |
+| Tibolon | Erhöht ischämische Herzkrankheit, Hirninfarkt, Herzinfarkt (nicht VTE) |
+
+Das sind **Allgemeinbevölkerungs**-Daten, bei einer Sicherheit, die das Primärdokument auf 0.64 setzt. Sie sind keine ME/CFS-Daten, sie sind nicht nach Schweregrad stratifiziert, und sie handeln nicht von 35-Jährigen mit vorzeitiger Ovarinsuffizienz — einer Population, deren Baseline-Risiko und Behandlungshorizont wesentlich anders sind. Was sie feststellen: „Ist Hormontherapie sicher" ist die falsche Frage. **„Welche Route und welches Regimen"** ist die Frage, und der Transdermal-zu-oral-Unterschied ist die am besten belegte verfügbare Antwort @Goldstajn2023transdermalOralHRT.
+
+**Für eine bettlägerige Patientin speziell** ist die Position des Primärdokuments präzise: Immobilisierung ist ein unabhängiger VTE-Risikofaktor, also ist orales Östrogen (die Route mit höherem VTE) die am wenigsten wünschenswerte Option, transdermal ist die Option mit niedrigerem VTE, und die Entscheidung muss den eigenen Beitrag der Immobilisierung neben der üblichen menopausalen Indikation abwägen. Das ist eine Vorsicht über Route und Risiko-Stapelung — **keine** Empfehlung, auf Hormontherapie für ihre etablierten Indikationen zu verzichten.
+
+---
+## Die Wirksamkeitsfrage, als das Vakuum ausgesprochen, das sie ist
+
+Die physiologische Plausibilität, dass Hormontherapie dem ME/CFS hilft, ist wirklich attraktiv. Es würde die hormonelle Unterstützung von Volumen, Gefäßtonus und Stoffwechselregulation ersetzen, deren Entzug mit transitionsbezogener Verschlechterung verbunden ist. Die Östrogen-Progesteron-Mastzell-Achse liefert eine mechanistische Route. Große Kohortenarbeit bei Long COVID bestätigt, dass Geschlecht und Geschlechtshormon-Physiologie die postinfektiöse Erkrankung im Populationsmaßstab prägen — Symptomcluster, Prävalenz und Präsentation unterscheiden sich nach Geschlecht auf Weisen, die **vereinbar mit** hormoneller Modulation sind @Shah2025sexDifferencesLongCOVID. Beachten Sie, was dieser Satz tragen kann und was nicht: Geschlechtsunterschiede bei einer Krankheit sind ebenso vereinbar mit nicht-hormonellen Geschlechtsunterschieden — Immungenetik, X-Chromosom-Dosis, Inanspruchnahme von Versorgung, Exposition — und der Schlussartikel dieser Serie selbst behandelt das stabile Verhältnis von etwa 80 % Frauen über beide Beginn-Gipfel als Evidenz *gegen* eine hormonelle Erklärung der Überzahl @McGrath2026bimodalOnset. Derselbe Befund kann nicht in einem Artikel als Stütze und in einem anderen als Problem verwendet werden. Benutzen Sie ihn hier als schwache Kohärenz, nichts weiter.
+
+Und dann hören die Daten auf. **Kein randomisierter kontrollierter Versuch. Keine prospektive Kohorte, die die ME/CFS-Symptomschwere unter Hormontherapie gegenüber ohne misst.** Die Evidenz im Stil des RECOVER-Konsortiums sagt Ihnen, dass die Achse biologisch bedeutsam ist; sie sagt Ihnen nicht, dass das Medikament Ihre Müdigkeit verbessert @Shah2025sexDifferencesLongCOVID. Eine Klinik sollte einer Patientin nicht sagen, Hormontherapie „wird ihrem ME/CFS helfen“. Eine Patientin, die bemerkt, dass ihr ME/CFS sich bessert, wenn sie damit beginnt, hat eine echte persönliche Beobachtung und keine populationsbezogene Evidenz — genau die Situation, in der ein dokumentiertes n-of-1-Protokoll es wert ist, geführt zu werden (siehe [Ihre gescheiterten Behandlungen sind Daten](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+**Das entscheidende Experiment existiert bereits auf Papier:** ein routenstratifizierter, randomisierter, placebokontrollierter Versuch von **transdermalem** Östradiol, mit Progesteron wo eine Gebärmutter vorhanden ist, bei perimenopausalen Frauen mit ME/CFS, gepowert für Müdigkeit, Post-Exertional Malaise (PEM) und orthostatische Endpunkte, mit mastzellabhängigen Symptomen und VTE-Markern als Sicherheitsendpunkten. Die vorab festgelegte Erfolgsmarke ist eine klinisch bedeutsame Trennung von Placebo (ein standardisierter Effekt von mindestens 0.4 auf einem Müdigkeits- oder PEM-Instrument, oder eine 30-%-Responder-Raten-Differenz auf einem zusammengesetzten Endpunkt). Das Primärdokument sagt ausdrücklich, dass dies ein **Forschungsdesign ist, keine Behandlungsbehauptung**, und es ist falsifiziert, wenn der aktive Arm keine Überlegenheit zeigt oder der Nutzen nur in Placebo-Responder-Untergruppen liegt.
+
+---
+
+## Was die Dysautonomie-Literatur hinzufügt
+
+Ein klinisches Review von 2026 zu POTS, Menopause und Hormontherapie ist das Nächste zu Management-Leitlinie, was verfügbar ist, und es ist ein **narratives Review** — Experten-Synthese, keine Versuchsevidenz @Blitshteyn2026POTSmenopause. Sein Inhalt:
+
+- POTS betrifft überwiegend Frauen im reproduktiven Alter; Symptome werden häufig **während der Menstruation verschärft**, und Schwangerschaft ist ein anerkannter Auslöser.
+- Bei Frauen mit ausgeprägten menopausalen Symptomen und/oder POTS, das sich in der Peri- oder Postmenopause verschlechtert, kann Hormontherapie **erwogen werden**.
+- **Vaginales Östrogen erscheint als die sicherste Option** (relevant für urogenitale Symptome; es ist keine Behandlung für Müdigkeit oder orthostatische Intoleranz).
+- **Transdermales Östrogen plus mikronisiertes Progesteron** kann menopausale Symptome adressieren.
+- **Langzeitverläufe der Hormontherapie bei POTS sind unbekannt** — als Lücke benannt von der Autorin, die Gastherausgeberin des Sonderhefts zu infektionsassoziierten chronischen Erkrankungen ist.
+
+Beachten Sie, was das ist und was nicht. Es ist eine Klinikerin, die sagt: *Das Risikoprofil ist routenabhängig, die Symptomlast ist real, und ich würde eine Behandlung erwägen, während ich anerkenne, dass ich die Langzeitantwort in dieser Population nicht kenne.* Es ist kein Protokoll, und es ist nicht ME/CFS-spezifisch (siehe [den POTS-Behandlungsartikel](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd) für das, was bei Dysautonomie etabliert ist).
+
+---
+
+## Die Doppelschneide: Mastzellen
+
+Östradiol kann Mastzellen gegenüber Aktivierung und Degranulation sensibilisieren oder primen, während Progesteron eine komplexere, oft suppressive modulierende Rolle hat — etabliert in Zell- und Tiersystemen, repliziert über unabhängige Gruppen, und **bei ME/CFS-Patienten nicht bestätigt** @Zaitsu2007estradiolMastCell (siehe [Östrogen, Progesteron und die Mastzelle](../estrogen-progesterone-mast-cells/index.qmd)).
+
+Die Konsequenz für eine Hormontherapie-Entscheidung ist nicht „meiden Sie Östrogen, wenn Sie Mastzellsymptome haben“. Sie ist, dass die Achse **individuelle Variation in der Richtung** vorhersagt: Bei einer Frau, deren Mastzellaktivierung östrogensensitiv ist, kann die Erhöhung von Östrogen Wallungen und histaminartige Symptome verschlimmern; bei einer Frau, deren dominierendes Problem der menopausale Hormonentzug ist, kann dieselbe Verordnung helfen. Die praktische Anweisung, die folgt, ist eine Monitoring-Regel, keine Kontraindikation: **verfolgen Sie mastzellabhängige Symptome (Wallungen, histaminartige Reaktionen, Schmerzschübe) als explizites Nutzen-und-Schaden-Signal** neben dem Standard-Thrombose- und kardiovaskulären Monitoring für die gewählte Route, und bringen Sie Ihren MCAS-Status als Faktor in das Risiko/Nutzen-Gespräch, nicht als Veto.
+
+---
+
+## Fragen für die verschreibende Person
+
+1. **Welche Route, und warum transdermal — und was ist mein Thromboserisiko mit meinem eigenen Mobilitätsmuster?** Die Route ist die Variable mit der besten Evidenz @Goldstajn2023transdermalOralHRT @Johansson2024HRTCardiovascular.
+2. **Welche Indikation behandle ich** — vasomotorische Symptome, Schlafstörung durch Wallungen, urogenitale Symptome, Knochenschutz, Stimmung? Nennen Sie das Zielsymptom und woran Sie erkennen, dass es sich verbessert hat.
+3. **Was behaupten wir ausdrücklich nicht?** ME/CFS-Müdigkeit und PEM: keine Versuchsevidenz.
+4. **Was ist der Monitoring-Plan** — Standard-Follow-up der menopausalen Hormontherapie, plus das der Route angemessene Thrombose- und kardiovaskuläre Monitoring, plus eine benannte Mastzell-Symptomliste? Es gibt kein ME/CFS-spezifisches Monitoring-Protokoll; Standard-gynäkologische Nachsorge gilt.
+5. **Was ist der Review-Punkt und die Stoppregel?** Standard-Hormontherapie-Review-Kriterien (periodische Neubewertung des Bedarfs, Nutzen gegen Risiko) gelten; keine ME/CFS-spezifischen Stoppkriterien existieren.
+6. **Wenn ich in einem Alter mit vorzeitiger Ovarinsuffizienz bin, wie verändert das die Rechnung?** Frühe Menopause trägt lebenslange Knochen-, kardiovaskuläre und kognitive Konsequenzen (siehe [die Elf-Jahre-Lücke](../the-eleven-year-gap/index.qmd)); die Risiko/Nutzen-Arithmetik mit 38 ist nicht die Arithmetik mit 62, und dieser Unterschied ist eine Frage für eine Klinik, nicht für ein Forum.
+7. **Was interagiert mit meinen aktuellen Medikamenten, konkret?** Nennen Sie die Klassen, die zu nennen sind: enzyminduzierende Arzneimittel (bestimmte Antiepileptika, Rifampicin, Johanniskraut) senken die Östrogen-Exposition und können Hormontherapie unwirksam machen; orales Östrogen erhöht die Lamotrigin-Clearance, was Lamotrigin-Spiegel substanziell senken kann; und jede Hormontherapie-Wahl muss gegen die volle Liste geprüft werden, einschließlich Nahrungsergänzungsmittel und alles, was eine Spezialistin oder ein Spezialist verordnet, die oder der nie den Rest gesehen hat.
+
+---
+
+## Die Kernaussage
+
+Hormontherapie bei ME/CFS ist eine Behandlung mit einem **gut gemessenen Risikoprofil und einem bei dieser Krankheit ungemessenen Nutzen**. Die Route ist der am besten belegte Hebel auf dieses Risiko, transdermal ist die Wahl mit niedrigerem Thromboserisiko, und vaginales Östrogen ist die sicherste Option, wo das Ziel lokal ist. Mastzellstatus macht die Wirkungsrichtung individuell. Immobilisierung erhöht die Einsätze der Routenentscheidung. Und die Frage „wird es meinem ME/CFS helfen“ hat heute eine korrekte Antwort: **niemand weiß es, der Versuch ist designbar, und er wurde nicht durchgeführt.**
+
+**Nächster Teil dieser Serie:** [Östrogen, Progesteron und die Mastzelle](../estrogen-progesterone-mast-cells/index.qmd) — der Laborbefund, der ME/CFS mit dem MCAS/POTS/Hypermobilitäts-Cluster verbinden könnte, und warum er für niemanden ein Protokoll vorhersagt.
+
+Für die vollständig zitierte HRT-Sicherheits- und Wirksamkeitsevidenz, einschließlich der routenspezifischen Hazard Ratios und des vorgeschlagenen Versuchsdesigns, siehe [@Loth2026website].

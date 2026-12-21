@@ -1,0 +1,101 @@
+---
+title: "TH en la EM/SFC — la seguridad es conocida, el beneficio no"
+description: "Casi un millón de mujeres dan cifras de riesgo precisas y dependientes de la vía: el estrógeno-progestágeno oral aumenta el riesgo de coágulo, el transdérmico no lleva la misma penalización trombótica de primer paso. Ningún ensayo aleatorizado ha probado nunca si la terapia hormonal mejora la EM/SFC. La asimetría, la guía clínica POTS-menopausia, el doble filo del mastocito, y las preguntas para llevar a un prescriptor."
+author: "Yannick Loth"
+date: "2026-12-15"
+categories: [Reproductive Lifespan, HRT, Treatment, Safety, Pharmacology]
+lang: es
+---
+
+Tienes 51 años, tu EM/SFC ha dado un escalón hacia abajo desde que empezaron los sofocos, y has leído que la terapia hormonal le ayudó a alguien. Tu farmacéutico puede citarte el riesgo de coágulo con dos decimales. Nadie puede citarte una cifra de lo que hace al malestar post-esfuerzo, porque el estudio que produciría esa cifra nunca se ha hecho.
+
+Esa brecha — datos de seguridad enormes, cero datos de eficacia en esta enfermedad — es todo el artículo.
+
+---
+
+## Primero, una advertencia clara
+
+*No soy médico. La terapia hormonal de la menopausia es medicación de prescripción con riesgos reales y cuantificados y contraindicaciones reales — incluidos antecedentes personales de tromboembolismo venoso, ictus, infarto de miocardio, cáncer hormonosensible, y sangrado vaginal inexplicado. Otras dos pertenecen a la conversación porque son comunes en la población que esta serie aborda, y los grados de evidencia difieren. **La migraña con aura** es una contraindicación absoluta para las dosis de etinilestradiol usadas en la anticoncepción hormonal combinada; en la terapia hormonal a dosis de menopausia es la razón estándar por la que un prescriptor elige la vía transdérmica sobre la oral, y no es una contraindicación para el estrógeno vaginal de baja dosis. **El tabaquismo** añade al riesgo de coágulo y multiplica el riesgo de infarto y de ictus del estrógeno oral, especialmente por encima de los 35 años, así que pertenece a la aritmética, no a una nota al pie. La falta de aire súbita, el dolor en el pecho, la hinchazón de una sola pierna, o los signos de ictus — cara caída, debilidad o entumecimiento de un lado, dificultad para hablar, pérdida de visión súbita — son emergencias. Nada aquí es una recomendación a favor ni en contra de la terapia hormonal, y ninguna elección de dosis, vía o pauta debería hacerse fuera de un prescriptor que tenga tu historia completa.*
+
+---
+
+## La versión corta, si solo lees una parte
+
+- **La seguridad está bien caracterizada y depende de la vía.** En un ensayo diana emulado de registro sueco de 919.614 mujeres de 50 a 58 años (77.512 iniciadoras de terapia hormonal), la terapia **oral** de estrógeno-progestágeno se asoció con riesgo elevado de tromboembolismo venoso (hazard ratio 1,61 continuo, 2,00 secuencial), el estrógeno oral solo con riesgo de TEV (HR 1,57), y la **tibolona** con mayor riesgo de cardiopatía isquémica, infarto cerebral e infarto de miocardio (aunque no de TEV) @Johansson2024HRTCardiovascular.
+- **La vía es la variable central de seguridad.** La evidencia de revisión sistemática apoya que el estrógeno **transdérmico** lleva un riesgo de TEV menor que el oral, porque evita el metabolismo hepático de primer paso y el efecto procoagulante asociado @Goldstajn2023transdermalOralHRT.
+- **El útero cambia la pauta, y la razón es el riesgo de cáncer.** Si tienes útero, el estrógeno debe ser opuesto por un progestágeno: **el estrógeno sin oposición causa hiperplasia endometrial y eleva el riesgo de cáncer de endometrio**, que es toda la razón por la que la progesterona forma parte de la pauta. El documento primario lo enuncia como una frontera dura, no como una preferencia. **El estrógeno vaginal (local) para síntomas genitourinarios es la excepción en exposición sistémica.** A las dosis bajas etiquetadas su absorción es mínima, y la guía dominante no exige un progestágeno para protección endometrial a esas dosis — parte de por qué es la opción más segura en la guía de disautonomía de abajo. Las dosis más altas, el uso prolongado y cualquier sangrado son decisiones del prescriptor, y la regla de oposición no es lo que hay que discutir a dosis baja.
+- **La eficacia en la EM/SFC no está probada.** No hay **ningún ensayo controlado aleatorizado de terapia hormonal en la EM/SFC**, ni cohorte prospectiva que cuantifique si cambia la gravedad de los síntomas de la EM/SFC. Un fundamento no es una evidencia.
+- **En la disautonomía la guía clínica es cautelosa, no prohibitiva.** Para mujeres con síntomas menopáusicos significativos y/o exacerbación del POTS alrededor de la transición menopáusica, la terapia hormonal puede considerarse; **el estrógeno vaginal parece la opción más segura**, y el estrógeno transdérmico con progesterona micronizada puede abordar los síntomas menopáusicos — con desenlaces a largo plazo en el POTS explícitamente desconocidos @Blitshteyn2026POTSmenopause.
+- **El eje del mastocito hace individual la dirección del efecto.** El estradiol puede cebar los mastocitos hacia la activación en sistemas modelo, así que subir el estrógeno puede empeorar los sofocos y los síntomas de tipo histamina en una mujer y ayudar a otra @Zaitsu2007estradiolMastCell.
+- **La inmovilidad cambia la aritmética.** Las pacientes encamadas llevan la inmovilidad como factor de riesgo independiente de TEV, lo que desplaza el cálculo de la vía hacia la opción de menor TEV y hace de esto una decisión del prescriptor con más peso encima — una cautela graduada, no una contraindicación en bloque.
+
+---
+
+## Las cifras de seguridad, con su diseño adjunto
+
+Los datos de daño más grandes y actuales para pautas contemporáneas son un **ensayo diana emulado de base de registro nacional** — un diseño observacional construido para emular una comparación aleatorizada, en toda la población sueca de mujeres de 50 a 58 años, comparando 77.512 iniciadoras de terapia hormonal con no iniciadoras @Johansson2024HRTCardiovascular.
+
+| Pauta | Señal principal reportada |
+|---|---|
+| Estrógeno + progestágeno oral, continuo | TEV HR **1,61** |
+| Estrógeno + progestágeno oral, secuencial | TEV HR **2,00** |
+| Estrógeno oral solo | TEV HR **1,57** |
+| Tibolona | Cardiopatía isquémica, infarto cerebral, infarto de miocardio aumentados (no TEV) |
+
+Son datos de **población general**, con una certeza que el documento primario sitúa en 0,64. No son datos de EM/SFC, no están estratificados por gravedad, y no tratan de mujeres de 35 años con insuficiencia ovárica prematura — una población cuyo riesgo basal y horizonte de tratamiento difieren sustancialmente. Lo que establecen es que «¿es segura la terapia hormonal?» es la pregunta equivocada. **«¿Qué vía y qué pauta?»** es la pregunta, y la diferencia transdérmica-frente-a-oral es la respuesta mejor apoyada disponible @Goldstajn2023transdermalOralHRT.
+
+**Para una paciente encamada en particular**, la posición declarada del documento primario es precisa: la inmovilidad es un factor de riesgo independiente de TEV, así que el estrógeno oral (la vía de mayor TEV) es la opción menos deseable, el transdérmico es la opción de menor TEV, y la decisión debe sopesar la contribución propia de la inmovilidad junto a la indicación menopáusica habitual. Eso es una cautela sobre la vía y el apilamiento de riesgos — **no** una recomendación de renunciar a la terapia hormonal por sus indicaciones establecidas.
+
+---
+
+## La cuestión de la eficacia, enunciada como el vacío que es
+
+El fundamento fisiológico para que la terapia hormonal ayude a la EM/SFC es genuinamente atractivo. Sustituiría el apoyo hormonal del volumen, el tono vascular y la regulación metabólica cuya retirada está implicada en el empeoramiento ligado a la transición. El eje estrógeno-progesterona-mastocito suministra una ruta mecanicista. Un gran trabajo de cohorte en COVID persistente confirma que el sexo y la fisiología de las hormonas sexuales moldean la enfermedad post-infecciosa a escala poblacional — los grupos de síntomas, la prevalencia y la presentación difieren por sexo de maneras **coherentes con** una modulación hormonal @Shah2025sexDifferencesLongCOVID. Fíjate en lo que esa frase puede y no puede portar: las diferencias por sexo en una enfermedad son igual de coherentes con diferencias por sexo no hormonales — genética inmunitaria, dosificación del cromosoma X, búsqueda de atención sanitaria, exposición — y el propio artículo final de esta serie trata la proporción femenina estable de ~80 % en los dos picos de inicio como evidencia *en contra* de una explicación hormonal de la predominancia @McGrath2026bimodalOnset. El mismo hecho no puede usarse como apoyo en un artículo y como problema en otro. Úsalo aquí como coherencia débil, nada más.
+
+Y entonces los datos se detienen. **Ningún ensayo controlado aleatorizado. Ninguna cohorte prospectiva que mida la gravedad de los síntomas de la EM/SFC con terapia hormonal frente a sin ella.** La evidencia al estilo del consorcio RECOVER te dice que el eje es biológicamente significativo; no te dice que el fármaco mejore tu fatiga @Shah2025sexDifferencesLongCOVID. Un clínico no debería decir a una paciente que la terapia hormonal «va a ayudar a su EM/SFC». Una paciente que nota que su EM/SFC mejora cuando empieza a tomarla tiene una observación personal real y ninguna evidencia a nivel de población — que es exactamente la situación en la que un registro n-de-1 documentado vale la pena conservarlo (ver [tus tratamientos fallidos son datos](../../pharmacodiagnostic/your-failed-treatments-are-data/index.qmd)).
+
+**El experimento decisivo ya existe sobre el papel:** un ensayo estratificado por vía, aleatorizado y controlado con placebo de estradiol **transdérmico**, con progesterona donde hay útero, en mujeres perimenopáusicas con EM/SFC, potenciado para fatiga, malestar post-esfuerzo (PEM) y desenlaces ortostáticos, con síntomas dependientes de mastocitos y marcadores de TEV como criterios de seguridad. La barra de éxito preespecificada es una separación clínicamente significativa del placebo (un efecto estandarizado de al menos 0.4 en un instrumento de fatiga o PEM, o una diferencia de tasa de respondedoras del 30 % en un criterio compuesto). El documento primario es explícito en que esto es un **diseño de investigación, no una afirmación de tratamiento**, y se falsa si el brazo activo no muestra superioridad, o si el beneficio reside solo en subgrupos de respondedoras al placebo.
+
+---
+
+## Qué añade la literatura de disautonomía
+
+Una revisión clínica de 2026 de POTS, menopausia y terapia hormonal es lo más cercano a una guía de manejo disponible, y es una **revisión narrativa** — síntesis de expertos, no evidencia de ensayo @Blitshteyn2026POTSmenopause. Su contenido:
+
+- El POTS afecta predominantemente a mujeres en edad reproductiva; los síntomas están comúnmente **exacerbados durante la menstruación**, y el embarazo es un desencadenante reconocido.
+- Para mujeres con síntomas menopáusicos significativos, y/o POTS que empeora en la peri- o posmenopausia, la terapia hormonal **puede considerarse**.
+- **El estrógeno vaginal parece la opción más segura** (relevante para síntomas genitourinarios; no es un tratamiento de la fatiga ni de la intolerancia ortostática).
+- **El estrógeno transdérmico más progesterona micronizada** puede abordar los síntomas menopáusicos.
+- **Los desenlaces a largo plazo de la terapia hormonal en el POTS son desconocidos** — declarado como una laguna, por la autora, que es editora invitada del número especial sobre condiciones crónicas asociadas a infecciones.
+
+Fíjate en lo que esto es y no es. Es una clínica diciendo: *el perfil de riesgo depende de la vía, la carga de síntomas es real, y consideraría tratamiento reconociendo que no conozco la respuesta a largo plazo en esta población.* No es un protocolo, y no es específico de la EM/SFC (ver [el artículo de tratamiento del POTS](../../autonomic-cardiovascular/pots-mecfs-treatment/index.qmd) para lo que está establecido en disautonomía).
+
+---
+
+## El doble filo: los mastocitos
+
+El estradiol puede sensibilizar o cebar los mastocitos hacia la activación y la degranulación, mientras que la progesterona tiene un papel modulador más complejo, a menudo supresor — establecido en sistemas celulares y animales, replicado por grupos independientes, y **no confirmado en pacientes de EM/SFC** @Zaitsu2007estradiolMastCell (ver [Estrógeno, progesterona y el mastocito](../estrogen-progesterone-mast-cells/index.qmd)).
+
+La consecuencia para una decisión de terapia hormonal no es «evita el estrógeno si tienes síntomas de mastocitos». Es que el eje predice **variación individual en la dirección**: en una mujer cuya activación de mastocitos es sensible a estrógenos, subir el estrógeno puede empeorar los sofocos y los síntomas de tipo histamina; en una mujer cuyo problema dominante es la retirada hormonal posmenopáusica, la misma prescripción puede ayudar. La instrucción práctica que sigue es una regla de vigilancia, no una contraindicación: **vigila los síntomas dependientes de mastocitos (sofocos, reacciones de tipo histamina, brotes de dolor) como una señal explícita de beneficio y daño** junto a la vigilancia estándar de coágulos y cardiovascular para la vía elegida, y lleva tu estado de síndrome de activación de mastocitos (MCAS) a la conversación de riesgo/beneficio como un factor, no como un veto.
+
+---
+
+## Preguntas para llevar al prescriptor
+
+1. **¿Qué vía, y por qué transdérmica — y cuál es mi riesgo de coágulo con mi propio patrón de movilidad?** La vía es la variable con mejor evidencia @Goldstajn2023transdermalOralHRT @Johansson2024HRTCardiovascular.
+2. **¿Qué indicación estoy tratando** — síntomas vasomotores, alteración del sueño por sofocos, síntomas genitourinarios, protección ósea, ánimo? Nombra el síntoma objetivo y cómo sabrás que ha mejorado.
+3. **¿Qué es lo que explícitamente no afirmamos?** Fatiga de la EM/SFC y PEM: ninguna evidencia de ensayo.
+4. **¿Cuál es el plan de vigilancia** — seguimiento estándar de la terapia hormonal menopáusica, más la vigilancia de coágulos y cardiovascular apropiada a la vía, más una lista nombrada de síntomas de mastocitos? No existe ningún protocolo de vigilancia específico de la EM/SFC; se aplica el seguimiento ginecológico estándar.
+5. **¿Cuál es el punto de revisión y la regla de parada?** Se aplican los criterios estándar de revisión de terapia hormonal (reevaluación periódica de la necesidad, beneficio frente a riesgo); no existen criterios de parada específicos de la EM/SFC.
+6. **Si estoy en una edad de insuficiencia ovárica prematura, ¿cómo cambia eso el cálculo?** La menopausia precoz conlleva consecuencias óseas, cardiovasculares y cognitivas de por vida (ver [la brecha de once años](../the-eleven-year-gap/index.qmd)); la aritmética riesgo/beneficio a los 38 no es la aritmética a los 62, y esa diferencia es una pregunta para un clínico, no para un foro.
+7. **¿Qué interactúa con mis medicaciones actuales, específicamente?** Nombra las clases que merecen nombrarse: los fármacos inductores enzimáticos (ciertos antiepilépticos, la rifampicina, la hierba de San Juan) bajan la exposición a estrógenos y pueden hacer ineficaz la terapia hormonal; el estrógeno oral eleva el aclaramiento de la lamotrigina, lo que puede hacer caer sustancialmente los niveles de lamotrigina; y cualquier elección de terapia hormonal tiene que comprobarse contra la lista completa, incluidos suplementos y todo lo que prescriba una especialista que nunca haya visto el resto.
+
+---
+
+## Lo esencial
+
+La terapia hormonal en la EM/SFC es un tratamiento con un **perfil de riesgo bien medido y un beneficio no medido en esta enfermedad**. La vía es la palanca mejor apoyada sobre ese riesgo, la transdérmica es la opción de menor riesgo de coágulo, y el estrógeno vaginal es la opción más segura donde el objetivo es local. El estado de los mastocitos hace individual la dirección del efecto. La inmovilidad eleva las apuestas de la decisión de vía. Y la pregunta «¿me ayudará a mi EM/SFC» tiene una única respuesta correcta hoy: **nadie lo sabe, el ensayo es diseñable, y no se ha hecho.**
+
+**A continuación en esta serie:** [Estrógeno, progesterona y el mastocito](../estrogen-progesterone-mast-cells/index.qmd) — el hallazgo de laboratorio que puede conectar la EM/SFC con el grupo MCAS/POTS/hipermovilidad, y por qué no predice un protocolo para nadie.
+
+Para la evidencia de seguridad y eficacia de la terapia hormonal con todas las citas, incluidos los hazard ratios específicos de vía y el diseño de ensayo propuesto, véase [@Loth2026website].

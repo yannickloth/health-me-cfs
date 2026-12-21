@@ -103,9 +103,37 @@
   journal = {medRxiv},
   year = {2025},
   doi = {10.1101/2025.08.06.25333109v1},
-  note = {Preprint (v2, August 2025); largest ME/CFS GWAS to date. 15,000+ participants, 8 million SNPs tested, 8 genome-wide significant loci identified; SNP heritability 9.5\%; MAGMA tissue expression overwhelmingly brain-focused; key genes: CA10, SHISA6, SOX6, LRRC7, DCC, UNC13C; NO eMSN-specific findings despite brain tissue enrichment (analysis was tissue-level, not cell-type specific)},
-  research_stream = {genetics},
-  certainty    = {0.80}
+  tier = {preprint},
+  diagnostic_criteria = {CCC/IOM},
+  certainty    = {0.50},
+  note = {Preprint (v1, embargo lifted 6 Aug 2025; posted 8 Aug 2025); largest ME/CFS GWAS to date. 21,620 recruited / 15,579 European-ancestry cases vs 259,909 UKB controls; 8,835,520 variants; six GWAS (total/female/male/infection-onset/no-infection-onset/GWAS-2). Eight genome-wide significant loci: RABGAP1L (chr1q25.1), BTN2A2 (chr6p22.2), FBXL4 (chr6q16.1), SUDS3/TAOK3 (chr12q24.23), OLFM4 (chr13q14.3), CCPG1 (chr15q21.3), CA10 (chr17q22), ARFGEF2/CSE1L (chr20q13.13); chr6p22.2 and chr20q13.13 each carry two unlinked signals. SNP heritability h2l=0.095 (SD 0.006). MAGMA: 13 genes significant; expression enrichment in all 13 significant tissues of 54 --- all brain regions (tissue-level only; no cell-type analysis). Infection-response genes: BTN2A2, OLFM4, RABGAP1L (+ZNFX1, TRIM38 Tier-1); OLFM4 effect stronger in infection-onset (beta 0.095 vs 0.034); GWAS-No-Infection: ZERO significant loci. SUDS3 = negative regulator of microglial inflammation (colocalised 22 tissues); CA10 colocalises with multisite chronic pain (PPH4=92.8\%); no colocalisation with depression; anxiety signals distinct (LD R2<0.05). HLA-DQA1*05:01 protective (p=1.4e-10) but LD-partner anomaly -> joint-imputation re-analysis pending. Replication: NO association survived multiple-testing correction in R-1 (Lifelines+UKB PEM cases; 9/22 nominal p<0.05 incl. RABGAP1L/FBXL4/OLFM4/CA10) or R-2 (EHR-defined; internal n inconsistency Table 4 vs text); UKB-targeted replication pending. No sex-bias at the 8 loci; X/Y untested. NOTE (2026-12-21): certainty corrected 0.80->0.50 per preprint tier cap; gene list corrected (old list CA10/SHISA6/SOX6/LRRC7/DCC/UNC13C was partly secondary-source-derived; SHISA6/SOX6/UNC13C not in main text). No journal publication as of 2026-12-21 (Crossref: no updated-by). Full text filed: Literature/genetics/DecodeME2025/},
+  research_stream = {genetics}
+}
+
+@article{Slaughter2026BiobankGWAS,
+  author = {Slaughter, Joshua and Labayle, Olivier and Roskams-Hieter, Breeshey and Dibble, Joshua J and McGrath, Simon J and Beentjes, Sjoerd V and Khamseh, Ava and Ponting, Chris P},
+  title = {Seven replicated genomic associations of myalgic encephalomyelitis/chronic fatigue syndrome: a biobank study},
+  journal = {medRxiv},
+  year = {2026},
+  doi = {10.64898/2026.09.09.26362115},
+  tier = {preprint},
+  diagnostic_criteria = {custom},
+  certainty    = {0.50},
+  note = {Preprint (posted 14 Sep 2026); DecodeME-group UKB TarGene GWAS with multi-evidence phenotyping (self-report + Poor/Fair health + doctor-diagnosis PQ; 1,268 cases / 113,132 controls; White British). 176 variants FDR<5%; replicated in disjoint UKB (319 cases) and All of Us (371 cases) cohorts: 7 loci --- ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1; none significant across all three cohorts. CLYBL (chr13): SuSiE credible set colocalises with reduced CLYBL expression in putamen (PP.H4=0.994); Arg259 stop-gain NOT associated. DECODEME VALIDATION: 2,143 DecodeME cases vs 191,336 controls --- 0 of 4 testable replicated variants associated, despite 83-100\% power; MAFs differential between DecodeME and biobank cases. Reciprocal non-replication with DecodeME2025's loci: case-ascertainment (community CCC/IOM recruitment vs multi-evidence biobank codes) defines which genetic architecture is detected. No gene-by-sex or gene-by-deprivation interactions survived correction. Authors: "first ME/CFS study to report genetic associations that replicate in independent cohorts"; non-replication caution (small replication cohorts). Population weight 1.00; tier cap preprint 0.50.},
+  research_stream = {decodeme-gwas-primary-text}
+}
+
+@article{StJean2026SymptomClusters,
+  author = {St-Jean, Christa and Dibble, Joshua J and Ponting, Chris P and Prigge, Regina},
+  title = {Cluster analysis of {ME/CFS} symptoms in {DecodeME} reveals two subgroups and a link to onset type},
+  journal = {medRxiv},
+  year = {2026},
+  doi = {10.64898/2026.06.29.26356818},
+  tier = {preprint},
+  diagnostic_criteria = {CCC/IOM},
+  certainty    = {0.50},
+  note = {Preprint (posted 1 Jul 2026); k-modes cluster analysis of 19,019 DecodeME participants. Two clusters: high symptom burden (HSBC, 57\%) vs lower symptom burden (LSBC, 43\%); HSBC = more comorbidities + greater severity. Infectious onset aOR 1.24 (95\% CI 1.15-1.35) and unknown onset aOR 1.30 (1.18-1.43) for HSBC vs non-infectious onset (adjusted sex/age/deprivation/ethnicity). Females: higher symptom prevalence overall; over-represented in HSBC. GWAS of cluster membership: NO variant significantly associated --- symptom-based subtypes are not (yet) genetically distinct within the DecodeME cohort. Population weight 1.00; tier cap preprint 0.50.},
+  research_stream = {decodeme-gwas-primary-text}
 }
 
 @article{King2024gwas_drugs,
