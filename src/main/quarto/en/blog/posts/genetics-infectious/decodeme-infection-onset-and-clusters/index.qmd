@@ -17,9 +17,9 @@ DecodeME ran separate genome-wide scans for cases who reported an infection at o
 
 The infection-onset scan found three genome-wide significant loci. The non-infection-onset scan found **zero** @DecodeME2025.
 
-One signal carries the difference: **OLFM4**. Its effect was almost three times stronger in infection-onset cases (β = 0.095 ± 0.017, −log₁₀p = 7.59) than in the no-infection stratum (β = 0.034 ± 0.022, −log₁₀p = 0.93), and it reached genome-wide significance only in the infection-onset GWAS @DecodeME2025. OLFM4 — a Tier-2 nearest-gene assignment rather than an eQTL-colocalised causal gene — encodes olfactomedin-4, a neutrophil granule protein that suppresses antibacterial and inflammatory responses: a plausible bridge between infection-response biology and disease onset @DecodeME2025.
+One signal carries the difference: **OLFM4**. Its effect estimate was almost three times larger in infection-onset cases (β = 0.095 ± 0.017, −log₁₀p = 7.59) than in the no-infection stratum (β = 0.034 ± 0.022, −log₁₀p = 0.93), and it reached genome-wide significance only in the infection-onset GWAS @DecodeME2025. OLFM4 — a Tier-2 nearest-gene assignment rather than an eQTL-colocalised causal gene — encodes olfactomedin-4, a neutrophil granule protein that suppresses antibacterial and inflammatory responses: a plausible bridge between infection-response biology and disease onset @DecodeME2025.
 
-The same paper lists other infection-response genes among its eight loci: *BTN2A2* (butyrophilin — T-cell antigen discrimination), *RABGAP1L* (promotes expulsion of streptococci and limits viral replication), *ZNFX1* (an interferon-stimulated RNA-virus sensor), and *TRIM38* (restrains excessive DNA-viral responses) @DecodeME2025. And two more loci point at other biology: *SUDS3*, a negative regulator of microglial inflammation (colocalised in 22 tissues), and *FBXL4*, whose Mendelian mutations cause increased mitophagy and mitochondrial DNA depletion @DecodeME2025.
+The same paper lists other infection-response genes within the eight associated intervals: *BTN2A2* (butyrophilin — T-cell antigen discrimination), *RABGAP1L* (promotes expulsion of streptococci and limits viral replication), *ZNFX1* (an interferon-stimulated RNA-virus sensor), and *TRIM38* (restrains excessive DNA-viral responses) @DecodeME2025. And two more loci point at other biology: *SUDS3*, a negative regulator of microglial inflammation (colocalised in 22 tissues), and *FBXL4*, whose Mendelian mutations cause increased mitophagy and mitochondrial DNA depletion @DecodeME2025.
 
 ---
 
@@ -33,7 +33,7 @@ So the accurate statement is:
 - **Suggestive, not established:** that infection-onset vs non-infection-onset ME/CFS are genetically distinct populations.
 - **Testable now:** a formal infection-status × variant interaction test at OLFM4, and a powered look-up in the pending UK Biobank replication @DecodeME2025.
 
-The source document keeps this as a hypothesis with the power caveat attached to every mention.
+The primary document keeps this as a hypothesis, with the power caveat attached.
 
 ---
 
@@ -59,7 +59,7 @@ Every claim above inherits the same boundary conditions. They are not footnotes;
 
 1. **All three primary papers are preprints.** No peer review. They carry a certainty cap of 0.50 by the project's evidence-grading rules.
 2. **European ancestry only.** DecodeME's cohort is 96.5% White; the biobank discovery cohort is White British. Generalization to other ancestries is unknown.
-3. **Internet-based recruitment bias.** 84.5% female (vs 79.4% in the English G93.3 cohort), fewer older participants, and severity labels skew mild/moderate by NICE definitions — though 13.2% of genotyped cases were severe or very severe (12.4% severe, 0.8% very severe, 28.7% mild, 58.2% moderate).
+3. **Internet-based recruitment bias.** 84.5% female (vs 79.4% in the English G93.3 cohort — G93.3 is the ICD-10 code for postviral fatigue syndrome), fewer older participants, and severity labels skew mild/moderate by NICE definitions — though 13.2% of genotyped cases were severe or very severe (12.4% severe, 0.8% very severe, 28.7% mild, 58.2% moderate).
 4. **No locus × severity analysis** is published — genetic results are not stratified by severity anywhere in this evidence base.
 5. **Tissue-level ≠ cell-type-level.** DecodeME's enrichment is tissue-level (13/13 brain tissues by MAGMA); it includes no cell-type analysis. The cell-type claims come from separate reference-atlas analyses of the same GWAS @Duncan2025cellTypeBrain @Siletti2023.
 6. **X and Y chromosomes are untested.** No sex bias at the eight loci; ~80% female prevalence remains genetically unexplained.

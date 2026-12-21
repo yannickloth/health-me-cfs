@@ -26,7 +26,7 @@ This is not a scandal. It is the most interesting result in the field.
 | Loci | RABGAP1L, BTN2A2, FBXL4, SUDS3, OLFM4, CCPG1, CA10, ARFGEF2/CSE1L | ETV5, CSMD1, BICD1, CLYBL, RORA, GRIN2A, SBK1 |
 | Overlap | **Zero** | **Zero** |
 
-Seven loci replicated across independent cohorts — described by their authors as the first ME/CFS genetic associations to replicate in independent cohorts @Slaughter2026BiobankGWAS. (No locus was significant in all three of their cohorts.) Yet none is a DecodeME locus.
+Seven loci replicated across independent cohorts — described by their authors as the first ME/CFS genetic associations to do so @Slaughter2026BiobankGWAS. (No locus was significant in all three of their cohorts.) Yet none is a DecodeME locus.
 
 ---
 
@@ -53,7 +53,7 @@ Two explanations carry equal weight, and the evidence base cannot choose between
 
 **Chance and power.** The biobank discovery sample is small (1,268 cases), no locus reached significance across all three of its cohorts, and nulls in smaller samples are confounded with reduced power @Slaughter2026BiobankGWAS. In the opposite direction, DecodeME's no-infection stratum has about 40% fewer cases than the infection stratum, and the paper publishes no stratum power analysis @DecodeME2025.
 
-The reciprocal structure — each study nulls the other — makes pure chance harder to invoke. But it does not tell us which explanation is right. That is why the source document now carries this as an **open question** with an equal-weight band rule, not as a winner.
+The reciprocal structure — each study nulls the other — makes pure chance harder to invoke. But it does not tell us which explanation is right. That is why the primary document now carries this as an **open question**, with both explanations given equal weight — not as a winner.
 
 ---
 
