@@ -294,7 +294,7 @@ The hypotheses in this chapter—metabolic "safe mode," glymphatic impairment, s
 == Endogenous Retrovirus Reactivation and Pericentromeric Repeat RNA
 <sec:herv>
 
-The hypothesis that HSAT2 pericentromeric repeat RNA and the exosomal propagation mechanism described in this section are involved in the early stages of ME/CFS was proposed by Geneviève Fourel (personal communication, 2026). The mechanistic extrapolation from Evdokimova et al.\ (2019) @Evdokimova2019HSAT2exosome to ME/CFS, and the identification of the exosomal loop as a candidate driver of chronic immune suppression in post-viral disease, originate from her research intuition.
+The hypothesis that HSAT2 pericentromeric repeat RNA and the exosomal propagation mechanism described in this section are involved in the early stages of ME/CFS was proposed by Geneviève Fourel (personal communication, 2026; project presentation with Patrick Lomonte, Olivier Croce and Yannick Loth, December 2026 @Fourel2026HSAT2presentation). The mechanistic extrapolation from Evdokimova et al.\ (2019) @Evdokimova2019HSAT2exosome to ME/CFS, and the identification of the exosomal loop as a candidate driver of chronic immune suppression in post-viral disease, originate from her research intuition.
 
 === Proximal Trigger: Viral Centromere Disruption
 
@@ -311,7 +311,7 @@ Patrick Lomonte (pers. comm. May 2026) has proposed that this centromere rearran
 Infection $arrow.r$ viral proteins (ICP0, IE1/IE2) $arrow.r$ centromere alpha-SAT amplification $arrow.r$ pericentromeric chromatin destabilization $arrow.r$ HSAT2/HSAT3 transcription $arrow.r$ HSAT2 RNA packaging into EVs $arrow.r$ propagation to uninfected cells
 ]], kind: image, caption: [Proximal trigger sequence linking herpesvirus infection to HSAT2 activation, per Lomonte hypothesis (May 2026)])
 
-This mechanism reinterprets the finding by Nogalski et al. (2019) @Nogalski2019HSATII that HCMV IE1 and IE2 proteins are required for HSAT2 transcription: IE1/IE2 are required for the centromere rearrangement, which then secondarily triggers HSAT2 transcription — rather than directly transactivating the HSAT2 locus. The Cell 2025 conclusion figure maps different herpesvirus proteins to centromere disruption across multiple viral species (HSV-1, HCMV, KSHV, BHV-1), establishing this as a general herpesvirus mechanism rather than a virus-specific peculiarity.
+This mechanism reinterprets the finding by Nogalski et al.\ (2019) @Nogalski2019herpesvirus that HCMV IE1 and IE2 proteins are required for HSAT2 transcription (and that HSV-1 infection strongly induces HSAT2 RNA, while adenovirus does not): IE1/IE2 are required for the centromere rearrangement and a noncanonical ATM-regulated DNA-damage response @Nogalski2020HSATII, which then secondarily triggers HSAT2 transcription — rather than directly transactivating the HSAT2 locus. The Cell 2025 conclusion figure maps different herpesvirus proteins to centromere disruption across multiple viral species (HSV-1, HCMV, KSHV, BHV-1), establishing this as a general herpesvirus mechanism rather than a virus-specific peculiarity.
 
 *Certainty.* 0.50 for the centromere amplification mechanism (Cell 2025, top journal, multiple viral systems, mechanistic detail). 0.35 for the specific HSAT2 activation by this mechanism (inferred from the coupling of centromere and pericentromeric regions; HSAT2 transcription after centromere disruption has not been directly measured in the Cell 2025 study).
 
@@ -356,12 +356,27 @@ A potential cooperative interaction exists between cell types infected by SARS-C
 
 *Falsification criteria.* The cell-type specificity model is falsified if: (1) HSAT2 induction is uniform across all tested brain cell types rather than cell-type-specific; (2) post-mortem ME/CFS brain tissue shows no HSAT2 expression above controls in any brain cell type; (3) EV-mediated HSAT2 propagation between cell types cannot be demonstrated in vitro.
 
+=== Peripheral Herpesvirus Reservoirs and Two-Step Reactivation
+
+Latent herpesviruses persist in distinct reservoir cell types that can intersect with the vascular and haematopoietic abnormalities of ME/CFS @Fourel2026HSAT2presentation. HSV-1 persists in sensory ganglia (dorsal root ganglia); HCMV persists in CD34+ haematopoietic progenitors, myeloid progenitors, monocytes/macrophages, vascular smooth-muscle cells, pericytes and endothelial cells; HHV-6 persists in CD34+ progenitors and myeloid cells; EBV persists in memory B cells. CD34+ progenitor subsets differ in their ability to support HCMV latency. In this model, SARS-CoV-2 need not directly infect haematopoietic stem/progenitor cells: impairment of immune surveillance after a first viral multiplication can allow reactivation of a latent herpesvirus, a second round of viral multiplication, and infection of additional cell types such as endothelium, pericytes and myeloid cells. Reactivation of a bone-marrow herpesvirus could therefore initiate aberrant HSAT2 transcription in CD34+ or myeloid progeny @Fourel2026HSAT2presentation (@fig:herpesvirus-reservoirs). Herpesviruses are stronger inducers of HSAT2 than other viruses in the presentation: HSV-1 and HCMV induce HSAT2 in vitro, whereas adenovirus does not @Nogalski2019herpesvirus.
+
+#include "../../figures/fig-herpesvirus-reservoirs.typ"
+
+*Certainty.* 0.55 for the reservoir cell-type tropism (well-established virology). 0.30 for HSAT2 activation specifically in CD34+ or myeloid cells after herpesvirus reactivation (not tested experimentally).
+
+*Falsifiable predictions:*
+- CD34+ progenitors, monocytes or pericytes from ME/CFS patients with serological or molecular evidence of herpesvirus reactivation should show HSAT2 RNA and alpha-satellite DNA amplification above controls.
+- Ex vivo HCMV or HSV-1 infection of CD34+ progenitors or pericytes should induce HSAT2 in a time course that follows centromere amplification.
+- If HSAT2 induction is restricted to non-haematopoietic tissues and is absent from CD34+/myeloid cells, the bone-marrow reactivation route is not supported.
+
+*Falsification criteria.* The peripheral-reservoir model is falsified if: (1) latent herpesvirus reservoirs in CD34+ and myeloid cells do not support HSAT2 induction on reactivation; (2) ME/CFS patients with documented herpesvirus reactivation show no HSAT2 RNA or alpha-satellite amplification in CD34+ or myeloid cells; (3) HSAT2 varies with blood cell composition rather than with reactivation status.
+
 #limitation(title: [Evidence Base: Preprint + Cancer Biology Extrapolation])[
 The mechanistic hypotheses in this section derive principally from a single bioRxiv preprint (Evdokimova et al.\ 2019 @Evdokimova2019HSAT2exosome) that has not been peer-reviewed and has remained unpublished for seven years. All experimental data originate from Ewing sarcoma — a high-mitotic-index malignancy with EWS-FLI1 fusion-driven constitutive HSAT2 transcription. Every extrapolation to ME/CFS (a non-malignant chronic disease) involves unknown scaling of exosomal HSAT2 concentrations, loop kinetics, and phenotype-induction thresholds from a tumor-microenvironment context to a systemic chronic-disease context. No HSAT2 measurement in ME/CFS plasma has been published. These speculations are included as research directions; they are not candidate treatments.
 ]
 
 #open-question(title: [HERV and Pericentromeric Repeat De-Silencing])[
-Human genomes contain approximately 8% endogenous retroviruses (HERVs)—ancient viral sequences integrated into our DNA over millions of years—plus satellite repeat families including HSAT2, located at pericentromeric regions. Both classes are normally epigenetically silenced by DNA methylation, but stress, infection, or inflammation can trigger their de-silencing and transcription @Shadle2019HSATII.
+Human genomes contain approximately 8% endogenous retroviruses (HERVs)—ancient viral sequences integrated into our DNA over millions of years—plus satellite repeat families including HSAT2, located at pericentromeric regions. Both classes are normally epigenetically silenced by heterochromatin marks and DNA methylation @BonnetFourel2026ProAB, but stress, infection, or inflammation can trigger their de-silencing and transcription @Shadle2019HSATII.
 
 Reactivated HERVs produce immunogenic proteins the immune system may recognize as foreign. The chronic immune activation in ME/CFS—without a detectable exogenous pathogen—could reflect ongoing response to HERV-derived antigens. Beyond protein-mediated effects, the resulting HSAT2 and HERV-K RNAs can be packaged into exosomes and transmitted cell-to-cell, inducing sustained immunosuppressive phenotypes in recipient myeloid cells and T-cells @Evdokimova2019HSAT2exosome.
 
@@ -373,19 +388,20 @@ This would explain why ME/CFS often follows viral infection (the infection trigg
 HERVs represent the remnants of ancient retroviral infections that integrated into the germline and were passed to subsequent generations. Pericentromeric satellite repeats such as HSAT2 are distinct loci at chromosome 2p11.2, 4p11, 10q11.21, and 21p11.2 @Evdokimova2019HSAT2exosome. Both classes share key regulatory features:
 
     - HERVs comprise $tilde$8% of the human genome (more than protein-coding genes)
-    - HSAT2 and HERVs are epigenetically silenced primarily by H3K9 trimethylation (SUV39H1/2, SETDB1) with CpG methylation as a downstream stabilizer @Shadle2019HSATII
-    - Viral infection (HSV-1, HCMV) induces HSAT2 expression via viral microRNAs @Nogalski2019HSATII
-    - Oxidative stress, inflammation, and DNA damage disrupt pericentromeric methylation patterns
+    - HSAT2 and HERVs are epigenetically silenced by heterochromatin, including H3K9me3 and CpG methylation @Shadle2019HSATII @BonnetFourel2026ProAB
+    - Viral infection induces HSAT2 expression: HCMV IE1/IE2 cooperate, HSV-1 infection strongly induces HSAT2, a noncanonical ATM-regulated DNA-damage response is required, and adenovirus does not induce HSAT2 @Nogalski2019herpesvirus @Nogalski2020HSATII
+    - Oxidative stress, inflammation, and DNA damage disrupt pericentromeric methylation patterns @BonnetFourel2026ProAB
     - HERV proteins can be immunogenic; HSAT2 RNA is immunosuppressive via exosomal delivery
     - Both have been linked to autoimmune conditions, neurodegeneration (HERV-W in MS), and cancer
+    - Satellite RNA is developmentally regulated: repetitive elements show stage-specific expression in early human embryos and across haematopoietic differentiation states @Yandim2019repeats @OnishiSeebacher2021repeats @Fourel2026HSAT2presentation
 
 === The HERV/HSAT2-ME/CFS Connection
 
 *Triggering De-Silencing.* An acute viral infection (EBV, enteroviruses, SARS-CoV-2) could trigger HERV and HSAT2 de-silencing through:
 
-    - Direct transactivation by viral proteins or microRNAs (demonstrated for HSV-1 @Nogalski2019HSATII; plausible for EBV/HHV-6)
+    - Direct viral-protein induction and centromere/DNA-damage stress (HCMV IE1/IE2; HSV-1; ATM-dependent response) @Nogalski2019herpesvirus @Nogalski2020HSATII @Lahaye2025centromere; other viruses such as SARS-CoV-2 may act more weakly @Fourel2026HSAT2presentation; plausible for EBV/HHV-6
     - Inflammatory cytokines altering epigenetic regulation
-    - Oxidative stress damaging DNA methylation patterns at pericentromeric loci @Shadle2019HSATII
+    - Oxidative stress damaging DNA methylation patterns at pericentromeric loci @BonnetFourel2026ProAB
     - Hormonal stress responses affecting chromatin state
 
 *Sustained Immune Suppression via Exosomal Propagation.* Once HSAT2 and HERV-K are expressed, they are selectively packaged into exosomes (extracellular vesicles) and transmitted to recipient immune cells @Evdokimova2019HSAT2exosome. Crucially:
@@ -398,9 +414,28 @@ HERVs represent the remnants of ancient retroviral infections that integrated in
 
 *Tissue-Specific Effects.* HSAT2 RNA in recipient cells also upregulates centromere/kinetochore genes (CENPA/NDC80, PLK1/NEK2 modules), potentially disrupting chromosome segregation in actively dividing immune cells — relevant to the impaired lymphocyte proliferation observed in ME/CFS.
 
+=== HSAT2/HSAT3 Foci Sequester Transcription Factors and Chromatin Regulators
+
+Beyond extracellular-vesicle propagation, HSAT2 and HSAT3 DNA arrays and RNAs can act as nuclear decoys that reprogram gene expression. Demethylated HSATII DNA and HSATII RNA foci sequester PRC1 and MeCP2 into cancer-specific nuclear bodies @Hall2017CAST. Pericentromeric noncoding RNA directly impairs CTCF DNA binding, increases chromatin accessibility and activates inflammatory senescence-associated genes; this RNA also transfers to neighbouring cells in small extracellular vesicles @Miyata2021CTCFsenescence. Oncogenic ETS fusions bind GGAA-rich pericentromeric heterochromatin to activate HSAT2/HSAT3 transcription, and HSAT2/3-enriched extracellular vesicles activate cGAS–TBK1 signalling, DNA-damage programs and senescence in recipient fibroblasts @Ruzanov2024ETSsatelliteEV. HSAT3 arrays carry millions of transcription-factor binding motifs for over a dozen factors, including TEAD1–4 and NFAT-family members, and can localise YAP/TEAD to nucleoli @Franklin2024HSat3. The December 2026 project presentation shows HSAT3A4 TEAD/NFAT motifs and heat-shock responses in MCF7 cells, and notes explicitly that analogous mapping has not yet been done rigorously for HSAT2 @Fourel2026HSAT2presentation. HSAT2 transcripts can also form nuclear dsRNA foci; in a DUX4-inducible FSHD myoblast model, LNA-gapmer knockdown of HSAT2 reduces aggregates and cell death @Shadle2019HSATII (@fig:hsat2-sequestration).
+
+#include "../../figures/fig-hsat2-sequestration.typ"
+
+*Evidence boundary.* The HSAT3 motif map is a preprint @Franklin2024HSat3; sequencing of HSAT3A4 TEAD/NFAT motifs is presented as unpublished work @Fourel2026HSAT2presentation. Sequestration of PRC1, MeCP2, CTCF and ETS-family factors is documented in cancer, senescence or FSHD model systems. No HSAT2/HSAT3 sequestration has been measured in ME/CFS tissue.
+
+*Certainty.* 0.50 for HSAT2/HSAT3 acting as nuclear decoys in model systems (multiple cancer and FSHD studies). 0.20 for the same mechanism operating in ME/CFS.
+
+*Falsifiable predictions:*
+- HSAT2 RNA or HSAT2/HSAT3 foci should co-immunoprecipitate or co-localise with ETS-family factors, CTCF, MeCP2 or PRC1 in ME/CFS cells.
+- ChIP-seq in ME/CFS cells should show displacement of these factors from their endogenous targets when HSAT2/3 RNA is elevated.
+- Knockdown of HSAT2 in patient-derived cells should restore factor occupancy and reduce inflammatory gene expression.
+
+*Falsification criteria.* The sequestration model is falsified if: (1) HSAT2/HSAT3 RNA in ME/CFS cells does not bind any tested transcription factor or chromatin regulator; (2) factor occupancy at endogenous targets is unchanged despite elevated HSAT2/3 RNA; (3) the transcript changes are explained by cell-composition differences alone.
+
+*Detection and experimental test plan.* RNA-FISH can detect HSAT2 RNA in situ, using DUX4-induced HSAT2 in FSHD myoblasts as a positive control @Hall2017CAST @Shadle2019HSATII. The Fourel/Lomonte/Croce/Loth project proposes direct HSAT2 RNA detection in muscle biopsies and other tissues, ex vivo viral infection experiments, testing LNA-gapmer/ASO depletion (RNase H-dependent; @Shadle2019HSATII @Porter2022satellite), and analysis of public blood, PBMC and muscle sequencing datasets @Fourel2026HSAT2presentation. None of these has yet reported patient results.
+
 === Supporting Observations
 
-    - Post-viral onset pattern fits herpesvirus-triggered de-silencing @Nogalski2019HSATII
+    - Post-viral onset pattern fits herpesvirus-triggered de-silencing @Nogalski2019herpesvirus
     - Immune activation without detectable pathogen is consistent with exosomal HSAT2 perpetuation @Evdokimova2019HSAT2exosome
     - ME/CFS epigenetic studies show widespread methylation alterations; pericentromeric hypomethylation predicted but unmeasured
     - Expanded MDSC-like cells in ME/CFS blood are consistent with exosomal HSAT2 myeloid re-programming
@@ -420,7 +455,7 @@ HERVs represent the remnants of ancient retroviral infections that integrated in
 
 *(Certainty: 0.25 — indirect mechanistic inference from cancer biology; no direct ME/CFS data.)*
 
-Evdokimova et al.\ @Evdokimova2019HSAT2exosome demonstrated in Ewing sarcoma that HSAT2 and HERV-K RNAs packaged into exosomes drive MDSC expansion and CD8+ T-cell exhaustion, and that recipient cells become secondary transmitters of HSAT2-containing EVs. Combined with evidence that herpesviruses induce HSAT2 via viral microRNAs @Nogalski2019HSATII and that pericentromeric loci are normally silenced by methylation susceptible to viral disruption @Shadle2019HSATII, a plausible self-perpetuating loop for ME/CFS emerges:
+Evdokimova et al.\ @Evdokimova2019HSAT2exosome demonstrated in Ewing sarcoma that HSAT2 and HERV-K RNAs packaged into exosomes drive MDSC expansion and CD8+ T-cell exhaustion, and that recipient cells become secondary transmitters of HSAT2-containing EVs. Combined with evidence that herpesviruses acutely induce HSAT2 @Nogalski2019herpesvirus and that pericentromeric loci are normally silenced by heterochromatin and methylation @Shadle2019HSATII @BonnetFourel2026ProAB, a plausible self-perpetuating loop for ME/CFS emerges:
 
     + Initial viral infection (EBV, HHV-6, SARS-CoV-2) → HSAT2/HERV-K de-silencing via direct viral transactivation or methylation disruption
     + Infected cells package HSAT2/HERV-K into exosomes and release them into circulation
@@ -442,7 +477,7 @@ This loop would produce the characteristic ME/CFS paradox: evidence of immune ac
 
 ME/CFS is overwhelmingly post-infectious in onset (EBV, SARS-CoV-2, enteroviruses, Q fever). Multiple pathways can de-silence pericentromeric heterochromatin during acute viral infection:
 
-    - Direct viral microRNA-mediated HSAT2 induction (demonstrated for HSV-1 @Nogalski2019HSATII)
+    - Direct viral-protein induction and centromere/DNA-damage stress (HCMV IE1/IE2; HSV-1) @Nogalski2019herpesvirus @Nogalski2020HSATII @Lahaye2025centromere
     - Viral DNA replication stress → TP53 activation → TRF2 downregulation → KAP1/Lamin B1 release → pericentromeric H3K9me3 loss → satellite DNA derepression @MendezBermudez2022pericentromeric
     - Global DNA methylation erosion under viral-induced inflammatory stress, disproportionately de-silencing satellite repeats
 

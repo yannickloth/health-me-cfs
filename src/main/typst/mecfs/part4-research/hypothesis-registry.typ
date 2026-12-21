@@ -1792,6 +1792,47 @@ This registry collects all hypotheses, speculations, open questions, and predict
 )
 
 
+=== HSAT2 / Pericentromeric Repeat
+
+#registry-entry(
+  [HSAT2 Activation Pathways in ME/CFS],
+  type: "H",
+  certainty: "0.40",
+  evidence: [No direct ME/CFS HSAT2 measurements. Herpesviruses acutely induce HSAT2 in vitro (HCMV IE1/IE2; HSV-1 >1500-fold; adenovirus negative) @Nogalski2019herpesvirus. A noncanonical ATM-regulated DNA-damage response is required @Nogalski2020HSATII. Herpesvirus proteins trigger centromeric DNA amplification (VICAR) @Lahaye2025centromere. HSAT2 methylation loss is shown in liver cancer @BonnetFourel2026ProAB. The December 2026 project presentation adds reservoir cell types, sequestration mechanisms and a test plan without new patient data @Fourel2026HSAT2presentation.],
+  citations: [@Fourel2026HSAT2presentation @Nogalski2019herpesvirus @Nogalski2020HSATII @Lahaye2025centromere @Evdokimova2019HSAT2exosome @Vourc_h2022HSF1SatIII @Shadle2019HSATII @BonnetFourel2026ProAB],
+  mechanism: [Herpesvirus reactivation or other stress → centromere disruption / DNA-damage response / HSF1 activation → pericentromeric HSAT2 transcription → loss of HSAT2 methylation → HSAT2 RNA packaging into EVs or nuclear sequestration of transcription factors and chromatin regulators → immune reprogramming and chronic dysfunction. Latent reservoirs include DRG (HSV-1), CD34+ progenitors/myeloid cells/pericytes (HCMV), CD34+/myeloid cells (HHV-6) and memory B cells (EBV).],
+  chapter-ref: [ch14: repetitive element derepression and HSAT2 activation; ch17: endogenous retrovirus reactivation and pericentromeric repeat RNA; ch08: exosomal HSAT2/HERV-K MDSC mechanism],
+  prediction: [ME/CFS cells show elevated HSAT2 RNA versus controls with matched cell composition. HSAT2 is detectable by RNA-FISH in muscle or other tissue biopsies. Post-viral cases exceed non-post-viral cases. HSAT2 induction follows centromere alpha-satellite amplification in time-course infection. HSAT2/HSAT3 foci co-localize or co-immunoprecipitate with ETS-family factors, CTCF, MeCP2 or PRC1. Falsified if HSAT2 is normal in all tested patient tissues and cell subsets.],
+  treatment: [Research-stage strategies only: HSF1 inhibitors, epigenetic re-silencing, reverse transcriptase inhibitors (indirect), and antisense oligonucleotides or LNA gapmers targeting HSAT2 RNA. ASO safety, delivery and off-target effects are untested; no clinical recommendation @Shadle2019HSATII @Porter2022satellite @Fourel2026HSAT2presentation.],
+  limitation: [No direct ME/CFS HSAT2 data; mechanism inferred from cancer, senescence and FSHD models. HSAT2/HSAT3 transcription-factor sequestration is shown mainly for HSAT3 or in cancer models, not rigorously for HSAT2 in non-cancer cells. Satellites are developmentally expressed, so blood HSAT2 may reflect cell composition. Project presentation is unpublished and reports no patient measurements. Composite certainty of the full exosomal chain is ~0.01 @Fourel2026HSAT2presentation.]
+)
+
+#registry-entry(
+  [HSAT2/HSAT3 Foci as Transcription-Factor and Chromatin-Regulator Sinks],
+  type: "S",
+  certainty: "0.30",
+  evidence: [HSATII DNA and RNA foci sequester PRC1 and MeCP2 in cancer models @Hall2017CAST. Pericentromeric ncRNA impairs CTCF DNA binding and transfers via small extracellular vesicles @Miyata2021CTCFsenescence. Oncogenic ETS fusions activate HSAT2/HSAT3 and release repeat RNAs in EVs that trigger cGAS–TBK1 and senescence @Ruzanov2024ETSsatelliteEV. HSAT3 arrays carry TEAD/NFAT and other TF motifs @Franklin2024HSat3. HSAT3A4 TEAD/NFAT heat-shock data are presented as unpublished work; rigorous mapping for HSAT2 is lacking @Fourel2026HSAT2presentation.],
+  citations: [@Hall2017CAST @Miyata2021CTCFsenescence @Ruzanov2024ETSsatelliteEV @Franklin2024HSat3 @Fourel2026HSAT2presentation],
+  mechanism: [Open HSAT2/HSAT3 arrays expose GGAA-rich TF binding sites; transcribed RNAs form nuclear foci that sequester ETS-family transcription factors, CTCF, MeCP2 and PRC1, displacing them from normal targets and reprogramming gene expression in immune, vascular or stromal cells. dsRNA also activates cytoplasmic innate sensors.],
+  chapter-ref: [ch14: HSAT2/HSAT3 foci sequester transcription factors; ch08: HSAT2 RNA as ETS transcription factor sponge],
+  prediction: [HSAT2/HSAT3 foci co-localize with or co-immunoprecipitate ETS factors, CTCF, MeCP2 or PRC1 in ME/CFS cells. ChIP-seq shows displacement from endogenous targets. HSAT2 knockdown restores factor occupancy and reduces inflammatory gene expression.],
+  treatment: [No treatment tested. HSAT2-targeted LNA gapmers or ASOs are research-stage.],
+  limitation: [Sequestration evidence is from cancer, senescence and FSHD models. HSAT3 motif mapping is a preprint/unpublished presentation; HSAT2 mapping is not rigorous. No ME/CFS tissue measurements exist.]
+)
+
+#registry-entry(
+  [Exosomal HSAT2/HERV-K RNA as a Self-Perpetuating Immune-Suppression Loop],
+  type: "S",
+  certainty: "0.25",
+  evidence: [Ewing sarcoma cells package HSAT2 and HERV-K RNAs into plasma EVs taken up by CD33+ myeloid cells and CD8+ T cells; recipient cells become secondary transmitters through at least three passages @Evdokimova2019HSAT2exosome. HSAT2/HSAT3-enriched EVs induce cGAS–TBK1 signalling and senescence @Ruzanov2024ETSsatelliteEV. Repeat RNAs from ovarian cancer cells are enriched in EVs that stimulate macrophages @Porter2022satellite. Post-viral HERV-K IgG persistence in ME/CFS is indirect evidence @Apostolou2022HERVmecfs.],
+  citations: [@Evdokimova2019HSAT2exosome @Ruzanov2024ETSsatelliteEV @Porter2022satellite @Apostolou2022HERVmecfs],
+  mechanism: [Infected or stressed cells release HSAT2/HERV-K-containing EVs → myeloid cells acquire MDSC-like phenotype and T cells become exhausted → IL-10/IL-35/IDO1/TGFβ suppress immunity → recipient cells release secondary EVs, sustaining the loop without ongoing viral replication.],
+  chapter-ref: [ch08: exosomal HSAT2/HERV-K MDSC mechanism; ch14a: HERV/HSAT2 exosomal loop],
+  prediction: [ME/CFS plasma EVs show elevated HSAT2 and HERV-K RNA versus controls and induce CD33+HLA-DR− phenotypes in healthy donor PBMCs. EV HSAT2 correlates with MDSC frequency and NK cytotoxicity. Falsified if EV HSAT2 is comparable to controls or does not track immune suppression.],
+  treatment: [Research-stage only: EV depletion or HSAT2-targeted ASO/gapmer strategies; no clinical recommendation.],
+  limitation: [All direct evidence is from cancer (Ewing sarcoma, ovarian cancer) or cell models; no HSAT2 measurement in ME/CFS plasma EVs. Preprint in Evdokimova 2019. Transmission efficiency and in vivo concentrations unknown.]
+)
+
 === Mast Cell IgE → Connective Tissue
 
 #registry-entry(

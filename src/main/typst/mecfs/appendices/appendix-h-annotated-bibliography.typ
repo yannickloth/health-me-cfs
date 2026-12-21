@@ -16188,26 +16188,197 @@ deficiency, supporting a pharmacological rather than replacement rationale.
         - RT inhibitor AZT reduces HSAT2 accumulation approximately 1.6-fold, suggesting partial RT-dependent propagation
         - Pol II inhibitor DRB strongly blocks HSAT2 accumulation
     *Conclusion:*: Pericentromeric (HSAT2) and retroelement (HERV-K, LINE-1) RNAs are selectively packaged into exosomes and transmitted cell-to-cell, inducing sustained immunosuppressive phenotypes that propagate autonomously. This represents a novel paracrine immune suppression mechanism with viral-infection-like spread properties.
-    *ME/CFS Relevance:*: If viral triggers (EBV, HHV-6, SARS-CoV-2) induce HSAT2 expression — as demonstrated for HSV-1 @Nogalski2019HSATII and plausible via DNA methylation disruption @Shadle2019HSATII — the exosomal propagation mechanism could sustain MDSC expansion and T-cell exhaustion long after viral clearance. Provides a concrete mechanism for chronic self-perpetuating immune suppression without persistent viral replication.
+    *ME/CFS Relevance:*: If viral triggers (EBV, HHV-6, SARS-CoV-2) induce HSAT2 expression — as demonstrated for HSV-1 and HCMV @Nogalski2019herpesvirus and plausible via methylation loss at pericentromeric repeats @BonnetFourel2026ProAB — the exosomal propagation mechanism could sustain MDSC expansion and T-cell exhaustion long after viral clearance. Provides a concrete mechanism for chronic self-perpetuating immune suppression without persistent viral replication.
     *Limitations:*: Preprint; not peer-reviewed; Ewing sarcoma cancer context; no infection model; no chronic disease data; small patient cohorts; exosomal HSAT2 not yet measured in ME/CFS blood.
     *Certainty:*: 0.55
 
-=== Nogalski & Shenk 2019 --- HSV-1 microRNAs Required for HSAT2 Induction
+=== Nogalski et al.\ 2019 --- Herpesviruses Induce HSATII RNA
 
-    @Nogalski2019HSATII
+    @Nogalski2019herpesvirus
 
-    *Full Citation:*: Nogalski MT, Shenk T. "Herpes simplex virus 1-encoded microRNAs are not essential for viral replication in cultured cells and do not attenuate viral growth in vivo but are critical for HSATII transcript accumulation in infected cells." _Nature Communications_. 2019;10:205.
-    *DOI:*: #link("https://doi.org/10.1038/s41467-018-08028-2")[10.1038/s41467-018-08028-2]
+    *Full Citation:*: Nogalski MT, Solovyov A, Kulkarni AS, Desai N, Oberstein A, Levine AJ, Ting DT, Shenk T, Greenbaum BD. "A tumor-specific endogenous repetitive element is induced by herpesviruses." _Nature Communications_. 2019;10(1):90.
+    *DOI:*: #link("https://doi.org/10.1038/s41467-018-07944-x")[10.1038/s41467-018-07944-x]
     *PMID:*: 30626867
-    *Study Design:*: HSV-1 microRNA deletion mutants in human fibroblasts; RNA-seq + Northern blot; HCMV comparison.
+    *PMCID:*: PMC6327058
+    *Study Design:*: Human fibroblast infection with HCMV, HSV-1 and adenovirus; RNA-seq and Northern blot; viral protein mutants; tissue from two chronic HCMV colitis patients.
     *Key Findings:*:
-        - HSV-1 infection induces HSAT2 satellite repeat RNA expression in infected human fibroblasts
-        - Viral miRNAs miR-H3 and miR-H6 are required; their deletion abolishes HSAT2 accumulation
-        - HCMV also induces HSAT2; EBV and HHV-6 not tested
-    *Conclusion:*: Herpesvirus-to-HSAT2 induction is mechanistically conserved across alpha- and betaherpesvirus subfamilies, mediated by viral microRNAs.
-    *ME/CFS Relevance:*: Establishes the causal chain EBV/HHV-6 → HSAT2 induction (if conserved). Combined with Evdokimova 2019, this constitutes a complete trigger→propagation→immunosuppression pathway relevant to ME/CFS post-viral onset.
-    *Limitations:*: Cell culture only (fibroblasts); EBV/HHV-6 not tested; no in vivo data.
+        - HCMV and HSV-1 acutely induce HSATII satellite repeat RNA; HSV-1 increases HSATII transcripts >1500-fold; adenovirus does not induce HSATII
+        - HCMV IE1 and IE2 proteins cooperate to induce HSATII RNA
+        - HSATII RNA supports efficient HCMV viral protein expression, replication and release
+        - HSATII RNA in chronic HCMV colitis tissue correlates with CMV antigen staining
+    *Conclusion:*: Herpesvirus infection acutely induces HSATII RNA in non-cancer cells, with functional consequences for viral replication.
+    *ME/CFS Relevance:*: Provides the primary evidence that herpesviruses strongly induce HSAT2, a premise of the HSAT2 hypothesis. Combined with Evdokimova 2019, this supports a trigger-to-propagation pathway relevant to post-viral ME/CFS.
+    *Limitations:*: Cell culture and two colitis tissue samples; EBV and HHV-6 not tested; no ME/CFS data.
+    *Certainty:*: 0.80
+
+=== Nogalski & Shenk 2020 --- HSATII Induction via Noncanonical ATM DNA-Damage Pathway
+
+    @Nogalski2020HSATII
+
+    *Full Citation:*: Nogalski MT, Shenk T. "HSATII RNA is induced via a noncanonical ATM-regulated DNA damage response pathway and promotes tumor cell proliferation and movement." _Proceedings of the National Academy of Sciences USA_. 2020;117(50):31891--31901.
+    *DOI:*: #link("https://doi.org/10.1073/pnas.2017734117")[10.1073/pnas.2017734117]
+    *PMID:*: 33257565
+    *PMCID:*: PMC7749351
+    *Study Design:*: HCMV infection and DNA-damaging agents (etoposide, zeocin) in diploid epithelial cells; breast cancer cell lines; HSATII knockdown.
+    *Key Findings:*:
+        - HCMV infection or DNA-damaging agents induce HSATII RNA expression
+        - A kinase-independent function of ATM is required for induction
+        - High HSATII RNA correlates with enhanced migration; HSATII knockdown reduces migration and proliferation
+    *Conclusion:*: HSATII induction can proceed through a noncanonical ATM-dependent DNA-damage response, linking genomic stress to satellite RNA expression.
+    *ME/CFS Relevance:*: Offers a second induction route beside viral immediate-early proteins; relevant to oxidative/DNA-damage stress in ME/CFS.
+    *Limitations:*: Cell lines only; no ME/CFS data.
+    *Certainty:*: 0.75
+
+=== Shadle et al.\ 2019 --- DUX4-Induced HSATII dsRNA Foci and Gapmer Knockdown in FSHD
+
+    @Shadle2019HSATII
+
+    *Full Citation:*: Shadle SC, Bennett SR, Wong CJ, Karreman NA, Campbell AE, van der Maarel SM, Bass BL, Tapscott SJ. "DUX4-induced bidirectional HSATII satellite repeat transcripts form intranuclear double-stranded RNA foci in human cell models of FSHD." _Human Molecular Genetics_. 2019;28(23):3997--4011.
+    *DOI:*: #link("https://doi.org/10.1093/hmg/ddz242")[10.1093/hmg/ddz242]
+    *PMID:*: 31630170
+    *PMCID:*: PMC7342170
+    *Study Design:*: DUX4-inducible human myoblast cell line (MB135-iDUX4); RNA-seq, RNA-FISH, locked-nucleic-acid gapmer knockdown.
+    *Key Findings:*:
+        - DUX4 initiates bidirectional transcription of normally heterochromatin-silenced HSATII repeats
+        - HSATII RNAs co-localize with nuclear dsRNA foci and EIF4A3/ADAR1 aggregates
+        - LNA gapmer knockdown of HSATII depletes aggregates and decreases DUX4-induced cell death
+    *Conclusion:*: HSATII-derived dsRNA contributes to DUX4 toxicity in FSHD; gapmer knockdown is a proof of principle for therapeutic HSAT2 RNA depletion.
+    *ME/CFS Relevance:*: Supports HSAT2 dsRNA sensing as an inflammatory mechanism and LNA-gapmer/ASO depletion as a candidate strategy (unpublished project proposal @Fourel2026HSAT2presentation).
+    *Limitations:*: FSHD cell models only; not a methylation study; no ME/CFS data.
     *Certainty:*: 0.78
+
+=== Hall et al.\ 2017 --- HSATII DNA/RNA Foci Sequester PRC1 and MeCP2
+
+    @Hall2017CAST
+
+    *Full Citation:*: Hall LL, Byron M, Carone DM, Whitfield TW, Pouliot GP, Fischer A, Jones P, Lawrence JB. "Demethylated HSATII DNA and HSATII RNA Foci Sequester PRC1 and MeCP2 into Cancer-Specific Nuclear Bodies." _Cell Reports_. 2017;18(12):2943--2956.
+    *DOI:*: #link("https://doi.org/10.1016/j.celrep.2017.02.072")[10.1016/j.celrep.2017.02.072]
+    *PMID:*: 28329686
+    *PMCID:*: PMC5429029
+    *Study Design:*: Cancer cell lines and human cancer tissue; immunofluorescence, RNA-FISH, chromatin analysis.
+    *Key Findings:*:
+        - Demethylated HSATII DNA causes PRC1 aggregation into cancer-associated Polycomb bodies
+        - HSATII RNA forms nuclear foci that sequester MeCP2 into cancer-associated satellite transcript (CAST) bodies
+        - HSATII DNA and RNA act as molecular sponges for chromatin regulators in cancer
+    *Conclusion:*: Pericentromeric HSATII repeats can redistribute chromatin regulatory proteins at the DNA and RNA level.
+    *ME/CFS Relevance:*: Mechanistic basis for HSAT2/HSAT3 sequestration hypotheses; no ME/CFS measurements exist.
+    *Limitations:*: Cancer models only; no ME/CFS data.
+    *Certainty:*: 0.75
+
+=== Ruzanov et al.\ 2024 --- ETS Fusions Drive HSAT2/HSAT3 RNA in Extracellular Vesicles
+
+    @Ruzanov2024ETSsatelliteEV
+
+    *Full Citation:*: Ruzanov P, Evdokimova V, Pachva MC, et al. "Oncogenic ETS fusions promote DNA damage and proinflammatory responses via pericentromeric RNAs in extracellular vesicles." _Journal of Clinical Investigation_. 2024;134(9):e169470.
+    *DOI:*: #link("https://doi.org/10.1172/JCI169470")[10.1172/JCI169470]
+    *PMID:*: 38530366
+    *PMCID:*: PMC11060741
+    *Study Design:*: Ewing sarcoma and prostate cancer cell lines, tumors and patient plasma; ETS fusion binding; EV transfer to fibroblasts.
+    *Key Findings:*:
+        - EWS:FLI1 and ERG bind and activate GGAA-rich pericentromeric heterochromatin
+        - HSAT2 and HSAT3 RNAs are expressed in tumours, secreted in EVs and elevated in metastatic Ewing sarcoma plasma
+        - HSAT2/3-enriched EVs activate cGAS--TBK1 signalling, DNA-damage programs and senescence in recipient fibroblasts
+    *Conclusion:*: Oncogenic ETS fusions derepress pericentromeric heterochromatin and release HSAT2/HSAT3 RNAs in EVs that transmit genotoxic and inflammatory stress.
+    *ME/CFS Relevance:*: Directly supports the extracellular-vesicle propagation arm of the HSAT2 hypothesis and the proposed ETS-family transcription-factor link; cancer models only.
+    *Limitations:*: Malignancy context; no ME/CFS data.
+    *Certainty:*: 0.75
+
+=== Miyata et al.\ 2021 --- Pericentromeric RNA Impairs CTCF Binding in Senescence
+
+    @Miyata2021CTCFsenescence
+
+    *Full Citation:*: Miyata K, Imai Y, Hori S, et al. "Pericentromeric noncoding RNA changes DNA binding of CTCF and inflammatory gene expression in senescence and cancer." _Proceedings of the National Academy of Sciences USA_. 2021;118(35):e2025647118.
+    *DOI:*: #link("https://doi.org/10.1073/pnas.2025647118")[10.1073/pnas.2025647118]
+    *PMID:*: 34426493
+    *PMCID:*: PMC8536346
+    *Study Design:*: Senescence and cancer cell models; pericentromeric ncRNA; CTCF ChIP; small extracellular-vesicle transfer.
+    *Key Findings:*:
+        - Pericentromeric ncRNA directly impairs DNA binding of CTCF
+        - This increases chromatin accessibility and activates SASP-like inflammatory genes
+        - Pericentromeric ncRNA transfers to surrounding cells via small extracellular vesicles
+    *Conclusion:*: Pericentromeric repeat RNA can weaken CTCF insulation and propagate inflammatory signalling.
+    *ME/CFS Relevance:*: Mechanistic support for a pericentromeric-RNA/CTCF axis; no ME/CFS data.
+    *Limitations:*: Senescence and cancer models; no ME/CFS data.
+    *Certainty:*: 0.75
+
+=== Franklin et al.\ 2024 --- HSAT3 DNA as a Transcription-Factor Binding Platform [PREPRINT]
+
+    @Franklin2024HSat3
+
+    *Full Citation:*: Franklin JM, Dubocanin D, Lee RJ, Pomales-Matos D, Harris A, Wu Z, Chittenden C, Barillas A, Gamarra N, Ghosh RP, Gerton JL, Guan K-L, Altemose N. "Human Satellite 3 DNA encodes megabase-scale transcription factor binding platforms." _bioRxiv_. 2024. doi:10.1101/2024.10.22.616524 (latest version December 2026).
+    *DOI:*: #link("https://doi.org/10.1101/2024.10.22.616524")[10.1101/2024.10.22.616524]
+    *Study Design:*: Systematic screen for HSat3-binding proteins; imaging; synthetic reporter assays; targeted repression; super-resolution microscopy.
+    *Key Findings:*:
+        - HSat3 arrays contain millions of transcription-factor motifs bound by over a dozen TFs, including TEAD1--4 and NFAT-family factors
+        - TEAD recruits YAP to HSat3 in a cell-state-specific manner
+        - YAP/TEAD localise inside the nucleolus at HSat3 and enhance RNA Polymerase I activity
+    *Conclusion:*: HSAT3 arrays are megabase-scale transcription-factor binding platforms.
+    *ME/CFS Relevance:*: Supports the HSAT3 arm of the sequestration model; analogous rigorous mapping for HSAT2 is not yet published. Preprint.
+    *Limitations:*: Preprint, not peer-reviewed; HSAT3 findings cannot be assumed identical for HSAT2; no ME/CFS data.
+    *Certainty:*: 0.60
+
+=== Yandim & Karakulah 2019 --- Repeat DNA Dynamics in Early Human Embryos
+
+    @Yandim2019repeats
+
+    *Full Citation:*: Yand{\i}m C, Karak{\"u}lah G. "Expression dynamics of repetitive DNA in early human embryonic development." _BMC Genomics_. 2019;20(1):439.
+    *DOI:*: #link("https://doi.org/10.1186/s12864-019-5803-1")[10.1186/s12864-019-5803-1]
+    *PMID:*: 31151386
+    *Study Design:*: Public single-cell and bulk transcriptome analysis of human pre-implantation embryos.
+    *Key Findings:*: Repetitive elements including satellite families show stage-specific expression waves during early embryogenesis.
+    *Conclusion:*: Satellite RNA expression is developmentally regulated.
+    *ME/CFS Relevance:*: Context for the hypothesis that satellite derepression reopens developmental programs; descriptive only, no ME/CFS data.
+    *Limitations:*: Descriptive analysis; no ME/CFS data.
+    *Certainty:*: 0.65
+
+=== Onishi-Seebacher et al.\ 2021 --- Repeat-to-Gene Expression Ratios in Haematopoietic Progenitors
+
+    @OnishiSeebacher2021repeats
+
+    *Full Citation:*: Onishi-Seebacher M, Erikson G, Sawitzki Z, Ryan D, Greve G, L{\"u}bbert M, Jenuwein T. "Repeat to gene expression ratios in leukemic blast cells can stratify risk prediction in acute myeloid leukemia." _BMC Medical Genomics_. 2021;14(1):166.
+    *DOI:*: #link("https://doi.org/10.1186/s12920-021-01003-z")[10.1186/s12920-021-01003-z]
+    *PMID:*: 34174884
+    *PMCID:*: PMC8234671
+    *Study Design:*: Total-RNA sequencing of healthy CD34+ haematopoietic progenitors and primary acute myeloid leukaemia blasts.
+    *Key Findings:*: Repeat-to-gene expression ratios vary across differentiation states and relate to risk prediction in acute myeloid leukaemia.
+    *Conclusion:*: Repeat expression is a cell-state variable in haematopoietic cells.
+    *ME/CFS Relevance:*: Warns that blood HSAT2 measurements can reflect progenitor or differentiation state; no ME/CFS data.
+    *Limitations:*: Leukaemia and healthy progenitors only; no ME/CFS data.
+    *Certainty:*: 0.65
+
+=== Porter et al.\ 2022 --- Satellite Repeat RNA and Immunosuppression in Ovarian Cancer
+
+    @Porter2022satellite
+
+    *Full Citation:*: Porter RL, Sun S, Flores MN, et al. "Satellite repeat RNA expression in epithelial ovarian cancer associates with a tumor-immunosuppressive phenotype." _Journal of Clinical Investigation_. 2022;132(16):e155931.
+    *DOI:*: #link("https://doi.org/10.1172/JCI155931")[10.1172/JCI155931]
+    *PMID:*: 35708912
+    *PMCID:*: PMC9374379
+    *Study Design:*: Ovarian, pancreatic and colorectal cancer cell lines; ovarian cancer RNA-seq cohorts; EV transfer; antisense locked-nucleic-acid targeting.
+    *Key Findings:*:
+        - HSATII expression associates with epithelial--mesenchymal transition and anticorrelated IFN-response genes
+        - Repeat RNAs are enriched in tumour-derived extracellular vesicles that stimulate macrophages
+        - Antisense locked-nucleic-acid targeting of HSATII stimulated IFN response and induced MHC I expression
+    *Conclusion:*: HSATII repeat RNA can associate with an immunosuppressive tumour microenvironment, and LNA targeting can reverse part of this phenotype in cancer lines.
+    *ME/CFS Relevance:*: Supports the immunosuppression and LNA/ASO rationale; cancer models only.
+    *Limitations:*: Cancer models; no ME/CFS data.
+    *Certainty:*: 0.70
+
+=== Fourel et al.\ 2026 --- HSAT2 Satellite RNA Hypothesis in ME/CFS [PROJECT PRESENTATION]
+
+    @Fourel2026HSAT2presentation
+
+    *Full Citation:*: Fourel G, Lomonte P, Croce O, Loth Y. Project presentation: HSAT2 satellite RNA hypothesis in ME/CFS (EM/SFC). LBMC (CNRS/ENS Lyon), 21 December 2026. Unpublished, 36 slides.
+    *Study Design:*: Project presentation for Inserm-Transfert; literature synthesis and research plan.
+    *Key Findings:*:
+        - Proposes latent herpesvirus reservoirs (HSV-1 DRG; HCMV CD34+ progenitors, myeloid cells, VSMC/pericytes, endothelium; HHV-6 CD34+/myeloid; EBV memory B) and a two-step viral reactivation route to HSAT2
+        - Presents HSAT2/HSAT3 foci as transcription-factor sinks; reports HSAT3A4 TEAD/NFAT motifs and MCF7 heat-shock data; notes rigorous mapping not yet done for HSAT2
+        - Proposes RNA-FISH detection in muscle biopsy, ex vivo infection experiments, LNA-gapmer/ASO testing, and analysis of public blood/PBMC/muscle sequencing datasets
+        - Discusses altered RBC shape/erythropoiesis and hypocapnia as untested downstream proposals
+    *Conclusion:*: Research agenda for testing the HSAT2 hypothesis; no new patient measurements.
+    *ME/CFS Relevance:*: Primary source for the updated HSAT2 hypothesis, test plan, and figure schematics redrawn in this paper.
+    *Limitations:*: Unpublished project proposal; no peer review; no ME/CFS patient data; some schematic claims are unpublished.
+    *Certainty:*: 0.30
 
 
 

@@ -88,14 +88,16 @@ The convergence of epigenetic clock acceleration (methylation-based), telomere s
 Pericentromeric satellite repeats, particularly human-specific satellite 2 (HSAT2), represent a distinct class of genomic elements normally silenced by heterochromatin formation but susceptible to derepression under stress conditions including viral infection, heat shock, and cellular senescence.
 
 *HSAT2 biology and silencing mechanisms.*
-HSAT2 is a pericentromeric satellite repeat comprising approximately 1.5% of the human genome, organized in large tandem arrays on chromosome 1 and other acrocentric chromosomes. In healthy cells, HSAT2 is transcriptionally silenced by CTCF-mediated chromatin looping, DNA methylation, and H3K9me3 repressive histone marks. This silencing is essential for maintaining centromeric heterochromatin structure and preventing genomic instability.
+HSAT2 is a pericentromeric satellite repeat comprising approximately 1.5% of the human genome, organized in large tandem arrays on chromosome 1 and other acrocentric chromosomes. In healthy cells, HSAT2 is transcriptionally silenced by CTCF-mediated chromatin looping, DNA methylation, and H3K9me3 repressive histone marks @Miyata2021CTCFsenescence @Shadle2019HSATII @BonnetFourel2026ProAB. This silencing is essential for maintaining centromeric heterochromatin structure and preventing genomic instability.
 
 *HSAT2 activation triggers.*
 Multiple ME/CFS-relevant stressors can derepress HSAT2:
 
     - *Viral infection*: EBV, HHV-6, and SARS-CoV-2 induce heat shock factor 1 (HSF1) activation, which binds pericentromeric satellite repeats and promotes HSAT2 transcription @Vourc_h2022HSF1SatIII
-    - *CTCF loss*: Senescence and oxidative stress reduce CTCF expression or alter its binding, de-repressing pericentromeric repeats
-    - *DNA hypomethylation*: Global hypomethylation documented in ME/CFS @deVega2018 may extend to pericentromeric regions, activating silenced repeats
+    - *Herpesvirus proteins and DNA damage*: HSV-1 and HCMV acutely induce HSAT2 RNA; HCMV IE1/IE2 cooperate, and a noncanonical ATM-dependent DNA-damage response is required @Nogalski2019herpesvirus @Nogalski2020HSATII
+    - *Centromere disruption*: Herpesvirus proteins (HSV-1 ICP0, HCMV IE1/IE2) trigger centromeric DNA amplification (VICAR) and destabilize pericentromeric chromatin @Lahaye2025centromere
+    - *CTCF loss*: Senescence and oxidative stress reduce CTCF expression or alter its binding, de-repressing pericentromeric repeats @Miyata2021CTCFsenescence
+    - *DNA hypomethylation*: Global hypomethylation documented in ME/CFS @deVega2018 may extend to pericentromeric regions, activating silenced repeats @BonnetFourel2026ProAB
     - *Cellular senescence*: Senescent cells accumulate retrotransposon-rich RNAs due to reduced RNA turnover @Mullani2021senescenceRNA
 
 #include "subsec-09-repetitive-element-derepression-and-hsat/hypotheses/hyp-hsat2-activation-pathways-in-me-cfs.typ"
