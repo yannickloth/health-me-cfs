@@ -1,0 +1,66 @@
+---
+title: "La vida reproductiva — una serie sobre hormonas y EM/SFC"
+description: "La EM/SFC se diagnostica entre tres y cuatro veces con más frecuencia en mujeres. Esta serie recorre la vida reproductiva femenina — el ciclo menstrual, el embarazo, la ventana del posparto, la perimenopausia, la menopausia — y pregunta qué cambia realmente cada etapa en la EM/SFC, qué vale la evidencia y cuál es la respuesta honesta cuando la evidencia se agota."
+author: "Yannick Loth"
+date: "2026-12-08"
+categories: [Reproductive Lifespan, Series, ME/CFS, Endocrinology]
+lang: es
+---
+
+Llevas años enferma y has notado un patrón que nadie en tu vida médica te ha preguntado. Las malas semanas se agrupan. Llegan en un ritmo mensual aproximado, o llegaron todas de golpe cuando te desapareció la regla, o empezaron en los meses después del parto. Cuando lo mencionas, un médico oye *hormonas* y la conversación se hace más pequeña.
+
+Esta serie toma ese patrón en serio y lo desmonta. El documento primario detrás de este sitio dedica un capítulo al eje reproductivo femenino como determinante de cómo se expresa la EM/SFC @Thomas2022sexDifferences — y también contiene tres argumentos sobre por qué ese planteamiento puede ser una exageración, que se mantienen en todos los artículos de abajo.
+
+**La advertencia clave de la serie, dicha una vez y aplicada en todas partes:** esto es un eje *modulador*, no una causa descubierta. El hallazgo de menopausia precoz viene de un solo grupo de investigación que usó cohortes superpuestas (84 casos, 73 controles) @boneva2015menopause. Los estudios de fisiología del ciclo incluyeron diez mujeres cada uno, y uno de ellos no logró reproducir al otro @Stickford2015menstrualCyclePOTS. El mecanismo estrógeno–mastocito está establecido en células y roedores, no en pacientes de EM/SFC @Zaitsu2007estradiolMastCell. No hay ningún ensayo aleatorizado de terapia hormonal (TH) en la EM/SFC. Y en toda la evidencia del eje reproductivo en la que se apoya esta serie, no conocemos **ningún estudio que estratifique por gravedad de la enfermedad** — lo que significa que los pacientes graves y encamados son, sistemáticamente, la población que la base de evidencia describe menos. (La rara excepción queda fuera de esa base de evidencia: el análisis de perfiles de esteroides de 97 personas del [artículo final](../holding-the-model-loosely/index.qmd) sí estratifica su cohorte de EM/SFC por sexo *y* gravedad @pipper2024steroid, y su tamaño de muestra es su propio límite.) Esa ausencia describe la literatura que leímos; no revisamos todos los artículos del campo. Es la advertencia más repetida de esta serie por una razón.
+
+Y la alternativa que debe mantenerse sobre la mesa: estar gravemente enfermo durante años suprime el eje reproductivo. La menopausia precoz, los ciclos irregulares y los cambios de síntomas ligados al ciclo pueden ser la *consecuencia* de la enfermedad, no su motor. Y el dato más incisivo en contra de toda esta área, desarrollado por completo en el artículo final: la EM/SFC tiene dos picos de inicio, alrededor de los 16 y alrededor de los 37, y la proporción de mujeres es de cerca del 80% en **ambos** @McGrath2026bimodalOnset — dos contextos hormonales maximalmente distintos, la misma proporción por sexo. Léelo con precisión: es un problema serio para una explicación hormonal de **quién se enferma**, y no es una refutación del modelo *modulador* descrito en esta serie, que hace afirmaciones sobre la expresión de la enfermedad en mujeres que ya están enfermas. Mantener esas dos preguntas separadas es la disciplina que pide el artículo final.
+
+**Cómo leer los números de estos artículos.** Los grados de certeza que verás (0.20, 0.35, 0.58) vienen de la evaluación estructurada que el documento primario hace de cada afirmación — calidad del estudio, muestra, replicación, limitaciones — y son una **herramienta de registro, no una probabilidad calibrada**. No fueron evaluados por varios jueces, y ningún estudio de calibración muestra que una afirmación con grado 0.40 falle el 60% de las veces. Su único uso honesto es comparativo: 0.20 significa "especulación con una prueba declarada", 0.6 significa "medido, con debilidades nombradas". Trata cualquier umbral de decisión en estos artículos (un punto de corte de una razón, una pendiente, una cuota de porcentaje) de la misma manera — la mayoría son propuestas de cómo debería verse un estudio decisivo, no números clínicos validados, y los artículos lo dicen donde aparecen.
+
+**Una nota más de planteamiento, en justicia hacia los clínicos.** Las aperturas de estos artículos ponen en escena a un médico que descarta, y ese planteamiento viene de la experiencia real de pacientes. El hecho correspondiente: para la mayoría de las afirmaciones de esta serie, la evidencia *es* escasa, y un clínico que se niega a pedir estas pruebas actúa según la misma base de evidencia que esta serie está describiendo. Observa que las negativas no son todas iguales. Rechazar una **tendencia de AMH en serie** es la posición más fuerte — es una propuesta de investigación sin umbral de acción. Rechazar un **diario de fase del ciclo como herramienta de decisión** es casi igual de fuerte, porque ningún ensayo lo ha validado. Rechazar una **DXA** para un paciente que no ha soportado peso durante meses es la más débil de las tres, porque el mecanismo de descarga está replicado en otras poblaciones inmovilizadas, aunque su magnitud en la EM/SFC no esté medida. Lo que se pide aquí es medición donde medir es barato en dinero y relevante para decisiones — y honesto sobre el hecho de que una visita, una extracción de sangre y el viaje suponen un esfuerzo que un paciente que no sale de casa puede no tener. Honestidad sobre el resto también: no reivindicación del recuerdo del propio lector, del que la serie pide desconfiar con el mismo cuidado con que pide desconfiar de un estudio de diez mujeres.
+
+Esa desconfianza tiene un límite, y esta página debe enunciarlo en lugar de dejar que se desplace. Los efectos de expectativa y de recuerdo son **hallazgos a nivel de grupo sobre autorreportes promedio**. No hacen que tu informe sea poco fiable, y nunca son una razón para dejar de informar. Tu informe es el disparador de la medición; un informe de empeoramiento siempre es motivo de actuación. Un lector que termine esta serie concluyendo "mi experiencia es ruido, el clínico tiene razón, no voy a preguntar" la ha leído mal — la serie pide desconfiar de tu recuerdo *como instrumento de medición*, no aceptarlo como evidencia, y pide lo mismo de cada estudio de diez mujeres.
+
+---
+
+## La forma de la serie
+
+Cada artículo cubre una etapa o un mecanismo, en el mismo formato que usa el resto de este sitio: qué se siente, qué está confirmado, qué es una hipótesis, qué es experiencia individual, qué se puede hacer ahora, y qué lo falsaría.
+
+**Parte I — El ciclo**
+
+1. **[El ciclo alrededor del cual puedes planificar — brotes de síntomas, fase lútea y una contradicción que nadie resolvió](../the-cycle-you-can-plan-around/index.qmd)** — por qué los síntomas se agrupan en la semana premenstrual, la historia del volumen sanguíneo en la fase lútea, el estudio pequeño que lo encontró, el estudio del mismo laboratorio que no lo encontró, y un ritmo de actividad consciente del ciclo.
+2. **[Tu ciclo es un ensayo de medicamentos que tu cuerpo hace gratis — leer la respuesta a los fármacos a lo largo del ciclo menstrual](../your-cycle-is-a-drug-trial/index.qmd)** — usar la fluctuación hormonal para leer *por qué sistema de receptores* está actuando un fármaco, las trampas perimenstruales (hierro, dolor, sueño) que simulan un efecto de receptor, y por qué "sin variación" puede significar tres cosas opuestas.
+
+**Parte II — El embarazo y la ventana del posparto**
+
+3. **[El embarazo no se comporta como te cuentan — la división 30/29/41 en la EM/SFC](../pregnancy-does-not-behave/index.qmd)** — la división (cerca de tres de cada diez mejoran, tres de cada diez empeoran, y el grupo más grande, cuatro de cada diez, sin cambios), por qué nadie puede predecir cuál, y qué te puede decir después la respuesta del embarazo.
+4. **[La ventana del posparto — por qué los brotes y los inicios de EM/SFC se concentran en los seis primeros meses tras el parto](../the-postpartum-window/index.qmd)** — la ventana de 3–6 meses para recaídas y nuevos inicios, la explicación por reconstitución inmunitaria, y cómo planificar para una ventana de riesgo sin entrar en pánico por ella.
+
+**Parte III — La mediana edad**
+
+5. **[La brecha de once años — menopausia precoz en la EM/SFC y lo que de verdad puede medirse](../the-eleven-year-gap/index.qmd)** — la menopausia precoz en la EM/SFC, lo fuerte que es realmente la evidencia, la prueba de diagnóstico que hoy es estándar, y la propuesta de monitoreo que no lo es.
+6. **[Perimenopausia: ¿brote, progresión o ambos? — El empeoramiento a los 48 en la EM/SFC](../perimenopause-flare-or-progression/index.qmd)** — distinguir una transición hormonal del progreso de la enfermedad cuando tienes 48 y estás empeorando.
+7. **[TH en la EM/SFC — la seguridad es conocida, el beneficio no](../hrt-safety-known-benefit-unknown/index.qmd)** — el riesgo de coágulos según la vía de administración en casi un millón de mujeres, la ausencia de cualquier ensayo de eficacia en la EM/SFC, y las preguntas para llevar a un prescriptor.
+
+**Parte IV — Mecanismos**
+
+8. **[Estrógeno, progesterona y el mastocito — el mejor puente hacia el MCAS, el SOP y los brotes ligados al ciclo](../estrogen-progesterone-mast-cells/index.qmd)** — el hallazgo de laboratorio de doble filo que puede vincular la EM/SFC con el grupo de MCAS/POTS/hipermovilidad, y por qué predice respuestas *individuales*, no un protocolo.
+9. **[La endometriosis está ligada a la EM/SFC. El SOP no. — una lección sobre la asimetría de la evidencia](../endometriosis-linked-pcos-not/index.qmd)** — una asociación de 2.8 veces en un metaanálisis junto a una comorbilidad frecuentemente afirmada sin ninguna evidencia, y lo que enseña el contraste.
+
+**Parte V — Los daños colaterales**
+
+10. **[Reglas abundantes, hierro bajo y fatiga — la cifra de ferritina que tu analítica no señalará](../heavy-periods-iron-and-fatigue/index.qmd)** — el umbral de ferritina de las clínicas de fertilidad, el ensayo aleatorizado que lo respaldó, y por qué más hierro no es la respuesta para todos.
+11. **[Huesos cuando apenas puedes moverte — descarga mecánica, pérdida de estrógenos y un riesgo que nadie ha medido en la EM/SFC](../bones-when-you-cannot-move/index.qmd)** — la descarga mecánica, la pérdida de estrógenos y un riesgo bien documentado en otras poblaciones inmóviles y nunca medido en la EM/SFC.
+
+**Artículo final**
+
+12. **[Sujetar el modelo con poco firmeza — el modelo de la vida reproductiva y los tres argumentos en su contra](../holding-the-model-loosely/index.qmd)** — el modelo de la vida reproductiva ensamblado y luego atacado: causalidad inversa, la hipótesis nula de la variación incidental, y la crítica de la calidad de la evidencia.
+
+---
+
+## Lo que no encontrarás aquí
+
+Ningún artículo de esta serie te dirá que las hormonas causan la EM/SFC, que la terapia hormonal mejorará tu fatiga, que el seguimiento de la fase del ciclo es un método validado, o que una comorbilidad ginecológica explica tu caída post-esfuerzo. Donde termina la evidencia, el artículo lo dice en la misma frase en la que reporta la evidencia.
+
+Para el tratamiento completo y con todas las citas del eje reproductivo entre los muchos mecanismos candidatos en la EM/SFC, véase [@Loth2026website].

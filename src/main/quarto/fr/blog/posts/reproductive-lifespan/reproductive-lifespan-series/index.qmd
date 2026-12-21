@@ -1,0 +1,66 @@
+---
+title: "La durée de vie reproductive — une série sur les hormones et l'EM/SFC"
+description: "L'EM/SFC est diagnostiqué trois à quatre fois plus souvent chez les femmes. Cette série suit la durée de vie reproductive féminine — le cycle menstruel, la grossesse, la fenêtre du post-partum, la périménopause, la ménopause — et demande ce que chaque étape change réellement dans l'EM/SFC, ce que valent les preuves, et quelle est la réponse honnête quand les preuves s'arrêtent."
+author: "Yannick Loth"
+date: "2026-12-08"
+categories: [Reproductive Lifespan, Series, ME/CFS, Endocrinology]
+lang: fr
+---
+
+Vous êtes malade depuis des années, et vous avez remarqué une régularité que personne, dans votre vie médicale, ne vous a jamais demandée. Les mauvaises semaines se regroupent. Elles arrivent selon un rythme à peu près mensuel, ou elles sont arrivées toutes d'un coup quand vos règles se sont arrêtées, ou elles ont commencé dans les mois après votre accouchement. Quand vous en parlez, un médecin entend *des hormones*, et la conversation se réduit.
+
+Cette série prend cette régularité au sérieux et la démonte. Le document primaire derrière ce site consacre un chapitre à l'axe reproducteur féminin comme déterminant de la façon dont l'EM/SFC s'exprime @Thomas2022sexDifferences — et il contient aussi trois arguments sur la raison pour laquelle ce cadre peut être une exagération, arguments qui sont repris dans chaque article ci-dessous.
+
+**La réserve maîtresse de la série, énoncée une fois et appliquée partout :** il s'agit d'un axe *modulatoire*, pas d'une cause découverte. La découverte de la ménopause précoce vient d'un seul groupe de recherche utilisant des cohortes qui se chevauchent (84 cas, 73 témoins) @boneva2015menopause. Les études de physiologie du cycle ont recruté dix femmes chacune, et l'une d'elles n'a pas réussi à reproduire l'autre @Stickford2015menstrualCyclePOTS. Le mécanisme œstrogène–mastocyte est établi dans les cellules et chez les rongeurs, pas chez les patients atteints d'EM/SFC @Zaitsu2007estradiolMastCell. Il n'y a aucun essai randomisé de traitement hormonal dans l'EM/SFC. Et dans toutes les preuves sur l'axe reproducteur sur lesquelles cette série s'appuie, nous ne connaissons **aucune étude qui stratifie selon la sévérité de la maladie** — ce qui signifie que les patients sévères et alités sont, systématiquement, la population que la base de preuves décrit le moins. (La rare exception se trouve en dehors de cette base de preuves : l'analyse de stéroïdes sur 97 personnes de l'[article de clôture](../holding-the-model-loosely/index.qmd) stratifie bien sa cohorte d'EM/SFC par sexe *et* par sévérité @pipper2024steroid, et sa taille d'échantillon est sa propre limite.) Cette absence décrit la littérature que nous avons lue ; nous n'avons pas examiné tous les articles du domaine. Si cette réserve est la plus répétée de toute la série, ce n'est pas un hasard.
+
+Et l'alternative qu'il faut garder sur la table : être gravement malade pendant des années supprime l'axe reproducteur. La ménopause précoce, les cycles irréguliers et les variations de symptômes liées au cycle peuvent être la *conséquence* de la maladie, pas son moteur. Et le contre-fait le plus net de tout ce domaine, traité en entier dans l'article final : l'EM/SFC a deux pics d'apparition, vers 16 ans et vers 37 ans, et la part féminine est d'environ 80 % dans **les deux cas** @McGrath2026bimodalOnset — deux contextes hormonaux maximalement différents, le même rapport entre sexes. Lisez cela précisément : c'est un problème sérieux pour une explication hormonale de **qui tombe malade**, et ce n'est pas une réfutation du modèle *modulatoire* décrit dans cette série, qui fait des affirmations sur l'expression de la maladie chez les femmes déjà malades. Garder ces deux questions séparées est la discipline que l'article de clôture demande.
+
+**Comment lire les chiffres de ces articles.** Les notes de certitude que vous verrez (0.20, 0.35, 0.58) viennent de l'évaluation structurée que le document primaire fait de chaque affirmation — qualité de l'étude, échantillon, réplication, limites — et ce sont un **outil de comptabilité, pas une probabilité calibrée**. Elles n'ont pas fait l'objet d'une notation par plusieurs évaluateurs, et aucune étude de calibration ne montre qu'une affirmation notée 0.40 échoue 60 % du temps. Leur seul usage honnête est comparatif : 0.20 signifie « spéculation avec un test énoncé », 0.6 signifie « mesuré, avec des faiblesses nommées ». Traitez de la même façon tout seuil de décision dans ces articles (un point de coupure de ratio, une pente, un quota en pourcentage) — la plupart sont des propositions sur ce à quoi une étude décisive devrait ressembler, pas des chiffres cliniques validés, et les articles le disent là où ils apparaissent.
+
+**Une dernière note de cadrage, pour être juste envers les cliniciens.** Les débuts de ces articles mettent en scène un médecin qui balaie la question, et ce cadrage est tiré de la vraie expérience des patients. Le fait correspondant : pour la plupart des affirmations de cette série, les preuves *sont* minces, et un clinicien qui refuse de prescrire ces tests agit sur la même base de preuves que celle que cette série est en train de décrire. Remarquez que les refus ne sont pas tous égaux. Refuser une **tendance AMH en série** est la position la plus forte — c'est une proposition de recherche sans seuil d'action. Refuser un **journal de la phase du cycle comme outil de décision** est presque aussi fort, car aucun essai ne l'a validé. Refuser une **DXA** pour un patient qui ne supporte pas son poids depuis des mois est la plus faible des trois, car le mécanisme de déchargement est répliqué dans d'autres populations immobilisées, même si son ampleur dans l'EM/SFC n'est pas mesurée. La demande ici est la mesure là où la mesure est peu coûteuse en argent et pertinente pour la décision — et honnête sur le fait qu'une consultation, une prise de sang et un déplacement coûtent un effort qu'un patient confiné chez lui n'a peut-être pas. De l'honnêteté sur le reste aussi : ce n'est pas une validation des souvenirs du lecteur, que la série demande de suspecter aussi soigneusement qu'elle demande de suspecter une étude de dix femmes.
+
+Cette méfiance a une limite, et cette page doit l'énoncer plutôt que la laisser dériver. Les effets d'attente et de rappel sont des **conclusions au niveau du groupe sur des auto-rapports moyens**. Ils ne rendent pas votre signalement peu fiable, et ils ne sont jamais une raison de cesser de signaler. Votre signalement est le déclencheur de la mesure ; un signalement d'aggravation est toujours exploitable. Un lecteur qui termine cette série en concluant « mon expérience est du bruit, le clinicien a raison, je ne demanderai rien » l'a mal lue — la série demande de suspecter vos souvenirs *en tant qu'instrument de mesure*, pas de les accepter comme preuve, et elle demande la même chose pour chaque étude de dix femmes.
+
+---
+
+## La forme de la série
+
+Chaque article couvre une étape ou un mécanisme, dans le même format que celui utilisé par le reste de ce site : ce que cela fait, ce qui est confirmé, ce qui est une hypothèse, ce qui est de l'expérience individuelle, ce qui est actionnable maintenant, et ce qui le falsifierait.
+
+**Partie I — Le cycle**
+
+1. **[Le cycle autour duquel vous pouvez organiser votre vie — poussées de symptômes, phase lutéale et une contradiction jamais tranchée](../the-cycle-you-can-plan-around/index.qmd)** — pourquoi les symptômes se regroupent dans la semaine prémenstruelle, l'histoire du volume sanguin en phase lutéale, la petite étude qui l'a trouvé, l'étude du même laboratoire qui ne l'a pas trouvé, et le pacing tenant compte du cycle.
+2. **[Votre cycle est un essai de médicament que votre corps mène gratuitement — lire la réponse aux médicaments au fil du cycle menstruel](../your-cycle-is-a-drug-trial/index.qmd)** — utiliser la fluctuation hormonale pour lire *par quel système récepteur* un médicament agit, les pièges périmenstruels (fer, douleur, sommeil) qui simulent un effet sur les récepteurs, et pourquoi « aucune variation » peut signifier trois choses opposées.
+
+**Partie II — La grossesse et la fenêtre du post-partum**
+
+3. **[La grossesse ne se comporte pas comme on vous le raconte — la répartition 30/29/41 dans l'EM/SFC](../pregnancy-does-not-behave/index.qmd)** — la répartition (environ trois sur dix s'améliorent, trois sur dix s'aggravent, et le plus grand groupe, quatre sur dix, inchangé), pourquoi personne ne peut prédire laquelle, et ce qu'une réponse pendant la grossesse peut vous apprendre après.
+4. **[La fenêtre du post-partum — pourquoi les poussées et les débuts d'EM/SFC se concentrent dans les six mois après l'accouchement](../the-postpartum-window/index.qmd)** — la fenêtre de 3–6 mois pour les rechutes et les nouvelles apparitions, l'explication par la reconstitution immunitaire, et comment planifier pour une fenêtre de risque sans paniquer à son sujet.
+
+**Partie III — Le milieu de la vie**
+
+5. **[Le fossé de onze ans — ménopause précoce dans l'EM/SFC, et ce que vous pouvez réellement faire doser](../the-eleven-year-gap/index.qmd)** — la ménopause précoce dans l'EM/SFC, à quel point les preuves sont vraiment solides, le test diagnostique qui est standard aujourd'hui, et la proposition de surveillance qui ne l'est pas.
+6. **[Périménopause : poussée, aggravation, ou les deux ? — L'aggravation à 48 ans dans l'EM/SFC](../perimenopause-flare-or-progression/index.qmd)** — distinguer une transition hormonale d'une progression de la maladie quand on a 48 ans et qu'on s'aggrave.
+7. **[TH et EM/SFC — la sécurité est connue, le bénéfice ne l'est pas](../hrt-safety-known-benefit-unknown/index.qmd)** — le risque de caillot selon la voie d'administration tiré de près d'un million de femmes, l'absence de tout essai d'efficacité dans l'EM/SFC, et les questions à poser à un prescripteur.
+
+**Partie IV — Mécanismes**
+
+8. **[Œstrogène, progestérone et mastocyte — la meilleure passerelle vers le MCAS, le POTS et les poussées liées au cycle](../estrogen-progesterone-mast-cells/index.qmd)** — la découverte de laboratoire à double tranchant qui peut relier l'EM/SFC à l'ensemble MCAS/POTS/hypermobilité, et pourquoi elle prédit des réponses *individuelles*, pas un protocole.
+9. **[L'endométriose est liée à l'EM/SFC. Le SOPK non. — une leçon sur l'asymétrie des preuves](../endometriosis-linked-pcos-not/index.qmd)** — une association de 2.8 fois dans une méta-analyse, à côté d'une comorbidité souvent affirmée sans aucune preuve, et ce que le contraste enseigne.
+
+**Partie V — Les dégâts collatéraux**
+
+10. **[Règles abondantes, fer bas et fatigue — la ferritine que votre compte rendu de laboratoire ne signalera pas](../heavy-periods-iron-and-fatigue/index.qmd)** — le seuil de ferritine des cliniques de fertilité, l'essai randomisé qui l'a soutenu, et pourquoi plus de fer n'est pas la réponse pour tout le monde.
+11. **[Des os quand vous avez à peine la force de bouger — déchargement mécanique, perte d'œstrogènes et un risque jamais mesuré dans l'EM/SFC](../bones-when-you-cannot-move/index.qmd)** — le déchargement mécanique, la perte d'œstrogènes, et un risque bien documenté dans d'autres populations immobiles et jamais mesuré dans l'EM/SFC.
+
+**Article de clôture**
+
+12. **[Garder le modèle à distance — le modèle de la durée de vie reproductive et les trois arguments contre lui](../holding-the-model-loosely/index.qmd)** — le modèle de la durée de vie reproductive assemblé, puis attaqué : la causalité inverse, le résultat nul de la variation fortuite, et la critique de la qualité des preuves.
+
+---
+
+## Ce que vous ne trouverez pas ici
+
+Aucun article de cette série ne vous dira que les hormones causent l'EM/SFC, que le traitement hormonal améliorera votre fatigue, que le suivi de la phase du cycle est une méthode validée, ou qu'une comorbidité gynécologique explique votre crash post-effort. Là où les preuves s'arrêtent, l'article le dit dans la même phrase où il rapporte les preuves.
+
+Pour le traitement complet et entièrement cité de l'axe reproducteur parmi les nombreux mécanismes candidats dans l'EM/SFC, voir [@Loth2026website].
