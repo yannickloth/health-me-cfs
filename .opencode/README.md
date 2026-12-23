@@ -14,7 +14,7 @@ Specialized subagents for this LaTeX ME/CFS documentation project.
 ---
 name: agent-name
 description: When to use this agent (router reads this to decide)
-model: proxy/sergeant|proxy/warrant-officer|proxy/lieutenant
+model: proxy/04-l-sergeant|proxy/08-l-warrant-officer|proxy/11-l-lieutenant
 ---
 
 System prompt / instructions for the agent...
@@ -30,8 +30,8 @@ System prompt / instructions for the agent...
 
 The rank is the agent name, the `proxy/<rank>` model name, and the tier label at
 once. Ranks and their prices are owned by the LiteLLM rank gateway, not by this
-doc. Above lieutenant the gateway also serves `captain`, `captain-commandant`,
-`major`, `lieutenant-colonel`, `brigadier-general` for skill-axis work.
+doc. Above 11-l-lieutenant the gateway also serves `12-r-captain`, `13-r-captain-commandant`,
+`14-r-major`, `15-r-lieutenant-colonel`, `16-r-brigadier-general` for skill-axis work.
 
 ## Available Specialized Agents
 
@@ -191,27 +191,27 @@ Each agent has limited tools to enforce focus:
 
 **Example 1: Specialized agent exists**
 - User: "The build is broken"
-- Route to: `syntax-fixer` (sergeant) — LaTeX build errors match this agent
+- Route to: `syntax-fixer` (04-l-sergeant) — LaTeX build errors match this agent
 
 **Example 2: Research task**
 - User: "Add some citations for this claim about NK cells"
-- Route to: `literature-integrator` (warrant-officer) — finding and integrating papers
+- Route to: `literature-integrator` (08-l-warrant-officer) — finding and integrating papers
 
 **Example 3: Text quality**
 - User: "This paragraph sounds robotic"
-- Route to: `style-naturalizer` (warrant-officer) — AI-like text
+- Route to: `style-naturalizer` (08-l-warrant-officer) — AI-like text
 
 **Example 4: General task, simple**
 - User: "Rename all instances of `foo` to `bar` in file X"
-- Route to: `sergeant` — simple replacement, explicit file, low risk
+- Route to: `04-l-sergeant` — simple replacement, explicit file, low risk
 
 **Example 5: General task, requires judgment**
 - User: "Clean up the old files in this directory"
-- Route to: `warrant-officer` — destructive, ambiguous ("old"?), no explicit paths → HIGH RISK
+- Route to: `08-l-warrant-officer` — destructive, ambiguous ("old"?), no explicit paths → HIGH RISK
 
 **Example 6: Complex reasoning**
 - User: "Verify the proof in section 3.2 is correct"
-- Route to: `lieutenant` — mathematical verification needs deep reasoning
+- Route to: `11-l-lieutenant` — mathematical verification needs deep reasoning
 
 **Example 7: Workflow coordination**
 - User: "Find papers on mitochondrial dysfunction"
@@ -234,17 +234,17 @@ Each agent has limited tools to enforce focus:
 **Anti-Pattern 3: Wrong model tier for destructive operations**
 
 ❌ User: "Delete the old implementation files"
-❌ Router: "I'll use sergeant for fast cleanup..."
-✅ Correct: Destructive + ambiguous → `warrant-officer` for analysis first
+❌ Router: "I'll use 04-l-sergeant for fast cleanup..."
+✅ Correct: Destructive + ambiguous → `08-l-warrant-officer` for analysis first
 
 **Anti-Pattern 4: Using expensive models for simple tasks**
 
 ❌ User: "Change 'colour' to 'color' throughout the file"
-❌ Router: "This requires careful analysis..." → `lieutenant`
-✅ Correct: Simple find-replace, explicit file → `sergeant`
+❌ Router: "This requires careful analysis..." → `11-l-lieutenant`
+✅ Correct: Simple find-replace, explicit file → `04-l-sergeant`
 
 **Anti-Pattern 5: Skipping specialized agents**
 
 ❌ User: "This text needs better flow"
-❌ Router: Route to `warrant-officer`
+❌ Router: Route to `08-l-warrant-officer`
 ✅ Correct: Text quality → `style-naturalizer` exists, use it

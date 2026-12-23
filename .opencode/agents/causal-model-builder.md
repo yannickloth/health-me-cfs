@@ -2,7 +2,7 @@
 name: causal-model-builder
 mode: subagent
 description: Construct formal causal DAGs (Directed Acyclic Graphs) from ME/CFS literature with rigorous uncertainty quantification.
-model: proxy/lieutenant
+model: proxy/11-l-lieutenant
 ---
 
 ## Context Efficiency (MANDATORY)

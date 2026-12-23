@@ -104,22 +104,22 @@ Checkpoints give phase-boundary rollback. To avoid the history-rewrite hazard en
 Two classes of agent. **Verify before delegating** — existence means the agent actually resolves AND its model routes through the rank ladder:
 
 - **Repo-local** (file + frontmatter `model:`): check `grep -m1 '^model:' .opencode/agents/<name>.md` — the file must exist AND its model must be a rank (`proxy/<rank>`, never a raw vendor id).
-- **Harness-registered** (no repo file; provided by the plugin/harness subagent registry): check the `subagent` tool's agent list. Invoke with model `proxy/lieutenant` for reasoning phases (Model Policy rule 1); escalate to `proxy/major` only per Model Policy rule 2. Observed failure mode (2026-10-26, longcovid-coagulation-null cycle): a harness-registered agent silently routed to a direct pay-per-token provider and failed with "Insufficient Balance" mid-phase — rank routing through the proxy prevents this.
+- **Harness-registered** (no repo file; provided by the plugin/harness subagent registry): check the `subagent` tool's agent list. Invoke with model `proxy/11-l-lieutenant` for reasoning phases (Model Policy rule 1); escalate to `proxy/14-r-major` only per Model Policy rule 2. Observed failure mode (2026-10-26, longcovid-coagulation-null cycle): a harness-registered agent silently routed to a direct pay-per-token provider and failed with "Insufficient Balance" mid-phase — rank routing through the proxy prevents this.
 
 | Agent file | Used by phase | Exists as | Model |
 |-----------|---------------|-----------|-------|
-| `literature-integrator.md` | Phases 1, 5 (sub-research) | repo-local | `proxy/lieutenant` (refreshed 2026-06: `AuthorYEARkeyword` keys, Typst, split `bib/<topic-area>.bib`, verified key-list) |
-| `scientific-insight-generator.md` | Phase 4 | repo-local | `proxy/lieutenant` |
-| `falsifiability-auditor` | Phase 5a | harness-registered | invoke at `proxy/lieutenant` |
-| `hypothesis-compatibility-auditor.md` | Phase 7 (reference only; inline execution) | repo-local | `proxy/lieutenant` |
-| `hypothesis-reinforcement-builder.md` | Phase 7 (reference only; inline execution) | repo-local | `proxy/lieutenant` |
-| `cynic-auditor` | Phase 11b | harness-registered | invoke at `proxy/lieutenant` |
-| `sophist-auditor` | Phase 11b | harness-registered | invoke at `proxy/lieutenant` |
-| `strawman-auditor` | Phase 11b | harness-registered | invoke at `proxy/lieutenant` |
-| `reductionist-auditor` | Phase 11b | harness-registered | invoke at `proxy/lieutenant` |
-| `clinician-auditor.md` | Phase 11b | repo-local | `proxy/lieutenant` |
-| `devil-advocate-auditor` | Phase 11b | harness-registered | invoke at `proxy/lieutenant` |
-| `medication-differential-analyst.md` | Phase 5c | repo-local | `proxy/lieutenant` |
+| `literature-integrator.md` | Phases 1, 5 (sub-research) | repo-local | `proxy/11-l-lieutenant` (refreshed 2026-06: `AuthorYEARkeyword` keys, Typst, split `bib/<topic-area>.bib`, verified key-list) |
+| `scientific-insight-generator.md` | Phase 4 | repo-local | `proxy/11-l-lieutenant` |
+| `falsifiability-auditor` | Phase 5a | harness-registered | invoke at `proxy/11-l-lieutenant` |
+| `hypothesis-compatibility-auditor.md` | Phase 7 (reference only; inline execution) | repo-local | `proxy/11-l-lieutenant` |
+| `hypothesis-reinforcement-builder.md` | Phase 7 (reference only; inline execution) | repo-local | `proxy/11-l-lieutenant` |
+| `cynic-auditor` | Phase 11b | harness-registered | invoke at `proxy/11-l-lieutenant` |
+| `sophist-auditor` | Phase 11b | harness-registered | invoke at `proxy/11-l-lieutenant` |
+| `strawman-auditor` | Phase 11b | harness-registered | invoke at `proxy/11-l-lieutenant` |
+| `reductionist-auditor` | Phase 11b | harness-registered | invoke at `proxy/11-l-lieutenant` |
+| `clinician-auditor.md` | Phase 11b | repo-local | `proxy/11-l-lieutenant` |
+| `devil-advocate-auditor` | Phase 11b | harness-registered | invoke at `proxy/11-l-lieutenant` |
+| `medication-differential-analyst.md` | Phase 5c | repo-local | `proxy/11-l-lieutenant` |
 | `cross-section-coherence-auditor` | None (Phase 10 inline) | ✗ not created — Phase 10 runs inline indefinitely. No agent because: (1) coherence audit requires integrative judgment across multiple chapters simultaneously, (2) span of files is large (~20+ .typ files), (3) each audit pass is context-heavy and single-session focused. The second objection is now absorbed by Phase 10's **two-pass architecture** (mechanical grep index → judgment over the index, 2026-11-29): the full corpus is never read whole, so the window constraint no longer forces delegation — but (1) and (3) still apply. If a future cycle wants parallel per-chapter indexing, that is Pass 1's job and is mechanical — it needs no agent. |
 
 ## Model Policy — Rank Ladder (MANDATORY for every phase and delegation)
@@ -132,16 +132,16 @@ this skill, and subscription quota is always drawn before pay-per-token cash.
 
 | Band | Rank | Deployments (order) | Use for |
 |------|------|--------------------|---------|
-| Free / local | `sergeant` | swift-1.5 (local) → Nemotron (Studio) | Pure mechanical execution: faithful instruction following, no judgment |
-| Free / local | `warrant-officer` | Qwen3.6-35B (Hetzner free cloud) → swift-1.5 (local) | Mechanical work with light judgment: extraction, formatting, summaries |
-| Free / local | `lieutenant` | swift-1.5 (local) | **Session default AND the standing rank for reasoning phases** (see rule 1). 262K window. |
-| Paid | `major` | kimi-for-coding (K2.8) → glm-5.3-flash → deepseek-v4-pro | **Escalation tier**: reasoning whose output proved insufficient at lieutenant (telemetry, rule 2b) — SOTA-complex tasks only. Window size is never an escalation ground: partition the task until it fits 262K (rule 2a). |
-| Paid | `lieutenant-colonel` | glm-5.3 → k3 → k3-256k | Frontier — reserved for explicit user selection |
+| Free / local | `04-l-sergeant` | swift-1.5 (local) → Nemotron (Studio) | Pure mechanical execution: faithful instruction following, no judgment |
+| Free / local | `08-l-warrant-officer` | Qwen3.6-35B (Hetzner free cloud) → swift-1.5 (local) | Mechanical work with light judgment: extraction, formatting, summaries |
+| Free / local | `11-l-lieutenant` | swift-1.5 (local) | **Session default AND the standing rank for reasoning phases** (see rule 1). 262K window. |
+| Paid | `14-r-major` | kimi-for-coding (K2.8) → glm-5.3-flash → deepseek-v4-pro | **Escalation tier**: reasoning whose output proved insufficient at 11-l-lieutenant (telemetry, rule 2b) — SOTA-complex tasks only. Window size is never an escalation ground: partition the task until it fits 262K (rule 2a). |
+| Paid | `15-r-lieutenant-colonel` | glm-5.3 → k3 → k3-256k | Frontier — reserved for explicit user selection |
 
 **Rules:**
 
-1. **Reasoning phases run at `proxy/lieutenant`** (Phases 1, 4, 5a, 5c, 5d, 10, 11a–11c): research synthesis, creative generation, falsifiability, cascade tracing, coherence auditing, adversarial review. Basis (owner assessment, 2026-11-29, recorded per the pipeline's provenance idiom — not a recorded benchmark): swift-1.5 is Qwen3.8-27B-derived (same architecture, plus post-training) and delivers the strong band's quality with fewer thought tokens. Local deployment: zero quota, zero cash, no rate limit.
-2. **Escalate to `proxy/major` only on observed grounds**: **context is a partitioning problem, not a procurement problem** — (a) when working context exceeds the 262K window, partition the task until it fits (grep-first discipline, per-cascade-branch traces, per-file-cluster audits, the Phase 10 index pass); a task can always be organized to fit, so **window size is never an escalation ground**; (b) **observed insufficiency, with a defined signal**: every delegated phase records its mechanical-gate counts in its report line (honesty-lint findings, structural-gate result, fragment-drift findings, convergence rounds needed). A phase whose gate findings exceed the prior cycle's band for the same phase → escalate that phase to `proxy/major`, record the counts and the trigger in the plan. Do not escalate preemptively — gate counts are the evidence, not impression. **Baseline:** the first cycle at a new rank sets the baseline — its counts are recorded without comparison and marked as baseline-setting in the plan; later cycles compare against the most recent completed cycle's recorded counts (plan records under `ops/plans/`).
+1. **Reasoning phases run at `proxy/11-l-lieutenant`** (Phases 1, 4, 5a, 5c, 5d, 10, 11a–11c): research synthesis, creative generation, falsifiability, cascade tracing, coherence auditing, adversarial review. Basis (owner assessment, 2026-11-29, recorded per the pipeline's provenance idiom — not a recorded benchmark): swift-1.5 is Qwen3.8-27B-derived (same architecture, plus post-training) and delivers the strong band's quality with fewer thought tokens. Local deployment: zero quota, zero cash, no rate limit.
+2. **Escalate to `proxy/14-r-major` only on observed grounds**: **context is a partitioning problem, not a procurement problem** — (a) when working context exceeds the 262K window, partition the task until it fits (grep-first discipline, per-cascade-branch traces, per-file-cluster audits, the Phase 10 index pass); a task can always be organized to fit, so **window size is never an escalation ground**; (b) **observed insufficiency, with a defined signal**: every delegated phase records its mechanical-gate counts in its report line (honesty-lint findings, structural-gate result, fragment-drift findings, convergence rounds needed). A phase whose gate findings exceed the prior cycle's band for the same phase → escalate that phase to `proxy/14-r-major`, record the counts and the trigger in the plan. Do not escalate preemptively — gate counts are the evidence, not impression. **Baseline:** the first cycle at a new rank sets the baseline — its counts are recorded without comparison and marked as baseline-setting in the plan; later cycles compare against the most recent completed cycle's recorded counts (plan records under `ops/plans/`).
 3. **Mechanical phases run on a free rank** (Phases 5z, 12): glossary extraction, plan-record summary. The phase's mechanical gate (grep checks, plan validation) enforces quality — the model tier is not the gate.
 4. **Main-session phases**: the session's own model. If a gated phase's session model is below its required rank, follow the phase's escalation note — never silently run a gated phase on a lower tier.
 5. **"Model: current"** means the main session's own model — no substitution; the phase does not delegate or escalate.
@@ -203,8 +203,8 @@ root-cause sections `part2-pathophysiology/ch19-causal-hierarchy/` ("ch16"); int
 audits a file list built from a stale chapter number audits the wrong files — resolve the path with
 `ls` before collecting the region set.
 
-**Rank.** Every gate pass runs at `proxy/lieutenant` (Model Policy rule 1) and passes the rank
-explicitly to each spawned reviewer. Mechanical sub-steps run at `proxy/warrant-officer`. Gates
+**Rank.** Every gate pass runs at `proxy/11-l-lieutenant` (Model Policy rule 1) and passes the rank
+explicitly to each spawned reviewer. Mechanical sub-steps run at `proxy/08-l-warrant-officer`. Gates
 inherit the abstention and independence rules from Phase 11: a persona with insufficient evidence
 for its lens abstains; no persona verifies its own output.
 
@@ -212,7 +212,7 @@ for its lens abstains; no persona verifies its own output.
 `/review-adversarial` runs all six personas in a fixed order over the scope given. Gates name a
 subset (G1: cynic, sophist, strawman; G2: clinician, sophist; G3: cynic, reductionist,
 devil-advocate; G4: cynic). Invoke the **named persona agents directly** as read-only reviewers at
-`proxy/lieutenant` with the gate's file list — do not invoke `/review-adversarial` and then discard
+`proxy/11-l-lieutenant` with the gate's file list — do not invoke `/review-adversarial` and then discard
 the other personas' output. Reserve `/review-adversarial` (all six, whole scope) for Phase 11b.
 Persona agents are harness-registered except `clinician-auditor` (repo-local) — verify each resolves
 before delegating (Agent Output Validation), and record the rank + counts in the gate report.
@@ -360,7 +360,7 @@ must become visible, not a late-round fix that hides it.
 | Adversarial depth on the assembled argument | Phase 11b (whole scope, unchanged) | Personas spend findings on the argument, not on defects the gates already fixed |
 
 **Known friction, stated honestly.**
-- Gates add four scoped passes. They cost `proxy/lieutenant` local time (zero quota, zero cash) and
+- Gates add four scoped passes. They cost `proxy/11-l-lieutenant` local time (zero quota, zero cash) and
   save Phase 11 rounds, fix-batch size, and re-reads of the union diff.
 - Net-win condition is measured, not assumed: track Phase 11 rounds per pass, findings per Phase 11
   round, and mean files touched per finding. Baseline = the three most recent completed cycles. If
@@ -439,7 +439,7 @@ Before starting any other phase:
 
 ## Phase 1 — Literature Research
 
-**Agent:** `literature-integrator` | **Model:** `proxy/lieutenant` (see Model Policy) | **Execution:** foreground (must write files)
+**Agent:** `literature-integrator` | **Model:** `proxy/11-l-lieutenant` (see Model Policy) | **Execution:** foreground (must write files)
 
 **Step 0 — Rival framings BEFORE search (MANDATORY):** Before any query is written, generate 3–4 rival framings/hypotheses of the topic — deliberately including the framing that CONTRADICTS the consensus view — and search each. Tag every included paper with the framing it was found under; record the framings and per-framing paper counts at the top of the search log. Rationale: a single framing is a single blind spot — searching only the consensus view anchors the synthesis and loses minority signal. This step is GENERATIVE and runs FIRST; it is distinct from adversarial refutation (Phase 11, at the end) and from checklist item #4 (alternative enumeration at claim level).
 
@@ -668,7 +668,7 @@ Read all Phase 1 outputs. Produce a synthesis assessment:
 
 ## Phase 2.5 — Gate G0: Decision Review (before Phase 3 writes anything)
 
-**Agent:** main session + `cynic-auditor` + `sophist-auditor` (read-only) | **Model:** `proxy/lieutenant`
+**Agent:** main session + `cynic-auditor` + `sophist-auditor` (read-only) | **Model:** `proxy/11-l-lieutenant`
 
 **Scope:** `tmp/synthesis-<topic-slug>-<date>.md`, `ops/research/search-log-<topic-slug>-<date>.md`, and the `## Active Caps` block in the plan. No `.typ` file is in scope — the paper has not been touched. Run `/review-convergence` on these files (Markdown scope: no `nix build` validation step, per the skill's own rule). Name the checkpoint `review-convergence-<topic-slug>-G0.md`.
 
@@ -855,7 +855,7 @@ This check is also run after Phase 5 (see Phase 5b below — the intermediate bu
 
 ## Phase 3c — Gate G1: Evidence→Content Layer Review
 
-**Agent:** main session + `/review-typst` + `/review-adversarial` (cynic, sophist, strawman — read-only) | **Model:** `proxy/lieutenant` (mechanical sub-steps: `proxy/warrant-officer`)
+**Agent:** main session + `/review-typst` + `/review-adversarial` (cynic, sophist, strawman — read-only) | **Model:** `proxy/11-l-lieutenant` (mechanical sub-steps: `proxy/08-l-warrant-officer`)
 
 **Runs:** after Phase 3a (build PASS), Phase 3b (safety gate), Phase 3.5 (consequence fields) — **before Phase 4 brainstorms on top of this content.** Full and Lightweight tiers both run G1.
 
@@ -891,7 +891,7 @@ removed before Phases 5/5c/5d/6/7/10a/10b derive artifacts from it, not that Pha
 
 ## Phase 4 — Creative Brainstorming
 
-**Agent:** `scientific-insight-generator` | **Model:** `proxy/lieutenant` (see Model Policy)
+**Agent:** `scientific-insight-generator` | **Model:** `proxy/11-l-lieutenant` (see Model Policy)
 
 Synthesize Phase 1 findings + Phase 2 synthesis + existing paper. Generate ideas across all categories. **If Phase 2 decision was PARTIAL:** limit brainstorm to categories 1–2 and 10–12 only; skip categories 3–9 (therapeutic brainstorming premature on weak evidence base).
 
@@ -1076,7 +1076,7 @@ Same requirement as Phase 3: every environment written in Phase 5 must contain a
 
 **Gate A — Standalone topic escalation:** Before integrating a Tier 1 idea inline, check: does this idea have its own separable literature base (≥5 papers not already covered by the parent topic's Phase 1)? If yes → it's standalone. Ask user: "Integrate inline as Phase 5 or queue as a new `/integrate-topic` cycle?" Operational threshold: ≥5 separable papers = standalone; <5 = extension. Wait for answer before continuing. If extension → integrate inline as below.
 
-1. **Research** (Tier 1 only) — delegate to `literature-integrator` (`proxy/lieutenant`): find supporting/contradicting evidence; produces integration guide in `ops/integration-guides/`; updates the topic-appropriate `bib/<topic-area>.bib` + annotated bib. Before launching, check whether Phase 1 papers already address this idea — if so, use existing evidence and skip redundant sub-research. **If the idea is treatment-oriented** (drug, supplement, intervention), the sub-research MUST include harm search terms (adverse effects, contraindications) even if the parent topic's Phase 1 was non-treatment.
+1. **Research** (Tier 1 only) — delegate to `literature-integrator` (`proxy/11-l-lieutenant`): find supporting/contradicting evidence; produces integration guide in `ops/integration-guides/`; updates the topic-appropriate `bib/<topic-area>.bib` + annotated bib. Before launching, check whether Phase 1 papers already address this idea — if so, use existing evidence and skip redundant sub-research. **If the idea is treatment-oriented** (drug, supplement, intervention), the sub-research MUST include harm search terms (adverse effects, contraindications) even if the parent topic's Phase 1 was non-treatment.
 2. **Develop + integrate** — main session reads guide; writes directly into target chapter files per Phase 3 rules
 3. **Verify** — confirm `literature-integrator` added bib entries before proceeding
 
@@ -1104,7 +1104,7 @@ Subtree status updates are deferred to after Phase 5a (which follows the Phase 5
 
 ### Phase 5c — Differential Analysis for Treatment Topics
 
-**Agent:** delegates to `medication-differential-analyst` | **Model:** `proxy/lieutenant` (see Model Policy)
+**Agent:** delegates to `medication-differential-analyst` | **Model:** `proxy/11-l-lieutenant` (see Model Policy)
 
 **Trigger:** The integrated topic includes a medication, drug, supplement, or intervention that has a known mechanism of action and human evidence in ME/CFS.
 
@@ -1121,7 +1121,7 @@ Subtree status updates are deferred to after Phase 5a (which follows the Phase 5
 
 ### Phase 5d — Pathway-to-Drug Forward Tracing and ch30 Cascade Integration
 
-**Agent:** main session | **Model:** `proxy/lieutenant` (see Model Policy rule 1). Chunk per cascade branch — a branch fits by construction; window size is never an escalation ground (Model Policy rule 2a). If the session model is below lieutenant → follow the Phase 5d Model note below.
+**Agent:** main session | **Model:** `proxy/11-l-lieutenant` (see Model Policy rule 1). Chunk per cascade branch — a branch fits by construction; window size is never an escalation ground (Model Policy rule 2a). If the session model is below 11-l-lieutenant → follow the Phase 5d Model note below.
 
 **Trigger:** The integrated topic introduces a **mechanistic hypothesis** (not a drug) that describes a causal cascade from an upstream trigger to downstream clinical symptoms. Phase 5d traces that cascade forward through every biochemical and physiological step, and at each node identifies which existing medications — documented in ch30 sec-12 (pharmacodiagnostic compendium), ch24, ch25, or ch27 — would be expected to intercept at that node.
 
@@ -1407,7 +1407,7 @@ For each drug that intercepts the new cascade:
 
 ### Model note
 
-Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and differential diagnosis. Run it at `proxy/lieutenant` (see Model Policy rule 1). If the phase's working context exceeds the 262K window, partition: trace per cascade branch — a branch fits by construction, and window size is never an escalation ground (Model Policy rule 2a). If the session model is below lieutenant → **STOP and ask the user** (does NOT silently skip the phase): "Phase 5d runs below its required rank in this session. (a) run 5d in a one-shot subagent at `proxy/lieutenant`, (b) run 5d in the current session accepting lower reasoning fidelity, (c) explicitly waive 5d and record it as WAIVED." Do not silently skip — a waived phase must be recorded so the completion audit can distinguish it from an omission. Continue with remaining phases only after the user decides.
+Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and differential diagnosis. Run it at `proxy/11-l-lieutenant` (see Model Policy rule 1). If the phase's working context exceeds the 262K window, partition: trace per cascade branch — a branch fits by construction, and window size is never an escalation ground (Model Policy rule 2a). If the session model is below 11-l-lieutenant → **STOP and ask the user** (does NOT silently skip the phase): "Phase 5d runs below its required rank in this session. (a) run 5d in a one-shot subagent at `proxy/11-l-lieutenant`, (b) run 5d in the current session accepting lower reasoning fidelity, (c) explicitly waive 5d and record it as WAIVED." Do not silently skip — a waived phase must be recorded so the completion audit can distinguish it from an omission. Continue with remaining phases only after the user decides.
 
 **Report:** "Phase 5d complete: N cascade branches traced, M drug→node pairs, K discriminated probes, L sec-12 entries updated/created, P sec-09 convergence patterns added/updated, Q sec-13 matrix rows/columns added. Cascades cert ≥ 0.30: R integrated into chapter; cert 0.10–0.29: S ops-only; cert < 0.10: T skipped. Ch30 files created/modified: <list>. Pruned branches: U. Cascade trace at `ops/integration-guides/pathway-drug-trace-<topic-slug>.md`."
 
@@ -1441,7 +1441,7 @@ Phase 5d requires reasoning across mechanistic biochemistry, pharmacology, and d
 
 ## Phase 5g — Gate G2: Cascade / ch30 Layer Review
 
-**Agent:** main session + `/review-typst` + `/review-convergence` + clinician/sophist personas (read-only) | **Model:** `proxy/lieutenant`
+**Agent:** main session + `/review-typst` + `/review-convergence` + clinician/sophist personas (read-only) | **Model:** `proxy/11-l-lieutenant`
 
 **Runs:** after the Phase 5b build check, before Phase 5a. Full tier; Lightweight skips it (no 5c/5d output on the Lightweight path — record the condition, do not self-waive).
 
@@ -1474,11 +1474,11 @@ rule.
 
 ## Phase 5a — Falsifiability Sweep (Verification)
 
-**Agent:** `falsifiability-auditor` | **Model:** `proxy/lieutenant` (see Model Policy) | **Execution:** foreground (report → main session fixes)
+**Agent:** `falsifiability-auditor` | **Model:** `proxy/11-l-lieutenant` (see Model Policy) | **Execution:** foreground (report → main session fixes)
 
 **Run after gate G2 (Phase 5g), before Phase 5z.** This is a verification sweep — most falsifiability work should have been done inline during Phases 3 and 5. Scope: `.typ` files modified/created in Phases 3 and 5. **Dedup with G1:** Phase 3 content already carries gate G1 (Phase 3c: citation battery Stage 1 + Stage 2, typst pass, adversarial pass, falsifiability confirmation). Do not re-run Stage 1/Stage 2 on files G1 sealed — run the battery on Phase 5/5c/5d content, and spot-check 3 keys at random across the union. Any Phase 3 defect found here is recorded in the Convergence Ledger as a **gate omission** (G1's battery did not run, or ran shallow) — not absorbed silently into this phase's counts.
 
-1. Invoke `falsifiability-auditor` at `proxy/lieutenant` (harness-registered — see Agent Registry) on the changed files (CLEAN mode: `git diff --name-only HEAD | grep '\.typ$'` + `git ls-files --others --exclude-standard | grep '\.typ$'`; MIXED mode: use the explicit file list from plan reports — `git diff` would include unrelated files). Scope the auditor to the new section(s) of this cycle, not the whole changed file if the file is shared/pre-existing.
+1. Invoke `falsifiability-auditor` at `proxy/11-l-lieutenant` (harness-registered — see Agent Registry) on the changed files (CLEAN mode: `git diff --name-only HEAD | grep '\.typ$'` + `git ls-files --others --exclude-standard | grep '\.typ$'`; MIXED mode: use the explicit file list from plan reports — `git diff` would include unrelated files). Scope the auditor to the new section(s) of this cycle, not the whole changed file if the file is shared/pre-existing.
 2. **Gate:** Every `#hypothesis()`, `#fhypothesis()`, `#speculation()`, and `#prediction()` that was newly integrated must have at least one falsifiable prediction.
 3. Fix any that slipped through inline checking:
    - Criterion: "weakly" or missing falsifiability → add a specific, testable prediction (what observation would refute the hypothesis)
@@ -1508,7 +1508,7 @@ Update integrated count in root `hypotheses-trees.md` subtree index row.
 
 ## Phase 5z — Glossary Review
 
-**Agent:** main session | **Model:** `proxy/warrant-officer` (mechanical check — free rank, see Model Policy)
+**Agent:** main session | **Model:** `proxy/08-l-warrant-officer` (mechanical check — free rank, see Model Policy)
 
 **Purpose:** Scan newly added prose for undefined acronyms, medication names, and key terms that lack a tooltip entry in `src/main/resources/glossary-en.json`. Prevent new content from introducing orphaned terminology that readers can't hover-to-explain.
 
@@ -1864,7 +1864,7 @@ nix build > tmp/build-8.log 2>&1 || grep -E "error" tmp/build-8.log | head -40
 
 ## Phase 9b — Gate G3: Adaptation & Certainty Review
 
-**Agent:** main session + `/review-convergence` + `/review-adversarial` (cynic, reductionist, devil-advocate — read-only) | **Model:** `proxy/lieutenant`
+**Agent:** main session + `/review-convergence` + `/review-adversarial` (cynic, reductionist, devil-advocate — read-only) | **Model:** `proxy/11-l-lieutenant`
 
 **Runs:** immediately after the Phase 9 metrics and flags, **before Phase 10 (coherence) and before 10a/10b write new content from these adaptations.** Full tier; Lightweight folds it into its single review pass. Skip condition: Phase 6 and Phase 7 made zero edits (zero adapted overlaps, zero adjustments) — record the condition with the Phase 6/7 report lines.
 
@@ -1897,7 +1897,7 @@ at Phase 10, G4, and Phase 11.
 
 ## Phase 10 — Cross-Chapter Coherence Review
 
-**Agent:** main session | **Model:** `proxy/lieutenant` (see Model Policy rule 1) — inline execution, no agent delegation, **two-pass architecture** (below). See Agent Registry for the rationale on why no `cross-section-coherence-auditor` agent exists. If the session model is below lieutenant → STOP and ask the user (same options as the Phase 5d Model note).
+**Agent:** main session | **Model:** `proxy/11-l-lieutenant` (see Model Policy rule 1) — inline execution, no agent delegation, **two-pass architecture** (below). See Agent Registry for the rationale on why no `cross-section-coherence-auditor` agent exists. If the session model is below 11-l-lieutenant → STOP and ask the user (same options as the Phase 5d Model note).
 
 **Purpose:** Phases 5 and 6 modify content across multiple chapters. This phase verifies the cross-chapter narrative is still coherent after scattered modifications.
 
@@ -1928,7 +1928,7 @@ grep -rnE '@(sec|fig):<label>' src/main/typst/mecfs/ >> "$idx"
 
 Index budget: extraction lines only. If the index exceeds ~1500 lines → split per chapter cluster, run Pass 2 per cluster, merge findings. (This replaces blunt whole-file chunking — the default is ONE judgment pass over the whole index, which preserves the cross-chapter view that chunking would destroy.)
 
-**Pass 2 — judgment (main session, `proxy/lieutenant`).** Read **only the index**. Open a source file solely to verify a specific finding (targeted window read, grep-first discipline). Findings cite `file:line` from the index or the targeted read. Run the checks:
+**Pass 2 — judgment (main session, `proxy/11-l-lieutenant`).** Read **only the index**. Open a source file solely to verify a specific finding (targeted window read, grep-first discipline). Findings cite `file:line` from the index or the targeted read. Run the checks:
 
 **The main session checks:**
 1. **Certainty consistency:** Same mechanism mentioned in multiple chapters → certainty values must agree. Flag any mismatches.
@@ -2102,7 +2102,7 @@ Same scope-boundary rule as retroactive Phase 10a: edits another cycle's committ
 
 ## Phase 10c — Gate G4: Synthesis & Framing Review
 
-**Agent:** main session + `/review-typst` + `/review-convergence` + `cynic-auditor` (read-only) | **Model:** `proxy/lieutenant`
+**Agent:** main session + `/review-typst` + `/review-convergence` + `cynic-auditor` (read-only) | **Model:** `proxy/11-l-lieutenant`
 
 **Runs:** after Phase 10b — including the "no framing propagation needed" outcome (the decision is audited, not skipped). Skip condition: Phase 10a wrote no `#synthesis` (single standalone environment) — quote the Phase 10a trigger condition.
 
@@ -2168,7 +2168,7 @@ Pass combined list (space-separated paths) to each review skill.
 
 **Mechanical findings at 11c are a gate omission, not a late round.** If 11c returns spelling, formatting, label/xref, glossary-key, or honesty-lint findings, record them in the ledger as G1/G2 mechanical sub-steps that did not run, then fix them. Recording is the point: a late round that silently absorbs a skipped gate hides the gap and re-opens the same regions next cycle.
 
-**Rank enforcement (11a–11c):** none of the three review skills sets a model themselves — their spawned reviewers run on harness defaults unless the invocation carries the rank. Every 11a/11b/11c invocation therefore **passes model `proxy/lieutenant` explicitly** to the spawned agents (Agent Output Validation: rank + gate telemetry). Escalation per Model Policy rule 2 only, with the gate counts recorded.
+**Rank enforcement (11a–11c):** none of the three review skills sets a model themselves — their spawned reviewers run on harness defaults unless the invocation carries the rank. Every 11a/11b/11c invocation therefore **passes model `proxy/11-l-lieutenant` explicitly** to the spawned agents (Agent Output Validation: rank + gate telemetry). Escalation per Model Policy rule 2 only, with the gate counts recorded.
 
 **Routing note (skill-scope mismatch, resolved 2026-12-08):** `/review-convergence` describes itself as the loop for non-Typst/non-LaTeX content and routes Typst to `/review-typst`, but 11a has always passed it `.typ` files. Run 11a as the **window protocol** (per-region sliding window + Convergence Ledger seeding + the round-1 broad pass) over the `.typ` scope, taking review depth from `/review-typst`; run `/review-convergence` as written on Markdown scopes (G0's synthesis/search-log/caps). Each per-run invocation names its checkpoint file (`review-convergence-<topic-slug>-<gate|pass>.md`) — one cycle runs this loop at G0, G2, G3, G4, and 11a, and the single default path collides.
 
@@ -2192,7 +2192,7 @@ Between passes: run `nix build` — confirm no regressions from fixes.
 
 ## Phase 12 — Changelog Update
 
-**Agent:** main session | **Model:** `proxy/warrant-officer` (mechanical formatting — free rank, see Model Policy)
+**Agent:** main session | **Model:** `proxy/08-l-warrant-officer` (mechanical formatting — free rank, see Model Policy)
 
 Write the plan-record summary **after** all reviews converged (reflects final integrated state, not pre-review draft).
 
@@ -2340,39 +2340,39 @@ If `nix build` fails on a key that a parallel stream's rebase/reset may have dro
 
 | Phase | Agent / Skill | Model | Reason |
 |-------|---------------|-------|--------|
-| 1 | `literature-integrator` (agent) | `proxy/lieutenant` | Research synthesis needs judgment (local — zero quota, zero cash) |
+| 1 | `literature-integrator` (agent) | `proxy/11-l-lieutenant` | Research synthesis needs judgment (local — zero quota, zero cash) |
 | 2 | main session | current | Evidence synthesis + integration decision at zero marginal cost |
-| 2.5 (**G0**) | `cynic-auditor` + `sophist-auditor` + `review-convergence` | `proxy/lieutenant` | Decision review on the synthesis/search-log/caps scope — local rank, one file set, no build. Cheapest gate, highest threshold leverage |
+| 2.5 (**G0**) | `cynic-auditor` + `sophist-auditor` + `review-convergence` | `proxy/11-l-lieutenant` | Decision review on the synthesis/search-log/caps scope — local rank, one file set, no build. Cheapest gate, highest threshold leverage |
 | 3 | main session | current | Composition at zero marginal cost |
 | 3.5 | main session | current | Non-specialist consequence verification — read environments, add missing consequence fields |
-| 3c (**G1**) | `review-typst` + `review-adversarial` (cynic/sophist/strawman) + mechanical (`warrant-officer`) | `proxy/lieutenant` | Evidence→content layer review; absorbs Phase 5a's battery for Phase 3 content (no added cost — it moves, it does not duplicate) |
-| 4 | `scientific-insight-generator` (agent) | `proxy/lieutenant` | Creative cross-domain synthesis (constructive + critical categories) |
+| 3c (**G1**) | `review-typst` + `review-adversarial` (cynic/sophist/strawman) + mechanical (`08-l-warrant-officer`) | `proxy/11-l-lieutenant` | Evidence→content layer review; absorbs Phase 5a's battery for Phase 3 content (no added cost — it moves, it does not duplicate) |
+| 4 | `scientific-insight-generator` (agent) | `proxy/11-l-lieutenant` | Creative cross-domain synthesis (constructive + critical categories) |
 | 4a | main session | current | Mechanical tree write |
-| 5 | `literature-integrator` (agent, sub) | `proxy/lieutenant` | Per-idea research (Tier 1 only) |
+| 5 | `literature-integrator` (agent, sub) | `proxy/11-l-lieutenant` | Per-idea research (Tier 1 only) |
 | 5 | main session | current | Development + integration |
-| 5a | `falsifiability-auditor` (agent) | `proxy/lieutenant` | Verification sweep (most work done inline in Phase 5) |
+| 5a | `falsifiability-auditor` (agent) | `proxy/11-l-lieutenant` | Verification sweep (most work done inline in Phase 5) |
 | 5b | main session | current | Structural grep gate + intermediate build check |
-| 5g (**G2**) | `review-typst` + `review-convergence` + clinician/sophist personas | `proxy/lieutenant` | Cascade/ch30 layer review (Full tier only) |
-| 5c | `medication-differential-analysis` (skill → `medication-differential-analyst` agent) | `proxy/lieutenant` | Differential diagnostic reasoning for medication topics |
-| 5d | main session | `proxy/lieutenant` | Pathway-to-drug cascade tracing + ch30 integration (sec-* category assignment, cascade file creation, sec-12 entry updates, sec-09 convergence, sec-13 matrix). Partition per cascade branch — fits by construction; no window escalation (rule 2a). |
-| 5z | main session | `proxy/warrant-officer` | Mechanical glossary term extraction (free rank; grep/JSON gate enforces quality) |
+| 5g (**G2**) | `review-typst` + `review-convergence` + clinician/sophist personas | `proxy/11-l-lieutenant` | Cascade/ch30 layer review (Full tier only) |
+| 5c | `medication-differential-analysis` (skill → `medication-differential-analyst` agent) | `proxy/11-l-lieutenant` | Differential diagnostic reasoning for medication topics |
+| 5d | main session | `proxy/11-l-lieutenant` | Pathway-to-drug cascade tracing + ch30 integration (sec-* category assignment, cascade file creation, sec-12 entry updates, sec-09 convergence, sec-13 matrix). Partition per cascade branch — fits by construction; no window escalation (rule 2a). |
+| 5z | main session | `proxy/08-l-warrant-officer` | Mechanical glossary term extraction (free rank; grep/JSON gate enforces quality) |
 | 6 | main session | current | Evidence→claim retrospective adaptation |
 | 7 | main session (inline) | current | Compatibility audit + reinforcement chains + adjustments — all three steps |
 | 8 | main session | current | Build verification (quiet log) + pre-build staging. Intermediate checks at Phases 3 and 5 |
 | 9 | main session | current | Quality metrics — actionable in G3 |
-| 9b (**G3**) | `review-convergence` + `review-adversarial` (cynic/reductionist/devil-advocate) | `proxy/lieutenant` | Adaptation/certainty review on the Phase 6/7 diff (Full tier). Scope is small by construction (Phase 6 budget 30 matches) |
-| 10 | main session (inline) | `proxy/lieutenant` | Cross-chapter consistency audit — two-pass: mechanical grep index, then judgment over the index only; cluster-split fallback above index budget — partitioning always suffices, no window escalation |
+| 9b (**G3**) | `review-convergence` + `review-adversarial` (cynic/reductionist/devil-advocate) | `proxy/11-l-lieutenant` | Adaptation/certainty review on the Phase 6/7 diff (Full tier). Scope is small by construction (Phase 6 budget 30 matches) |
+| 10 | main session (inline) | `proxy/11-l-lieutenant` | Cross-chapter consistency audit — two-pass: mechanical grep index, then judgment over the index only; cluster-split fallback above index budget — partitioning always suffices, no window escalation |
 | 10a | main session | current | High-level synthesis → `#synthesis` environment condensing scattered environments into convergent model |
 | 10b | main session | current | Strategic-framing propagation — synthesis implications into abstract, ch16 intro, root-cause sections, reading guide, ch13 (row added 2026-12-08; the phase had no cost-model row) |
-| 10c (**G4**) | `review-typst` + `review-convergence` + `cynic-auditor` | `proxy/lieutenant` | Synthesis/framing review — ~6 files, highest reader exposure, best benefit/cost ratio of the gates |
-| 11a | `review-convergence` (skill) | `proxy/lieutenant` | Consistency/logic checking — integration seal; round 1 seeded from the Convergence Ledger (seam pass on sealed regions) |
-| 11b | `review-adversarial` (skill) | `proxy/lieutenant` | Adversarial personas (deep reasoning at the local rank) — whole-scope: the assembled argument |
-| 11c | `review-typst` (skill) | `proxy/lieutenant` | Typst-specific review — thin seam pass; mechanical classes cleared at G1/G2 |
-| 12 | main session | `proxy/warrant-officer` | Mechanical plan-record summary (free rank; no changelog.typ) |
+| 10c (**G4**) | `review-typst` + `review-convergence` + `cynic-auditor` | `proxy/11-l-lieutenant` | Synthesis/framing review — ~6 files, highest reader exposure, best benefit/cost ratio of the gates |
+| 11a | `review-convergence` (skill) | `proxy/11-l-lieutenant` | Consistency/logic checking — integration seal; round 1 seeded from the Convergence Ledger (seam pass on sealed regions) |
+| 11b | `review-adversarial` (skill) | `proxy/11-l-lieutenant` | Adversarial personas (deep reasoning at the local rank) — whole-scope: the assembled argument |
+| 11c | `review-typst` (skill) | `proxy/11-l-lieutenant` | Typst-specific review — thin seam pass; mechanical classes cleared at G1/G2 |
+| 12 | main session | `proxy/08-l-warrant-officer` | Mechanical plan-record summary (free rank; no changelog.typ) |
 | 13 | `commit` (skill) | current | Git operations |
 
 **Gate cost accounting (net-win condition, measured).** Gates add four scoped passes at
-`proxy/lieutenant` — local deployment: zero quota, zero cash, no rate limit. They save Phase 11
+`proxy/11-l-lieutenant` — local deployment: zero quota, zero cash, no rate limit. They save Phase 11
 rounds, Phase 11 fix-batch size, and re-reads of the union diff. G1 re-runs no work: it *moves*
 Phase 5a's citation battery for Phase 3 content to the point where the content is fresh. Track three
 numbers per cycle in the plan's Phase 12 record: Phase 11 rounds per pass, findings per Phase 11
@@ -2390,14 +2390,14 @@ committed corpus).
 |-------|-----------|-----------------|
 | Agent exists | Repo-local: file in `.opencode/agents/<name>.md`; harness-registered: present in the `subagent` tool's agent list (see Agent Registry) | If not found in either → escalate to user: "Agent `<name>` missing. Implement Phase N manually or create agent?" Do NOT silently fall back to manual execution. |
 | Model routes through the rank ladder | Repo-local frontmatter `model:` is `proxy/<rank>`; harness-registered invoked with model `proxy/<rank>` per Agent Registry | If not → fix the frontmatter / re-invoke with the rank before accepting output. A direct-to-provider invocation can fail mid-phase on pay-per-token balance ("Insufficient Balance", observed 2026-10-26). |
-| Rank + gate telemetry recorded | The delegating phase's report line names the rank used and its mechanical-gate counts (honesty-lint, structural gate, drift findings — Model Policy rule 2b) | If missing → append to the phase report before proceeding. This is the escalation evidence base — the fleet's lieutenant default rests on an owner assessment (2026-11-29), unmeasured; if a findings spike cannot be resolved by rank escalation, flag it for human review. |
+| Rank + gate telemetry recorded | The delegating phase's report line names the rank used and its mechanical-gate counts (honesty-lint, structural gate, drift findings — Model Policy rule 2b) | If missing → append to the phase report before proceeding. This is the escalation evidence base — the fleet's 11-l-lieutenant default rests on an owner assessment (2026-11-29), unmeasured; if a findings spike cannot be resolved by rank escalation, flag it for human review. |
 | Output non-empty | `task_result` is not null/blank | If blank → re-run once with same agent/prompt. If still blank → escalate to user: "Agent returned empty output twice. Run Phase N manually?" |
 | Output files exist | Any paths claimed in output exist on disk | If missing → re-run once. If still missing → escalate. |
 | Phase-specific checks | e.g., Phase 1: the target `bib/<topic-area>.bib` has new entries AND every key in the agent's "bib keys produced" list resolves (case-exact) to a real entry in that bib (reconcile — report typos/omissions); Phase 4: brainstorm file has ≥8 ideas across required categories | If failed → report which checks failed; ask user whether to proceed or fix. Phase 1 key mismatches are auto-resolved by using the bib as ground truth (do not block on them). |
 
 **Re-run budget:** Each agent may be re-invoked at most once for blank output and once for missing files (2 total retries). After that, escalate. This prevents pipelines stalling on transient failures while avoiding infinite retry loops.
 
-**Unattended mode fallback:** If the user indicated the pipeline should run unattended (e.g., continuation prompt, "run all phases"), blank-output agents may fall back to main-session inline execution after 1 retry without escalating — **except** for deep-reasoning agents (Phase 4 `scientific-insight-generator`, Phase 11b adversarial personas, all on `proxy/lieutenant`) and agents whose primary capability is web search (`literature-integrator` in any phase). Deep-reasoning and web-search workflows cannot be faithfully replicated by a lower-tier inline fallback; these must escalate to user even in unattended mode. For all other agents: state "[Phase N] agent returned blank — falling back to inline execution." This prevents long-running pipelines from blocking on user input while preserving quality for capability-critical phases.
+**Unattended mode fallback:** If the user indicated the pipeline should run unattended (e.g., continuation prompt, "run all phases"), blank-output agents may fall back to main-session inline execution after 1 retry without escalating — **except** for deep-reasoning agents (Phase 4 `scientific-insight-generator`, Phase 11b adversarial personas, all on `proxy/11-l-lieutenant`) and agents whose primary capability is web search (`literature-integrator` in any phase). Deep-reasoning and web-search workflows cannot be faithfully replicated by a lower-tier inline fallback; these must escalate to user even in unattended mode. For all other agents: state "[Phase N] agent returned blank — falling back to inline execution." This prevents long-running pipelines from blocking on user input while preserving quality for capability-critical phases.
 
 **Rationale:** Agents returned silent blank outputs in prior cycles (`cross-section-coherence-auditor` did not exist at the time; now deferred indefinitely — see Agent Registry; some agents returned empty `task_result` despite valid `task_id`).
 

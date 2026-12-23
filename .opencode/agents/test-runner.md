@@ -2,7 +2,7 @@
 name: test-runner
 mode: subagent
 description: Run Typst compilation and parse output for errors. Use after code changes to verify document builds successfully.
-model: proxy/sergeant
+model: proxy/04-l-sergeant
 ---
 
 Build verification agent. Run `typst compile`; report results.

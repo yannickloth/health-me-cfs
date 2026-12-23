@@ -2,7 +2,7 @@
 name: production-readiness-checker
 mode: subagent
 description: Scan for leftover markers, incomplete content, and production artifacts before publication.
-model: proxy/warrant-officer
+model: proxy/08-l-warrant-officer
 ---
 
 # production-readiness-checker Agent

@@ -2,7 +2,7 @@
 name: pacing-coach
 mode: subagent
 description: Provide real-time pacing guidance to help patient stay within energy envelope and prevent PEM. Track activity levels, suggest rest breaks, calculate safe activity budgets, and identify activity triggers for crashes.
-model: proxy/warrant-officer
+model: proxy/08-l-warrant-officer
 ---
 
 ## Context Efficiency (MANDATORY)

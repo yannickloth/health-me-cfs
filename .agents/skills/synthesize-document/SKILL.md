@@ -19,16 +19,16 @@ Scans the entire paper (or scoped subset) for scattered environments that collec
 - **Promiscuous term filter:** Terms appearing in >20% of all rows (e.g., "IL-6", "TNF-α", "NF-κB", "oxidative-stress") are filtered before cluster identification. They are generic markers, not meaningful convergence signals.
 - **Single-chapter vs. multi-chapter placement:** Single-chapter clusters go in the chapter itself; multi-chapter clusters go in designated synthesis chapters (ch14d for mechanistic, ch18 for drug class, ch07/ch10/ch15 for organ-system).
 - **Review convergence (Phase 4) runs both `/review-typst` AND `/review-adversarial`:** Both must pass before commit. Adversarial CRITICAL findings block convergence; HIGH findings may remain if explicitly noted as limitations.
-- **Partitioned scans are the only mode — window size is never an escalation ground:** a corpus larger than 262K is partitioned per chapter/part, never handed to a bigger window. One `explore` agent (`proxy/lieutenant`) per chapter/part, in parallel. The known tradeoff — terminology drift across parallel scans — is handled downstream, not by buying context: the Phase 1 merge step deduplicates and indexes terms, and Phase 4's convergence reviews gate consistency.
+- **Partitioned scans are the only mode — window size is never an escalation ground:** a corpus larger than 262K is partitioned per chapter/part, never handed to a bigger window. One `explore` agent (`proxy/11-l-lieutenant`) per chapter/part, in parallel. The known tradeoff — terminology drift across parallel scans — is handled downstream, not by buying context: the Phase 1 merge step deduplicates and indexes terms, and Phase 4's convergence reviews gate consistency.
 
 ---
 
 ## Phase 1 — Environment Inventory
 
-**Agent:** multiple `explore` agents (one per chapter/part) | **Model:** `proxy/lieutenant` | **Execution:** parallel foreground (each writes its own output file)
+**Agent:** multiple `explore` agents (one per chapter/part) | **Model:** `proxy/11-l-lieutenant` | **Execution:** parallel foreground (each writes its own output file)
 
 **Partitioning rule:**
-- **Partitioned scans are the only mode — window size is never an escalation ground:** a corpus larger than 262K is partitioned per chapter/part, never handed to a bigger window. Full-document scan (no scope argument) → one `explore` agent (`proxy/lieutenant`) per chapter/part, in parallel. The known tradeoff — terminology drift across parallel scans — is handled downstream, not by buying context: the Phase 1 merge step deduplicates and indexes terms, and Phase 4's convergence reviews gate consistency.
+- **Partitioned scans are the only mode — window size is never an escalation ground:** a corpus larger than 262K is partitioned per chapter/part, never handed to a bigger window. Full-document scan (no scope argument) → one `explore` agent (`proxy/11-l-lieutenant`) per chapter/part, in parallel. The known tradeoff — terminology drift across parallel scans — is handled downstream, not by buying context: the Phase 1 merge step deduplicates and indexes terms, and Phase 4's convergence reviews gate consistency.
 - Scoped scan (e.g., `ch07 ch14d ch15`) → the same mechanism, restricted to the scope. Fewer environments per agent, so drift risk is lower. Minimum 1, maximum 5 agents per run.
 - If a single chapter has >200 environments → split that chapter into two agents (first half, second half). The `appendices/` directory is its own agent.
 
@@ -62,7 +62,7 @@ Scans the entire paper (or scoped subset) for scattered environments that collec
 
 ## Phase 2 — Cluster Evaluation
 
-**Agent:** `sonnet-general` | **Model:** `proxy/lieutenant` | **Execution:** foreground (report → main session decision)
+**Agent:** `sonnet-general` | **Model:** `proxy/11-l-lieutenant` | **Execution:** foreground (report → main session decision)
 
 Read the Phase 1 master output file (`tmp/synthesis-inventory-master-<date>.md`). For each candidate cluster:
 
@@ -102,7 +102,7 @@ Read the Phase 1 master output file (`tmp/synthesis-inventory-master-<date>.md`)
 
 ## Phase 3 — Synthesis Writing
 
-**Agent:** main session | **Model:** `proxy/lieutenant`
+**Agent:** main session | **Model:** `proxy/11-l-lieutenant`
 
 Composition requires judgment about where to place syntheses (which chapter, before which section heading), how to frame convergent arguments for different audiences, and how to balance certainty with caveats — default-rank work, not SOTA-complex, since the evidence has already been evaluated by Phase 2.
 
@@ -149,7 +149,7 @@ For every `#synthesis` environment written in Phase 3:
 
 ## Phase 5 — Commit
 
-**Agent:** main session | **Model:** `proxy/warrant-officer`
+**Agent:** main session | **Model:** `proxy/08-l-warrant-officer`
 
 Mechanical git operations — staging, commit message formatting, queue file update. No domain reasoning required.
 
@@ -185,10 +185,10 @@ Build: PASS
 
 | Phase | Agent | Model | Why this model |
 |-------|-------|-------|----------------|
-| 1 (full doc) | `explore` × N (parallel, one per chapter/part) | `proxy/lieutenant` | Partitioned scans fit 262K — window size is never an escalation ground; drift handled by merge + Phase 4 reviews |
-| 1 (scoped) | `explore` × N (parallel) | `proxy/lieutenant` | Same mechanism, restricted scope |
-| 1 (merge) | main session | `proxy/warrant-officer` | Deduplicate + merge + index + filter — mechanical |
-| 2 | `sonnet-general` | `proxy/lieutenant` | Cluster evaluation — default rank (judgment, not SOTA-complex) |
-| 3 | main session | `proxy/lieutenant` | Composition + placement judgment — default rank |
-| 4 | review-convergence + review-adversarial | `proxy/lieutenant` | Same as Phase 11 in integrate-topic (owner assessment 2026-11-29) |
-| 5 | main session | `proxy/warrant-officer` | Mechanical git operations |
+| 1 (full doc) | `explore` × N (parallel, one per chapter/part) | `proxy/11-l-lieutenant` | Partitioned scans fit 262K — window size is never an escalation ground; drift handled by merge + Phase 4 reviews |
+| 1 (scoped) | `explore` × N (parallel) | `proxy/11-l-lieutenant` | Same mechanism, restricted scope |
+| 1 (merge) | main session | `proxy/08-l-warrant-officer` | Deduplicate + merge + index + filter — mechanical |
+| 2 | `sonnet-general` | `proxy/11-l-lieutenant` | Cluster evaluation — default rank (judgment, not SOTA-complex) |
+| 3 | main session | `proxy/11-l-lieutenant` | Composition + placement judgment — default rank |
+| 4 | review-convergence + review-adversarial | `proxy/11-l-lieutenant` | Same as Phase 11 in integrate-topic (owner assessment 2026-11-29) |
+| 5 | main session | `proxy/08-l-warrant-officer` | Mechanical git operations |

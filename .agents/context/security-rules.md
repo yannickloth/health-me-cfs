@@ -129,13 +129,13 @@ Extreme caution required.
 
 | Context | Model | Notes |
 |---------|-------|-------|
-| Protected files | `proxy/major` | Careful reasoning required |
-| Destructive ops | `proxy/major` | Careful reasoning required |
-| Judgment needed | NOT a mechanical rank (`captain` and below) | Avoid low tiers for judgment |
+| Protected files | `proxy/14-r-major` | Careful reasoning required |
+| Destructive ops | `proxy/14-r-major` | Careful reasoning required |
+| Judgment needed | NOT a mechanical rank (`12-r-captain` and below) | Avoid low tiers for judgment |
 | In doubt | More capable rank | Default upward |
-| Safe + mechanical | `proxy/captain` | Only with explicit paths + clear safety |
+| Safe + mechanical | `proxy/12-r-captain` | Only with explicit paths + clear safety |
 
-> **Doctrine exception (deliberate):** the `proxy/major` rows above are a **risk posture** for safety-critical contexts, not a capability claim — the default-rank doctrine (global-rules.md: lieutenant does everything by default) is overridden here on purpose. Security policy is allowed to be paranoid.
+> **Doctrine exception (deliberate):** the `proxy/14-r-major` rows above are a **risk posture** for safety-critical contexts, not a capability claim — the default-rank doctrine (global-rules.md: 11-l-lieutenant does everything by default) is overridden here on purpose. Security policy is allowed to be paranoid.
 
 ---
 

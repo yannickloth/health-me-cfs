@@ -2,7 +2,7 @@
 name: data-validator
 mode: subagent
 description: Validate data quality in symptom logs, case documentation, and analysis outputs. Check for missing entries, inconsistencies, data entry errors, and calculation accuracy. Ensure reliable data for medical decision-making.
-model: proxy/warrant-officer
+model: proxy/08-l-warrant-officer
 ---
 
 ## Context Efficiency (MANDATORY)

@@ -2,7 +2,7 @@
 name: quantitative-model-builder
 mode: subagent
 description: Create formal mathematical models for well-characterized ME/CFS processes with rigorous parameter estimation and uncertainty quantification.
-model: proxy/lieutenant
+model: proxy/11-l-lieutenant
 ---
 
 ## Context Efficiency (MANDATORY)

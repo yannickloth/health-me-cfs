@@ -2,7 +2,7 @@
 name: changelog-generator
 mode: subagent
 description: Generate changelogs and release notes from commit history. Use when preparing releases, summarizing recent changes, or creating human-readable change summaries. Synthesizes multiple commits into coherent narratives.
-model: proxy/warrant-officer
+model: proxy/08-l-warrant-officer
 ---
 
 ## Purpose
